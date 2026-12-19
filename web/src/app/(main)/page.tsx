@@ -1,6 +1,10 @@
 import Image from "next/image";
 import { SessionTabs } from "@/components/session-tabs";
-import { HERO_IMAGE_ALT, HERO_IMAGE_PATH } from "@/config/site";
+import {
+  HERO_IMAGE_ALT,
+  HERO_IMAGE_PATH,
+  HERO_IS_AI_GENERATED,
+} from "@/config/site";
 import { getSiteData } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -9,7 +13,7 @@ export default async function HomePage() {
   const data = await getSiteData();
   return (
     <main>
-      <h1>みらい議会＠石巻市</h1>
+      <h1>みらい議会＠登米市</h1>
       <figure>
         <Image
           className="hero"
@@ -19,14 +23,18 @@ export default async function HomePage() {
           height={1152}
           priority
         />
-        <figcaption>AIが生成した画像です</figcaption>
+        <figcaption>
+          {HERO_IS_AI_GENERATED
+            ? "AIが生成した画像です"
+            : "トップ画像は準備中です（仮置きの抽象画像）"}
+        </figcaption>
       </figure>
-      <h2>石巻市議会の議案と質問（令和8年度）</h2>
+      <h2>登米市議会の議案と質問（令和8年度）</h2>
       <p>
-        石巻市議会公式サイトの資料をもとに、令和8年度（2026年4月〜2027年3月）の全会期について、議案・審議結果と一般質問を会期ごとにまとめています。令和8年度は第2回臨時会・第2回定例会・第3回臨時会・第3回定例会・第4回定例会が開かれ、次は令和9年第1回定例会が開催予定です。
+        登米市議会公式サイトの資料をもとに、令和8年度（2026年4月〜2027年3月）の全会期について、議案・審議結果と一般質問を会期ごとにまとめています。未開催の会期は開催予定としてのみ触れ、資料は入れていません。
       </p>
       <p>
-        第4回定例会（2026年12月）は、市長提出議案41件と一般質問21人分の通告一覧が公表されていますが、議案一覧・議決結果と議会だよりは2026-12-19時点で公式サイトに未公表のため、結果は「議決結果は公式サイトで未公表」と表示しています。公式サイトに載っていない賛否や問答は推測で書いていません。議員ごと・会派ごとの賛否が公表されていない会期では賛否表を作らず、討論・質疑や否決・不認定などの結果から意見の分かれを追える形にします。議員や質問への評価・点数付けはしていません。
+        公式サイトに載っていない賛否や問答は推測で書いていません。議員ごと・会派ごとの賛否が公表されていない会期では賛否表を作らず、討論・質疑や否決・不認定などの結果から意見の分かれを追える形にします。議員や質問への評価・点数付けはしていません。
       </p>
       <SessionTabs
         sessions={data.sessions}
@@ -44,15 +52,15 @@ export default async function HomePage() {
           ))}
         </ul>
         <p>
-          <a href="https://www.city.ishinomaki.lg.jp/cont/30101000/0014/0400/0800/20260529162147.html">
-            石巻市議会公式サイトの議席図・議員一覧（外部リンク）
+          <a href="https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/ginshokai/giinnmeibo4/index.html">
+            登米市議会公式サイトの議員名簿（外部リンク）
           </a>
         </p>
       </section>
       <section aria-labelledby="about-heading">
         <h2 id="about-heading">このサイトについて</h2>
         <p>
-          「みらい議会＠石巻市」は、石巻市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。政党チームみらいの公式サイトではありません。AIインタビュー等のAI機能は提供していません。
+          「みらい議会＠登米市」は、登米市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。政党チームみらいの公式サイトではありません。AIインタビュー等のAI機能は提供していません。
         </p>
       </section>
     </main>
