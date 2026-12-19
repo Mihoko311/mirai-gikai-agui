@@ -1,1652 +1,1483 @@
 {
   "sessions": [
     {
-      "id": "r8-jun",
-      "name": "令和8年第2回定例会（6月定例会）",
+      "id": "r8-03",
+      "name": "令和8年第3回定例会（6月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-06-05",
-      "ends_on": "2026-06-23",
+      "starts_on": "2026-06-12",
+      "ends_on": "2026-06-16",
       "status": "held",
-      "summary": "承認・議案・議会提案の全15件を掲載しています。市議会だより第81号によると全て全会一致で原案のとおり可決しました。一般質問は15人・38件で、答弁要旨は市議会だより第81号（2026年8月1日発行）に掲載されています。議員別・会派別賛否一覧は公式サイトに掲載が確認できないため、賛否表は作っていません。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.html",
+      "summary": "議案13件を掲載しています。すべて原案可決です。一般質問は8人・16件で、答弁要旨は議会だよりNo.185（2026年7月発行）に掲載されています。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会に付託され、9月定例会で不採択となりました。報告6件があったと議会だよりにありますが、件名は公式の審議結果に掲載が確認できません。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
       "sort_order": 1
     },
     {
-      "id": "r8-jul",
-      "name": "令和8年7月臨時会",
+      "id": "r8-04",
+      "name": "令和8年第4回臨時会（7月臨時会）",
       "kind": "臨時会",
-      "starts_on": "2026-07-16",
-      "ends_on": "2026-07-16",
+      "starts_on": "2026-07-21",
+      "ends_on": "2026-07-21",
       "status": "held",
-      "summary": "2026年7月3日の市長定例記者会見で、7月16日に臨時議会を開会し国の物価高騰に対する補正予算を上程する予定と説明されました。ただし2026年12月19日時点で、公式の議決結果一覧にこの臨時会の結果PDFは掲載されておらず、会期の回次・議案番号・議決結果は公式に確認できていません。番号の並びから議案第38号・令和8年度一般会計補正予算（第2号）に当たるとみられますが、推測で確定させず未公表として掲載しています。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.html",
+      "summary": "議案1件を掲載しています。原案可決です。一般質問はありません。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0804.html",
       "sort_order": 2
     },
     {
-      "id": "r8-sep",
-      "name": "令和8年第3回定例会（9月定例会）",
+      "id": "r8-05",
+      "name": "令和8年第5回定例会（9月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-10-01",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-10",
       "status": "held",
-      "summary": "諮問・議案・認定・議会提案の全18件を掲載しています。決算認定を含む全件が原案可決・認定・原案答申・決定となりました。一般質問は14人・34件です。市議会だよりの9月定例会分は2026年12月19日時点で公式サイトに掲載が確認できないため、答弁要旨は通告段階として掲載しています。議員別・会派別賛否一覧は公式サイトに掲載が確認できないため、賛否表は作っていません。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.html",
+      "summary": "議案・認定・諮問24件と請願1件の計25件を掲載しています。一般質問は5人・9件で、答弁要旨は議会だよりNo.186（2026年10月発行）に掲載されています。令和7年度一般会計決算の認定は起立採決で賛成8人・反対2人でした。選択的夫婦別姓制度の法制化を求める請願は起立少数により不採択でした。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
       "sort_order": 3
     },
     {
-      "id": "r8-dec",
-      "name": "令和8年第4回定例会（12月定例会）",
+      "id": "r8-06",
+      "name": "令和8年第6回定例会（12月定例会）",
       "kind": "定例会",
-      "starts_on": "2026-12-08",
-      "ends_on": "2026-12-22",
+      "starts_on": "2026-12-14",
+      "ends_on": "2026-12-16",
       "status": "held",
-      "summary": "2026年12月19日時点で会期中です。12月7日の市長定例記者会見資料で公表された提出議案15件（議案第49号〜第63号）を掲載しています。議決結果は公式サイトで未公表です。人件費・物価高騰支援に関する追加議案の提出も予告されています。一般質問は15人・35件で、答弁要旨は未公表のため通告段階として掲載しています。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.html",
+      "summary": "議案20件と発議案1件の計21件を掲載しています。一般質問は7人・14件です。議会だよりの12月定例会分は未発行のため、一般質問は通告段階です。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
       "sort_order": 4
     },
     {
-      "id": "r9-feb",
-      "name": "令和9年第1回定例会（2月定例会）",
+      "id": "r9-mar",
+      "name": "令和9年3月定例会（開催予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "summary": "開催予定です。具体的な日程は2026年12月19日時点で公式の年間日程に記載が確認できないため、資料は入れていません。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.html",
+      "summary": "開催予定です。具体的な日程・回次は2026年12月19日時点で公式サイトに記載が確認できないため、資料は入れていません。",
+      "source_url": "https://gikai-town-onagawa.jp/gikai_nittei.html",
       "sort_order": 5
     }
   ],
   "bills": [
     {
-      "id": "r8-jun-shonin-2",
-      "session_id": "r8-jun",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分した事件（東松島市市税条例の一部を改正する条例）の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-jun-shonin-3",
-      "session_id": "r8-jun",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分した事件（東松島市国民健康保険税条例の一部を改正する条例）の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-jun-shonin-4",
-      "session_id": "r8-jun",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分した事件（東松島市特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-jun-shonin-5",
-      "session_id": "r8-jun",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "専決処分した事件（東松島市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-jun-shonin-6",
-      "session_id": "r8-jun",
-      "number_label": "承認第6号",
-      "kind": "承認",
-      "title": "専決処分した事件（令和7年度東松島市一般会計補正予算（第9号））の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-jun-shonin-7",
-      "session_id": "r8-jun",
-      "number_label": "承認第7号",
-      "kind": "承認",
-      "title": "専決処分した事件（令和7年度東松島市後期高齢者医療特別会計補正予算（第6号））の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-jun-gian-31",
-      "session_id": "r8-jun",
-      "number_label": "議案第31号",
+      "id": "r8-03-gian-49",
+      "session_id": "r8-03",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "東松島市印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "title": "あらたに生じた土地の確認について",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-jun-gian-32",
-      "session_id": "r8-jun",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "財産の取得（東松島市学校学習者用端末）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-jun-gian-33",
-      "session_id": "r8-jun",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "東松島市とアメリカ合衆国ハワイ州マウイ郡との友好都市提携盟約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-jun-gian-34",
-      "session_id": "r8-jun",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "令和8年度東松島市一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-jun-gian-35",
-      "session_id": "r8-jun",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "令和8年度東松島市国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-jun-gian-36",
-      "session_id": "r8-jun",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "令和8年度東松島市介護保険特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-jun-gian-37",
-      "session_id": "r8-jun",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "令和8年度東松島市下水道事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-jun-iinkai-hokoku",
-      "session_id": "r8-jun",
-      "number_label": "議会提案",
-      "kind": "議会提案",
-      "title": "民生教育常任委員会調査報告",
-      "result": "決定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-jun-iinkai-chosa",
-      "session_id": "r8-jun",
-      "number_label": "議会提案",
-      "kind": "議会提案",
-      "title": "民生教育常任委員会の閉会中の所管事務調査について",
-      "result": "決定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-jul-gian-38",
-      "session_id": "r8-jul",
-      "number_label": "議案第38号（推定・公式未確認）",
-      "kind": "議案",
-      "title": "令和8年度東松島市一般会計補正予算（第2号）について（推定・公式未確認）",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.html",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "r8-sep-shimon-1",
-      "session_id": "r8-sep",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（川田幸一氏）",
-      "result": "原案答申",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-sep-shimon-2",
-      "session_id": "r8-sep",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（木村澄子氏）",
-      "result": "原案答申",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "id": "r8-03-gian-50",
+      "session_id": "r8-03",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "字の区域の変更について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "r8-sep-gian-39",
-      "session_id": "r8-sep",
-      "number_label": "議案第39号",
+      "id": "r8-03-gian-51",
+      "session_id": "r8-03",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "東松島市監査委員条例及び東松島市下水道事業の設置等に関する条例の一部を改正する条例について",
+      "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "r8-sep-gian-40",
-      "session_id": "r8-sep",
-      "number_label": "議案第40号",
+      "id": "r8-03-gian-52",
+      "session_id": "r8-03",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "東松島市認可地縁団体印鑑登録及び証明に関する条例の一部を改正する条例について",
+      "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "r8-sep-gian-41",
-      "session_id": "r8-sep",
-      "number_label": "議案第41号",
+      "id": "r8-03-gian-53",
+      "session_id": "r8-03",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "東松島市宮戸地区復興再生多目的施設条例の一部を改正する条例について",
+      "title": "議会の議決に付すべき財産の取得について",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "r8-sep-gian-42",
-      "session_id": "r8-sep",
-      "number_label": "議案第42号",
+      "id": "r8-03-gian-54",
+      "session_id": "r8-03",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "定住自立圏形成に関する協定の一部を変更する協定の締結について",
+      "title": "児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "r8-sep-gian-43",
-      "session_id": "r8-sep",
-      "number_label": "議案第43号",
+      "id": "r8-03-gian-55",
+      "session_id": "r8-03",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "令和8年度東松島市一般会計補正予算（第3号）について",
+      "title": "令和8年度女川町一般会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "r8-sep-gian-44",
-      "session_id": "r8-sep",
-      "number_label": "議案第44号",
+      "id": "r8-03-gian-56",
+      "session_id": "r8-03",
+      "number_label": "議案第56号",
       "kind": "議案",
-      "title": "令和8年度東松島市国民健康保険特別会計補正予算（第2号）について",
+      "title": "令和8年度女川町地方卸売市場特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "r8-sep-gian-45",
-      "session_id": "r8-sep",
-      "number_label": "議案第45号",
+      "id": "r8-03-gian-57",
+      "session_id": "r8-03",
+      "number_label": "議案第57号",
       "kind": "議案",
-      "title": "令和8年度東松島市後期高齢者医療特別会計補正予算（第1号）について",
+      "title": "令和8年度女川町国民健康保険特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "r8-sep-gian-46",
-      "session_id": "r8-sep",
-      "number_label": "議案第46号",
+      "id": "r8-03-gian-58",
+      "session_id": "r8-03",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "令和8年度東松島市介護保険特別会計補正予算（第2号）について",
+      "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "r8-sep-gian-47",
-      "session_id": "r8-sep",
-      "number_label": "議案第47号",
+      "id": "r8-03-gian-59",
+      "session_id": "r8-03",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "令和8年度東松島市下水道事業会計補正予算（第2号）について",
+      "title": "令和8年度女川町介護保険特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "r8-sep-nintei-1",
-      "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度東松島市一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "id": "r8-03-gian-60",
+      "session_id": "r8-03",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和8年度女川町上水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "r8-sep-nintei-2",
-      "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度東松島市国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "id": "r8-03-gian-61",
+      "session_id": "r8-03",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "令和8年度女川町下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
+      "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "r8-sep-nintei-3",
-      "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度東松島市後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "id": "r8-04-gian-62",
+      "session_id": "r8-04",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "議会の議決に付すべき契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r804.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-05-gian-63",
+      "session_id": "r8-05",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "議会の議決に付すべき財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-05-gian-64",
+      "session_id": "r8-05",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "議会の議決に付すべき財産の取得について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-05-gian-65",
+      "session_id": "r8-05",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "女川町立認定こども園設置に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-05-gian-66",
+      "session_id": "r8-05",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-05-gian-67",
+      "session_id": "r8-05",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "定住自立圏形成協定の一部を変更する協定の締結について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-05-gian-68",
+      "session_id": "r8-05",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "令和8年度女川町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-05-gian-69",
+      "session_id": "r8-05",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "令和8年度女川町地方卸売市場特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-05-gian-70",
+      "session_id": "r8-05",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "令和8年度女川町国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-05-gian-71",
+      "session_id": "r8-05",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-05-gian-72",
+      "session_id": "r8-05",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "令和8年度女川町介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-05-gian-73",
+      "session_id": "r8-05",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "令和8年度女川町上水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-05-gian-74",
+      "session_id": "r8-05",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "令和8年度女川町下水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-06-gian-78",
+      "session_id": "r8-06",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "議会の議決に付すべき財産の取得について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-06-gian-79",
+      "session_id": "r8-06",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "議会の議決に付すべき財産の取得について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-06-gian-80",
+      "session_id": "r8-06",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "議会の議決に付すべき契約の締結について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-06-gian-81",
+      "session_id": "r8-06",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "女川町民バス条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-06-gian-82",
+      "session_id": "r8-06",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-06-gian-83",
+      "session_id": "r8-06",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-06-gian-84",
+      "session_id": "r8-06",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "女川町職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-06-gian-85",
+      "session_id": "r8-06",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-06-gian-86",
+      "session_id": "r8-06",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-06-gian-87",
+      "session_id": "r8-06",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-06-gian-88",
+      "session_id": "r8-06",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "女川町景観条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-06-gian-89",
+      "session_id": "r8-06",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "女川町と石巻市における視聴覚センターに関する事務の委託の廃止について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-06-gian-90",
+      "session_id": "r8-06",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "公の施設に係る指定管理者の指定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-06-gian-91",
+      "session_id": "r8-06",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "令和8年度女川町一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "r8-sep-nintei-4",
-      "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度東松島市介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "id": "r8-06-gian-92",
+      "session_id": "r8-06",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "令和8年度女川町地方卸売市場特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "r8-sep-nintei-5",
-      "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度東松島市下水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "id": "r8-06-gian-93",
+      "session_id": "r8-06",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "令和8年度女川町国民健康保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "r8-sep-gian-48",
-      "session_id": "r8-sep",
-      "number_label": "議案第48号",
+      "id": "r8-06-gian-94",
+      "session_id": "r8-06",
+      "number_label": "議案第94号",
       "kind": "議案",
-      "title": "令和7年度東松島市下水道事業会計未処分利益剰余金の処分について",
+      "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第3号）",
       "result": "原案可決",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "r8-sep-giin-haken",
-      "session_id": "r8-sep",
-      "number_label": "議会提案",
-      "kind": "議会提案",
-      "title": "議員派遣の件",
-      "result": "決定",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf",
-      "source_is_pdf": true,
+      "id": "r8-06-gian-95",
+      "session_id": "r8-06",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "令和8年度女川町介護保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "r8-dec-gian-49",
-      "session_id": "r8-dec",
-      "number_label": "議案第49号",
+      "id": "r8-06-gian-96",
+      "session_id": "r8-06",
+      "number_label": "議案第96号",
       "kind": "議案",
-      "title": "東松島市まち・ひと・しごと創生推進基金条例について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
+      "title": "令和8年度女川町上水道事業会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 19
     },
     {
-      "id": "r8-dec-gian-50",
-      "session_id": "r8-dec",
-      "number_label": "議案第50号",
+      "id": "r8-06-gian-97",
+      "session_id": "r8-06",
+      "number_label": "議案第97号",
       "kind": "議案",
-      "title": "東松島市奨学金貸与条例の一部を改正する条例について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
+      "title": "令和8年度女川町下水道事業会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
+      "source_is_pdf": false,
+      "sort_order": 20
     },
     {
-      "id": "r8-dec-gian-51",
-      "session_id": "r8-dec",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "東松島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-dec-gian-52",
-      "session_id": "r8-dec",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "東松島市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-dec-gian-53",
-      "session_id": "r8-dec",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "東松島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-dec-gian-54",
-      "session_id": "r8-dec",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "東松島市農業委員会の委員の定数等及び東松島市農地利用最適化推進委員の定数等に関する条例の一部を改正する条例について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-dec-gian-55",
-      "session_id": "r8-dec",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "東松島市と宮城県信用保証協会との損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部を改正する条例について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-dec-gian-56",
-      "session_id": "r8-dec",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "東松島市宮戸地区復興再生多目的施設の指定管理者の指定について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-dec-gian-57",
-      "session_id": "r8-dec",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "東松島市矢本海浜緑地パークゴルフ場の指定管理者の指定について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-dec-gian-58",
-      "session_id": "r8-dec",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "東松島市及び石巻市における視聴覚センターに関する事務の委託の廃止について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-dec-gian-59",
-      "session_id": "r8-dec",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "令和8年度東松島市一般会計補正予算（第4号）について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-dec-gian-60",
-      "session_id": "r8-dec",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "令和8年度東松島市国民健康保険特別会計補正予算（第3号）について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-dec-gian-61",
-      "session_id": "r8-dec",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "令和8年度東松島市後期高齢者医療特別会計補正予算（第2号）について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
+      "id": "r8-05-nintei-1",
+      "session_id": "r8-05",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度女川町一般会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "r8-dec-gian-62",
-      "session_id": "r8-dec",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "令和8年度東松島市介護保険特別会計補正予算（第3号）について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
+      "id": "r8-05-nintei-2",
+      "session_id": "r8-05",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度女川町地方卸売市場特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "r8-dec-gian-63",
-      "session_id": "r8-dec",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "令和8年度東松島市下水道事業会計補正予算（第3号）について",
-      "result": "議決結果は公式サイトで未公表",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf",
-      "source_is_pdf": true,
+      "id": "r8-05-nintei-3",
+      "session_id": "r8-05",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度女川町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
       "sort_order": 15
+    },
+    {
+      "id": "r8-05-nintei-4",
+      "session_id": "r8-05",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度女川町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-05-nintei-5",
+      "session_id": "r8-05",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度女川町介護保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-05-nintei-6",
+      "session_id": "r8-05",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度女川町上水道事業会計決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-05-nintei-7",
+      "session_id": "r8-05",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度女川町下水道事業会計決算の認定について",
+      "result": "原案認定",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-05-gian-75",
+      "session_id": "r8-05",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "教育委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-05-gian-76",
+      "session_id": "r8-05",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "固定資産評価審査委員会の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-05-gian-77",
+      "session_id": "r8-05",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "議会の議決に付すべき契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-05-shimon-1",
+      "session_id": "r8-05",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "異議なし",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-05-shimon-2",
+      "session_id": "r8-05",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "異議なし",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-05-seigan-fufu-bessei",
+      "session_id": "r8-05",
+      "number_label": "請願（番号は公式資料で未公表）",
+      "kind": "請願",
+      "title": "選択的夫婦別姓制度の法制化を求める請願",
+      "result": "不採択",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "r8-06-hatsugi-1",
+      "session_id": "r8-06",
+      "number_label": "発議案第1号",
+      "kind": "発議案",
+      "title": "女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
+      "source_is_pdf": false,
+      "sort_order": 21
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "r8-jun-shonin-2",
+      "bill_id": "r8-03-gian-49",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市市税条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市市税条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「あらたに生じた土地の確認について」です。2026年6月15日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「あらたに生じた土地の確認について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-shonin-3",
+      "bill_id": "r8-03-gian-50",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市国民健康保険税条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市国民健康保険税条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「字の区域の変更について」です。2026年6月15日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「字の区域の変更について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-shonin-4",
+      "bill_id": "r8-03-gian-51",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-shonin-5",
+      "bill_id": "r8-03-gian-52",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（東松島市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）の承認について」です。2026年6月11日に承認と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-shonin-6",
+      "bill_id": "r8-03-gian-53",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（令和7年度東松島市一般会計補正予算（第9号））の承認について」です。2026年6月11日に承認と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（令和7年度東松島市一般会計補正予算（第9号））の承認について」です。2026年6月11日に承認と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-shonin-7",
+      "bill_id": "r8-03-gian-54",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（令和7年度東松島市後期高齢者医療特別会計補正予算（第6号））の承認について」です。2026年6月11日に承認と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「専決処分した事件（令和7年度東松島市後期高齢者医療特別会計補正予算（第6号））の承認について」です。2026年6月11日に承認と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について」です。2026年6月15日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-gian-31",
+      "bill_id": "r8-03-gian-55",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「東松島市印鑑の登録及び証明に関する条例の一部を改正する条例について」です。2026年6月11日に原案可決と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「東松島市印鑑の登録及び証明に関する条例の一部を改正する条例について」です。2026年6月11日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町一般会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町一般会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-gian-32",
+      "bill_id": "r8-03-gian-56",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「財産の取得（東松島市学校学習者用端末）について」です。2026年6月11日に原案可決と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「財産の取得（東松島市学校学習者用端末）について」です。2026年6月11日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-gian-33",
+      "bill_id": "r8-03-gian-57",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「東松島市とアメリカ合衆国ハワイ州マウイ郡との友好都市提携盟約の締結について」です。2026年6月11日に原案可決と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「東松島市とアメリカ合衆国ハワイ州マウイ郡との友好都市提携盟約の締結について」です。2026年6月11日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-gian-34",
+      "bill_id": "r8-03-gian-58",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市一般会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市一般会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-gian-35",
+      "bill_id": "r8-03-gian-59",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市国民健康保険特別会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市国民健康保険特別会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-gian-36",
+      "bill_id": "r8-03-gian-60",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市介護保険特別会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市介護保険特別会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-gian-37",
+      "bill_id": "r8-03-gian-61",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市下水道事業会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「令和8年度東松島市下水道事業会計補正予算（第1号）について」です。2026年6月11日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
+      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
     },
     {
-      "bill_id": "r8-jun-iinkai-hokoku",
+      "bill_id": "r8-04-gian-62",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「民生教育常任委員会調査報告」です。2026年6月19日に決定と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「民生教育常任委員会調査報告」です。2026年6月19日に決定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第4回臨時会（7月臨時会）で審議された「議会の議決に付すべき契約の締結について」です。2026年7月21日に原案可決と決定しました。",
+      "body": "令和8年第4回臨時会（7月臨時会）で審議された「議会の議決に付すべき契約の締結について」です。2026年7月21日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r804.html"
     },
     {
-      "bill_id": "r8-jun-iinkai-chosa",
+      "bill_id": "r8-05-gian-63",
       "level": "normal",
-      "summary": "令和8年第2回定例会（6月定例会）で審議された「民生教育常任委員会の閉会中の所管事務調査について」です。2026年6月19日に決定と決定しました。",
-      "body": "令和8年第2回定例会（6月定例会）で審議された「民生教育常任委員会の閉会中の所管事務調査について」です。2026年6月19日に決定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R080623-2teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-jul-gian-38",
+      "bill_id": "r8-05-gian-64",
       "level": "normal",
-      "summary": "2026年7月3日の市長定例記者会見で、7月16日に臨時議会を開会し国の物価高騰に対する補正予算を上程する予定と説明されました。6月定例会の議案が第37号まで、9月定例会が第39号から始まり、一般会計補正予算も第1号の次が第3号であることから、議案第38号・一般会計補正予算（第2号）に当たるとみられますが、2026年12月19日時点で公式の議決結果一覧に掲載がなく、件名・結果とも公式に確認できていません。",
-      "body": "2026年7月3日の市長定例記者会見で、7月16日に臨時議会を開会し国の物価高騰に対する補正予算を上程する予定と説明されました。6月定例会の議案が第37号まで、9月定例会が第39号から始まり、一般会計補正予算も第1号の次が第3号であることから、議案第38号・一般会計補正予算（第2号）に当たるとみられますが、2026年12月19日時点で公式の議決結果一覧に掲載がなく、件名・結果とも公式に確認できていません。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.html"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-shimon-1",
+      "bill_id": "r8-05-gian-65",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて（川田幸一氏）」です。2026年9月4日に原案答申と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて（川田幸一氏）」です。2026年9月4日に原案答申と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「女川町立認定こども園設置に関する条例の制定について」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「女川町立認定こども園設置に関する条例の制定について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-shimon-2",
+      "bill_id": "r8-05-gian-66",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて（木村澄子氏）」です。2026年9月4日に原案答申と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて（木村澄子氏）」です。2026年9月4日に原案答申と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-39",
+      "bill_id": "r8-05-gian-67",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「東松島市監査委員条例及び東松島市下水道事業の設置等に関する条例の一部を改正する条例について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「東松島市監査委員条例及び東松島市下水道事業の設置等に関する条例の一部を改正する条例について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「定住自立圏形成協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「定住自立圏形成協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-40",
+      "bill_id": "r8-05-gian-68",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「東松島市認可地縁団体印鑑登録及び証明に関する条例の一部を改正する条例について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「東松島市認可地縁団体印鑑登録及び証明に関する条例の一部を改正する条例について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町一般会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町一般会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-41",
+      "bill_id": "r8-05-gian-69",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「東松島市宮戸地区復興再生多目的施設条例の一部を改正する条例について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「東松島市宮戸地区復興再生多目的施設条例の一部を改正する条例について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-42",
+      "bill_id": "r8-05-gian-70",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「定住自立圏形成に関する協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「定住自立圏形成に関する協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-43",
+      "bill_id": "r8-05-gian-71",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市一般会計補正予算（第3号）について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市一般会計補正予算（第3号）について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-44",
+      "bill_id": "r8-05-gian-72",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市国民健康保険特別会計補正予算（第2号）について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市国民健康保険特別会計補正予算（第2号）について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-45",
+      "bill_id": "r8-05-gian-73",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市後期高齢者医療特別会計補正予算（第1号）について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市後期高齢者医療特別会計補正予算（第1号）について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-46",
+      "bill_id": "r8-05-gian-74",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市介護保険特別会計補正予算（第2号）について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市介護保険特別会計補正予算（第2号）について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
     },
     {
-      "bill_id": "r8-sep-gian-47",
+      "bill_id": "r8-06-gian-78",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市下水道事業会計補正予算（第2号）について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和8年度東松島市下水道事業会計補正予算（第2号）について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-sep-nintei-1",
+      "bill_id": "r8-06-gian-79",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市一般会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市一般会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-sep-nintei-2",
+      "bill_id": "r8-06-gian-80",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市国民健康保険特別会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市国民健康保険特別会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年12月15日に原案認定と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-sep-nintei-3",
+      "bill_id": "r8-06-gian-81",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市後期高齢者医療特別会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市後期高齢者医療特別会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町民バス条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町民バス条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-sep-nintei-4",
+      "bill_id": "r8-06-gian-82",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市介護保険特別会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市介護保険特別会計歳入歳出決算の認定について」です。2026年10月1日に認定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-sep-nintei-5",
+      "bill_id": "r8-06-gian-83",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市下水道事業会計決算の認定について」です。2026年10月1日に認定と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市下水道事業会計決算の認定について」です。2026年10月1日に認定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-sep-gian-48",
+      "bill_id": "r8-06-gian-84",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市下水道事業会計未処分利益剰余金の処分について」です。2026年10月1日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「令和7年度東松島市下水道事業会計未処分利益剰余金の処分について」です。2026年10月1日に原案可決と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町職員の給与に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町職員の給与に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-sep-giin-haken",
+      "bill_id": "r8-06-gian-85",
       "level": "normal",
-      "summary": "令和8年第3回定例会（9月定例会）で審議された「議員派遣の件」です。2026年10月1日に決定と決定しました。",
-      "body": "令和8年第3回定例会（9月定例会）で審議された「議員派遣の件」です。2026年10月1日に決定と決定しました。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.files/R081001-3teirei.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-49",
+      "bill_id": "r8-06-gian-86",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市まち・ひと・しごと創生推進基金条例について」です。企業版ふるさと納税による寄附金を活用する事業の経費に充てるため、新たな基金を設置する条例案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市まち・ひと・しごと創生推進基金条例について」です。企業版ふるさと納税による寄附金を活用する事業の経費に充てるため、新たな基金を設置する条例案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-50",
+      "bill_id": "r8-06-gian-87",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市奨学金貸与条例の一部を改正する条例について」です。職業能力開発大学校や水産大学校など一定の大学校を、奨学金の貸与対象に新たに加える改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市奨学金貸与条例の一部を改正する条例について」です。職業能力開発大学校や水産大学校など一定の大学校を、奨学金の貸与対象に新たに加える改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-51",
+      "bill_id": "r8-06-gian-88",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例について」です。国の基準改正に伴い、満3歳以上限定小規模保育事業の創設や児童対象性暴力等の防止措置などに関する規定を整備する改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例について」です。国の基準改正に伴い、満3歳以上限定小規模保育事業の創設や児童対象性暴力等の防止措置などに関する規定を整備する改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町景観条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町景観条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-52",
+      "bill_id": "r8-06-gian-89",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」です。放課後児童支援員の要件を緩和し、こども家庭ソーシャルワーカー資格者や大学卒業者等の要件を加える改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」です。放課後児童支援員の要件を緩和し、こども家庭ソーシャルワーカー資格者や大学卒業者等の要件を加える改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町と石巻市における視聴覚センターに関する事務の委託の廃止について」です。2026年12月15日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町と石巻市における視聴覚センターに関する事務の委託の廃止について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-53",
+      "bill_id": "r8-06-gian-90",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」です。最終処分場への持込みごみ処理手数料、粗大ごみ運搬手数料、収集運搬業許可申請手数料を見直す改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」です。最終処分場への持込みごみ処理手数料、粗大ごみ運搬手数料、収集運搬業許可申請手数料を見直す改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「公の施設に係る指定管理者の指定について」です。2026年12月15日に原案認定と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「公の施設に係る指定管理者の指定について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-54",
+      "bill_id": "r8-06-gian-91",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市農業委員会の委員の定数等及び東松島市農地利用最適化推進委員の定数等に関する条例の一部を改正する条例について」です。農業委員の定数を16人から18人に、農地利用最適化推進委員の定数を11人から7人に改める改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市農業委員会の委員の定数等及び東松島市農地利用最適化推進委員の定数等に関する条例の一部を改正する条例について」です。農業委員の定数を16人から18人に、農地利用最適化推進委員の定数を11人から7人に改める改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町一般会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町一般会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-55",
+      "bill_id": "r8-06-gian-92",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市と宮城県信用保証協会との損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部を改正する条例について」です。早期事業再生法の施行など関係法令の改正に伴う所要の改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市と宮城県信用保証協会との損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部を改正する条例について」です。早期事業再生法の施行など関係法令の改正に伴う所要の改正案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-56",
+      "bill_id": "r8-06-gian-93",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市宮戸地区復興再生多目的施設の指定管理者の指定について」です。令和9年度から4年間の指定管理者として株式会社東松島観光物産公社を指定する案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市宮戸地区復興再生多目的施設の指定管理者の指定について」です。令和9年度から4年間の指定管理者として株式会社東松島観光物産公社を指定する案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-57",
+      "bill_id": "r8-06-gian-94",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市矢本海浜緑地パークゴルフ場の指定管理者の指定について」です。令和9年度から4年間の指定管理者として一般社団法人東松島みらいとし機構を指定する案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市矢本海浜緑地パークゴルフ場の指定管理者の指定について」です。令和9年度から4年間の指定管理者として一般社団法人東松島みらいとし機構を指定する案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-58",
+      "bill_id": "r8-06-gian-95",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「東松島市及び石巻市における視聴覚センターに関する事務の委託の廃止について」です。令和8年度末で視聴覚センターの業務を終了し、石巻市との事務委託を廃止する案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「東松島市及び石巻市における視聴覚センターに関する事務の委託の廃止について」です。令和8年度末で視聴覚センターの業務を終了し、石巻市との事務委託を廃止する案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-59",
+      "bill_id": "r8-06-gian-96",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市一般会計補正予算（第4号）について」です。一般会計に269,000千円を追加し、総額を22,168,000千円とする補正予算案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市一般会計補正予算（第4号）について」です。一般会計に269,000千円を追加し、総額を22,168,000千円とする補正予算案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-60",
+      "bill_id": "r8-06-gian-97",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市国民健康保険特別会計補正予算（第3号）について」です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市国民健康保険特別会計補正予算（第3号）について」です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
     },
     {
-      "bill_id": "r8-dec-gian-61",
+      "bill_id": "r8-05-nintei-1",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市後期高齢者医療特別会計補正予算（第2号）について」です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市後期高齢者医療特別会計補正予算（第2号）について」です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町一般会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。議会だよりNo.186によると、賛成・反対の討論の後、起立採決で賛成8人・反対2人でした。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町一般会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。議会だよりNo.186によると、賛成・反対の討論の後、起立採決で賛成8人・反対2人でした。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
-      "bill_id": "r8-dec-gian-62",
+      "bill_id": "r8-05-nintei-2",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市介護保険特別会計補正予算（第3号）について」です。介護保険特別会計に56,904千円を追加する補正予算案です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市介護保険特別会計補正予算（第3号）について」です。介護保険特別会計に56,904千円を追加する補正予算案です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町地方卸売市場特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町地方卸売市場特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
     },
     {
-      "bill_id": "r8-dec-gian-63",
+      "bill_id": "r8-05-nintei-3",
       "level": "normal",
-      "summary": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市下水道事業会計補正予算（第3号）について」です。議決結果は2026年12月19日時点で公式サイトで未公表です。",
-      "body": "令和8年第4回定例会（12月定例会）に提出された「令和8年度東松島市下水道事業会計補正予算（第3号）について」です。議決結果は2026年12月19日時点で公式サイトで未公表です。詳しい審議の経過は、公式の議決結果一覧・市議会だより・会議録で確認できます。",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/shisei/shinogaiyo/shichoshitsu/shichokisyakaiken/2026kaiken.files/R8.12.7.pdf"
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町国民健康保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町国民健康保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-nintei-4",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町後期高齢者医療特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町後期高齢者医療特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-nintei-5",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町介護保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町介護保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-nintei-6",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町上水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町上水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-nintei-7",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町下水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町下水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-gian-75",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「教育委員会委員の任命につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「教育委員会委員の任命につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-gian-76",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「固定資産評価審査委員会の選任につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「固定資産評価審査委員会の選任につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-gian-77",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年9月10日に原案可決と決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年9月10日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-shimon-1",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-shimon-2",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
+    },
+    {
+      "bill_id": "r8-05-seigan-fufu-bessei",
+      "level": "normal",
+      "summary": "令和8年第5回定例会（9月定例会）で審議された「選択的夫婦別姓制度の法制化を求める請願」です。2026年9月10日に不採択と決定しました。6月定例会で請願審査特別委員会に付託され、9月定例会で起立少数により不採択となりました。",
+      "body": "令和8年第5回定例会（9月定例会）で審議された「選択的夫婦別姓制度の法制化を求める請願」です。2026年9月10日に不採択と決定しました。6月定例会で請願審査特別委員会に付託され、9月定例会で起立少数により不採択となりました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
+    },
+    {
+      "bill_id": "r8-06-hatsugi-1",
+      "level": "normal",
+      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」です。2026年12月16日に原案可決と決定しました。",
+      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
+      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-jun",
-      "member_name": "千葉 修一",
-      "faction": "熟議の会",
+      "session_id": "r8-03",
+      "member_name": "木村 公也",
+      "faction": null,
       "topics": [
-        "スポーツ少年団・部活動・市の連携について"
+        "町長4期目の公約実現に向けて"
       ],
-      "answer_summary": null,
+      "answer_summary": "町長は、4期目の公約全体としては概ね8割方が着手・推進されていると答弁しました。",
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 1
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "五野井 敏夫",
-      "faction": "松桜会",
+      "session_id": "r8-03",
+      "member_name": "宮坂 千尋",
+      "faction": null,
       "topics": [
-        "石油関連製品の急高騰による市民生活の影響について",
-        "航空自衛隊松島基地での米軍との共同訓練について",
-        "市内の屋内運動施設への猛暑対策でのエアコン設置について",
-        "クマ対策の現状と今後の対応について"
+        "学校出入口周辺の安全対策について",
+        "道路環境の維持管理と安全対策について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 2
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "井出 方明",
-      "faction": "自民党新清風会",
+      "session_id": "r8-03",
+      "member_name": "阿部 薫",
+      "faction": null,
       "topics": [
-        "自衛隊松島基地との共存共栄及び連携について",
-        "東松島市の観光振興施策について"
+        "町有地利活用策は"
       ],
-      "answer_summary": null,
+      "answer_summary": "町有地はおよそ2万4,000平方メートルで、当分の間は工事で発生する土砂の置場として利用する調整を進めていると答弁しました。",
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 3
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "齋藤 徹",
-      "faction": "自民党新清風会",
+      "session_id": "r8-03",
+      "member_name": "隅田 翔",
+      "faction": null,
       "topics": [
-        "赤井官衙遺跡群出土品の活用と諸課題について",
-        "一般国道108号石巻河南道路の整備計画について"
+        "エアコン等の設置補助",
+        "子育て連絡ツールの統合化"
       ],
-      "answer_summary": null,
+      "answer_summary": "エアコン等については健康被害の発生状況を注視してさらなる対策を講じていく、子育てアプリについては現状運用しつつ改善できるところは改善していく方向で進めると答弁しました。町長からの反問もありました。",
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 4
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "千葉 信哉",
-      "faction": "自公・市民の会",
+      "session_id": "r8-03",
+      "member_name": "鈴木 良徳",
+      "faction": null,
       "topics": [
-        "市指定ごみ袋について",
-        "東松島市火葬場の看板について",
-        "健康マージャンの普及について",
-        "GIGAスクール構想について"
+        "地域おこし協力隊について",
+        "総合運動場等指定管理の運営を問う",
+        "総合運動公園芝生広場の元祖鯉のぼりは"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 5
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "佐藤 雄則",
-      "faction": "自民党新清風会",
+      "session_id": "r8-03",
+      "member_name": "阿部 律子",
+      "faction": null,
       "topics": [
-        "農作物の安定生産と供給について",
-        "本市第3次環境基本計画について",
-        "国際交流の今後の方向性、具体的展開について"
+        "女川原発は安全ですか",
+        "定住目的の奨学金返還制度を"
       ],
-      "answer_summary": null,
+      "answer_summary": "軽油の滴下については東北電力から報告を受けている、住民説明会については現時点で説明会を求める考えはない、奨学金返還支援については既存の定住施策を継続しつつ拡充していくと答弁しました。",
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 6
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "土井 光正",
-      "faction": "自公・市民の会",
+      "session_id": "r8-03",
+      "member_name": "髙野 晃",
+      "faction": null,
       "topics": [
-        "防災庁設立に伴う災害に強い東松島市の実現に向けた取組について",
-        "木造住宅耐震改修補助拡大の取組について",
-        "クマの出没による市民の不安解消を図れ"
+        "国保の県統一による町への影響は",
+        "国保減免制度の拡充について",
+        "親水公園の充実と近辺の利用計画"
       ],
-      "answer_summary": null,
+      "answer_summary": "完全統一を目指す令和12年度における本町の税率の引上げは避けられない、減免制度等の継続は検討中、親水公園については現時点でこれ以上の予定はないと答弁しました。",
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 7
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "浅野 直美",
-      "faction": "熟議の会",
+      "session_id": "r8-03",
+      "member_name": "宮元 潔",
+      "faction": null,
       "topics": [
-        "人口減少社会を見据えた持続可能なまちづくりについて",
-        "天然記念物セッコクの保護と地域資源を活かした観光振興について",
-        "長期休暇中における子どもの居場所づくりと支援について"
+        "ＤＸ推進ビジョンと具体的展開は",
+        "中東情勢による物価高騰対策"
       ],
-      "answer_summary": null,
+      "answer_summary": "窓口DXについては対応のスピードを上げていく、物価高騰対策については融資施策の見直しや国県の補助制度の案内等で支援しながら町の施策を研究していくと答弁しました。",
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
       "sort_order": 8
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "渡邉 克己",
-      "faction": "熟議の会",
+      "session_id": "r8-05",
+      "member_name": "隅田 翔",
+      "faction": null,
       "topics": [
-        "奥松島地区の観光振興の鍵について",
-        "有害鳥獣被害・安全対策について",
-        "安全で利便性の高い交通環境の充実について"
+        "寄付金を活用した子どもの遊び場整備について",
+        "スポーツ施設の環境整備と合宿誘致の推進について"
       ],
-      "answer_summary": null,
+      "answer_summary": "日よけについては提案を受けて調整を進めている、寄付金の活用は屋内遊戯施設の試験的な設置を検討中、合宿受入れは民間も含めた一体的な体制づくりが必要と答弁しました。",
       "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "熱海 千鶴",
-      "faction": "自公・市民の会",
-      "topics": [
-        "地域活動における担い手不足について",
-        "子ども、若者の居場所について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "大橋 博之",
-      "faction": "松桜会",
-      "topics": [
-        "矢本駅周辺市街地の活性化について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "長谷川 博",
-      "faction": "無会派",
-      "topics": [
-        "エアコンの購入・設置費用の助成について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "福田 敬一",
-      "faction": "自公・市民の会",
-      "topics": [
-        "空き家の状況・対応について",
-        "市ホームページのイベント情報更新について",
-        "生涯学習カレンダーの視認性向上について",
-        "部活動地域展開について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "櫻井 政文",
-      "faction": "松桜会",
-      "topics": [
-        "シティプロモーションを推進せよ",
-        "教育の諸課題について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "阿部 秀太",
-      "faction": "熟議の会",
-      "topics": [
-        "持続可能な地域農業を支える多様な担い手の維持・確保について",
-        "農業振興ビジョンの策定について",
-        "国道における歩行者の安全確保について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/r0802teirei_ippansitumon.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "福田 敬一",
-      "faction": "自公・市民の会",
-      "topics": [
-        "学校給食費無償化に伴う公平性について",
-        "「道の駅東松島」の検証と地域振興への活用について",
-        "東松島秋まつりを活用した観光振興と地域経済の活性化について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
       "sort_order": 1
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "齋藤 徹",
-      "faction": "自民党新清風会",
+      "session_id": "r8-05",
+      "member_name": "阿部 薫",
+      "faction": null,
       "topics": [
-        "消防団参集アプリを導入せよ"
+        "江島の現状と課題について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
+      "answer_summary": "江島地区の人口や高齢化、福祉・医療の確保について説明し、水道については海底送水管を本復旧する方針で設計費を補正予算に計上していると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
       "sort_order": 2
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "佐藤 雄則",
-      "faction": "自民党新清風会",
+      "session_id": "r8-05",
+      "member_name": "髙野 晃",
+      "faction": null,
       "topics": [
-        "本市農業の今後の展望について",
-        "米価下落に伴う経営安定に向けた取組について",
-        "ふるさと納税額の増額推進について"
+        "公共施設の安全対策等は",
+        "町民農園の今後の在り方は"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
+      "answer_summary": "マニュアルは全ての公共施設で整備している、町民農園は30区画中21区画が利用中で、利用者の意見も聞いて企画を進めていくと答弁しました。",
+      "notice_only": false,
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
       "sort_order": 3
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "五野井 敏夫",
-      "faction": "松桜会",
+      "session_id": "r8-05",
+      "member_name": "阿部 律子",
+      "faction": null,
       "topics": [
-        "災害用井戸の確保はいかに",
-        "道路の安全維持対策について",
-        "健康増進センター「ゆぷと」について"
+        "原発行政と地震への不安は",
+        "家庭ごみと不法投棄との関係は"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
+      "answer_summary": "乾式貯蔵施設の着工遅れは審査が継続しているためとの報告を受けている、搬出は確実な搬出を求めていく、不法投棄は家電4品目が主なもので処理費用は20台分18万1,754円と答弁しました。",
+      "notice_only": false,
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
       "sort_order": 4
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "浅野 直美",
-      "faction": "熟議の会",
+      "session_id": "r8-05",
+      "member_name": "鈴木 公義",
+      "faction": null,
       "topics": [
-        "将来を見据えたごみ減量・資源循環について",
-        "安全な生活環境を守る土地・山林の適正管理について",
-        "豪雨に備えた雨水排水・冠水対策について",
-        "教育環境の充実に向けた人材確保と活用について"
+        "地域おこし協力隊の今後は",
+        "女川港の釣り客の安全対策は"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
+      "notice_only": false,
+      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
       "sort_order": 5
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "土井 光正",
-      "faction": "自公・市民の会",
+      "session_id": "r8-06",
+      "member_name": "宮坂 千尋",
+      "faction": null,
       "topics": [
-        "大曲小学校改築工事完成に伴う今後の関連施設整備について",
-        "地球温暖化に伴う学校プールの今後のあり方と利用体制について",
-        "市有施設等におけるガス漏れ・爆発事故防止と防災管理体制について"
+        "大道つきやま公園の管理について",
+        "ラーケーション制度の導入について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "渡邉 克己",
-      "faction": "熟議の会",
-      "topics": [
-        "SDGsの評価及び推進について",
-        "観光地「奥松島」の活性化について",
-        "鳴瀬川総合開発事業（鳴瀬川ダム）による水環境について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "井出 方明",
-      "faction": "自民党新清風会",
-      "topics": [
-        "自衛隊松島基地との共存共栄及び連携について",
-        "東松島市の観光振興施策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "大橋 博之",
-      "faction": "松桜会",
-      "topics": [
-        "少子化対策について",
-        "本市の芸術文化分野への取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "千葉 信哉",
-      "faction": "自公・市民の会",
-      "topics": [
-        "消防団員の運転免許について",
-        "東北楽天ゴールデンイーグルス2軍拠点誘致の進捗について",
-        "飲酒のリスクについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "長谷川 博",
-      "faction": "無会派",
-      "topics": [
-        "災害時の住民避難対応等について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "熱海 千鶴",
-      "faction": "自公・市民の会",
-      "topics": [
-        "旧鳴瀬町地区の持続可能なまちづくりについて",
-        "子どもの権利を尊重したまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "櫻井 政文",
-      "faction": "松桜会",
-      "topics": [
-        "教育メディエーター（エディ）制度について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "阿部 秀太",
-      "faction": "熟議の会",
-      "topics": [
-        "有害鳥獣（イノシシ、ニホンジカ）対策で地域の活性化を",
-        "米価の変動と本市農業の持続可能性について",
-        "カメムシ被害と嵩上げ道路の法面管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/0908iltupannsitumonn.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "千葉 修一",
-      "faction": "熟議の会",
-      "topics": [
-        "令和8年度東松島秋まつり及び航空祭の検証について",
-        "市道川前線と市道小松・赤井線改良工事について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
       "sort_order": 1
     },
     {
-      "session_id": "r8-dec",
-      "member_name": "千葉 信哉",
-      "faction": "自公・市民の会",
+      "session_id": "r8-06",
+      "member_name": "隅田 翔",
+      "faction": null,
       "topics": [
-        "本市における債券運用について",
-        "介護給付費準備基金について"
+        "プラスチックごみの分別について",
+        "危険交差点の事故対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
       "sort_order": 2
     },
     {
-      "session_id": "r8-dec",
-      "member_name": "佐藤 雄則",
-      "faction": "自民党新清風会",
+      "session_id": "r8-06",
+      "member_name": "佐藤 誠一",
+      "faction": null,
       "topics": [
-        "令和7年国勢調査結果の検証及び本市財政の影響について",
-        "持続可能な農業水利施設の維持管理について",
-        "ふるさと住民登録制度について"
+        "町のスローガン広告塔設置を",
+        "超高齢化社会に向けた具体施策を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
       "sort_order": 3
     },
     {
-      "session_id": "r8-dec",
-      "member_name": "福田 敬一",
-      "faction": "自公・市民の会",
+      "session_id": "r8-06",
+      "member_name": "宮元 潔",
+      "faction": null,
       "topics": [
-        "東松島秋まつりと松島基地航空祭の成果・課題について",
-        "中学校部活動の地域展開に向けた取組の進捗状況と今後の具体的な対応について"
+        "音楽フェスの成果と今後の課題",
+        "ゲストバースの整備効果と指定管理者の運営体制"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
       "sort_order": 4
     },
     {
-      "session_id": "r8-dec",
-      "member_name": "井出 方明",
-      "faction": "自民党新清風会",
+      "session_id": "r8-06",
+      "member_name": "髙野 晃",
+      "faction": null,
       "topics": [
-        "自衛隊松島基地との共存共栄及び連携を通じた本市の活性化について"
+        "福祉事業費の見直しと支援充実を",
+        "人と猫が共生できる街づくりを"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
       "sort_order": 5
     },
     {
-      "session_id": "r8-dec",
-      "member_name": "齋藤 徹",
-      "faction": "自民党新清風会",
+      "session_id": "r8-06",
+      "member_name": "阿部 薫",
+      "faction": null,
       "topics": [
-        "生ゴミ処理機購入補助の再開を",
-        "市民情報の保護に万全の体制を"
+        "石浜地区埋立ての進捗と企業誘致は",
+        "女川の木・花・魚・鳥の見直しは"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
       "sort_order": 6
     },
     {
-      "session_id": "r8-dec",
-      "member_name": "土井 光正",
-      "faction": "自公・市民の会",
+      "session_id": "r8-06",
+      "member_name": "阿部 律子",
+      "faction": null,
       "topics": [
-        "公立保育所再編計画の進捗と課題等への対応について",
-        "就学前健診の充実と切れ目のない発達支援について",
-        "近年のサイバー攻撃等を踏まえた本市の情報セキュリティ対策について"
+        "介護保険制度の改善策を",
+        "地方公務員に関わる対応策は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
+      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
       "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "渡邉 克己",
-      "faction": "熟議の会",
-      "topics": [
-        "災害時のペット避難について",
-        "移転元地の利活用について",
-        "東松島市の観光振興について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "五野井 敏夫",
-      "faction": "松桜会",
-      "topics": [
-        "電子投票実施はいかに",
-        "指定管理者制度の見直しを図れ",
-        "水産物の陸上養殖を奨励しては"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "浅野 直美",
-      "faction": "熟議の会",
-      "topics": [
-        "保育所等における副食費補助について",
-        "サイバー攻撃に備えた住民情報の保護と行政サービスの継続について",
-        "市立図書館と学校図書館の連携による読書機会の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "大橋 博之",
-      "faction": "松桜会",
-      "topics": [
-        "屋内大型遊具がある施設整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "長谷川 博",
-      "faction": "無会派",
-      "topics": [
-        "国保の県単一化と基金による負担軽減について",
-        "生活困窮世帯の子どもの学習支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "阿部 秀太",
-      "faction": "熟議の会",
-      "topics": [
-        "石巻赤十字病院へのアクセスについて",
-        "日本ウェルネス宮城高等学校への政策的な財政負担の可視化と行政評価について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "熱海 千鶴",
-      "faction": "自公・市民の会",
-      "topics": [
-        "0歳から2歳児における保育料の負担軽減について",
-        "次世代の親を育む教育と家庭教育支援の充実について",
-        "男女共同参画社会の実現に向けた第二次基本計画の策定と今後の取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "櫻井 政文",
-      "faction": "松桜会",
-      "topics": [
-        "スタートアップ（新興企業の起動）の支援について",
-        "国の「ふるさと住民登録制度」を問う",
-        "旧矢本町地区の観光振興施策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/kaikinittei-shitsumo.files/R0804teirei_ippannshistumon.pdf",
-      "sort_order": 15
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "千葉 修一",
+      "name": "宮坂 千尋",
       "role": null,
-      "faction": "熟議の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 2,
-      "name": "渡邉 克己",
+      "name": "木村 公也",
       "role": null,
-      "faction": "熟議の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 3,
-      "name": "阿部 秀太",
+      "name": "隅田 翔",
       "role": null,
-      "faction": "熟議の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 4,
-      "name": "福田 敬一",
+      "name": "髙野 晃",
       "role": null,
-      "faction": "自公・市民の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 5,
-      "name": "熱海 千鶴",
+      "name": "鈴木 良徳",
       "role": null,
-      "faction": "自公・市民の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 6,
-      "name": "千葉 信哉",
+      "name": "宮元 潔",
       "role": null,
-      "faction": "自公・市民の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 7,
-      "name": "井出 方明",
+      "name": "阿部 薫",
       "role": null,
-      "faction": "自民党新清風会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 8,
-      "name": "佐藤 雄則",
+      "name": "鈴木 公義",
       "role": null,
-      "faction": "自民党新清風会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 9,
-      "name": "石森 晃寿",
-      "role": "議長",
-      "faction": "熟議の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "name": "阿部 律子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 10,
-      "name": "浅野 直美",
-      "role": null,
-      "faction": "熟議の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "name": "佐藤 誠一",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     },
     {
       "seat_number": 11,
-      "name": "齋藤 徹",
-      "role": "副議長",
-      "faction": "自民党新清風会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "土井 光正",
-      "role": null,
-      "faction": "自公・市民の会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "櫻井 政文",
-      "role": null,
-      "faction": "松桜会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "大橋 博之",
-      "role": null,
-      "faction": "松桜会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "五野井 敏夫",
-      "role": null,
-      "faction": "松桜会",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "長谷川 博",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.city.higashimatsushima.miyagi.jp/gikai/giinmeibo/giinmeibo.html"
+      "name": "佐藤 良一",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
     }
   ]
 }
