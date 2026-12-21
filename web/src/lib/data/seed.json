@@ -1,1464 +1,1277 @@
 {
- "sessions": [
-  {
-   "id": "r8-jun",
-   "name": "令和8年度南三陸町議会6月会議",
-   "kind": "定例会議",
-   "starts_on": "2026-06-02",
-   "ends_on": "2026-06-05",
-   "status": "held",
-   "summary": "議案等18件を掲載しています。一般質問は6人・9件です。答弁要旨は議会だよりNo82（2026年8月発行）に掲載されていますが、PDF抽出が崩れて正確に転記できないため未転記です。全議案は異議なしで可決され、議員別賛否一覧の公表は確認できません。陳情5件は受理の記載のみで件名が公式会議録本文にないため個別掲載していません。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/minutes/8533.html",
-   "sort_order": 1
-  },
-  {
-   "id": "r8-aug",
-   "name": "令和8年度南三陸町議会8月会議",
-   "kind": "臨時会議",
-   "starts_on": "2026-08-05",
-   "ends_on": "2026-08-05",
-   "status": "held",
-   "summary": "議案等4件を掲載しています。行財政改革調査特別委員会の設置が決議されました。一般質問はありません。全件異議なしで可決され、議員別賛否一覧の公表は確認できません。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/minutes/8533.html",
-   "sort_order": 2
-  },
-  {
-   "id": "r8-sep",
-   "name": "令和8年度南三陸町議会9月会議",
-   "kind": "定例会議",
-   "starts_on": "2026-09-01",
-   "ends_on": "2026-09-11",
-   "status": "held",
-   "summary": "議案等30件を掲載しています。一般質問は8人・16件で、答弁要旨は議会だよりNo83（2026年11月1日発行）に掲載されています。議案第17号（廃棄物条例改正）は起立採決で賛成9人・反対2人（千葉伸孝議員・及川幸子議員、今野雄紀議員欠席、議長は表決に加わらず）で可決され、議員別表決状況が議会だよりで公表されています。決算認定9件は全て認定、否決・不認定はありません。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/minutes/8533.html",
-   "sort_order": 3
-  },
-  {
-   "id": "r8-nov",
-   "name": "令和8年度南三陸町議会11月会議",
-   "kind": "臨時会議",
-   "starts_on": "2026-11-10",
-   "ends_on": "2026-11-10",
-   "status": "held",
-   "summary": "議案等5件を掲載しています。一般質問はありません。全議案は異議なしで可決され、議員別賛否一覧の公表は確認できません。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/minutes/8533.html",
-   "sort_order": 4
-  },
-  {
-   "id": "r8-dec",
-   "name": "令和8年度南三陸町議会12月会議",
-   "kind": "定例会議",
-   "starts_on": "2026-12-01",
-   "ends_on": "2026-12-04",
-   "status": "held",
-   "summary": "一般質問は7人・13件で、通告段階として掲載しています。議案審議は15件（報告1件・条例6件・予算4件・その他4件）と議会だよりお知らせ版にありますが、2026年12月21日時点で個別の番号・件名・結果と会議録は公式サイトで未公表のため、推定の議案は掲載していません。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/R081126.pdf",
-   "sort_order": 5
-  },
-  {
-   "id": "r9-mar",
-   "name": "令和8年度南三陸町議会3月会議（開催予定）",
-   "kind": "定例会議",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "summary": "南三陸町議会は通年会期制で、定例会議は3月・6月・9月・12月に開催されます。令和9年3月会議の具体的日程は2026年12月21日時点で公式サイトに記載が確認できないため、資料は入れていません。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/853.html",
-   "sort_order": 6
-  }
- ],
- "bills": [
-  {
-   "id": "r8-jun-item-1",
-   "session_id": "r8-jun",
-   "number_label": "行政報告",
-   "kind": "行政報告",
-   "title": "行政報告（大槌町訪問・災害復旧不適正事務・議案書訂正・工事関係書面）",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-01-0602.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-jun-item-2",
-   "session_id": "r8-jun",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "南三陸町町税条例の一部を改正する条例制定に係る専決処分の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-jun-item-3",
-   "session_id": "r8-jun",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "南三陸町国民健康保険税条例の一部を改正する条例制定に係る専決処分の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-jun-item-4",
-   "session_id": "r8-jun",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "令和7年度南三陸町一般会計繰越明許費繰越計算書の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-jun-item-5",
-   "session_id": "r8-jun",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "令和7年度南三陸町水道事業会計予算繰越計算書の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-jun-item-6",
-   "session_id": "r8-jun",
-   "number_label": "議案第1号",
-   "kind": "議案",
-   "title": "南三陸町行政組織条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-jun-item-7",
-   "session_id": "r8-jun",
-   "number_label": "議案第2号",
-   "kind": "議案",
-   "title": "南三陸町印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-jun-item-8",
-   "session_id": "r8-jun",
-   "number_label": "議案第3号",
-   "kind": "議案",
-   "title": "南三陸町特定復興産業集積区域内における固定資産税の課税免除に関する条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-jun-item-9",
-   "session_id": "r8-jun",
-   "number_label": "議案第4号",
-   "kind": "議案",
-   "title": "南三陸町地方活力向上地域における固定資産税の課税の特例に関する条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-jun-item-10",
-   "session_id": "r8-jun",
-   "number_label": "議案第5号",
-   "kind": "議案",
-   "title": "南三陸町病院事業使用料及び手数料条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-jun-item-11",
-   "session_id": "r8-jun",
-   "number_label": "議案第6号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-jun-item-12",
-   "session_id": "r8-jun",
-   "number_label": "議案第7号",
-   "kind": "議案",
-   "title": "工事請負変更契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-jun-item-13",
-   "session_id": "r8-jun",
-   "number_label": "議案第8号",
-   "kind": "議案",
-   "title": "工事請負変更契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-jun-item-14",
-   "session_id": "r8-jun",
-   "number_label": "議案第9号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-jun-item-15",
-   "session_id": "r8-jun",
-   "number_label": "議案第13号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-jun-item-16",
-   "session_id": "r8-jun",
-   "number_label": "議案第10号",
-   "kind": "議案",
-   "title": "町有林樹木の売払いについて",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-04-0605.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-jun-item-17",
-   "session_id": "r8-jun",
-   "number_label": "議案第11号",
-   "kind": "議案",
-   "title": "町有林樹木の直営生産事業代行委託について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-04-0605.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-jun-item-18",
-   "session_id": "r8-jun",
-   "number_label": "議案第12号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町一般会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-04-0605.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-aug-item-1",
-   "session_id": "r8-aug",
-   "number_label": "行政報告",
-   "kind": "行政報告",
-   "title": "工事関係の行政報告（書面提出）",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-aug-item-2",
-   "session_id": "r8-aug",
-   "number_label": "議案第14号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町一般会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-aug-item-3",
-   "session_id": "r8-aug",
-   "number_label": "議案第15号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-aug-item-4",
-   "session_id": "r8-aug",
-   "number_label": "発議第1号",
-   "kind": "発議",
-   "title": "行財政改革調査特別委員会設置にかかる決議について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-sep-item-1",
-   "session_id": "r8-sep",
-   "number_label": "行政報告",
-   "kind": "行政報告",
-   "title": "工事関係の行政報告",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-01-0901.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-sep-item-2",
-   "session_id": "r8-sep",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "南三陸町認可地縁団体印鑑条例の一部を改正する条例制定に係る専決処分の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-03-0903.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-sep-item-3",
-   "session_id": "r8-sep",
-   "number_label": "議案第16号",
-   "kind": "議案",
-   "title": "南三陸町監査委員条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-03-0903.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-sep-item-4",
-   "session_id": "r8-sep",
-   "number_label": "議案第17号",
-   "kind": "議案",
-   "title": "南三陸町廃棄物の処理及び清掃に関する条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-sep-item-5",
-   "session_id": "r8-sep",
-   "number_label": "議案第18号",
-   "kind": "議案",
-   "title": "南三陸町病院事業の設置に関する条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-sep-item-6",
-   "session_id": "r8-sep",
-   "number_label": "議案第19号",
-   "kind": "議案",
-   "title": "南三陸町消防団員の定員、任用、給与、服務等に関する条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-sep-item-7",
-   "session_id": "r8-sep",
-   "number_label": "議案第20号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-sep-item-8",
-   "session_id": "r8-sep",
-   "number_label": "議案第21号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-sep-item-9",
-   "session_id": "r8-sep",
-   "number_label": "議案第22号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町国民健康保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-sep-item-10",
-   "session_id": "r8-sep",
-   "number_label": "議案第23号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-sep-item-11",
-   "session_id": "r8-sep",
-   "number_label": "議案第24号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町介護保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-sep-item-12",
-   "session_id": "r8-sep",
-   "number_label": "議案第25号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町市場事業特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-sep-item-13",
-   "session_id": "r8-sep",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "令和7年度決算に基づく南三陸町健全化判断比率について",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-sep-item-14",
-   "session_id": "r8-sep",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度決算に基づく南三陸町資金不足比率について",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-sep-item-15",
-   "session_id": "r8-sep",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町一般会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-sep-item-16",
-   "session_id": "r8-sep",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町国民健康保険特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-sep-item-17",
-   "session_id": "r8-sep",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町後期高齢者医療特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-sep-item-18",
-   "session_id": "r8-sep",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町介護保険特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-sep-item-19",
-   "session_id": "r8-sep",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町市場事業特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-sep-item-20",
-   "session_id": "r8-sep",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町水道事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-sep-item-21",
-   "session_id": "r8-sep",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町下水道事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-sep-item-22",
-   "session_id": "r8-sep",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町病院事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-sep-item-23",
-   "session_id": "r8-sep",
-   "number_label": "認定第9号",
-   "kind": "認定",
-   "title": "令和7年度南三陸町訪問看護ステーション事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-sep-item-24",
-   "session_id": "r8-sep",
-   "number_label": "同意第1号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-sep-item-25",
-   "session_id": "r8-sep",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "r8-sep-item-26",
-   "session_id": "r8-sep",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "r8-sep-item-27",
-   "session_id": "r8-sep",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "r8-sep-item-28",
-   "session_id": "r8-sep",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員の候補者の推薦について",
-   "result": "異議なしと回答",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "r8-sep-item-29",
-   "session_id": "r8-sep",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員の候補者の推薦について",
-   "result": "異議なしと回答",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "r8-sep-item-30",
-   "session_id": "r8-sep",
-   "number_label": "請願8の1",
-   "kind": "請願",
-   "title": "南三陸町災害公営住宅における共用部分の共同管理及び維持管理費の公的負担制度導入に関する請願書",
-   "result": "議決なし（委員会付託）",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "r8-nov-item-1",
-   "session_id": "r8-nov",
-   "number_label": "行政報告",
-   "kind": "行政報告",
-   "title": "行政報告（書面にて提出された工事関係の行政報告）",
-   "result": "議決なし",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-nov-item-2",
-   "session_id": "r8-nov",
-   "number_label": "議案第26号",
-   "kind": "議案",
-   "title": "南三陸町行政組織条例の一部を改正する条例制定について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-nov-item-3",
-   "session_id": "r8-nov",
-   "number_label": "議案第27号",
-   "kind": "議案",
-   "title": "工事請負変更契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-nov-item-4",
-   "session_id": "r8-nov",
-   "number_label": "議案第28号",
-   "kind": "議案",
-   "title": "損害賠償の額の決定及び和解について",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-nov-item-5",
-   "session_id": "r8-nov",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "令和8年度南三陸町病院事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "r8-jun-item-1",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた行政報告「行政報告（大槌町訪問・災害復旧不適正事務・議案書訂正・工事関係書面）」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた行政報告「行政報告（大槌町訪問・災害復旧不適正事務・議案書訂正・工事関係書面）」です。結果は議決なしです。 6月会議の行政報告4件を1件にまとめた 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-01-0602.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-2",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた報告第1号「南三陸町町税条例の一部を改正する条例制定に係る専決処分の報告について」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた報告第1号「南三陸町町税条例の一部を改正する条例制定に係る専決処分の報告について」です。結果は議決なしです。 2026-06-04審議、質疑後「報告の件を終わる」とされ採決なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-3",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた報告第2号「南三陸町国民健康保険税条例の一部を改正する条例制定に係る専決処分の報告について」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた報告第2号「南三陸町国民健康保険税条例の一部を改正する条例制定に係る専決処分の報告について」です。結果は議決なしです。 2026-06-04審議、質疑後「報告の件を終わる」とされ採決なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-4",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた報告第3号「令和7年度南三陸町一般会計繰越明許費繰越計算書の報告について」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた報告第3号「令和7年度南三陸町一般会計繰越明許費繰越計算書の報告について」です。結果は議決なしです。 2026-06-04審議、質疑後「報告の件を終わる」とされ採決なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-5",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた報告第4号「令和7年度南三陸町水道事業会計予算繰越計算書の報告について」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた報告第4号「令和7年度南三陸町水道事業会計予算繰越計算書の報告について」です。結果は議決なしです。 2026-06-04審議、質疑後「報告の件を終わる」とされ採決なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-6",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第1号「南三陸町行政組織条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第1号「南三陸町行政組織条例の一部を改正する条例制定について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-7",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第2号「南三陸町印鑑の登録及び証明に関する条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第2号「南三陸町印鑑の登録及び証明に関する条例の一部を改正する条例制定について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-8",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第3号「南三陸町特定復興産業集積区域内における固定資産税の課税免除に関する条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第3号「南三陸町特定復興産業集積区域内における固定資産税の課税免除に関する条例の一部を改正する条例制定について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-9",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第4号「南三陸町地方活力向上地域における固定資産税の課税の特例に関する条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第4号「南三陸町地方活力向上地域における固定資産税の課税の特例に関する条例の一部を改正する条例制定について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-10",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第5号「南三陸町病院事業使用料及び手数料条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第5号「南三陸町病院事業使用料及び手数料条例の一部を改正する条例制定について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-11",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第6号「工事請負契約の締結について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第6号「工事請負契約の締結について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-12",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第7号「工事請負変更契約の締結について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第7号「工事請負変更契約の締結について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-13",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第8号「工事請負変更契約の締結について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第8号「工事請負変更契約の締結について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-14",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第9号「財産の取得について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第9号「財産の取得について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-15",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第13号「財産の取得について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第13号「財産の取得について」です。結果は可決です。 2026-06-04採決、異議なしで原案のとおり可決。起立採決・票数記載なし。議事日程では議案第9号の次（日程第15）に配置。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-03-0604.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-16",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第10号「町有林樹木の売払いについて」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第10号「町有林樹木の売払いについて」です。結果は可決です。 2026-06-05採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-04-0605.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-17",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第11号「町有林樹木の直営生産事業代行委託について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第11号「町有林樹木の直営生産事業代行委託について」です。結果は可決です。 2026-06-05採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-04-0605.pdf"
-  },
-  {
-   "bill_id": "r8-jun-item-18",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会6月会議で扱われた議案第12号「令和8年度南三陸町一般会計補正予算（第1号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会6月会議で扱われた議案第12号「令和8年度南三陸町一般会計補正予算（第1号）」です。結果は可決です。 2026-06-05採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-06t-04-0605.pdf"
-  },
-  {
-   "bill_id": "r8-aug-item-1",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会8月会議で扱われた行政報告「工事関係の行政報告（書面提出）」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会8月会議で扱われた行政報告「工事関係の行政報告（書面提出）」です。結果は議決なしです。 2026-08-05行政報告。質疑で歌津浄化センター機械等更新工事、クリーンセンター倉庫設置等に言及があるが、個別件名一覧は会議録に記載なし。諸般の報告は配付資料参照のみで件名確認できず計上なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf"
-  },
-  {
-   "bill_id": "r8-aug-item-2",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会8月会議で扱われた議案第14号「令和8年度南三陸町一般会計補正予算（第2号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会8月会議で扱われた議案第14号「令和8年度南三陸町一般会計補正予算（第2号）」です。結果は可決です。 2026-08-05採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf"
-  },
-  {
-   "bill_id": "r8-aug-item-3",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会8月会議で扱われた議案第15号「令和8年度南三陸町水道事業会計補正予算（第1号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会8月会議で扱われた議案第15号「令和8年度南三陸町水道事業会計補正予算（第1号）」です。結果は可決です。 2026-08-05採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf"
-  },
-  {
-   "bill_id": "r8-aug-item-4",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会8月会議で扱われた発議第1号「行財政改革調査特別委員会設置にかかる決議について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会8月会議で扱われた発議第1号「行財政改革調査特別委員会設置にかかる決議について」です。結果は可決です。 2026-08-05採決、異議なしで原案のとおり可決。起立採決・票数記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-08t-01-0805.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-1",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた行政報告「工事関係の行政報告」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた行政報告「工事関係の行政報告」です。結果は議決なしです。 2026-09-01日程第3。書面提出された工事関係の行政報告に対する質疑を行い終了。個別工事名は会議録本文に一覧なし（質疑では吉野沢等の配水管布設維持詳細設計、志津川小学校及び歌津中学校屋内運動場トイレ改修工事設計業務に言及）。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-01-0901.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-2",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた報告第5号「南三陸町認可地縁団体印鑑条例の一部を改正する条例制定に係る専決処分の報告について」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた報告第5号「南三陸町認可地縁団体印鑑条例の一部を改正する条例制定に係る専決処分の報告について」です。結果は議決なしです。 2026-09-03報告・質疑なしで終了。採決なし。議会だよりNo83 p22は『認可地縁団体印鑑条例の一部改正の承認』と要約するが、会議録に承認採決の記載なし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-03-0903.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-3",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第16号「南三陸町監査委員条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第16号「南三陸町監査委員条例の一部を改正する条例制定について」です。結果は可決です。 2026-09-03、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-03-0903.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-4",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第17号「南三陸町廃棄物の処理及び清掃に関する条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第17号「南三陸町廃棄物の処理及び清掃に関する条例の一部を改正する条例制定について」です。結果は可決です。 2026-09-03説明・質疑の後延会し、09-04討論・起立採決。会議録は『起立多数』で可決（票数記載なし）。議会だよりNo83 p9『議案第17号表決状況一覧』は賛成9名・反対2名、反対は千葉伸孝・及川幸子、今野雄紀は欠、議長菅原辰雄は表決に加わらず。議員別賛否一覧の公表あり（この議案について）。草木沢廃棄物処理場を2026-09-30をもって廃止する改正。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-5",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第18号「南三陸町病院事業の設置に関する条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第18号「南三陸町病院事業の設置に関する条例の一部を改正する条例制定について」です。結果は可決です。 2026-09-04、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-6",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第19号「南三陸町消防団員の定員、任用、給与、服務等に関する条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第19号「南三陸町消防団員の定員、任用、給与、服務等に関する条例の一部を改正する条例制定について」です。結果は可決です。 2026-09-04、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-7",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第20号「工事請負契約の締結について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第20号「工事請負契約の締結について」です。結果は可決です。 2026-09-04、異議なしで原案どおり可決。令和7年度雲南橋修繕工事に係る請負契約。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-04-0904.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-8",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第21号「令和8年度南三陸町一般会計補正予算（第3号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第21号「令和8年度南三陸町一般会計補正予算（第3号）」です。結果は可決です。 2026-09-07、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-9",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第22号「令和8年度南三陸町国民健康保険特別会計補正予算（第1号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第22号「令和8年度南三陸町国民健康保険特別会計補正予算（第1号）」です。結果は可決です。 2026-09-07、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-10",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第23号「令和8年度南三陸町後期高齢者医療特別会計補正予算（第1号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第23号「令和8年度南三陸町後期高齢者医療特別会計補正予算（第1号）」です。結果は可決です。 2026-09-07、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-11",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第24号「令和8年度南三陸町介護保険特別会計補正予算（第1号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第24号「令和8年度南三陸町介護保険特別会計補正予算（第1号）」です。結果は可決です。 2026-09-07、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-12",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた議案第25号「令和8年度南三陸町市場事業特別会計補正予算（第1号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた議案第25号「令和8年度南三陸町市場事業特別会計補正予算（第1号）」です。結果は可決です。 2026-09-07、異議なしで原案どおり可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-13",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた報告第6号「令和7年度決算に基づく南三陸町健全化判断比率について」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた報告第6号「令和7年度決算に基づく南三陸町健全化判断比率について」です。結果は議決なしです。 2026-09-07、報告第7号と一括説明・質疑の後終了。採決なし。実質公債費比率10.4、その他比率は赤字等なしのためハイフン表記と説明。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-14",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた報告第7号「令和7年度決算に基づく南三陸町資金不足比率について」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた報告第7号「令和7年度決算に基づく南三陸町資金不足比率について」です。結果は議決なしです。 2026-09-07、報告第6号と一括説明・質疑の後終了。採決なし。いずれの会計も資金不足なしのため全てハイフン表記と説明。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-05-0907.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-15",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第1号「令和7年度南三陸町一般会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第1号「令和7年度南三陸町一般会計歳入歳出決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-16",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第2号「令和7年度南三陸町国民健康保険特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第2号「令和7年度南三陸町国民健康保険特別会計歳入歳出決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-17",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第3号「令和7年度南三陸町後期高齢者医療特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第3号「令和7年度南三陸町後期高齢者医療特別会計歳入歳出決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-18",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第4号「令和7年度南三陸町介護保険特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第4号「令和7年度南三陸町介護保険特別会計歳入歳出決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-19",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第5号「令和7年度南三陸町市場事業特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第5号「令和7年度南三陸町市場事業特別会計歳入歳出決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-20",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第6号「令和7年度南三陸町水道事業会計決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第6号「令和7年度南三陸町水道事業会計決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-21",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第7号「令和7年度南三陸町下水道事業会計決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第7号「令和7年度南三陸町下水道事業会計決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-22",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第8号「令和7年度南三陸町病院事業会計決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第8号「令和7年度南三陸町病院事業会計決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-23",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた認定第9号「令和7年度南三陸町訪問看護ステーション事業会計決算の認定について」です。結果は認定です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた認定第9号「令和7年度南三陸町訪問看護ステーション事業会計決算の認定について」です。結果は認定です。 2026-09-07上程、議長を除く議員全員で構成する令和7年度決算審査特別委員会（委員長須藤清孝）に付託。09-08〜09-11委員会審査、同委員会でも異議なしで認定すべきものと決定（09-11記録）。09-11本会議で討論なし、異議なしで委員長報告どおり認定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-24",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた同意第1号「教育委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた同意第1号「教育委員会委員の任命について」です。結果は同意です。 2026-09-11、異議なしで同意。小坂健爾氏を2026-11-19から4年任期で任命。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-25",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた同意第2号「固定資産評価審査委員会委員の選任について」です。結果は同意です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた同意第2号「固定資産評価審査委員会委員の選任について」です。結果は同意です。 2026-09-11、異議なしで同意。阿部和夫氏を引き続き2026-11-18から3年任期で選任。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-26",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた同意第3号「固定資産評価審査委員会委員の選任について」です。結果は同意です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた同意第3号「固定資産評価審査委員会委員の選任について」です。結果は同意です。 2026-09-11、異議なしで同意。佐藤幹彦氏を引き続き2026-11-18から3年任期で選任。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-27",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた同意第4号「固定資産評価審査委員会委員の選任について」です。結果は同意です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた同意第4号「固定資産評価審査委員会委員の選任について」です。結果は同意です。 2026-09-11、異議なしで同意。白石陽一氏を引き続き2026-11-18から3年任期で選任。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-28",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた諮問第1号「人権擁護委員の候補者の推薦について」です。結果は異議なしと回答です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた諮問第1号「人権擁護委員の候補者の推薦について」です。結果は異議なしと回答です。 2026-09-11、武山真理氏を候補として推薦することに異議がない旨回答することに決定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-29",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた諮問第2号「人権擁護委員の候補者の推薦について」です。結果は異議なしと回答です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた諮問第2号「人権擁護委員の候補者の推薦について」です。結果は異議なしと回答です。 2026-09-11、齊藤早苗氏を候補として推薦することに異議がない旨回答することに決定。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-sep-item-30",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会9月会議で扱われた請願8の1「南三陸町災害公営住宅における共用部分の共同管理及び維持管理費の公的負担制度導入に関する請願書」です。結果は議決なし（委員会付託）です。",
-   "body": "令和8年度南三陸町議会9月会議で扱われた請願8の1「南三陸町災害公営住宅における共用部分の共同管理及び維持管理費の公的負担制度導入に関する請願書」です。結果は議決なし（委員会付託）です。 2026-09-11、総務産業建設常任委員会に付託し審査することに決定。採択・不採択の議決は9月会議内になし。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-09t-06-0911.pdf"
-  },
-  {
-   "bill_id": "r8-nov-item-1",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会11月会議で扱われた行政報告「行政報告（書面にて提出された工事関係の行政報告）」です。結果は議決なしです。",
-   "body": "令和8年度南三陸町議会11月会議で扱われた行政報告「行政報告（書面にて提出された工事関係の行政報告）」です。結果は議決なしです。 日程第3。質疑は町道横断1号線（Ⅱ期）詳細設計等業務の入札結果等について及川幸子議員、今野雄紀議員が質問し、建設課長が答弁。議長が「工事関係の行政報告に対する質疑を終了」「行政報告を終わります」と宣言。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf"
-  },
-  {
-   "bill_id": "r8-nov-item-2",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会11月会議で扱われた議案第26号「南三陸町行政組織条例の一部を改正する条例制定について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会11月会議で扱われた議案第26号「南三陸町行政組織条例の一部を改正する条例制定について」です。結果は可決です。 日程第4。討論なし。採決は起立採決ではなく「異議なし」による可決。くらし・環境課の新設等、施行期日は令和9年1月4日と説明された。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf"
-  },
-  {
-   "bill_id": "r8-nov-item-3",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会11月会議で扱われた議案第27号「工事請負変更契約の締結について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会11月会議で扱われた議案第27号「工事請負変更契約の締結について」です。結果は可決です。 日程第5。討論なし。令和8年度漁港施設機能強化事業（石浜地区）防波堤整備工事に係る変更契約と説明された。採決は「異議なし」による可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf"
-  },
-  {
-   "bill_id": "r8-nov-item-4",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会11月会議で扱われた議案第28号「損害賠償の額の決定及び和解について」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会11月会議で扱われた議案第28号「損害賠償の額の決定及び和解について」です。結果は可決です。 日程第6。討論なし。令和8年8月6日に南三陸町志津川字平貝地内で発生した車両の物損事故に関し損害賠償額20万7,570円と説明された。採決は「異議なし」による可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf"
-  },
-  {
-   "bill_id": "r8-nov-item-5",
-   "level": "normal",
-   "summary": "令和8年度南三陸町議会11月会議で扱われた議案第29号「令和8年度南三陸町病院事業会計補正予算（第1号）」です。結果は可決です。",
-   "body": "令和8年度南三陸町議会11月会議で扱われた議案第29号「令和8年度南三陸町病院事業会計補正予算（第1号）」です。結果は可決です。 日程第7。討論なし。介護医療院開設等に伴う補正と説明された。採決は「異議なし」による可決。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-11t-01-1110.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-jun",
-   "member_name": "阿部 司",
-   "faction": null,
-   "topics": [
-    "農業振興地域の今後の考えについて",
-    "不祥事発生と対策の考えについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/HP-R8-06ippansitumon.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "千葉 伸孝",
-   "faction": null,
-   "topics": [
-    "町民の健康管理の取り組みは"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/HP-R8-06ippansitumon.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "須藤 清孝",
-   "faction": null,
-   "topics": [
-    "学校運営における合意形成と子どもたちの主体的参画について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/HP-R8-06ippansitumon.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "星 岳大",
-   "faction": null,
-   "topics": [
-    "復興住宅の入居条件の緩和の必要性について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/HP-R8-06ippansitumon.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "伊藤 俊",
-   "faction": null,
-   "topics": [
-    "「みんな同じ空の下で・・・」を実現するために具体的取組みを",
-    "松くい虫対策は急務な状況では",
-    "教員の働き方改革を進めるためのコミュニティスクール運営を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/HP-R8-06ippansitumon.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "後藤 伸太郎",
-   "faction": null,
-   "topics": [
-    "内部統制について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/HP-R8-06ippansitumon.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "星 岳大",
-   "faction": null,
-   "topics": [
-    "教育環境と学校再編について",
-    "感震ブレーカー設置について"
-   ],
-   "answer_summary": "議会だよりNo83 p11掲載。学校再編について教育長は、当事者である保護者や子どもたちへの説明が先でなかったこと等を率直にお詫びし反省しているとし、今後は丁寧な説明をし理解を得ながら進めたい、アンケート回答率も上がってきていると答弁。複式学級の存在、再編による児童・生徒数増への支援、スクールバス運行は絶対条件との認識、部活動地域展開への補助継続の必要性等も示された。感震ブレーカーは町長が、地震時の電気火災防止に極めて有効で周知・啓発活動を行い防災力強化を図りたい、補助は検討状況を見据えながら町でも何かしらの手法を模索していると答弁。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "須藤 清孝",
-   "faction": null,
-   "topics": [
-    "戸倉地区の生活機能の確保と交通安全について"
-   ],
-   "answer_summary": "議会だよりNo83 p12掲載。町長は、戸倉地区の生活機能について公共交通の改善で地区外の商業施設や医療機関へのアクセス確保に努めているが震災前にあったコンビニ・ガソリンスタンド等が現在なく地区内だけでは十分に生活需要を満たせない状況と認識。コンビニ等の生活サービス確保は民間事業者との連携を進める考えで、町が直接設置することは難しいが民間事業者と連携し町として協力できる場面では積極的に対応したいとした。国道45号と398号が接続する折立交差点等の安全課題、信号機設置は交通量などの設置基準から難しい状況だがカーブミラーや街路灯、除草等も含め可能な安全対策を丁寧に進めていくと答弁。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "千葉 伸孝",
-   "faction": null,
-   "topics": [
-    "町立小学校の適正化について",
-    "中高一貫教育の今後のあり方について"
-   ],
-   "answer_summary": "議会だよりNo83 p13掲載。教育長は小中学校統合について、児童生徒数の推移だけでなく教育環境、小規模校のメリットと課題、通学条件、保護者や地域の意見など様々な観点から総合的に検討するとし、統合により環境は変わってもプラスの面が多いと思うと答弁。中高一貫については教員の相互乗り入れ、高校魅力化プロジェクトと連携して中学生に南三陸高校の魅力を伝えること、県外生徒受け入れの旭桜寮運営費は年間5,990万円で生徒一人当たりの寮費や町有地の地代を含め収入を差し引いても4,220万円程の負担となっていること等が示された。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "阿部 司",
-   "faction": null,
-   "topics": [
-    "産業再生に向けた取組について",
-    "クマ対策について",
-    "ふるさと納税への取組について"
-   ],
-   "answer_summary": "議会だよりNo83 p14掲載（ふるさと納税はQRコード誘導のみで本文掲載なし）。産業再生について町長は、各産業の生産額及び町民の個人所得が毎年減少している要因は担い手不足や人口減少に伴う需要減少と生産資材の価格高騰が考えられるとし、企業誘致は企業の希望要件が合わず誘致に至っていない、新産業は商工会と連携して進めたい、産業戦略課設置は現行でも各課連携で対応しており行革だけでは車体がブレ産業振興の機能を持たせた対応が必要等と答弁。クマ対策は今年8件出没、クマ用箱罠は無くシカ等のくくり罠に改良した箱罠がある、緊急銃猟は今年1月にマニュアル策定、ガバメントハンターは第一種銃猟免許を有する職員が2名で内1名は銃所持許可を得ている、隣接自治体とは気仙沼市と情報交換し関係機関と合同訓練を検討していると答弁。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "伊藤 俊",
-   "faction": null,
-   "topics": [
-    "2040年問題を見据えた地域福祉の再構築と権利擁護支援強化を"
-   ],
-   "answer_summary": "議会だよりNo83 p15掲載。町長は2040年問題について高齢者の増加だけでなく担い手が減ることで社会のあらゆるシステムが回らなくなるほど広範囲で深刻な問題と捉えていると答弁。南三陸病院経営強化プラン（病床変更や介護医療院設置）による介護現場への影響は特になく介護施設や介護支援専門員との連携は大事とした。重層的支援体制整備事業は顔の見える関係を基礎として各分野が連携した柔軟な相談体制に努めている一方、関係機関で連携する際の情報共有ツール化に慎重な状況。予防的な権利擁護支援、障がい者の権利擁護、介護人材確保についても、制度の周知や研修、継続的な育成策・環境整備の拡大等が答弁された。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "後藤 伸太郎",
-   "faction": null,
-   "topics": [
-    "子どもたちを取り巻く環境について",
-    "海と親しむ施設の今後について"
-   ],
-   "answer_summary": "議会だよりNo83 p16掲載。名足こども園廃止について町長は、方針決定後まず議会に説明したが保護者への配慮が足りなかった、2回の説明会を開き率直にお詫びし今年度末の廃止ではなく1年延期し令和9年度末とするよう見直すと答弁。廃止後の入所については来年の入所受付が10月中旬なのでその結果で配属が決まる、園は指定避難所になっているが集会所がないので廃止後の利活用計画を区長さんや契約会と相談して検討したいとした。子どもの居場所づくりは子ども食堂が始し町内4カ所に拡大。サンオーレそではま海水浴場は県と協議し養浜を検討中、HOBIE利用は今夏150人の利用があったと答弁。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "今野 雄紀",
-   "faction": null,
-   "topics": [
-    "持続可能な町づくりについて",
-    "道路行政について"
-   ],
-   "answer_summary": "議会だよりNo83 p17掲載。町長は行財政改革について、人口減少や少子高齢化、公共施設等の維持管理費増大により町の財政環境は極めて厳しい状況にあり、改革は単なる事業費の削減ではなく事務事業の必要性や有効性、費用対効果、実施主体の在り方などを検証し継続・見直し・廃止・縮小等を整理するもので、町民への負担や不便をできる限り抑えながら丁寧な説明のもとで進めていくと答弁。財政再建団体となった場合の影響も示された。道路行政は道路の安全確保は重要な課題であり道路パトロールや地域住民からの情報提供を通じて危険箇所の早期発見・早期対応に努め、土地所有者にも剪定等の適切な管理を依頼するなど地域住民にも道路環境の維持管理への協力を求めていくと答弁。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "及川 幸子",
-   "faction": null,
-   "topics": [
-    "南三陸病院の施設管理と運営について",
-    "名足こども園の廃止について",
-    "中核病院への公共ライドシェア事業について"
-   ],
-   "answer_summary": "議会だよりNo83 p18掲載（中核病院への公共ライドシェア事業はQRコード誘導のみで本文掲載なし）。病院屋上コンクリート破砕について町長は、令和2年に施工業者と調査したら屋上清掃維持管理が起因による破損であり雨漏りの心配がないから一部やり直しをした所もあるが今年度破損した部分を除去したと答弁。病床90床から62床に縮小し介護医療院12床で開設すれば1億円の繰入が減額される提案については、今回の見直しは経営改善の策で何とか1億円の改善を目指したいとした。売店土日休業は土日の利用者が少ないので経営が成り立たないと言われた。名足こども園廃止は保護者に配慮不足だったので1年後に廃止するとし、雇用は全会計任用職員の雇用が守られるよう配慮努力すると答弁。",
-   "notice_only": false,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081101.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "星 岳大",
-   "faction": null,
-   "topics": [
-    "防災力を高めるための今後の取り組みは",
-    "南三陸高校の今後について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081126.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "阿部 司",
-   "faction": null,
-   "topics": [
-    "健康経営の取組について",
-    "自然災害への取組について",
-    "稲作経営農家への支援策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081126.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "今野 雄紀",
-   "faction": null,
-   "topics": [
-    "畜産業の振興について",
-    "生涯スポーツの普及とスポーツ振興によるまちづくり"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081126.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "千葉 伸孝",
-   "faction": null,
-   "topics": [
-    "行財政改革と財源の確保・削減について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081126.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "及川 幸子",
-   "faction": null,
-   "topics": [
-    "財政危機による予算措置について",
-    "障害者福祉の充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081126.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "後藤 伸太郎",
-   "faction": null,
-   "topics": [
-    "いのちめぐるまちの環境行政について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081126.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "伊藤 俊",
-   "faction": null,
-   "topics": [
-    "行財政改革の先に描く町の未来と、令和9年度予算編成について",
-    "高齢者の社会参加を支えるシルバー人材センター事業の充実を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/081126.pdf",
-   "sort_order": 7
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "星 岳大",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "伊藤 俊",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "阿部 司",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "高橋 尚勝",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "須藤 清孝",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "千葉 伸孝",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "佐藤 雄一",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "後藤 伸太郎",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "及川 幸子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "今野 雄紀",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "三浦 清人",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "佐藤 正明",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "菅原 辰雄",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.minamisanriku.miyagi.jp/gikai/about/852.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-jun",
+      "name": "令和8年6月利府町議会定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-09",
+      "ends_on": "2026-06-12",
+      "status": "held",
+      "summary": "議案等29件（報告6件・承認1件・議案19件・請願3件）を掲載しています。一般質問は9人・18項目です。答弁要旨はりふ議会だより第202号に掲載されていますが、縦組みPDFの抽出が崩れて正確に転記できないため未転記です。議案第33号（一般会計補正予算）は賛成12・反対2で可決され、反対討論では移住体験用住宅のサウナ改修の必要性が問われました。その他の採決案件は賛成14・反対0で、議員別採決状況は議会だより第202号で公表されています。請願3件は常任委員会に付託され閉会中継続審査となりました。",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/gikai/1/5/8204.html",
+      "sort_order": 1
+    },
+    {
+      "id": "r8-sep",
+      "name": "令和8年9月利府町議会定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-11",
+      "status": "held",
+      "summary": "議案等22件（報告4件・認定7件・議案11件）を掲載しています。一般質問は6人・15項目です。答弁要旨はりふ議会だより第203号に掲載されていますが、縦組みPDFの抽出が崩れて正確に転記できないため未転記です。令和7年度一般会計決算と国民健康保険特別会計決算の認定は賛成12・反対2、その他の採決案件は賛成14・反対0でした。議員別採決状況は議会だより第203号で公表されています。会議録は2026年12月21日時点で未公表のため、件名は議会だよりの表記によっています。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "sort_order": 2
+    },
+    {
+      "id": "r8-dec",
+      "name": "令和8年12月利府町議会定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "summary": "令和8年12月定例会で児童館とスポーツ施設等の指定管理者指定が議決されたことが町の公式ページで確認できます。ただし2026年12月21日時点で、会期、審議日程表、一般質問通告一覧、会議録、議会だより12月定例会号はいずれも公式サイトで確認できないため、全議案・一般質問・採決状況は未公表として扱い、推定の議案は掲載していません。",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/kodomoshien/kodomokikaku/3/8729.html",
+      "sort_order": 3
+    },
+    {
+      "id": "r9-mar",
+      "name": "令和9年3月利府町議会定例会（開催予定）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "summary": "利府町議会の定例会は3月・6月・9月・12月に開催されます。令和9年3月定例会の具体的な会期は2026年12月21日時点で公式に確認できないため、開催予定としてのみ掲載し、資料は入れていません。",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/gikai/1/1/2920.html",
+      "sort_order": 4
+    }
+  ],
+  "bills": [
+    {
+      "id": "r8-jun-item-1",
+      "session_id": "r8-jun",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-jun-item-2",
+      "session_id": "r8-jun",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "継続費繰越計算書について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-jun-item-3",
+      "session_id": "r8-jun",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "繰越明許費繰越計算書について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-jun-item-4",
+      "session_id": "r8-jun",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "事故繰越し繰越計算書について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-jun-item-5",
+      "session_id": "r8-jun",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "水道事業会計予算繰越計算書について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-jun-item-6",
+      "session_id": "r8-jun",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "下水道事業会計予算繰越計算書について",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-jun-item-7",
+      "session_id": "r8-jun",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて",
+      "result": "原案承認（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-jun-item-8",
+      "session_id": "r8-jun",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "利府町町税条例の一部を改正する条例",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-jun-item-9",
+      "session_id": "r8-jun",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "利府町特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-jun-item-10",
+      "session_id": "r8-jun",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "利府町家庭的保育事業等の設備及び運営に関する基準を定める条例及び利府町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-jun-item-11",
+      "session_id": "r8-jun",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "令和8年度利府町一般会計補正予算",
+      "result": "原案可決（賛成12：反対2）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-jun-item-12",
+      "session_id": "r8-jun",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "令和8年度利府町国民健康保険特別会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-jun-item-13",
+      "session_id": "r8-jun",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "令和8年度利府町介護保険特別会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-jun-item-14",
+      "session_id": "r8-jun",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "令和8年度利府町水道事業会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-jun-item-15",
+      "session_id": "r8-jun",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度利府町下水道事業会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-jun-item-16",
+      "session_id": "r8-jun",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "利府町の特定の事務を取り扱う郵便局の指定について",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-jun-item-17",
+      "session_id": "r8-jun",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "監査委員の選任について",
+      "result": "同意（無記名投票、賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-jun-item-18",
+      "session_id": "r8-jun",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-jun-item-19",
+      "session_id": "r8-jun",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-jun-item-20",
+      "session_id": "r8-jun",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-jun-item-21",
+      "session_id": "r8-jun",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-jun-item-22",
+      "session_id": "r8-jun",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-jun-item-23",
+      "session_id": "r8-jun",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-jun-item-24",
+      "session_id": "r8-jun",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-jun-item-25",
+      "session_id": "r8-jun",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "r8-jun-item-26",
+      "session_id": "r8-jun",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "利府町農業委員会委員の任命について",
+      "result": "同意（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "r8-jun-item-27",
+      "session_id": "r8-jun",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願",
+      "result": "議決なし（教育福祉常任委員会付託・閉会中継続審査）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "r8-jun-item-28",
+      "session_id": "r8-jun",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
+      "result": "議決なし（総務企画常任委員会付託・閉会中継続審査）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "r8-jun-item-29",
+      "session_id": "r8-jun",
+      "number_label": "請願第3号",
+      "kind": "請願",
+      "title": "国民健康保険財政への定率国庫負担の増額を求める請願",
+      "result": "議決なし（総務企画常任委員会付託・閉会中継続審査）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "r8-sep-item-1",
+      "session_id": "r8-sep",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "専決処分",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-sep-item-2",
+      "session_id": "r8-sep",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "健全化判断比率及び資金不足比率",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-sep-item-3",
+      "session_id": "r8-sep",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "放棄した債権の報告",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-sep-item-4",
+      "session_id": "r8-sep",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "専決処分",
+      "result": "議決なし（報告のみ）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-sep-item-5",
+      "session_id": "r8-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度一般会計決算",
+      "result": "認定（賛成12：反対2）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-sep-item-6",
+      "session_id": "r8-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度国民健康保険特別会計決算",
+      "result": "認定（賛成12：反対2）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-sep-item-7",
+      "session_id": "r8-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度介護保険特別会計決算",
+      "result": "認定（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-sep-item-8",
+      "session_id": "r8-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度後期高齢者医療特別会計決算",
+      "result": "認定（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-sep-item-9",
+      "session_id": "r8-sep",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度町営墓地特別会計決算",
+      "result": "認定（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-sep-item-10",
+      "session_id": "r8-sep",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度水道事業会計決算",
+      "result": "認定（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-sep-item-11",
+      "session_id": "r8-sep",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度下水道事業会計決算",
+      "result": "認定（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-sep-item-12",
+      "session_id": "r8-sep",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "特別職職員で非常勤の報酬及び費用弁償に関する条例の改正",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-sep-item-13",
+      "session_id": "r8-sep",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "利府町町営住宅条例の一部を改正する条例",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/40/R8kouhourifu10-6.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-sep-item-14",
+      "session_id": "r8-sep",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度利府町一般会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-sep-item-15",
+      "session_id": "r8-sep",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度利府町国民健康保険特別会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-sep-item-16",
+      "session_id": "r8-sep",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和8年度利府町介護保険特別会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-sep-item-17",
+      "session_id": "r8-sep",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度利府町後期高齢者医療特別会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-sep-item-18",
+      "session_id": "r8-sep",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度利府町町営墓地特別会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-sep-item-19",
+      "session_id": "r8-sep",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度利府町水道事業会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-sep-item-20",
+      "session_id": "r8-sep",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和8年度利府町下水道事業会計補正予算",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-sep-item-21",
+      "session_id": "r8-sep",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "工事請負契約の締結",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-sep-item-22",
+      "session_id": "r8-sep",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "和解について",
+      "result": "原案可決（賛成14：反対0）",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "r8-jun-item-1",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた報告第3号「専決処分の報告について」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた報告第3号「専決処分の報告について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-2",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた報告第4号「継続費繰越計算書について」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた報告第4号「継続費繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-3",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた報告第5号「繰越明許費繰越計算書について」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた報告第5号「繰越明許費繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-4",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた報告第6号「事故繰越し繰越計算書について」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた報告第6号「事故繰越し繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-5",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた報告第7号「水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた報告第7号「水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-6",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた報告第8号「下水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた報告第8号「下水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-7",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた承認第2号「専決処分の承認を求めることについて」です。結果は原案承認（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた承認第2号「専決処分の承認を求めることについて」です。結果は原案承認（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-8",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第30号「利府町町税条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第30号「利府町町税条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-9",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第31号「利府町特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第31号「利府町特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-10",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第32号「利府町家庭的保育事業等の設備及び運営に関する基準を定める条例及び利府町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第32号「利府町家庭的保育事業等の設備及び運営に関する基準を定める条例及び利府町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 質疑では保育施設の基準変更の意味が問われ、町はA型基準や定員19人までであることなどを説明しました。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-11",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第33号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成12：反対2）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第33号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成12：反対2）です。 反対討論では浅川紀明議員が移住体験用住宅のサウナ改修の必要性に納得できないと述べ、賛成討論では鈴木晴子議員が補正予算全体は適切に計上されておりサウナ改修のみを理由とする反対には賛同できないと述べました。議会だより第202号の採決状況一覧では反対は浅川紀明議員と高久時男議員です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-12",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第34号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第34号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-13",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第35号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第35号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-14",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第36号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第36号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-15",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第37号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第37号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-16",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第38号「利府町の特定の事務を取り扱う郵便局の指定について」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第38号「利府町の特定の事務を取り扱う郵便局の指定について」です。結果は原案可決（賛成14：反対0）です。 質疑ではマイナンバーカード関係事務を郵便局に委託することについて、窓口混雑の緩和や利便性向上、町民への周知が取り上げられました。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-17",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第39号「監査委員の選任について」です。結果は同意（無記名投票、賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第39号「監査委員の選任について」です。結果は同意（無記名投票、賛成14：反対0）です。 無記名投票で投票総数14票、有効投票14票、無効投票0票、賛成14票、反対0票でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-18",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第40号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第40号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは庄司安伸氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-19",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第41号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第41号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは渡邊 賢氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-20",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第42号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第42号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは櫻井昭彦氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-21",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第43号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第43号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは伊藤信一氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-22",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第44号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第44号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは鈴木ハマ子氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-23",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第45号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第45号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは赤間良一氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-24",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第46号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第46号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは髙橋信博氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-25",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第47号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第47号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは小幡康子氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-26",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた議案第48号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた議案第48号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは郷家百合子氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-27",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた請願第1号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」です。結果は議決なし（教育福祉常任委員会付託・閉会中継続審査）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた請願第1号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」です。結果は議決なし（教育福祉常任委員会付託・閉会中継続審査）です。 紹介議員は金萬文雄議員です。質疑では具体的な措置を求める声があり、紹介議員は具体策は国や委員会での議論による旨を述べました。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-28",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた請願第2号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた請願第2号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-29",
+      "level": "normal",
+      "summary": "令和8年6月利府町議会定例会で扱われた請願第3号「国民健康保険財政への定率国庫負担の増額を求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。",
+      "body": "令和8年6月利府町議会定例会で扱われた請願第3号「国民健康保険財政への定率国庫負担の増額を求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-1",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた報告第9号「専決処分」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた報告第9号「専決処分」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-2",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた報告第10号「健全化判断比率及び資金不足比率」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた報告第10号「健全化判断比率及び資金不足比率」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-3",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた報告第11号「放棄した債権の報告」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた報告第11号「放棄した債権の報告」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-4",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた報告第12号「専決処分」です。結果は議決なし（報告のみ）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた報告第12号「専決処分」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-5",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた認定第1号「令和7年度一般会計決算」です。結果は認定（賛成12：反対2）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた認定第1号「令和7年度一般会計決算」です。結果は認定（賛成12：反対2）です。 反対2名がありましたが、反対議員の氏名は縦組みPDF抽出の崩れのため確定できておらず、会議録またはPDF目視での再確認対象です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-6",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた認定第2号「令和7年度国民健康保険特別会計決算」です。結果は認定（賛成12：反対2）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた認定第2号「令和7年度国民健康保険特別会計決算」です。結果は認定（賛成12：反対2）です。 反対2名がありましたが、反対議員の氏名は縦組みPDF抽出の崩れのため確定できておらず、会議録またはPDF目視での再確認対象です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-7",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた認定第3号「令和7年度介護保険特別会計決算」です。結果は認定（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた認定第3号「令和7年度介護保険特別会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-8",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた認定第4号「令和7年度後期高齢者医療特別会計決算」です。結果は認定（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた認定第4号「令和7年度後期高齢者医療特別会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-9",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた認定第5号「令和7年度町営墓地特別会計決算」です。結果は認定（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた認定第5号「令和7年度町営墓地特別会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-10",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた認定第6号「令和7年度水道事業会計決算」です。結果は認定（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた認定第6号「令和7年度水道事業会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-11",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた認定第7号「令和7年度下水道事業会計決算」です。結果は認定（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた認定第7号「令和7年度下水道事業会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-12",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第49号「特別職職員で非常勤の報酬及び費用弁償に関する条例の改正」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第49号「特別職職員で非常勤の報酬及び費用弁償に関する条例の改正」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-13",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第50号「利府町町営住宅条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第50号「利府町町営住宅条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/40/R8kouhourifu10-6.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-14",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第51号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第51号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-15",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第52号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第52号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-16",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第53号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第53号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-17",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第54号「令和8年度利府町後期高齢者医療特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第54号「令和8年度利府町後期高齢者医療特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-18",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第55号「令和8年度利府町町営墓地特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第55号「令和8年度利府町町営墓地特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-19",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第56号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第56号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-20",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第57号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第57号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-21",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第58号「工事請負契約の締結」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第58号「工事請負契約の締結」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-22",
+      "level": "normal",
+      "summary": "令和8年9月利府町議会定例会で扱われた議案第59号「和解について」です。結果は原案可決（賛成14：反対0）です。",
+      "body": "令和8年9月利府町議会定例会で扱われた議案第59号「和解について」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-jun",
+      "member_name": "浅川 紀明",
+      "faction": "高志会",
+      "topics": [
+        "平和教育及び偏向の無い健全な教育について",
+        "学校給食について",
+        "より謙虚に町民の声に耳を傾ける町長の覚悟について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-01-0609.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "須田 聡宏",
+      "faction": "チーム リスペクト",
+      "topics": [
+        "部活動の地域展開について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-01-0609.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "高久 時男",
+      "faction": "陽明の会",
+      "topics": [
+        "防犯灯の今後について",
+        "行政文書の配布方式について",
+        "北部地域包括支援センターが入居している建物の老朽化について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-01-0609.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "小渕 洋一郎",
+      "faction": "虹",
+      "topics": [
+        "大規模な山林火災が発生した場合、町は如何に対処するのか",
+        "児童生徒の生命を守るために"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "郷右近 佑悟",
+      "faction": "希望",
+      "topics": [
+        "自転車の安全対策と利用環境の整備"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "今野 隆之",
+      "faction": "ガンバ利府",
+      "topics": [
+        "学期制と学習評価の在り方について",
+        "孤独・孤立対策の推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "金萬 文雄",
+      "faction": "日本共産党利府町議員団",
+      "topics": [
+        "帯状疱疹ワクチン予防接種の自己負担の軽減について",
+        "公共交通の利便性向上について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "鈴木 晴子",
+      "faction": "希望",
+      "topics": [
+        "「いのち支え合う利府町」への取り組みについて",
+        "犬との共生を通じた公園づくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "土村 秀俊",
+      "faction": "日本共産党利府町議員団",
+      "topics": [
+        "中東情勢による物価高騰・資材不足等への対策について",
+        "不登校への支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "小渕 洋一郎",
+      "faction": "虹",
+      "topics": [
+        "避難所の環境改善",
+        "通電火災対策"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "金萬 文雄",
+      "faction": "日本共産党利府町議員団",
+      "topics": [
+        "地域防災計画の見直し",
+        "避難所の環境整備"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "浅川 紀明",
+      "faction": "高志会",
+      "topics": [
+        "学力向上の教育",
+        "自治体DX推進",
+        "芸術文化のさらなる振興"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "郷右近 佑悟",
+      "faction": "希望",
+      "topics": [
+        "農業用ため池の安全管理",
+        "環境美化への取り組み",
+        "財政全般"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "土村 秀俊",
+      "faction": "日本共産党利府町議員団",
+      "topics": [
+        "入札制度",
+        "利府町こども計画の推進"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木 晴子",
+      "faction": "希望",
+      "topics": [
+        "持続可能な農業基盤の維持管理",
+        "スポーツ振興による地域活性化",
+        "中学校の楽器の適切な管理"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "sort_order": 6
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "郷右近 佑悟",
+      "role": null,
+      "faction": "希望",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "皆川 祐治",
+      "role": null,
+      "faction": "希望",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "伊藤 司",
+      "role": null,
+      "faction": "希望",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "鈴木 晴子",
+      "role": "副議長",
+      "faction": "希望",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "須田 聡宏",
+      "role": null,
+      "faction": "チーム リスペクト",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "高木 綾子",
+      "role": null,
+      "faction": "チーム リスペクト",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "金萬 文雄",
+      "role": null,
+      "faction": "日本共産党利府町議員団",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "土村 秀俊",
+      "role": null,
+      "faction": "日本共産党利府町議員団",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "鈴木 忠美",
+      "role": null,
+      "faction": "希望",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "羽川 喜冨",
+      "role": null,
+      "faction": "希望",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "浅川 紀明",
+      "role": null,
+      "faction": "高志会",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "今野 隆之",
+      "role": null,
+      "faction": "ガンバ利府",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "小渕 洋一郎",
+      "role": null,
+      "faction": "虹",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "高久 時男",
+      "role": null,
+      "faction": "陽明の会",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "永野 渉",
+      "role": "議長",
+      "faction": "フォワード",
+      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+    }
+  ]
 }
