@@ -5,6 +5,6 @@ export const EXTERNAL_LINKS = {
   SOURCE_REPO: SOURCE_REPO_URL,
   REPORT: REPORT_ISSUES_URL,
   UPSTREAM_REPO: UPSTREAM_REPO_URL,
-  TOMIYA_COUNCIL:
-    "https://www.tomiya-city.miyagi.jp/shisei/shigikai/shikumi/sikumi.html",
+  OSATO_COUNCIL:
+    "https://www.town.miyagi-osato.lg.jp/site/oosato-gikai/index-2.html",
 } as const;
