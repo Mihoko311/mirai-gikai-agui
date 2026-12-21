@@ -1,1483 +1,2958 @@
 {
-  "sessions": [
-    {
-      "id": "r8-03",
-      "name": "令和8年第3回定例会（6月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-06-12",
-      "ends_on": "2026-06-16",
-      "status": "held",
-      "summary": "議案13件を掲載しています。すべて原案可決です。一般質問は8人・16件で、答弁要旨は議会だよりNo.185（2026年7月発行）に掲載されています。選択的夫婦別姓制度の法制化を求める請願は請願審査特別委員会に付託され、9月定例会で不採択となりました。報告6件があったと議会だよりにありますが、件名は公式の審議結果に掲載が確認できません。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0803.html",
-      "sort_order": 1
-    },
-    {
-      "id": "r8-04",
-      "name": "令和8年第4回臨時会（7月臨時会）",
-      "kind": "臨時会",
-      "starts_on": "2026-07-21",
-      "ends_on": "2026-07-21",
-      "status": "held",
-      "summary": "議案1件を掲載しています。原案可決です。一般質問はありません。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0804.html",
-      "sort_order": 2
-    },
-    {
-      "id": "r8-05",
-      "name": "令和8年第5回定例会（9月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-09-03",
-      "ends_on": "2026-09-10",
-      "status": "held",
-      "summary": "議案・認定・諮問24件と請願1件の計25件を掲載しています。一般質問は5人・9件で、答弁要旨は議会だよりNo.186（2026年10月発行）に掲載されています。令和7年度一般会計決算の認定は起立採決で賛成8人・反対2人でした。選択的夫婦別姓制度の法制化を求める請願は起立少数により不採択でした。議員別・会派別賛否一覧は公式に公表されていないため、賛否表は作っていません。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "sort_order": 3
-    },
-    {
-      "id": "r8-06",
-      "name": "令和8年第6回定例会（12月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-12-14",
-      "ends_on": "2026-12-16",
-      "status": "held",
-      "summary": "議案20件と発議案1件の計21件を掲載しています。一般質問は7人・14件です。議会だよりの12月定例会分は未発行のため、一般質問は通告段階です。議員別・会派別賛否は公式に公表されていないため、賛否表は作っていません。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
-      "sort_order": 4
-    },
-    {
-      "id": "r9-mar",
-      "name": "令和9年3月定例会（開催予定）",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "summary": "開催予定です。具体的な日程・回次は2026年12月19日時点で公式サイトに記載が確認できないため、資料は入れていません。",
-      "source_url": "https://gikai-town-onagawa.jp/gikai_nittei.html",
-      "sort_order": 5
-    }
-  ],
-  "bills": [
-    {
-      "id": "r8-03-gian-49",
-      "session_id": "r8-03",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "あらたに生じた土地の確認について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-03-gian-50",
-      "session_id": "r8-03",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "字の区域の変更について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-03-gian-51",
-      "session_id": "r8-03",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-03-gian-52",
-      "session_id": "r8-03",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-03-gian-53",
-      "session_id": "r8-03",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-03-gian-54",
-      "session_id": "r8-03",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-03-gian-55",
-      "session_id": "r8-03",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和8年度女川町一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-03-gian-56",
-      "session_id": "r8-03",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "令和8年度女川町地方卸売市場特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-03-gian-57",
-      "session_id": "r8-03",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和8年度女川町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-03-gian-58",
-      "session_id": "r8-03",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-03-gian-59",
-      "session_id": "r8-03",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "令和8年度女川町介護保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-03-gian-60",
-      "session_id": "r8-03",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "令和8年度女川町上水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-03-gian-61",
-      "session_id": "r8-03",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "令和8年度女川町下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-04-gian-62",
-      "session_id": "r8-04",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r804.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-05-gian-63",
-      "session_id": "r8-05",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-05-gian-64",
-      "session_id": "r8-05",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-05-gian-65",
-      "session_id": "r8-05",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "女川町立認定こども園設置に関する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-05-gian-66",
-      "session_id": "r8-05",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-05-gian-67",
-      "session_id": "r8-05",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "定住自立圏形成協定の一部を変更する協定の締結について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-05-gian-68",
-      "session_id": "r8-05",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "令和8年度女川町一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-05-gian-69",
-      "session_id": "r8-05",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "令和8年度女川町地方卸売市場特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-05-gian-70",
-      "session_id": "r8-05",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "令和8年度女川町国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-05-gian-71",
-      "session_id": "r8-05",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-05-gian-72",
-      "session_id": "r8-05",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "令和8年度女川町介護保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-05-gian-73",
-      "session_id": "r8-05",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "令和8年度女川町上水道事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-05-gian-74",
-      "session_id": "r8-05",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "令和8年度女川町下水道事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-06-gian-78",
-      "session_id": "r8-06",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき財産の取得について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-06-gian-79",
-      "session_id": "r8-06",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき財産の取得について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-06-gian-80",
-      "session_id": "r8-06",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき契約の締結について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-06-gian-81",
-      "session_id": "r8-06",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "女川町民バス条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-06-gian-82",
-      "session_id": "r8-06",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-06-gian-83",
-      "session_id": "r8-06",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-06-gian-84",
-      "session_id": "r8-06",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "女川町職員の給与に関する条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-06-gian-85",
-      "session_id": "r8-06",
-      "number_label": "議案第85号",
-      "kind": "議案",
-      "title": "女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-06-gian-86",
-      "session_id": "r8-06",
-      "number_label": "議案第86号",
-      "kind": "議案",
-      "title": "女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-06-gian-87",
-      "session_id": "r8-06",
-      "number_label": "議案第87号",
-      "kind": "議案",
-      "title": "女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-06-gian-88",
-      "session_id": "r8-06",
-      "number_label": "議案第88号",
-      "kind": "議案",
-      "title": "女川町景観条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-06-gian-89",
-      "session_id": "r8-06",
-      "number_label": "議案第89号",
-      "kind": "議案",
-      "title": "女川町と石巻市における視聴覚センターに関する事務の委託の廃止について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-06-gian-90",
-      "session_id": "r8-06",
-      "number_label": "議案第90号",
-      "kind": "議案",
-      "title": "公の施設に係る指定管理者の指定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-06-gian-91",
-      "session_id": "r8-06",
-      "number_label": "議案第91号",
-      "kind": "議案",
-      "title": "令和8年度女川町一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-06-gian-92",
-      "session_id": "r8-06",
-      "number_label": "議案第92号",
-      "kind": "議案",
-      "title": "令和8年度女川町地方卸売市場特別会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-06-gian-93",
-      "session_id": "r8-06",
-      "number_label": "議案第93号",
-      "kind": "議案",
-      "title": "令和8年度女川町国民健康保険特別会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "r8-06-gian-94",
-      "session_id": "r8-06",
-      "number_label": "議案第94号",
-      "kind": "議案",
-      "title": "令和8年度女川町後期高齢者医療特別会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "r8-06-gian-95",
-      "session_id": "r8-06",
-      "number_label": "議案第95号",
-      "kind": "議案",
-      "title": "令和8年度女川町介護保険特別会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "r8-06-gian-96",
-      "session_id": "r8-06",
-      "number_label": "議案第96号",
-      "kind": "議案",
-      "title": "令和8年度女川町上水道事業会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "r8-06-gian-97",
-      "session_id": "r8-06",
-      "number_label": "議案第97号",
-      "kind": "議案",
-      "title": "令和8年度女川町下水道事業会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "r8-05-nintei-1",
-      "session_id": "r8-05",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度女川町一般会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-05-nintei-2",
-      "session_id": "r8-05",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度女川町地方卸売市場特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-05-nintei-3",
-      "session_id": "r8-05",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度女川町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-05-nintei-4",
-      "session_id": "r8-05",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度女川町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "r8-05-nintei-5",
-      "session_id": "r8-05",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度女川町介護保険特別会計歳入歳出決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "r8-05-nintei-6",
-      "session_id": "r8-05",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度女川町上水道事業会計決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "r8-05-nintei-7",
-      "session_id": "r8-05",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度女川町下水道事業会計決算の認定について",
-      "result": "原案認定",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "r8-05-gian-75",
-      "session_id": "r8-05",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "教育委員会委員の任命につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "r8-05-gian-76",
-      "session_id": "r8-05",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "固定資産評価審査委員会の選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "r8-05-gian-77",
-      "session_id": "r8-05",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "議会の議決に付すべき契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "r8-05-shimon-1",
-      "session_id": "r8-05",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "異議なし",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "r8-05-shimon-2",
-      "session_id": "r8-05",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "異議なし",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "r8-05-seigan-fufu-bessei",
-      "session_id": "r8-05",
-      "number_label": "請願（番号は公式資料で未公表）",
-      "kind": "請願",
-      "title": "選択的夫婦別姓制度の法制化を求める請願",
-      "result": "不採択",
-      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "r8-06-hatsugi-1",
-      "session_id": "r8-06",
-      "number_label": "発議案第1号",
-      "kind": "発議案",
-      "title": "女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "r8-03-gian-49",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「あらたに生じた土地の確認について」です。2026年6月15日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「あらたに生じた土地の確認について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-50",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「字の区域の変更について」です。2026年6月15日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「字の区域の変更について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-51",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-52",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-53",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-54",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について」です。2026年6月15日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「児童福祉法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について」です。2026年6月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-55",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町一般会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町一般会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-56",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-57",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-58",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-59",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-60",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-03-gian-61",
-      "level": "normal",
-      "summary": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。",
-      "body": "令和8年第3回定例会（6月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第1号）」です。2026年6月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r803.html"
-    },
-    {
-      "bill_id": "r8-04-gian-62",
-      "level": "normal",
-      "summary": "令和8年第4回臨時会（7月臨時会）で審議された「議会の議決に付すべき契約の締結について」です。2026年7月21日に原案可決と決定しました。",
-      "body": "令和8年第4回臨時会（7月臨時会）で審議された「議会の議決に付すべき契約の締結について」です。2026年7月21日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r804.html"
-    },
-    {
-      "bill_id": "r8-05-gian-63",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-64",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-65",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「女川町立認定こども園設置に関する条例の制定について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「女川町立認定こども園設置に関する条例の制定について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-66",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「女川町職員の特殊勤務手当支給条例の一部を改正する条例の制定について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-67",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「定住自立圏形成協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「定住自立圏形成協定の一部を変更する協定の締結について」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-68",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町一般会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町一般会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-69",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-70",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-71",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-72",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-73",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-74",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第2号）」です。2026年9月4日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r805.html"
-    },
-    {
-      "bill_id": "r8-06-gian-78",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-79",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき財産の取得について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-80",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年12月15日に原案認定と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-81",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町民バス条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町民バス条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-82",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-83",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町長、副町長及び教育長の給与及び旅費に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-84",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町職員の給与に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町職員の給与に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-85",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町第１号会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-86",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町心身障害児就学指導委員会条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-87",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び女川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-88",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町景観条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町景観条例の一部を改正する条例の制定について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-89",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町と石巻市における視聴覚センターに関する事務の委託の廃止について」です。2026年12月15日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町と石巻市における視聴覚センターに関する事務の委託の廃止について」です。2026年12月15日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-90",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「公の施設に係る指定管理者の指定について」です。2026年12月15日に原案認定と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「公の施設に係る指定管理者の指定について」です。2026年12月15日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-91",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町一般会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町一般会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-92",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町地方卸売市場特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-93",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町国民健康保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-94",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町後期高齢者医療特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-95",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町介護保険特別会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-96",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町上水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-06-gian-97",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「令和8年度女川町下水道事業会計補正予算（第3号）」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r806.html"
-    },
-    {
-      "bill_id": "r8-05-nintei-1",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町一般会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。議会だよりNo.186によると、賛成・反対の討論の後、起立採決で賛成8人・反対2人でした。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町一般会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。議会だよりNo.186によると、賛成・反対の討論の後、起立採決で賛成8人・反対2人でした。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-nintei-2",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町地方卸売市場特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町地方卸売市場特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-nintei-3",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町国民健康保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町国民健康保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-nintei-4",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町後期高齢者医療特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町後期高齢者医療特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-nintei-5",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町介護保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町介護保険特別会計歳入歳出決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-nintei-6",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町上水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町上水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-nintei-7",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町下水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「令和7年度女川町下水道事業会計決算の認定について」です。2026年9月10日に原案認定と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-75",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「教育委員会委員の任命につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「教育委員会委員の任命につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-76",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「固定資産評価審査委員会の選任につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「固定資産評価審査委員会の選任につき同意を求めることについて」です。2026年9月10日に原案同意と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-gian-77",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年9月10日に原案可決と決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「議会の議決に付すべき契約の締結について」です。2026年9月10日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-shimon-1",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-shimon-2",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「人権擁護委員の推薦につき意見を求めることについて」です。2026年9月10日に異議なしと決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0805.html"
-    },
-    {
-      "bill_id": "r8-05-seigan-fufu-bessei",
-      "level": "normal",
-      "summary": "令和8年第5回定例会（9月定例会）で審議された「選択的夫婦別姓制度の法制化を求める請願」です。2026年9月10日に不採択と決定しました。6月定例会で請願審査特別委員会に付託され、9月定例会で起立少数により不採択となりました。",
-      "body": "令和8年第5回定例会（9月定例会）で審議された「選択的夫婦別姓制度の法制化を求める請願」です。2026年9月10日に不採択と決定しました。6月定例会で請願審査特別委員会に付託され、9月定例会で起立少数により不採択となりました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/gikaidayori/dayori_186.pdf"
-    },
-    {
-      "bill_id": "r8-06-hatsugi-1",
-      "level": "normal",
-      "summary": "令和8年第6回定例会（12月定例会）で審議された「女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」です。2026年12月16日に原案可決と決定しました。",
-      "body": "令和8年第6回定例会（12月定例会）で審議された「女川町議会の個人情報の保護に関する条例の一部を改正する条例の制定について」です。2026年12月16日に原案可決と決定しました。詳しい審議の経過は、公式の審議結果・議会だより・会議録で確認できます。",
-      "source_url": "https://gikai-town-onagawa.jp/shingi/r0806.html"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-03",
-      "member_name": "木村 公也",
-      "faction": null,
-      "topics": [
-        "町長4期目の公約実現に向けて"
-      ],
-      "answer_summary": "町長は、4期目の公約全体としては概ね8割方が着手・推進されていると答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-03",
-      "member_name": "宮坂 千尋",
-      "faction": null,
-      "topics": [
-        "学校出入口周辺の安全対策について",
-        "道路環境の維持管理と安全対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-03",
-      "member_name": "阿部 薫",
-      "faction": null,
-      "topics": [
-        "町有地利活用策は"
-      ],
-      "answer_summary": "町有地はおよそ2万4,000平方メートルで、当分の間は工事で発生する土砂の置場として利用する調整を進めていると答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-03",
-      "member_name": "隅田 翔",
-      "faction": null,
-      "topics": [
-        "エアコン等の設置補助",
-        "子育て連絡ツールの統合化"
-      ],
-      "answer_summary": "エアコン等については健康被害の発生状況を注視してさらなる対策を講じていく、子育てアプリについては現状運用しつつ改善できるところは改善していく方向で進めると答弁しました。町長からの反問もありました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-03",
-      "member_name": "鈴木 良徳",
-      "faction": null,
-      "topics": [
-        "地域おこし協力隊について",
-        "総合運動場等指定管理の運営を問う",
-        "総合運動公園芝生広場の元祖鯉のぼりは"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-03",
-      "member_name": "阿部 律子",
-      "faction": null,
-      "topics": [
-        "女川原発は安全ですか",
-        "定住目的の奨学金返還制度を"
-      ],
-      "answer_summary": "軽油の滴下については東北電力から報告を受けている、住民説明会については現時点で説明会を求める考えはない、奨学金返還支援については既存の定住施策を継続しつつ拡充していくと答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-03",
-      "member_name": "髙野 晃",
-      "faction": null,
-      "topics": [
-        "国保の県統一による町への影響は",
-        "国保減免制度の拡充について",
-        "親水公園の充実と近辺の利用計画"
-      ],
-      "answer_summary": "完全統一を目指す令和12年度における本町の税率の引上げは避けられない、減免制度等の継続は検討中、親水公園については現時点でこれ以上の予定はないと答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-03",
-      "member_name": "宮元 潔",
-      "faction": null,
-      "topics": [
-        "ＤＸ推進ビジョンと具体的展開は",
-        "中東情勢による物価高騰対策"
-      ],
-      "answer_summary": "窓口DXについては対応のスピードを上げていく、物価高騰対策については融資施策の見直しや国県の補助制度の案内等で支援しながら町の施策を研究していくと答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_03.html",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-05",
-      "member_name": "隅田 翔",
-      "faction": null,
-      "topics": [
-        "寄付金を活用した子どもの遊び場整備について",
-        "スポーツ施設の環境整備と合宿誘致の推進について"
-      ],
-      "answer_summary": "日よけについては提案を受けて調整を進めている、寄付金の活用は屋内遊戯施設の試験的な設置を検討中、合宿受入れは民間も含めた一体的な体制づくりが必要と答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-05",
-      "member_name": "阿部 薫",
-      "faction": null,
-      "topics": [
-        "江島の現状と課題について"
-      ],
-      "answer_summary": "江島地区の人口や高齢化、福祉・医療の確保について説明し、水道については海底送水管を本復旧する方針で設計費を補正予算に計上していると答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-05",
-      "member_name": "髙野 晃",
-      "faction": null,
-      "topics": [
-        "公共施設の安全対策等は",
-        "町民農園の今後の在り方は"
-      ],
-      "answer_summary": "マニュアルは全ての公共施設で整備している、町民農園は30区画中21区画が利用中で、利用者の意見も聞いて企画を進めていくと答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-05",
-      "member_name": "阿部 律子",
-      "faction": null,
-      "topics": [
-        "原発行政と地震への不安は",
-        "家庭ごみと不法投棄との関係は"
-      ],
-      "answer_summary": "乾式貯蔵施設の着工遅れは審査が継続しているためとの報告を受けている、搬出は確実な搬出を求めていく、不法投棄は家電4品目が主なもので処理費用は20台分18万1,754円と答弁しました。",
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-05",
-      "member_name": "鈴木 公義",
-      "faction": null,
-      "topics": [
-        "地域おこし協力隊の今後は",
-        "女川港の釣り客の安全対策は"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://gikai-town-onagawa.jp/kako/r08_05.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "宮坂 千尋",
-      "faction": null,
-      "topics": [
-        "大道つきやま公園の管理について",
-        "ラーケーション制度の導入について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "隅田 翔",
-      "faction": null,
-      "topics": [
-        "プラスチックごみの分別について",
-        "危険交差点の事故対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "佐藤 誠一",
-      "faction": null,
-      "topics": [
-        "町のスローガン広告塔設置を",
-        "超高齢化社会に向けた具体施策を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "宮元 潔",
-      "faction": null,
-      "topics": [
-        "音楽フェスの成果と今後の課題",
-        "ゲストバースの整備効果と指定管理者の運営体制"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "髙野 晃",
-      "faction": null,
-      "topics": [
-        "福祉事業費の見直しと支援充実を",
-        "人と猫が共生できる街づくりを"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "阿部 薫",
-      "faction": null,
-      "topics": [
-        "石浜地区埋立ての進捗と企業誘致は",
-        "女川の木・花・魚・鳥の見直しは"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "阿部 律子",
-      "faction": null,
-      "topics": [
-        "介護保険制度の改善策を",
-        "地方公務員に関わる対応策は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://gikai-town-onagawa.jp/shitsumon.html",
-      "sort_order": 7
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "宮坂 千尋",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "木村 公也",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "隅田 翔",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "髙野 晃",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "鈴木 良徳",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "宮元 潔",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "阿部 薫",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "鈴木 公義",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "阿部 律子",
-      "role": null,
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "佐藤 誠一",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    },
-    {
-      "seat_number": 11,
-      "name": "佐藤 良一",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://gikai-town-onagawa.jp/meibo.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-154",
+   "name": "第154回市議会臨時会（令和8年5月臨時会）",
+   "kind": "臨時会",
+   "starts_on": "2026-05-19",
+   "ends_on": "2026-05-20",
+   "status": "held",
+   "summary": "議案8件と報告2件の計10件を掲載しています。改選後の初議会で、菊田篤議長・今川悟副議長が選出されました。一般質問はありません。議員別賛否一覧は公式に公表されていません。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/20220121145900.html",
+   "sort_order": 1
+  },
+  {
+   "id": "r8-155",
+   "name": "第155回市議会定例会（令和8年6月定例会）",
+   "kind": "定例会",
+   "starts_on": "2026-06-12",
+   "ends_on": "2026-06-26",
+   "status": "held",
+   "summary": "議案22件・報告5件・行政報告1件・陳情4件の計32件を掲載しています。代表質問は4会派4人・20件、一般質問は4人・10件で、答弁要旨は議会だより第85号（2026年8月1日発行）に掲載されています。議案第12号（市立学校の設置に関する条例改正）は賛成20人・反対1人、議案第16号（国民健康保険特別会計補正予算）は賛成19人・反対1人（議長は表決に加わらず）で、いずれも原案可決でした。議員別賛否一覧が公式に公表されています。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/20220121145900.html",
+   "sort_order": 2
+  },
+  {
+   "id": "r8-156",
+   "name": "第156回市議会定例会（令和8年9月定例会）",
+   "kind": "定例会",
+   "starts_on": "2026-09-04",
+   "ends_on": "2026-09-28",
+   "status": "held",
+   "summary": "議案41件（令和7年度決算認定10件を含む）と報告8件の計49件を掲載しています。一般質問は14人・41件で、答弁要旨は議会だより第86号（2026年11月1日発行）に掲載されています。議案第25号（国民健康保険特別会計決算認定）と議案第41号（防災行政無線施設更新業務の契約締結）は賛成18人・反対1人（議長は表決に加わらず）でした。議員別賛否一覧が公式に公表されています。なお遠藤秀和議員の当選無効が確定し、2026年10月1日に熊谷雅裕議員が繰上当選しました。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/20220121145900.html",
+   "sort_order": 3
+  },
+  {
+   "id": "r8-157",
+   "name": "第157回市議会臨時会（令和8年11月臨時会）",
+   "kind": "臨時会",
+   "starts_on": "2026-11-06",
+   "ends_on": "2026-11-06",
+   "status": "held",
+   "summary": "議案3件と報告1件の計4件を掲載しています。繰上当選した熊谷雅裕議員を加えた議席の変更・指定が行われました。一般質問はありません。議員別賛否一覧は公式に公表されていません。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/20220121145900.html",
+   "sort_order": 4
+  },
+  {
+   "id": "r8-158",
+   "name": "第158回市議会定例会（令和8年12月定例会）",
+   "kind": "定例会",
+   "starts_on": "2026-12-04",
+   "ends_on": "2026-12-18",
+   "status": "held",
+   "summary": "議案32件を掲載しています。一般質問は10人・24件です。2026年12月21日時点で、公式サイトに議決結果・議員別賛否一覧・議会だよりの12月定例会分は未掲載のため、結果は「結果は公式サイトで未公表」、一般質問は通告段階として掲載しています。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/20220121145900.html",
+   "sort_order": 5
+  },
+  {
+   "id": "r9-feb",
+   "name": "令和9年2月定例会（開催予定）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "summary": "気仙沼市議会の定例会は毎年2月・6月・9月・12月に開催されます。具体的な日程・回次は2026年12月21日時点で公式サイトに記載が確認できないため、資料は入れていません。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/010/085/kesennuma_gikai_85_WEB_all.pdf",
+   "sort_order": 6
+  }
+ ],
+ "bills": [
+  {
+   "id": "r8-154-item-1",
+   "session_id": "r8-154",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "「気仙沼市市税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて",
+   "result": "承認",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-154-item-2",
+   "session_id": "r8-154",
+   "number_label": "議案第2号",
+   "kind": "議案",
+   "title": "「気仙沼市都市計画税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて",
+   "result": "承認",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-154-item-3",
+   "session_id": "r8-154",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "「気仙沼市国民健康保険税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて",
+   "result": "承認",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-154-item-4",
+   "session_id": "r8-154",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "気仙沼市監査委員の選任につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-154-item-5",
+   "session_id": "r8-154",
+   "number_label": "議案第5号",
+   "kind": "議案",
+   "title": "訴えの提起について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-154-item-6",
+   "session_id": "r8-154",
+   "number_label": "議案第6号",
+   "kind": "議案",
+   "title": "気仙沼市後期高齢者医療に関する条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-154-item-7",
+   "session_id": "r8-154",
+   "number_label": "議案第7号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市一般会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-154-item-8",
+   "session_id": "r8-154",
+   "number_label": "議員提出議案第8号",
+   "kind": "議案",
+   "title": "広報広聴委員会の設置について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-154-item-9",
+   "session_id": "r8-154",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-154-item-10",
+   "session_id": "r8-154",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo154.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-155-item-1",
+   "session_id": "r8-155",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "訴えの提起について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-155-item-2",
+   "session_id": "r8-155",
+   "number_label": "議案第2号",
+   "kind": "議案",
+   "title": "訴えの提起について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-155-item-3",
+   "session_id": "r8-155",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "財産の処分について",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-155-item-4",
+   "session_id": "r8-155",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "財産の減額貸付けについて",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-155-item-5",
+   "session_id": "r8-155",
+   "number_label": "議案第5号",
+   "kind": "議案",
+   "title": "気仙沼市市長等の損害賠償責任の一部の免責に関する条例等の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-155-item-6",
+   "session_id": "r8-155",
+   "number_label": "議案第6号",
+   "kind": "議案",
+   "title": "気仙沼市印鑑条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-155-item-7",
+   "session_id": "r8-155",
+   "number_label": "議案第7号",
+   "kind": "議案",
+   "title": "気仙沼市特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-155-item-8",
+   "session_id": "r8-155",
+   "number_label": "議案第8号",
+   "kind": "議案",
+   "title": "気仙沼市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-155-item-9",
+   "session_id": "r8-155",
+   "number_label": "議案第9号",
+   "kind": "議案",
+   "title": "気仙沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-155-item-10",
+   "session_id": "r8-155",
+   "number_label": "議案第10号",
+   "kind": "議案",
+   "title": "気仙沼市子ども医療費の助成に関する条例等の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-155-item-11",
+   "session_id": "r8-155",
+   "number_label": "議案第11号",
+   "kind": "議案",
+   "title": "気仙沼市本吉放牧場条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-155-item-12",
+   "session_id": "r8-155",
+   "number_label": "議案第12号",
+   "kind": "議案",
+   "title": "気仙沼市立学校の設置に関する条例の一部を改正する条例制定について",
+   "result": "原案可決（起立採決、賛成20人・反対1人）",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-155-item-13",
+   "session_id": "r8-155",
+   "number_label": "議案第13号",
+   "kind": "議案",
+   "title": "気仙沼市総合体育館条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-155-item-14",
+   "session_id": "r8-155",
+   "number_label": "議案第14号",
+   "kind": "議案",
+   "title": "気仙沼市過疎地域における固定資産税の課税免除に関する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-155-item-15",
+   "session_id": "r8-155",
+   "number_label": "議案第15号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市一般会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-155-item-16",
+   "session_id": "r8-155",
+   "number_label": "議案第16号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市国民健康保険特別会計補正予算",
+   "result": "原案可決（起立採決、賛成19人・反対1人、議長は表決に加わらず）",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-155-item-17",
+   "session_id": "r8-155",
+   "number_label": "議案第17号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市介護保険特別会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-155-item-18",
+   "session_id": "r8-155",
+   "number_label": "議案第18号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市水道事業会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-155-item-19",
+   "session_id": "r8-155",
+   "number_label": "議案第19号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市病院事業会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-155-item-20",
+   "session_id": "r8-155",
+   "number_label": "議会提出議案第20号",
+   "kind": "議案",
+   "title": "新庁舎建設調査特別委員会の設置について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-155-item-21",
+   "session_id": "r8-155",
+   "number_label": "議会提出議案第21号",
+   "kind": "議案",
+   "title": "国道２８４号・気仙沼唐桑最短道整備促進特別委員会の設置について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "r8-155-item-22",
+   "session_id": "r8-155",
+   "number_label": "議会提出議案第22号",
+   "kind": "議案",
+   "title": "三陸沿岸道路機能強化調査特別委員会の設置について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "r8-155-item-23",
+   "session_id": "r8-155",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市一般会計繰越明許費繰越計算書",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "r8-155-item-24",
+   "session_id": "r8-155",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市一般会計事故繰越し繰越計算書",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "r8-155-item-25",
+   "session_id": "r8-155",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市水道事業会計予算繰越計算書",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "r8-155-item-26",
+   "session_id": "r8-155",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市簡易水道事業会計予算繰越計算書",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "r8-155-item-27",
+   "session_id": "r8-155",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市下水道事業会計予算繰越計算書",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "r8-155-item-28",
+   "session_id": "r8-155",
+   "number_label": "行政報告",
+   "kind": "報告",
+   "title": "令和７年度各種会計出納閉鎖の状況について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/01gyouseihoukoku155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "r8-155-item-29",
+   "session_id": "r8-155",
+   "number_label": "陳情第1号",
+   "kind": "陳情",
+   "title": "東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情",
+   "result": "受理",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "r8-155-item-30",
+   "session_id": "r8-155",
+   "number_label": "陳情第2号",
+   "kind": "陳情",
+   "title": "国民健康保険財政への定率国庫負担の増額を求める陳情",
+   "result": "受理",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "r8-155-item-31",
+   "session_id": "r8-155",
+   "number_label": "陳情第3号",
+   "kind": "陳情",
+   "title": "消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情",
+   "result": "受理",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "r8-155-item-32",
+   "session_id": "r8-155",
+   "number_label": "陳情第4号",
+   "kind": "陳情",
+   "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する陳情",
+   "result": "受理",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "r8-156-item-1",
+   "session_id": "r8-156",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-156-item-2",
+   "session_id": "r8-156",
+   "number_label": "議案第2号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-156-item-3",
+   "session_id": "r8-156",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-156-item-4",
+   "session_id": "r8-156",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-156-item-5",
+   "session_id": "r8-156",
+   "number_label": "議案第5号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-156-item-6",
+   "session_id": "r8-156",
+   "number_label": "議案第6号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-156-item-7",
+   "session_id": "r8-156",
+   "number_label": "議案第7号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-156-item-8",
+   "session_id": "r8-156",
+   "number_label": "議案第8号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-156-item-9",
+   "session_id": "r8-156",
+   "number_label": "議案第9号",
+   "kind": "議案",
+   "title": "調停の成立について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-156-item-10",
+   "session_id": "r8-156",
+   "number_label": "議案第10号",
+   "kind": "議案",
+   "title": "調停の成立について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-156-item-11",
+   "session_id": "r8-156",
+   "number_label": "議案第11号",
+   "kind": "議案",
+   "title": "調停の成立について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-156-item-12",
+   "session_id": "r8-156",
+   "number_label": "議案第12号",
+   "kind": "議案",
+   "title": "調停の成立について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-156-item-13",
+   "session_id": "r8-156",
+   "number_label": "議案第13号",
+   "kind": "議案",
+   "title": "あらたに生じた土地の確認について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-156-item-14",
+   "session_id": "r8-156",
+   "number_label": "議案第14号",
+   "kind": "議案",
+   "title": "字の区域の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-156-item-15",
+   "session_id": "r8-156",
+   "number_label": "議案第15号",
+   "kind": "議案",
+   "title": "あらたに生じた土地の確認について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-156-item-16",
+   "session_id": "r8-156",
+   "number_label": "議案第16号",
+   "kind": "議案",
+   "title": "字の区域の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-156-item-17",
+   "session_id": "r8-156",
+   "number_label": "議案第17号",
+   "kind": "議案",
+   "title": "あらたに生じた土地の確認について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-156-item-18",
+   "session_id": "r8-156",
+   "number_label": "議案第18号",
+   "kind": "議案",
+   "title": "字の区域の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-156-item-19",
+   "session_id": "r8-156",
+   "number_label": "議案第19号",
+   "kind": "議案",
+   "title": "気仙沼市職員の特殊勤務手当に関する条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-156-item-20",
+   "session_id": "r8-156",
+   "number_label": "議案第20号",
+   "kind": "議案",
+   "title": "気仙沼市地域集会施設条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-156-item-21",
+   "session_id": "r8-156",
+   "number_label": "議案第21号",
+   "kind": "議案",
+   "title": "気仙沼市児童厚生施設条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "r8-156-item-22",
+   "session_id": "r8-156",
+   "number_label": "議案第22号",
+   "kind": "議案",
+   "title": "気仙沼市立学校の設置に関する条例の一部を改正する条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "r8-156-item-23",
+   "session_id": "r8-156",
+   "number_label": "議案第23号",
+   "kind": "議案",
+   "title": "気仙沼市奨学金貸与条例の一部を改正する条例制定について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "r8-156-item-24",
+   "session_id": "r8-156",
+   "number_label": "議案第24号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市一般会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "r8-156-item-25",
+   "session_id": "r8-156",
+   "number_label": "議案第25号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市国民健康保険特別会計決算認定について",
+   "result": "認定（起立採決、賛成18人・反対1人、議長は表決に加わらず）",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "r8-156-item-26",
+   "session_id": "r8-156",
+   "number_label": "議案第26号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市後期高齢者医療特別会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "r8-156-item-27",
+   "session_id": "r8-156",
+   "number_label": "議案第27号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市介護保険特別会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "r8-156-item-28",
+   "session_id": "r8-156",
+   "number_label": "議案第28号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市魚市場特別会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "r8-156-item-29",
+   "session_id": "r8-156",
+   "number_label": "議案第29号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "r8-156-item-30",
+   "session_id": "r8-156",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市簡易水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "r8-156-item-31",
+   "session_id": "r8-156",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市ガス事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "r8-156-item-32",
+   "session_id": "r8-156",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市下水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "r8-156-item-33",
+   "session_id": "r8-156",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "令和７年度気仙沼市病院事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 33
+  },
+  {
+   "id": "r8-156-item-34",
+   "session_id": "r8-156",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市一般会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 34
+  },
+  {
+   "id": "r8-156-item-35",
+   "session_id": "r8-156",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市国民健康保険特別会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 35
+  },
+  {
+   "id": "r8-156-item-36",
+   "session_id": "r8-156",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市後期高齢者医療特別会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 36
+  },
+  {
+   "id": "r8-156-item-37",
+   "session_id": "r8-156",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市介護保険特別会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 37
+  },
+  {
+   "id": "r8-156-item-38",
+   "session_id": "r8-156",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市水道事業会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 38
+  },
+  {
+   "id": "r8-156-item-39",
+   "session_id": "r8-156",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市簡易水道事業会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 39
+  },
+  {
+   "id": "r8-156-item-40",
+   "session_id": "r8-156",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市病院事業会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 40
+  },
+  {
+   "id": "r8-156-item-41",
+   "session_id": "r8-156",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "防災行政無線施設更新業務に係る契約の締結について",
+   "result": "同意（起立採決、賛成18人・反対1人、議長は表決に加わらず）",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 41
+  },
+  {
+   "id": "r8-156-item-42",
+   "session_id": "r8-156",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市非強制徴収債権の放棄について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 42
+  },
+  {
+   "id": "r8-156-item-43",
+   "session_id": "r8-156",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市健全化判断比率及び資金不足比率について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 43
+  },
+  {
+   "id": "r8-156-item-44",
+   "session_id": "r8-156",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼市一般会計予算継続費精算報告書について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 44
+  },
+  {
+   "id": "r8-156-item-45",
+   "session_id": "r8-156",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼ケーブルネットワーク株式会社経営状況について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 45
+  },
+  {
+   "id": "r8-156-item-46",
+   "session_id": "r8-156",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼グリーンエナジー株式会社経営状況について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 46
+  },
+  {
+   "id": "r8-156-item-47",
+   "session_id": "r8-156",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "令和７年度株式会社気仙沼産業センター経営状況について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 47
+  },
+  {
+   "id": "r8-156-item-48",
+   "session_id": "r8-156",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和７年度株式会社道の駅大谷海岸経営状況について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 48
+  },
+  {
+   "id": "r8-156-item-49",
+   "session_id": "r8-156",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "令和７年度気仙沼地域開発株式会社経営状況について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf",
+   "source_is_pdf": true,
+   "sort_order": 49
+  },
+  {
+   "id": "r8-157-item-1",
+   "session_id": "r8-157",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "調停の成立について",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka157.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-157-item-2",
+   "session_id": "r8-157",
+   "number_label": "議案第2号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "同意",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka157.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-157-item-3",
+   "session_id": "r8-157",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市一般会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka157.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-157-item-4",
+   "session_id": "r8-157",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "議決なし",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo157.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-158-item-1",
+   "session_id": "r8-158",
+   "number_label": "議案第1号",
+   "kind": "議案",
+   "title": "訴えの提起について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-158-item-2",
+   "session_id": "r8-158",
+   "number_label": "議案第2号",
+   "kind": "議案",
+   "title": "訴えの提起について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-158-item-3",
+   "session_id": "r8-158",
+   "number_label": "議案第3号",
+   "kind": "議案",
+   "title": "気仙沼市新庁舎建設工事請負契約に係る変更契約の締結について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-158-item-4",
+   "session_id": "r8-158",
+   "number_label": "議案第4号",
+   "kind": "議案",
+   "title": "気仙沼市田中コミュニティセンターの指定管理者の指定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-158-item-5",
+   "session_id": "r8-158",
+   "number_label": "議案第5号",
+   "kind": "議案",
+   "title": "気仙沼市舘山コミュニティセンターの指定管理者の指定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-158-item-6",
+   "session_id": "r8-158",
+   "number_label": "議案第6号",
+   "kind": "議案",
+   "title": "気仙沼市大浦公会堂の指定管理者の指定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-158-item-7",
+   "session_id": "r8-158",
+   "number_label": "議案第7号",
+   "kind": "議案",
+   "title": "気仙沼市大谷鉱山歴史資料館の指定管理者の指定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-158-item-8",
+   "session_id": "r8-158",
+   "number_label": "議案第8号",
+   "kind": "議案",
+   "title": "気仙沼市鹿折金山資料館の指定管理者の指定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-158-item-9",
+   "session_id": "r8-158",
+   "number_label": "議案第9号",
+   "kind": "議案",
+   "title": "気仙沼市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-158-item-10",
+   "session_id": "r8-158",
+   "number_label": "議案第10号",
+   "kind": "議案",
+   "title": "気仙沼市職員の給与に関する条例等の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-158-item-11",
+   "session_id": "r8-158",
+   "number_label": "議案第11号",
+   "kind": "議案",
+   "title": "気仙沼市大島開発総合センター条例の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-158-item-12",
+   "session_id": "r8-158",
+   "number_label": "議案第12号",
+   "kind": "議案",
+   "title": "気仙沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-158-item-13",
+   "session_id": "r8-158",
+   "number_label": "議案第13号",
+   "kind": "議案",
+   "title": "気仙沼市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-158-item-14",
+   "session_id": "r8-158",
+   "number_label": "議案第14号",
+   "kind": "議案",
+   "title": "気仙沼市給水条例の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-158-item-15",
+   "session_id": "r8-158",
+   "number_label": "議案第15号",
+   "kind": "議案",
+   "title": "気仙沼市下水道条例等の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-158-item-16",
+   "session_id": "r8-158",
+   "number_label": "議案第16号",
+   "kind": "議案",
+   "title": "気仙沼市一般ガス供給条例等の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-158-item-17",
+   "session_id": "r8-158",
+   "number_label": "議案第17号",
+   "kind": "議案",
+   "title": "気仙沼市病院事業の設置等に関する条例の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-158-item-18",
+   "session_id": "r8-158",
+   "number_label": "議案第18号",
+   "kind": "議案",
+   "title": "気仙沼市宿泊税市町村交付金基金条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-158-item-19",
+   "session_id": "r8-158",
+   "number_label": "議案第19号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市一般会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-158-item-20",
+   "session_id": "r8-158",
+   "number_label": "議案第20号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市国民健康保険特別会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-158-item-21",
+   "session_id": "r8-158",
+   "number_label": "議案第21号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市後期高齢者医療特別会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "r8-158-item-22",
+   "session_id": "r8-158",
+   "number_label": "議案第22号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市介護保険特別会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "r8-158-item-23",
+   "session_id": "r8-158",
+   "number_label": "議案第23号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市魚市場特別会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "r8-158-item-24",
+   "session_id": "r8-158",
+   "number_label": "議案第24号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市水道事業会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "r8-158-item-25",
+   "session_id": "r8-158",
+   "number_label": "議案第25号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市簡易水道事業会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "r8-158-item-26",
+   "session_id": "r8-158",
+   "number_label": "議案第26号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市ガス事業会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "r8-158-item-27",
+   "session_id": "r8-158",
+   "number_label": "議案第27号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市下水道事業会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "r8-158-item-28",
+   "session_id": "r8-158",
+   "number_label": "議案第28号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市病院事業会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "r8-158-item-29",
+   "session_id": "r8-158",
+   "number_label": "議案第29号",
+   "kind": "議案",
+   "title": "気仙沼市リアス・アーク美術館ＺＥＢ化改修業務に係る契約の締結について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyotuika1158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "r8-158-item-30",
+   "session_id": "r8-158",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市一般会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyotuika1158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "r8-158-item-31",
+   "session_id": "r8-158",
+   "number_label": "議会提出議案第31号",
+   "kind": "議案",
+   "title": "気仙沼市議会議員の議員報酬，費用弁償及び期末手当に関する条例の一部を改正する条例制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/09gikaiteisyutugiann158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "r8-158-item-32",
+   "session_id": "r8-158",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "令和８年度気仙沼市一般会計補正予算",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giannsyotuika2158.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "r8-154-item-1",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第1号「「気仙沼市市税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて」です。結果は承認です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第1号「「気仙沼市市税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-2",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第2号「「気仙沼市都市計画税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて」です。結果は承認です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第2号「「気仙沼市都市計画税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-3",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第3号「「気仙沼市国民健康保険税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて」です。結果は承認です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第3号「「気仙沼市国民健康保険税条例の一部を改正する条例制定」の専決処分につき承認を求めることについて」です。結果は承認です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-4",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第4号「気仙沼市監査委員の選任につき同意を求めることについて」です。結果は同意です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第4号「気仙沼市監査委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-5",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第5号「訴えの提起について」です。結果は原案可決です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第5号「訴えの提起について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-6",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第6号「気仙沼市後期高齢者医療に関する条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第6号「気仙沼市後期高齢者医療に関する条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-7",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第7号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議案第7号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-8",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で審議された議員提出議案第8号「広報広聴委員会の設置について」です。結果は原案可決です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で審議された議員提出議案第8号「広報広聴委員会の設置について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-9",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で報告された報告第1号「専決処分の報告について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で報告された報告第1号「専決処分の報告について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo154.pdf"
+  },
+  {
+   "bill_id": "r8-154-item-10",
+   "level": "normal",
+   "summary": "第154回市議会臨時会（令和8年5月臨時会）で報告された報告第2号「専決処分の報告について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第154回市議会臨時会（令和8年5月臨時会）で報告された報告第2号「専決処分の報告について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo154.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-1",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第1号「訴えの提起について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第1号「訴えの提起について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-2",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第2号「訴えの提起について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第2号「訴えの提起について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-3",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第3号「財産の処分について」です。結果は同意です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第3号「財産の処分について」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-4",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第4号「財産の減額貸付けについて」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第4号「財産の減額貸付けについて」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-5",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第5号「気仙沼市市長等の損害賠償責任の一部の免責に関する条例等の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第5号「気仙沼市市長等の損害賠償責任の一部の免責に関する条例等の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-6",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第6号「気仙沼市印鑑条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第6号「気仙沼市印鑑条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-7",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第7号「気仙沼市特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第7号「気仙沼市特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-8",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第8号「気仙沼市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第8号「気仙沼市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-9",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第9号「気仙沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第9号「気仙沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-10",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第10号「気仙沼市子ども医療費の助成に関する条例等の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第10号「気仙沼市子ども医療費の助成に関する条例等の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-11",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第11号「気仙沼市本吉放牧場条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第11号「気仙沼市本吉放牧場条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-12",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第12号「気仙沼市立学校の設置に関する条例の一部を改正する条例制定について」です。結果は原案可決（起立採決、賛成20人・反対1人）です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第12号「気仙沼市立学校の設置に関する条例の一部を改正する条例制定について」です。結果は原案可決（起立採決、賛成20人・反対1人）です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-13",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第13号「気仙沼市総合体育館条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第13号「気仙沼市総合体育館条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-14",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第14号「気仙沼市過疎地域における固定資産税の課税免除に関する条例制定について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第14号「気仙沼市過疎地域における固定資産税の課税免除に関する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-15",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第15号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第15号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-16",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第16号「令和８年度気仙沼市国民健康保険特別会計補正予算」です。結果は原案可決（起立採決、賛成19人・反対1人、議長は表決に加わらず）です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第16号「令和８年度気仙沼市国民健康保険特別会計補正予算」です。結果は原案可決（起立採決、賛成19人・反対1人、議長は表決に加わらず）です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-17",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第17号「令和８年度気仙沼市介護保険特別会計補正予算」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第17号「令和８年度気仙沼市介護保険特別会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-18",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第18号「令和８年度気仙沼市水道事業会計補正予算」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第18号「令和８年度気仙沼市水道事業会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-19",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議案第19号「令和８年度気仙沼市病院事業会計補正予算」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議案第19号「令和８年度気仙沼市病院事業会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-20",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議会提出議案第20号「新庁舎建設調査特別委員会の設置について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議会提出議案第20号「新庁舎建設調査特別委員会の設置について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-21",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議会提出議案第21号「国道２８４号・気仙沼唐桑最短道整備促進特別委員会の設置について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議会提出議案第21号「国道２８４号・気仙沼唐桑最短道整備促進特別委員会の設置について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-22",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で審議された議会提出議案第22号「三陸沿岸道路機能強化調査特別委員会の設置について」です。結果は原案可決です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で審議された議会提出議案第22号「三陸沿岸道路機能強化調査特別委員会の設置について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giketukeltuka155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-23",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で報告された報告第1号「令和７年度気仙沼市一般会計繰越明許費繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で報告された報告第1号「令和７年度気仙沼市一般会計繰越明許費繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-24",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で報告された報告第2号「令和７年度気仙沼市一般会計事故繰越し繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で報告された報告第2号「令和７年度気仙沼市一般会計事故繰越し繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-25",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で報告された報告第3号「令和７年度気仙沼市水道事業会計予算繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で報告された報告第3号「令和７年度気仙沼市水道事業会計予算繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-26",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で報告された報告第4号「令和７年度気仙沼市簡易水道事業会計予算繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で報告された報告第4号「令和７年度気仙沼市簡易水道事業会計予算繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-27",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で報告された報告第5号「令和７年度気仙沼市下水道事業会計予算繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で報告された報告第5号「令和７年度気仙沼市下水道事業会計予算繰越計算書」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-28",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で報告された行政報告「令和７年度各種会計出納閉鎖の状況について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で報告された行政報告「令和７年度各種会計出納閉鎖の状況について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/01gyouseihoukoku155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-29",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第1号「東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情」です。議会だより第85号に受理した陳情として掲載されています。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第1号「東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情」です。議会だより第85号に受理した陳情として掲載されています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-30",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第2号「国民健康保険財政への定率国庫負担の増額を求める陳情」です。議会だより第85号に受理した陳情として掲載されています。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第2号「国民健康保険財政への定率国庫負担の増額を求める陳情」です。議会だより第85号に受理した陳情として掲載されています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-31",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第3号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情」です。議会だより第85号に受理した陳情として掲載されています。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第3号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情」です。議会だより第85号に受理した陳情として掲載されています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf"
+  },
+  {
+   "bill_id": "r8-155-item-32",
+   "level": "normal",
+   "summary": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第4号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する陳情」です。議会だより第85号に受理した陳情として掲載されています。",
+   "body": "第155回市議会定例会（令和8年6月定例会）で受理された陳情第4号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する陳情」です。議会だより第85号に受理した陳情として掲載されています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/tinnjyoutoubunnsyohyou155.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-1",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第1号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第1号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-2",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第2号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第2号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-3",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第3号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第3号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-4",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第4号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第4号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-5",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第5号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第5号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-6",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第6号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第6号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-7",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第7号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第7号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-8",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第8号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第8号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-9",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第9号「調停の成立について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第9号「調停の成立について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-10",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第10号「調停の成立について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第10号「調停の成立について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-11",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第11号「調停の成立について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第11号「調停の成立について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-12",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第12号「調停の成立について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第12号「調停の成立について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-13",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第13号「あらたに生じた土地の確認について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第13号「あらたに生じた土地の確認について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-14",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第14号「字の区域の変更について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第14号「字の区域の変更について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-15",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第15号「あらたに生じた土地の確認について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第15号「あらたに生じた土地の確認について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-16",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第16号「字の区域の変更について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第16号「字の区域の変更について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-17",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第17号「あらたに生じた土地の確認について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第17号「あらたに生じた土地の確認について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-18",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第18号「字の区域の変更について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第18号「字の区域の変更について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-19",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第19号「気仙沼市職員の特殊勤務手当に関する条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第19号「気仙沼市職員の特殊勤務手当に関する条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-20",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第20号「気仙沼市地域集会施設条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第20号「気仙沼市地域集会施設条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-21",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第21号「気仙沼市児童厚生施設条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第21号「気仙沼市児童厚生施設条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-22",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第22号「気仙沼市立学校の設置に関する条例の一部を改正する条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第22号「気仙沼市立学校の設置に関する条例の一部を改正する条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-23",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第23号「気仙沼市奨学金貸与条例の一部を改正する条例制定について」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第23号「気仙沼市奨学金貸与条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-24",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第24号「令和７年度気仙沼市一般会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第24号「令和７年度気仙沼市一般会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-25",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第25号「令和７年度気仙沼市国民健康保険特別会計決算認定について」です。結果は認定（起立採決、賛成18人・反対1人、議長は表決に加わらず）です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第25号「令和７年度気仙沼市国民健康保険特別会計決算認定について」です。結果は認定（起立採決、賛成18人・反対1人、議長は表決に加わらず）です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-26",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第26号「令和７年度気仙沼市後期高齢者医療特別会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第26号「令和７年度気仙沼市後期高齢者医療特別会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-27",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第27号「令和７年度気仙沼市介護保険特別会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第27号「令和７年度気仙沼市介護保険特別会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-28",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第28号「令和７年度気仙沼市魚市場特別会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第28号「令和７年度気仙沼市魚市場特別会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-29",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第29号「令和７年度気仙沼市水道事業会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第29号「令和７年度気仙沼市水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-30",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第30号「令和７年度気仙沼市簡易水道事業会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第30号「令和７年度気仙沼市簡易水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-31",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第31号「令和７年度気仙沼市ガス事業会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第31号「令和７年度気仙沼市ガス事業会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-32",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第32号「令和７年度気仙沼市下水道事業会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第32号「令和７年度気仙沼市下水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-33",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第33号「令和７年度気仙沼市病院事業会計決算認定について」です。結果は認定です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第33号「令和７年度気仙沼市病院事業会計決算認定について」です。結果は認定です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-34",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第34号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第34号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-35",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第35号「令和８年度気仙沼市国民健康保険特別会計補正予算」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第35号「令和８年度気仙沼市国民健康保険特別会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-36",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第36号「令和８年度気仙沼市後期高齢者医療特別会計補正予算」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第36号「令和８年度気仙沼市後期高齢者医療特別会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-37",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第37号「令和８年度気仙沼市介護保険特別会計補正予算」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第37号「令和８年度気仙沼市介護保険特別会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-38",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第38号「令和８年度気仙沼市水道事業会計補正予算」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第38号「令和８年度気仙沼市水道事業会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-39",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第39号「令和８年度気仙沼市簡易水道事業会計補正予算」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第39号「令和８年度気仙沼市簡易水道事業会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-40",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第40号「令和８年度気仙沼市病院事業会計補正予算」です。結果は原案可決です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第40号「令和８年度気仙沼市病院事業会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-41",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で審議された議案第41号「防災行政無線施設更新業務に係る契約の締結について」です。結果は同意（起立採決、賛成18人・反対1人、議長は表決に加わらず）です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で審議された議案第41号「防災行政無線施設更新業務に係る契約の締結について」です。結果は同意（起立採決、賛成18人・反対1人、議長は表決に加わらず）です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/1giketukeltuka156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-42",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第1号「令和７年度気仙沼市非強制徴収債権の放棄について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第1号「令和７年度気仙沼市非強制徴収債権の放棄について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-43",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第2号「令和７年度気仙沼市健全化判断比率及び資金不足比率について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第2号「令和７年度気仙沼市健全化判断比率及び資金不足比率について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-44",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第3号「令和７年度気仙沼市一般会計予算継続費精算報告書について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第3号「令和７年度気仙沼市一般会計予算継続費精算報告書について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-45",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第4号「令和７年度気仙沼ケーブルネットワーク株式会社経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第4号「令和７年度気仙沼ケーブルネットワーク株式会社経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-46",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第5号「令和７年度気仙沼グリーンエナジー株式会社経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第5号「令和７年度気仙沼グリーンエナジー株式会社経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-47",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第6号「令和７年度株式会社気仙沼産業センター経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第6号「令和７年度株式会社気仙沼産業センター経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-48",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第7号「令和７年度株式会社道の駅大谷海岸経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第7号「令和７年度株式会社道の駅大谷海岸経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-156-item-49",
+   "level": "normal",
+   "summary": "第156回市議会定例会（令和8年9月定例会）で報告された報告第8号「令和７年度気仙沼地域開発株式会社経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第156回市議会定例会（令和8年9月定例会）で報告された報告第8号「令和７年度気仙沼地域開発株式会社経営状況について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/26giannsyo156.pdf"
+  },
+  {
+   "bill_id": "r8-157-item-1",
+   "level": "normal",
+   "summary": "第157回市議会臨時会（令和8年11月臨時会）で審議された議案第1号「調停の成立について」です。結果は原案可決です。",
+   "body": "第157回市議会臨時会（令和8年11月臨時会）で審議された議案第1号「調停の成立について」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka157.pdf"
+  },
+  {
+   "bill_id": "r8-157-item-2",
+   "level": "normal",
+   "summary": "第157回市議会臨時会（令和8年11月臨時会）で審議された議案第2号「財産の取得について」です。結果は同意です。",
+   "body": "第157回市議会臨時会（令和8年11月臨時会）で審議された議案第2号「財産の取得について」です。結果は同意です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka157.pdf"
+  },
+  {
+   "bill_id": "r8-157-item-3",
+   "level": "normal",
+   "summary": "第157回市議会臨時会（令和8年11月臨時会）で審議された議案第3号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。",
+   "body": "第157回市議会臨時会（令和8年11月臨時会）で審議された議案第3号「令和８年度気仙沼市一般会計補正予算」です。結果は原案可決です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/giketukeltuka157.pdf"
+  },
+  {
+   "bill_id": "r8-157-item-4",
+   "level": "normal",
+   "summary": "第157回市議会臨時会（令和8年11月臨時会）で報告された報告第1号「専決処分の報告について」です。議決を要しない報告のため、結果は「議決なし」です。",
+   "body": "第157回市議会臨時会（令和8年11月臨時会）で報告された報告第1号「専決処分の報告について」です。議決を要しない報告のため、結果は「議決なし」です。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/03giannsyo157.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-1",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第1号「訴えの提起について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第1号「訴えの提起について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-2",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第2号「訴えの提起について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第2号「訴えの提起について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-3",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第3号「気仙沼市新庁舎建設工事請負契約に係る変更契約の締結について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第3号「気仙沼市新庁舎建設工事請負契約に係る変更契約の締結について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-4",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第4号「気仙沼市田中コミュニティセンターの指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第4号「気仙沼市田中コミュニティセンターの指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-5",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第5号「気仙沼市舘山コミュニティセンターの指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第5号「気仙沼市舘山コミュニティセンターの指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-6",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第6号「気仙沼市大浦公会堂の指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第6号「気仙沼市大浦公会堂の指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-7",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第7号「気仙沼市大谷鉱山歴史資料館の指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第7号「気仙沼市大谷鉱山歴史資料館の指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-8",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第8号「気仙沼市鹿折金山資料館の指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第8号「気仙沼市鹿折金山資料館の指定管理者の指定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-9",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第9号「気仙沼市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第9号「気仙沼市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-10",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第10号「気仙沼市職員の給与に関する条例等の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第10号「気仙沼市職員の給与に関する条例等の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-11",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第11号「気仙沼市大島開発総合センター条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第11号「気仙沼市大島開発総合センター条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-12",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第12号「気仙沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第12号「気仙沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-13",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第13号「気仙沼市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第13号「気仙沼市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-14",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第14号「気仙沼市給水条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第14号「気仙沼市給水条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-15",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第15号「気仙沼市下水道条例等の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第15号「気仙沼市下水道条例等の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-16",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第16号「気仙沼市一般ガス供給条例等の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第16号「気仙沼市一般ガス供給条例等の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-17",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第17号「気仙沼市病院事業の設置等に関する条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第17号「気仙沼市病院事業の設置等に関する条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-18",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第18号「気仙沼市宿泊税市町村交付金基金条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第18号「気仙沼市宿泊税市町村交付金基金条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-19",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第19号「令和８年度気仙沼市一般会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第19号「令和８年度気仙沼市一般会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-20",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第20号「令和８年度気仙沼市国民健康保険特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第20号「令和８年度気仙沼市国民健康保険特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-21",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第21号「令和８年度気仙沼市後期高齢者医療特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第21号「令和８年度気仙沼市後期高齢者医療特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-22",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第22号「令和８年度気仙沼市介護保険特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第22号「令和８年度気仙沼市介護保険特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-23",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第23号「令和８年度気仙沼市魚市場特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第23号「令和８年度気仙沼市魚市場特別会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-24",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第24号「令和８年度気仙沼市水道事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第24号「令和８年度気仙沼市水道事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-25",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第25号「令和８年度気仙沼市簡易水道事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第25号「令和８年度気仙沼市簡易水道事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-26",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第26号「令和８年度気仙沼市ガス事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第26号「令和８年度気仙沼市ガス事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-27",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第27号「令和８年度気仙沼市下水道事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第27号「令和８年度気仙沼市下水道事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-28",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第28号「令和８年度気仙沼市病院事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第28号「令和８年度気仙沼市病院事業会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyo158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-29",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第29号「気仙沼市リアス・アーク美術館ＺＥＢ化改修業務に係る契約の締結について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第29号「気仙沼市リアス・アーク美術館ＺＥＢ化改修業務に係る契約の締結について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyotuika1158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-30",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第30号「令和８年度気仙沼市一般会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第30号「令和８年度気仙沼市一般会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/02giannsyotuika1158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-31",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議会提出議案第31号「気仙沼市議会議員の議員報酬，費用弁償及び期末手当に関する条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議会提出議案第31号「気仙沼市議会議員の議員報酬，費用弁償及び期末手当に関する条例の一部を改正する条例制定について」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/09gikaiteisyutugiann158.pdf"
+  },
+  {
+   "bill_id": "r8-158-item-32",
+   "level": "normal",
+   "summary": "第158回市議会定例会（令和8年12月定例会）に提出された議案第32号「令和８年度気仙沼市一般会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。",
+   "body": "第158回市議会定例会（令和8年12月定例会）に提出された議案第32号「令和８年度気仙沼市一般会計補正予算」です。2026年12月21日時点で公式サイトに議決結果が未掲載のため、結果は未公表として掲載しています。詳しい審議の経過は、公式の議案書・議決結果・議会だよりで確認できます。",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/11giannsyotuika2158.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-155",
+   "member_name": "菅原 雄治",
+   "faction": "未来の風",
+   "topics": [
+    "（代表質問）「持続可能な社会の構築」を掲げる市長の考えについて（その１ 周辺地域住民の課題解決から）",
+    "（代表質問）「持続可能な社会の構築」を掲げる市長の考えについて（その２ 防災の視点から）",
+    "（代表質問）「持続可能な社会の構築」を掲げる市長の考えについて（その３ 人口減少対策の視点から）",
+    "（代表質問）「持続可能な社会の構築」を掲げる市長の考えについて（その４ 国際情勢と産業界の現状から）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/015/daihyoushitumonntuukokusyo155.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-155",
+   "member_name": "今川 悟",
+   "faction": "未来の帆",
+   "topics": [
+    "（代表質問）人口減少への対応について（その１）",
+    "（代表質問）人口減少への対応について（その２）",
+    "（代表質問）人口減少への対応について（その３）",
+    "（代表質問）各プランと政策パッケージの進捗について",
+    "（代表質問）その他の新たな取組事項などについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/015/daihyoushitumonntuukokusyo155.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-155",
+   "member_name": "三浦 友幸",
+   "faction": "みんなの風",
+   "topics": [
+    "（代表質問）市民が主役のまちづくりについて",
+    "（代表質問）観光政策について",
+    "（代表質問）福祉政策について",
+    "（代表質問）環境政策について",
+    "（代表質問）行政運営について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/015/daihyoushitumonntuukokusyo155.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-155",
+   "member_name": "鈴木 髙登",
+   "faction": "創生けせんぬま",
+   "topics": [
+    "（代表質問）取組を強化したいテーマについて",
+    "（代表質問）スマートシュリンクについて",
+    "（代表質問）関係人口の創出・拡大について",
+    "（代表質問）新庁舎移転について",
+    "（代表質問）保健福祉分野について",
+    "（代表質問）「第３次気仙沼市総合計画」の策定状況について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/015/daihyoushitumonntuukokusyo155.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-155",
+   "member_name": "佐藤 俊章",
+   "faction": "未来の風",
+   "topics": [
+    "観光地・階上地域の魅力化に向けて",
+    "本年４月20日に発生した三陸沖地震に係る避難等の検証について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo155.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-155",
+   "member_name": "宮井 和夫",
+   "faction": "未来の帆",
+   "topics": [
+    "地元企業の集約・強靱化について",
+    "入札制度の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo155.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-155",
+   "member_name": "秋山 善治郎",
+   "faction": "会派に属さない議員（日本共産党）",
+   "topics": [
+    "戦争を始めてはならない",
+    "中東情勢による市民生活への影響について",
+    "市民主役の市政運営について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo155.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-155",
+   "member_name": "白川 雄二",
+   "faction": "会派に属さない議員（公明党）",
+   "topics": [
+    "子どもの長期休業期間中における子どもの食の確保について",
+    "関係人口創出と地域経済について",
+    "若年層の地元就労への支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo155.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "臼井 真人",
+   "faction": "未来の風",
+   "topics": [
+    "先人顕彰について",
+    "屋外スポーツ施設の環境整備について",
+    "魚市場の水揚げ状況について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "千葉 慶人",
+   "faction": "未来の帆",
+   "topics": [
+    "体育館等へのエアコン設置について",
+    "スポーツ大会、合宿誘致によるまちおこしについて",
+    "本市での学びを希望する学生たちへの支援について",
+    "宮城県が導入した軽装勤務の通年化について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "及川 善賢",
+   "faction": "未来の帆",
+   "topics": [
+    "本吉地域で見ることができない「気仙沼ケーブルテレビ」について",
+    "市営プール新設を",
+    "旧小泉中学校跡地利用について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "宮井 和夫",
+   "faction": "未来の帆",
+   "topics": [
+    "地元企業の集約・強靱化について",
+    "将来の公共交通の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "今川 悟",
+   "faction": "未来の帆",
+   "topics": [
+    "公民館の市民センター化について",
+    "次期市道路整備計画について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "三浦 由喜",
+   "faction": "創生けせんぬま",
+   "topics": [
+    "福祉避難道の整備について",
+    "幼保一元化について",
+    "三陸道本吉パーキング隣接地の整備について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "遠藤 秀和",
+   "faction": "創生けせんぬま",
+   "topics": [
+    "持続可能な農業振興について",
+    "障がい児者及びその家族を支える地域生活支援の充実について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "佐藤 健治",
+   "faction": "会派に属さない議員",
+   "topics": [
+    "情報通信の利活用について",
+    "福祉事業の取組について",
+    "一般廃棄物処理基本計画について",
+    "こども性暴力防止法について",
+    "生活道路における法定速度について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "秋山 善治郎",
+   "faction": "会派に属さない議員（日本共産党）",
+   "topics": [
+    "市民要望から",
+    "不登校を考える"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "白川 雄二",
+   "faction": "会派に属さない議員（公明党）",
+   "topics": [
+    "亀山テラス 360°Kesennuma Oshima について",
+    "薬学生、看護学生等の奨学金制度等について",
+    "災害時の夜間避難について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "村上 伸子",
+   "faction": "みんなの風",
+   "topics": [
+    "シニア世代の地域での居場所の確保と社会参加の機会づくりへの取り組みについて",
+    "本市の在住外国人が居たいと感じる環境づくりを推進する取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "杉浦 美里",
+   "faction": "みんなの風",
+   "topics": [
+    "中高生・若者の居場所について",
+    "産後ケア事業の充実と、利用しやすい仕組みづくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "垣下 美紀",
+   "faction": "みんなの風",
+   "topics": [
+    "養育費の確保に向けた離婚前後の支援について",
+    "家族介護者の負担把握と包括的な支援体制について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-156",
+   "member_name": "三浦 友幸",
+   "faction": "みんなの風",
+   "topics": [
+    "公衆浴場運営費補助金について",
+    "大川さくら総合公園多目的グラウンドの人工芝について",
+    "国内語学研修事業の参加選考基準について",
+    "鉱山跡周辺の安全対策及び水質調査について",
+    "海上運送法等の改正に伴う遊漁船事業者への影響について",
+    "障がい者福祉施設において虐待事案が起きた場合の対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannsitumonntuukouyo156.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "宮井 和夫",
+   "faction": "未来の帆",
+   "topics": [
+    "子どもたちの学力向上へ向けて",
+    "ペットの火葬施設の整備について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "今川 悟",
+   "faction": "未来の帆",
+   "topics": [
+    "市職員の働き方について",
+    "シニア活躍の政策パッケージの見通しについて",
+    "高校再編への対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "熊谷 伸一",
+   "faction": "創生けせんぬま",
+   "topics": [
+    "子育て支援のさらなる充実について",
+    "人口減少対策と持続可能なまちづくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "秋山 善治郎",
+   "faction": "会派に属さない議員（日本共産党）",
+   "topics": [
+    "市民に寄り添う課題について",
+    "（仮称）宮城気仙沼風力発電事業計画について",
+    "「不登校」を考える"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "熊谷 雅裕",
+   "faction": "会派に属さない議員",
+   "topics": [
+    "亀山テラスとモノレールについて",
+    "亀山テラスとモノレールの事業運営について",
+    "令和８年度大島地区市政懇談会について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "白川 雄二",
+   "faction": "会派に属さない議員（公明党）",
+   "topics": [
+    "ＳＮＳとＡＩの活用について",
+    "社会保障等の情報の周知について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "村上 伸子",
+   "faction": "みんなの風",
+   "topics": [
+    "本市ゆかりの偉人・功労者の功績を伝える取組について",
+    "唐桑地域の観光振興とペットボトル削減の推進に資する取組について",
+    "推進が求められる本市のごみ廃棄と回収に関する施策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "垣下 美紀",
+   "faction": "みんなの風",
+   "topics": [
+    "認知症対策について",
+    "市役所庁舎跡地・跡施設の利活用について（地域住民との協働・共創）"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "佐藤 俊章",
+   "faction": "未来の風",
+   "topics": [
+    "海水温上昇への適応対策について",
+    "養殖主導の新時代について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-158",
+   "member_name": "菅原 雄治",
+   "faction": "未来の風",
+   "topics": [
+    "災害情報伝達手段再編への市民の理解について",
+    "都市公園の現状と見直しの必要性について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/012/iltupannshitumonntuukokusyo158.pdf",
+   "sort_order": 10
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "三浦 友幸",
+   "role": null,
+   "faction": "みんなの風",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "杉浦 美里",
+   "role": null,
+   "faction": "みんなの風",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "宮井 和夫",
+   "role": null,
+   "faction": "未来の帆",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "千葉 慶人",
+   "role": null,
+   "faction": "未来の帆",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "村上 伸子",
+   "role": null,
+   "faction": "みんなの風",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "垣下 美紀",
+   "role": null,
+   "faction": "みんなの風",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "白川 雄二",
+   "role": null,
+   "faction": "会派に属さない議員（公明党）",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "佐藤 健治",
+   "role": null,
+   "faction": "会派に属さない議員",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "今川 悟",
+   "role": "副議長",
+   "faction": "未来の帆",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "菊田 篤",
+   "role": "議長",
+   "faction": "創生けせんぬま",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "熊谷 雅裕",
+   "role": null,
+   "faction": "会派に属さない議員",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "佐藤 俊章",
+   "role": null,
+   "faction": "未来の風",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "臼井 真人",
+   "role": null,
+   "faction": "未来の風",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "菅原 雄治",
+   "role": null,
+   "faction": "未来の風",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "及川 善賢",
+   "role": null,
+   "faction": "未来の帆",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 16,
+   "name": "秋山 善治郎",
+   "role": null,
+   "faction": "会派に属さない議員（日本共産党）",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 17,
+   "name": "村上 佳市",
+   "role": null,
+   "faction": "会派に属さない議員",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 18,
+   "name": "鈴木 髙登",
+   "role": null,
+   "faction": "創生けせんぬま",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 19,
+   "name": "熊谷 伸一",
+   "role": null,
+   "faction": "創生けせんぬま",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 20,
+   "name": "三浦 由喜",
+   "role": null,
+   "faction": "創生けせんぬま",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  },
+  {
+   "seat_number": 21,
+   "name": "菅原 清喜",
+   "role": null,
+   "faction": "創生けせんぬま",
+   "source_url": "https://www.kesennuma.miyagi.jp/sec/s154/010/010/020/020/20170421093921.html"
+  }
+ ]
 }
