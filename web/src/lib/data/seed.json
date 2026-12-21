@@ -1,2647 +1,1222 @@
 {
  "sessions": [
   {
-   "id": "r8-04",
-   "name": "令和8年大和町議会4月随時会議",
-   "kind": "随時会議",
-   "starts_on": "2026-04-30",
-   "ends_on": "2026-04-30",
+   "id": "r8-437",
+   "name": "角田市議会第437回定例会（令和8年6月定例会）",
+   "kind": "定例会",
+   "starts_on": "2026-06-05",
+   "ends_on": "2026-06-19",
    "status": "held",
-   "summary": "議案等15件（議案15件、うち「和解について」13件）を掲載しています。全件原案可決で、否決はありません。一般質問はありません。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/soshiki/gikaijimukyoku/gijishomu/490.html",
+   "summary": "議案等20件（議案第29〜46号・議会案第1〜2号）を掲載しています。一般質問は13人です。質問項目と答弁要旨は議会だより第237号（令和8年8月1日発行）に掲載されていますが、縦組みPDFで正確に転記できず未転記です。議員別賛否は公式審議結果に公表されており、反対のあった議案は各議案ページに票数と反対議員を記しています。否決はありません。",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/17069.html",
    "sort_order": 1
   },
   {
-   "id": "r8-06",
-   "name": "令和8年大和町議会6月定例会議",
-   "kind": "定例会議",
-   "starts_on": "2026-06-01",
-   "ends_on": "2026-06-05",
+   "id": "r8-438",
+   "name": "角田市議会第438回臨時会（令和8年7月臨時会）",
+   "kind": "臨時会",
+   "starts_on": "2026-07-28",
+   "ends_on": "2026-07-28",
    "status": "held",
-   "summary": "議案等24件（報告7件・議案6件・同意11件）を掲載しています。一般質問は12人・26項目です。答弁要旨は議会だより229号（令和8年8月号）に掲載されているとみられますが、画像PDFで本文を抽出できず未転記です。議員別賛否の公表有無も同号の本文確認待ちです。否決はありません。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/soshiki/gikaijimukyoku/gijishomu/490.html",
+   "summary": "議案1件（議案第47号 令和8年度角田市一般会計補正予算（第2号））を掲載しています。全会一致で原案可決です。一般質問はありません。",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/17069.html",
    "sort_order": 2
   },
   {
-   "id": "r8-07",
-   "name": "令和8年大和町議会7月随時会議",
-   "kind": "随時会議",
-   "starts_on": "2026-07-06",
-   "ends_on": "2026-07-06",
+   "id": "r8-439",
+   "name": "角田市議会第439回定例会（令和8年9月定例会）",
+   "kind": "定例会",
+   "starts_on": "2026-09-02",
+   "ends_on": "2026-09-30",
    "status": "held",
-   "summary": "議案等4件（議案4件）を掲載しています。全件原案可決で、否決はありません。一般質問はありません。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/soshiki/gikaijimukyoku/gijishomu/490.html",
+   "summary": "議案等14件（議案第48〜60号・議会案第3号）を掲載しています。一般質問は11人です。質問項目と答弁要旨は議会だより第238号（令和8年11月1日発行）に掲載されていますが、縦組みPDFで正確に転記できず未転記です。議員別賛否は公式審議結果に公表されており、反対のあった議案は各議案ページに票数と反対議員を記しています。否決・不認定はありません。",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/17069.html",
    "sort_order": 3
   },
   {
-   "id": "r8-09",
-   "name": "令和8年大和町議会9月定例会議",
-   "kind": "定例会議",
-   "starts_on": "2026-09-01",
-   "ends_on": "2026-09-17",
+   "id": "r8-440",
+   "name": "角田市議会第440回定例会（令和8年12月定例会）",
+   "kind": "定例会",
+   "starts_on": "2026-12-07",
+   "ends_on": "2026-12-22",
    "status": "held",
-   "summary": "議案等34件（議案15件・報告5件・認定11件・同意1件・委発1件・決定1件）を掲載しています。一般質問は12人・26項目です。答弁要旨は議会だより230号（令和8年11月号）に掲載されているとみられますが、画像PDFで本文を抽出できず未転記です。議員別賛否の公表有無も同号の本文確認待ちです。否決・不認定はありません。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/soshiki/gikaijimukyoku/gijishomu/490.html",
+   "summary": "2026-12-21時点で会期中です（会期16日間、12月7日開会、12月22日最終本会議予定）。一般質問は10人・22項目で通告段階です。提出議案の一覧と審議結果は公式サイトで未公表のため、議案は掲載していません。質疑通告者は6人、自由討議通告者は菅野マホ議員（「みやぎ県立高校将来ビジョン」について）です。",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/28574.html",
    "sort_order": 4
   },
   {
-   "id": "r8-11",
-   "name": "令和8年大和町議会11月随時会議",
-   "kind": "随時会議",
-   "starts_on": "2026-11-19",
-   "ends_on": "2026-11-19",
-   "status": "held",
-   "summary": "議案等4件（報告1件・議案3件）を掲載しています。全件原案可決と公表されており、否決はありません。一般質問はありません。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/soshiki/gikaijimukyoku/gijishomu/490.html",
-   "sort_order": 5
-  },
-  {
-   "id": "r8-12",
-   "name": "令和8年大和町議会12月定例会議",
-   "kind": "定例会議",
-   "starts_on": "2026-12-01",
-   "ends_on": "2026-12-07",
-   "status": "held",
-   "summary": "議案等27件（議案26件・委発1件）を掲載しています。一般質問は14人・32項目で、答弁要旨は議会だより次号待ちのため通告段階です。議員別賛否も未公表です。全件原案可決で、否決はありません。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/soshiki/gikaijimukyoku/gijishomu/490.html",
-   "sort_order": 6
-  },
-  {
-   "id": "r9-03",
-   "name": "令和9年大和町議会3月定例会議（開催予定）",
-   "kind": "定例会議",
+   "id": "r9-02",
+   "name": "令和9年2月定例会（開催予定）",
+   "kind": "定例会",
    "starts_on": null,
    "ends_on": null,
    "status": "scheduled",
-   "summary": "開催予定です。定例日は3月1日と条例で定められていますが、令和9年3月定例会議の期間は2026-12-21時点で公式日程に未掲載のため、資料は入れていません。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/gikai_joho/3/2833.html",
-   "sort_order": 7
+   "summary": "開催予定です。定例会は2月・6月・9月・12月に開かれますが、令和9年2月定例会の会期・回数は2026-12-21時点で公式日程に未掲載のため、資料は入れていません。",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/49.html",
+   "sort_order": 5
   }
  ],
  "bills": [
   {
-   "id": "r8-04-item-1",
-   "session_id": "r8-04",
+   "id": "r8-437-item-1",
+   "session_id": "r8-437",
+   "number_label": "議案第29号",
+   "kind": "議案",
+   "title": "専決処分の報告並びにその承認を求めることについて（令和7年度角田市一般会計補正予算（第11号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-437-item-2",
+   "session_id": "r8-437",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "専決処分の報告並びにその承認を求めることについて（角田市市税条例の一部改正について）",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-437-item-3",
+   "session_id": "r8-437",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "専決処分の報告並びにその承認を求めることについて（角田市都市計画税条例の一部改正について）",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-437-item-4",
+   "session_id": "r8-437",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "専決処分の報告並びにその承認を求めることについて（角田市国民健康保険税条例の一部改正について）",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-437-item-5",
+   "session_id": "r8-437",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-437-item-6",
+   "session_id": "r8-437",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "特別職の職員の給与並びに旅費及び費用弁償に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-437-item-7",
+   "session_id": "r8-437",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "角田市議会の議員の議員報酬、費用弁償等に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-437-item-8",
+   "session_id": "r8-437",
    "number_label": "議案第36号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "角田市市税条例の一部改正について",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 1
+   "sort_order": 8
   },
   {
-   "id": "r8-04-item-2",
-   "session_id": "r8-04",
+   "id": "r8-437-item-9",
+   "session_id": "r8-437",
    "number_label": "議案第37号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "角田市地方活力向上地域における固定資産税の不均一課税に関する条例の一部改正について",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 2
+   "sort_order": 9
   },
   {
-   "id": "r8-04-item-3",
-   "session_id": "r8-04",
+   "id": "r8-437-item-10",
+   "session_id": "r8-437",
    "number_label": "議案第38号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "角田市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 3
+   "sort_order": 10
   },
   {
-   "id": "r8-04-item-4",
-   "session_id": "r8-04",
+   "id": "r8-437-item-11",
+   "session_id": "r8-437",
    "number_label": "議案第39号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "角田市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 4
+   "sort_order": 11
   },
   {
-   "id": "r8-04-item-5",
-   "session_id": "r8-04",
+   "id": "r8-437-item-12",
+   "session_id": "r8-437",
    "number_label": "議案第40号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "角田市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 5
+   "sort_order": 12
   },
   {
-   "id": "r8-04-item-6",
-   "session_id": "r8-04",
+   "id": "r8-437-item-13",
+   "session_id": "r8-437",
    "number_label": "議案第41号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "令和8年度角田市一般会計補正予算（第1号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 6
+   "sort_order": 13
   },
   {
-   "id": "r8-04-item-7",
-   "session_id": "r8-04",
+   "id": "r8-437-item-14",
+   "session_id": "r8-437",
    "number_label": "議案第42号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "令和8年度角田市国民健康保険事業特別会計補正予算（第1号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 7
+   "sort_order": 14
   },
   {
-   "id": "r8-04-item-8",
-   "session_id": "r8-04",
+   "id": "r8-437-item-15",
+   "session_id": "r8-437",
    "number_label": "議案第43号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "令和8年度角田市介護保険特別会計補正予算（第1号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 8
+   "sort_order": 15
   },
   {
-   "id": "r8-04-item-9",
-   "session_id": "r8-04",
+   "id": "r8-437-item-16",
+   "session_id": "r8-437",
    "number_label": "議案第44号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "令和8年度角田市水道事業会計補正予算（第1号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 9
+   "sort_order": 16
   },
   {
-   "id": "r8-04-item-10",
-   "session_id": "r8-04",
+   "id": "r8-437-item-17",
+   "session_id": "r8-437",
    "number_label": "議案第45号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "令和8年度角田市下水道事業会計補正予算（第1号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 10
+   "sort_order": 17
   },
   {
-   "id": "r8-04-item-11",
-   "session_id": "r8-04",
+   "id": "r8-437-item-18",
+   "session_id": "r8-437",
    "number_label": "議案第46号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "財産の取得について（角田市立小中学校タブレット端末等）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 11
+   "sort_order": 18
   },
   {
-   "id": "r8-04-item-12",
-   "session_id": "r8-04",
+   "id": "r8-437-item-19",
+   "session_id": "r8-437",
+   "number_label": "議会案第1号",
+   "kind": "議会案",
+   "title": "国民健康保険財政への定率国庫負担の増額を求める意見書の提出について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-437-item-20",
+   "session_id": "r8-437",
+   "number_label": "議会案第2号",
+   "kind": "議会案",
+   "title": "消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止及び公的医療保険制度の堅持を求める意見書の提出について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-438-item-1",
+   "session_id": "r8-438",
    "number_label": "議案第47号",
    "kind": "議案",
-   "title": "和解について",
+   "title": "令和8年度角田市一般会計補正予算（第2号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_99365_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 12
+   "sort_order": 1
   },
   {
-   "id": "r8-04-item-13",
-   "session_id": "r8-04",
+   "id": "r8-439-item-1",
+   "session_id": "r8-439",
    "number_label": "議案第48号",
    "kind": "議案",
-   "title": "和解について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "title": "角田市認可地縁団体印鑑条例の一部改正について",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 13
+   "sort_order": 1
   },
   {
-   "id": "r8-04-item-14",
-   "session_id": "r8-04",
+   "id": "r8-439-item-2",
+   "session_id": "r8-439",
    "number_label": "議案第49号",
    "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
+   "title": "角田市廃棄物の減量及び適正処理並びに環境美化の促進に関する条例の一部改正について",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 14
+   "sort_order": 2
   },
   {
-   "id": "r8-04-item-15",
-   "session_id": "r8-04",
+   "id": "r8-439-item-3",
+   "session_id": "r8-439",
    "number_label": "議案第50号",
    "kind": "議案",
-   "title": "大和町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-06-item-1",
-   "session_id": "r8-06",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "専決処分の報告について（大和町税条例の一部を改正する条例）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-06-item-2",
-   "session_id": "r8-06",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "専決処分の報告について（大和町都市計画税条例の一部を改正する条例）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-06-item-3",
-   "session_id": "r8-06",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "専決処分の報告について（大和町国民健康保険税条例の一部を改正する条例）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
+   "title": "角田市損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部改正について",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "r8-06-item-4",
-   "session_id": "r8-06",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和7年度大和町一般会計補正予算）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-06-item-5",
-   "session_id": "r8-06",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和7年度大和町国民健康保険事業勘定特別会計補正予算）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-06-item-6",
-   "session_id": "r8-06",
-   "number_label": "報告第10号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和7年度大和町介護保険事業勘定特別会計補正予算）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-06-item-7",
-   "session_id": "r8-06",
-   "number_label": "報告第11号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和7年度大和町宮床財産区特別会計補正予算）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-06-item-8",
-   "session_id": "r8-06",
+   "id": "r8-439-item-4",
+   "session_id": "r8-439",
    "number_label": "議案第51号",
    "kind": "議案",
-   "title": "大和町企業版ふるさと納税基金条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
+   "title": "角田市景観条例の一部改正について",
+   "result": "原案承認",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 8
+   "sort_order": 4
   },
   {
-   "id": "r8-06-item-9",
-   "session_id": "r8-06",
+   "id": "r8-439-item-5",
+   "session_id": "r8-439",
    "number_label": "議案第52号",
    "kind": "議案",
-   "title": "大和町介護保険条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
+   "title": "角田市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+   "result": "原案同意",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 9
+   "sort_order": 5
   },
   {
-   "id": "r8-06-item-10",
-   "session_id": "r8-06",
+   "id": "r8-439-item-6",
+   "session_id": "r8-439",
    "number_label": "議案第53号",
    "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
+   "title": "令和8年度角田市一般会計補正予算（第3号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 10
+   "sort_order": 6
   },
   {
-   "id": "r8-06-item-11",
-   "session_id": "r8-06",
+   "id": "r8-439-item-7",
+   "session_id": "r8-439",
    "number_label": "議案第54号",
    "kind": "議案",
-   "title": "令和8年度介護保険事業勘定特別会計補正予算",
+   "title": "令和8年度角田市国民健康保険事業特別会計補正予算（第2号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 11
+   "sort_order": 7
   },
   {
-   "id": "r8-06-item-12",
-   "session_id": "r8-06",
+   "id": "r8-439-item-8",
+   "session_id": "r8-439",
    "number_label": "議案第55号",
    "kind": "議案",
-   "title": "令和8年度大和町水道事業会計補正予算",
+   "title": "令和8年度角田市後期高齢者医療特別会計補正予算（第1号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 12
+   "sort_order": 8
   },
   {
-   "id": "r8-06-item-13",
-   "session_id": "r8-06",
+   "id": "r8-439-item-9",
+   "session_id": "r8-439",
    "number_label": "議案第56号",
    "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
+   "title": "令和8年度角田市介護保険特別会計補正予算（第2号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 13
+   "sort_order": 9
   },
   {
-   "id": "r8-06-item-14",
-   "session_id": "r8-06",
-   "number_label": "同意第1号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-06-item-15",
-   "session_id": "r8-06",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-06-item-16",
-   "session_id": "r8-06",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-06-item-17",
-   "session_id": "r8-06",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-06-item-18",
-   "session_id": "r8-06",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-06-item-19",
-   "session_id": "r8-06",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-06-item-20",
-   "session_id": "r8-06",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-06-item-21",
-   "session_id": "r8-06",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-06-item-22",
-   "session_id": "r8-06",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-06-item-23",
-   "session_id": "r8-06",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-06-item-24",
-   "session_id": "r8-06",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-07-item-1",
-   "session_id": "r8-07",
+   "id": "r8-439-item-10",
+   "session_id": "r8-439",
    "number_label": "議案第57号",
    "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf",
+   "title": "令和7年度角田市一般会計及び各種特別会計歳入歳出決算の認定について",
+   "result": "原案認定",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 1
+   "sort_order": 10
   },
   {
-   "id": "r8-07-item-2",
-   "session_id": "r8-07",
+   "id": "r8-439-item-11",
+   "session_id": "r8-439",
    "number_label": "議案第58号",
    "kind": "議案",
-   "title": "令和8年度道路改良工事（町道もみじケ丘幹線4号線）請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf",
+   "title": "令和7年度角田市水道事業会計決算の認定について",
+   "result": "原案認定",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 2
+   "sort_order": 11
   },
   {
-   "id": "r8-07-item-3",
-   "session_id": "r8-07",
+   "id": "r8-439-item-12",
+   "session_id": "r8-439",
    "number_label": "議案第59号",
    "kind": "議案",
-   "title": "令和8年度橋梁補修工事（舞野大橋）請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf",
+   "title": "令和7年度角田市下水道事業会計決算の認定について",
+   "result": "原案認定",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
-   "sort_order": 3
+   "sort_order": 12
   },
   {
-   "id": "r8-07-item-4",
-   "session_id": "r8-07",
+   "id": "r8-439-item-13",
+   "session_id": "r8-439",
    "number_label": "議案第60号",
    "kind": "議案",
-   "title": "令和8年度大和町立小中学校学習者用コンピュータ等購入事業物品売買契約について",
+   "title": "令和8年度角田市一般会計補正予算（第4号）",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-09-item-1",
-   "session_id": "r8-09",
-   "number_label": "報告第12号",
-   "kind": "報告",
-   "title": "専決処分の報告について（令和8年度大和町一般会計補正予算）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-09-item-2",
-   "session_id": "r8-09",
-   "number_label": "報告第13号",
-   "kind": "報告",
-   "title": "専決処分の報告について（工事請負契約の変更について）",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-09-item-3",
-   "session_id": "r8-09",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "大和町放置自転車等処理条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-09-item-4",
-   "session_id": "r8-09",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "大和町印鑑の登録及び証明に関する条例及び大和町情報通信技術を活用した行政の推進等に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-09-item-5",
-   "session_id": "r8-09",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "大和町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-09-item-6",
-   "session_id": "r8-09",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "大和町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-09-item-7",
-   "session_id": "r8-09",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "大和町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-09-item-8",
-   "session_id": "r8-09",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-09-item-9",
-   "session_id": "r8-09",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "令和8年度大和町国民健康保険事業勘定特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-09-item-10",
-   "session_id": "r8-09",
-   "number_label": "議案第68号",
-   "kind": "議案",
-   "title": "令和8年度大和町介護保険事業勘定特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-09-item-11",
-   "session_id": "r8-09",
-   "number_label": "議案第69号",
-   "kind": "議案",
-   "title": "令和8年度大和町後期高齢者医療特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-09-item-12",
-   "session_id": "r8-09",
-   "number_label": "議案第70号",
-   "kind": "議案",
-   "title": "令和8年度大和町吉岡西部土地区画整理事業特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-09-item-13",
-   "session_id": "r8-09",
-   "number_label": "議案第71号",
-   "kind": "議案",
-   "title": "令和8年度大和町下水道事業会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
    "sort_order": 13
   },
   {
-   "id": "r8-09-item-14",
-   "session_id": "r8-09",
-   "number_label": "議案第72号",
-   "kind": "議案",
-   "title": "令和8年度大和町水道事業会計補正予算",
+   "id": "r8-439-item-14",
+   "session_id": "r8-439",
+   "number_label": "議会案第3号",
+   "kind": "議会案",
+   "title": "地方自治法第180条第1項の規定に基づく市長の専決処分指定事項の一部変更について",
    "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf",
    "source_is_pdf": true,
    "sort_order": 14
-  },
-  {
-   "id": "r8-09-item-15",
-   "session_id": "r8-09",
-   "number_label": "議案第73号",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-09-item-16",
-   "session_id": "r8-09",
-   "number_label": "議案第74号",
-   "kind": "議案",
-   "title": "損害賠償の額を定め、調停を成立させることについて",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-09-item-17",
-   "session_id": "r8-09",
-   "number_label": "報告第14号",
-   "kind": "報告",
-   "title": "令和7年度大和町健全化判断比率及び資金不足比率の報告について",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-09-item-18",
-   "session_id": "r8-09",
-   "number_label": "番号なし",
-   "kind": "報告",
-   "title": "令和7年度大和町歳入歳出決算審査の報告について",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-09-item-19",
-   "session_id": "r8-09",
-   "number_label": "番号なし",
-   "kind": "報告",
-   "title": "令和7年度財政健全化審査及び経営健全化審査の報告について",
-   "result": "報告のみ（議決なし）",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-09-item-20",
-   "session_id": "r8-09",
-   "number_label": "番号なし",
-   "kind": "決定",
-   "title": "決算特別委員会の設置について",
-   "result": "決定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-09-item-21",
-   "session_id": "r8-09",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度大和町一般会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-09-item-22",
-   "session_id": "r8-09",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度大和町国民健康保険事業勘定特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-09-item-23",
-   "session_id": "r8-09",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度大和町介護保険事業勘定特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-09-item-24",
-   "session_id": "r8-09",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度大和町宮床財産区特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-09-item-25",
-   "session_id": "r8-09",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度大和町吉田財産区特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "r8-09-item-26",
-   "session_id": "r8-09",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度大和町落合財産区特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "r8-09-item-27",
-   "session_id": "r8-09",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度大和町奨学事業特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "r8-09-item-28",
-   "session_id": "r8-09",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "令和7年度大和町後期高齢者医療特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "r8-09-item-29",
-   "session_id": "r8-09",
-   "number_label": "認定第9号",
-   "kind": "認定",
-   "title": "令和7年度大和町吉岡西部土地区画整理事業特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "r8-09-item-30",
-   "session_id": "r8-09",
-   "number_label": "認定第10号",
-   "kind": "認定",
-   "title": "令和7年度大和町下水道事業会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "r8-09-item-31",
-   "session_id": "r8-09",
-   "number_label": "認定第11号",
-   "kind": "認定",
-   "title": "令和7年度大和町水道事業会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "r8-09-item-32",
-   "session_id": "r8-09",
-   "number_label": "議案第75号",
-   "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "r8-09-item-33",
-   "session_id": "r8-09",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "r8-09-item-34",
-   "session_id": "r8-09",
-   "number_label": "委発第1号",
-   "kind": "委発",
-   "title": "大和町議会基本条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "r8-11-item-1",
-   "session_id": "r8-11",
-   "number_label": "報告第15号",
-   "kind": "報告",
-   "title": "専決処分の報告について（損害賠償の額を定め、和解することについて）",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-11-item-2",
-   "session_id": "r8-11",
-   "number_label": "議案第76号",
-   "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-11-item-3",
-   "session_id": "r8-11",
-   "number_label": "議案第77号",
-   "kind": "議案",
-   "title": "令和8年度橋梁補修工事（七ツ森大橋）請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-11-item-4",
-   "session_id": "r8-11",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "令和8年度道路改良工事（町道幕柳大平線）請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-12-item-1",
-   "session_id": "r8-12",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "大和町特定乳児等通園支援事業の運営に関する基準を定める条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-12-item-2",
-   "session_id": "r8-12",
-   "number_label": "議案第80号",
-   "kind": "議案",
-   "title": "大和町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-12-item-3",
-   "session_id": "r8-12",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "大和町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-12-item-4",
-   "session_id": "r8-12",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "町議会等の要求により出頭又は参加した者に対する実費弁償に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-12-item-5",
-   "session_id": "r8-12",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "大和町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-12-item-6",
-   "session_id": "r8-12",
-   "number_label": "議案第84号",
-   "kind": "議案",
-   "title": "大和町職員の給与に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-12-item-7",
-   "session_id": "r8-12",
-   "number_label": "議案第85号",
-   "kind": "議案",
-   "title": "大和町職員等の旅費に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-12-item-8",
-   "session_id": "r8-12",
-   "number_label": "議案第86号",
-   "kind": "議案",
-   "title": "大和町財産区管理会委員の報酬及び費用弁償に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-12-item-9",
-   "session_id": "r8-12",
-   "number_label": "議案第87号",
-   "kind": "議案",
-   "title": "大和町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-12-item-10",
-   "session_id": "r8-12",
-   "number_label": "議案第88号",
-   "kind": "議案",
-   "title": "大和町施設使用料等の改定に伴う関係条例の整備に関する条例",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-12-item-11",
-   "session_id": "r8-12",
-   "number_label": "議案第89号",
-   "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-12-item-12",
-   "session_id": "r8-12",
-   "number_label": "議案第90号",
-   "kind": "議案",
-   "title": "令和8年度大和町国民健康保険事業勘定特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-12-item-13",
-   "session_id": "r8-12",
-   "number_label": "議案第91号",
-   "kind": "議案",
-   "title": "令和8年度大和町介護保険事業勘定特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-12-item-14",
-   "session_id": "r8-12",
-   "number_label": "議案第92号",
-   "kind": "議案",
-   "title": "令和8年度大和町奨学事業特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-12-item-15",
-   "session_id": "r8-12",
-   "number_label": "議案第93号",
-   "kind": "議案",
-   "title": "令和8年度大和町後期高齢者医療特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-12-item-16",
-   "session_id": "r8-12",
-   "number_label": "議案第94号",
-   "kind": "議案",
-   "title": "令和8年度大和町吉岡西部土地区画整理事業特別会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-12-item-17",
-   "session_id": "r8-12",
-   "number_label": "議案第95号",
-   "kind": "議案",
-   "title": "令和8年度大和町下水道事業会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-12-item-18",
-   "session_id": "r8-12",
-   "number_label": "議案第96号",
-   "kind": "議案",
-   "title": "令和8年度大和町水道事業会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-12-item-19",
-   "session_id": "r8-12",
-   "number_label": "議案第97号",
-   "kind": "議案",
-   "title": "財産の無償譲渡について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-12-item-20",
-   "session_id": "r8-12",
-   "number_label": "議案第98号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-12-item-21",
-   "session_id": "r8-12",
-   "number_label": "議案第99号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-12-item-22",
-   "session_id": "r8-12",
-   "number_label": "議案第100号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-12-item-23",
-   "session_id": "r8-12",
-   "number_label": "議案第101号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-12-item-24",
-   "session_id": "r8-12",
-   "number_label": "議案第102号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-12-item-25",
-   "session_id": "r8-12",
-   "number_label": "委発第2号",
-   "kind": "委発",
-   "title": "大和町議会政務活動費の交付に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "r8-12-item-26",
-   "session_id": "r8-12",
-   "number_label": "議案第103号",
-   "kind": "議案",
-   "title": "令和8年度大和町一般会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "r8-12-item-27",
-   "session_id": "r8-12",
-   "number_label": "議案第104号",
-   "kind": "議案",
-   "title": "令和8年度大和町水道事業会計補正予算",
-   "result": "原案可決",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "r8-04-item-1",
+   "bill_id": "r8-437-item-1",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第36号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第36号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第29号「専決処分の報告並びにその承認を求めることについて（令和7年度角田市一般会計補正予算（第11号））」です。結果は原案承認です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第29号「専決処分の報告並びにその承認を求めることについて（令和7年度角田市一般会計補正予算（第11号））」です。結果は原案承認です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-2",
+   "bill_id": "r8-437-item-2",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第37号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第37号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第30号「専決処分の報告並びにその承認を求めることについて（角田市市税条例の一部改正について）」です。結果は原案承認です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第30号「専決処分の報告並びにその承認を求めることについて（角田市市税条例の一部改正について）」です。結果は原案承認です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-3",
+   "bill_id": "r8-437-item-3",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第38号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第38号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第31号「専決処分の報告並びにその承認を求めることについて（角田市都市計画税条例の一部改正について）」です。結果は原案承認です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第31号「専決処分の報告並びにその承認を求めることについて（角田市都市計画税条例の一部改正について）」です。結果は原案承認です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-4",
+   "bill_id": "r8-437-item-4",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第39号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第39号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第32号「専決処分の報告並びにその承認を求めることについて（角田市国民健康保険税条例の一部改正について）」です。結果は原案承認です。賛成12・反対2。反対は日下七郎・八島定雄議員。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第32号「専決処分の報告並びにその承認を求めることについて（角田市国民健康保険税条例の一部改正について）」です。結果は原案承認です。賛成12・反対2。反対は日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-5",
+   "bill_id": "r8-437-item-5",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第40号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第40号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第33号「農業委員会委員の任命について」です。結果は原案同意です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第33号「農業委員会委員の任命について」です。結果は原案同意です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-6",
+   "bill_id": "r8-437-item-6",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第41号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第41号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第34号「特別職の職員の給与並びに旅費及び費用弁償に関する条例の一部改正について」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第34号「特別職の職員の給与並びに旅費及び費用弁償に関する条例の一部改正について」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-7",
+   "bill_id": "r8-437-item-7",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第42号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第42号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第35号「角田市議会の議員の議員報酬、費用弁償等に関する条例の一部改正について」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第35号「角田市議会の議員の議員報酬、費用弁償等に関する条例の一部改正について」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-8",
+   "bill_id": "r8-437-item-8",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第43号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第43号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第36号「角田市市税条例の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第36号「角田市市税条例の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-9",
+   "bill_id": "r8-437-item-9",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第44号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第44号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第37号「角田市地方活力向上地域における固定資産税の不均一課税に関する条例の一部改正について」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第37号「角田市地方活力向上地域における固定資産税の不均一課税に関する条例の一部改正について」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-10",
+   "bill_id": "r8-437-item-10",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第45号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第45号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第38号「角田市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第38号「角田市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-11",
+   "bill_id": "r8-437-item-11",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第46号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第46号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第39号「角田市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第39号「角田市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-12",
+   "bill_id": "r8-437-item-12",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第47号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第47号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第40号「角田市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第40号「角田市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-13",
+   "bill_id": "r8-437-item-13",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第48号「和解について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第48号「和解について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第41号「令和8年度角田市一般会計補正予算（第1号）」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第41号「令和8年度角田市一般会計補正予算（第1号）」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-14",
+   "bill_id": "r8-437-item-14",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第49号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第49号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第42号「令和8年度角田市国民健康保険事業特別会計補正予算（第1号）」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第42号「令和8年度角田市国民健康保険事業特別会計補正予算（第1号）」です。結果は原案可決です。賛成11・反対2、退席又は欠席1（星隆悦議員）。反対は日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-04-item-15",
+   "bill_id": "r8-437-item-15",
    "level": "normal",
-   "summary": "令和8年大和町議会4月随時会議で扱われた議案第50号「大和町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会4月随時会議で扱われた議案第50号「大和町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R804zuiji.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第43号「令和8年度角田市介護保険特別会計補正予算（第1号）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第43号「令和8年度角田市介護保険特別会計補正予算（第1号）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-1",
+   "bill_id": "r8-437-item-16",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた報告第5号「専決処分の報告について（大和町税条例の一部を改正する条例）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた報告第5号「専決処分の報告について（大和町税条例の一部を改正する条例）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第44号「令和8年度角田市水道事業会計補正予算（第1号）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第44号「令和8年度角田市水道事業会計補正予算（第1号）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-2",
+   "bill_id": "r8-437-item-17",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた報告第6号「専決処分の報告について（大和町都市計画税条例の一部を改正する条例）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた報告第6号「専決処分の報告について（大和町都市計画税条例の一部を改正する条例）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第45号「令和8年度角田市下水道事業会計補正予算（第1号）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第45号「令和8年度角田市下水道事業会計補正予算（第1号）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-3",
+   "bill_id": "r8-437-item-18",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた報告第7号「専決処分の報告について（大和町国民健康保険税条例の一部を改正する条例）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた報告第7号「専決処分の報告について（大和町国民健康保険税条例の一部を改正する条例）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第46号「財産の取得について（角田市立小中学校タブレット端末等）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議案第46号「財産の取得について（角田市立小中学校タブレット端末等）」です。結果は原案可決です。賛成13・反対0、退席又は欠席1（星隆悦議員）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-4",
+   "bill_id": "r8-437-item-19",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた報告第8号「専決処分の報告について（令和7年度大和町一般会計補正予算）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた報告第8号「専決処分の報告について（令和7年度大和町一般会計補正予算）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議会案第1号「国民健康保険財政への定率国庫負担の増額を求める意見書の提出について」です。結果は原案可決です。賛成14・反対0（全会一致）。議員提出議案です。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議会案第1号「国民健康保険財政への定率国庫負担の増額を求める意見書の提出について」です。結果は原案可決です。賛成14・反対0（全会一致）。議員提出議案です。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-5",
+   "bill_id": "r8-437-item-20",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた報告第9号「専決処分の報告について（令和7年度大和町国民健康保険事業勘定特別会計補正予算）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた報告第9号「専決処分の報告について（令和7年度大和町国民健康保険事業勘定特別会計補正予算）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議会案第2号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止及び公的医療保険制度の堅持を求める意見書の提出について」です。結果は原案可決です。賛成14・反対0（全会一致）。議員提出議案です。",
+   "body": "角田市議会第437回定例会（令和8年6月定例会）で扱われた議会案第2号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止及び公的医療保険制度の堅持を求める意見書の提出について」です。結果は原案可決です。賛成14・反対0（全会一致）。議員提出議案です。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_97059_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-6",
+   "bill_id": "r8-438-item-1",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた報告第10号「専決処分の報告について（令和7年度大和町介護保険事業勘定特別会計補正予算）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた報告第10号「専決処分の報告について（令和7年度大和町介護保険事業勘定特別会計補正予算）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第438回臨時会（令和8年7月臨時会）で扱われた議案第47号「令和8年度角田市一般会計補正予算（第2号）」です。結果は原案可決です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第438回臨時会（令和8年7月臨時会）で扱われた議案第47号「令和8年度角田市一般会計補正予算（第2号）」です。結果は原案可決です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_99365_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-7",
+   "bill_id": "r8-439-item-1",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた報告第11号「専決処分の報告について（令和7年度大和町宮床財産区特別会計補正予算）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた報告第11号「専決処分の報告について（令和7年度大和町宮床財産区特別会計補正予算）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第48号「角田市認可地縁団体印鑑条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第48号「角田市認可地縁団体印鑑条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-8",
+   "bill_id": "r8-439-item-2",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた議案第51号「大和町企業版ふるさと納税基金条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた議案第51号「大和町企業版ふるさと納税基金条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第49号「角田市廃棄物の減量及び適正処理並びに環境美化の促進に関する条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第49号「角田市廃棄物の減量及び適正処理並びに環境美化の促進に関する条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-9",
+   "bill_id": "r8-439-item-3",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた議案第52号「大和町介護保険条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた議案第52号「大和町介護保険条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第50号「角田市損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第50号「角田市損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-10",
+   "bill_id": "r8-439-item-4",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた議案第53号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた議案第53号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第51号「角田市景観条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第51号「角田市景観条例の一部改正について」です。結果は原案承認です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案承認」のままです（議会だより第238号では「可決」）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-11",
+   "bill_id": "r8-439-item-5",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた議案第54号「令和8年度介護保険事業勘定特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた議案第54号「令和8年度介護保険事業勘定特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第52号「角田市水道事業及び下水道事業の設置等に関する条例の一部改正について」です。結果は原案同意です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案同意」のままです（議会だより第238号では「可決」）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第52号「角田市水道事業及び下水道事業の設置等に関する条例の一部改正について」です。結果は原案同意です。賛成14・反対0（全会一致）。結果表記は公式審議結果の「原案同意」のままです（議会だより第238号では「可決」）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-12",
+   "bill_id": "r8-439-item-6",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた議案第55号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた議案第55号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第53号「令和8年度角田市一般会計補正予算（第3号）」です。結果は原案可決です。賛成11・反対3。反対は星隆悦・日下七郎・八島定雄議員。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第53号「令和8年度角田市一般会計補正予算（第3号）」です。結果は原案可決です。賛成11・反対3。反対は星隆悦・日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-13",
+   "bill_id": "r8-439-item-7",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた議案第56号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた議案第56号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第54号「令和8年度角田市国民健康保険事業特別会計補正予算（第2号）」です。結果は原案可決です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第54号「令和8年度角田市国民健康保険事業特別会計補正予算（第2号）」です。結果は原案可決です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-14",
+   "bill_id": "r8-439-item-8",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第1号「固定資産評価審査委員会委員の選任について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第1号「固定資産評価審査委員会委員の選任について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第55号「令和8年度角田市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第55号「令和8年度角田市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-15",
+   "bill_id": "r8-439-item-9",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第2号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第2号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第56号「令和8年度角田市介護保険特別会計補正予算（第2号）」です。結果は原案可決です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第56号「令和8年度角田市介護保険特別会計補正予算（第2号）」です。結果は原案可決です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-16",
+   "bill_id": "r8-439-item-10",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第3号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第3号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第57号「令和7年度角田市一般会計及び各種特別会計歳入歳出決算の認定について」です。結果は原案認定です。賛成12・反対2。反対は日下七郎・八島定雄議員。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第57号「令和7年度角田市一般会計及び各種特別会計歳入歳出決算の認定について」です。結果は原案認定です。賛成12・反対2。反対は日下七郎・八島定雄議員。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-17",
+   "bill_id": "r8-439-item-11",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第4号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第4号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第58号「令和7年度角田市水道事業会計決算の認定について」です。結果は原案認定です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第58号「令和7年度角田市水道事業会計決算の認定について」です。結果は原案認定です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-18",
+   "bill_id": "r8-439-item-12",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第5号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第5号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第59号「令和7年度角田市下水道事業会計決算の認定について」です。結果は原案認定です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第59号「令和7年度角田市下水道事業会計決算の認定について」です。結果は原案認定です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-19",
+   "bill_id": "r8-439-item-13",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第6号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第6号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第60号「令和8年度角田市一般会計補正予算（第4号）」です。結果は原案可決です。賛成14・反対0（全会一致）。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議案第60号「令和8年度角田市一般会計補正予算（第4号）」です。結果は原案可決です。賛成14・反対0（全会一致）。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   },
   {
-   "bill_id": "r8-06-item-20",
+   "bill_id": "r8-439-item-14",
    "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第7号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第7号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
-  },
-  {
-   "bill_id": "r8-06-item-21",
-   "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第8号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第8号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
-  },
-  {
-   "bill_id": "r8-06-item-22",
-   "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第9号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第9号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
-  },
-  {
-   "bill_id": "r8-06-item-23",
-   "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第10号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第10号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
-  },
-  {
-   "bill_id": "r8-06-item-24",
-   "level": "normal",
-   "summary": "令和8年大和町議会6月定例会議で扱われた同意第11号「農業委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会6月定例会議で扱われた同意第11号「農業委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0806sinnigi2.pdf"
-  },
-  {
-   "bill_id": "r8-07-item-1",
-   "level": "normal",
-   "summary": "令和8年大和町議会7月随時会議で扱われた議案第57号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会7月随時会議で扱われた議案第57号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf"
-  },
-  {
-   "bill_id": "r8-07-item-2",
-   "level": "normal",
-   "summary": "令和8年大和町議会7月随時会議で扱われた議案第58号「令和8年度道路改良工事（町道もみじケ丘幹線4号線）請負契約について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会7月随時会議で扱われた議案第58号「令和8年度道路改良工事（町道もみじケ丘幹線4号線）請負契約について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf"
-  },
-  {
-   "bill_id": "r8-07-item-3",
-   "level": "normal",
-   "summary": "令和8年大和町議会7月随時会議で扱われた議案第59号「令和8年度橋梁補修工事（舞野大橋）請負契約について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会7月随時会議で扱われた議案第59号「令和8年度橋梁補修工事（舞野大橋）請負契約について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf"
-  },
-  {
-   "bill_id": "r8-07-item-4",
-   "level": "normal",
-   "summary": "令和8年大和町議会7月随時会議で扱われた議案第60号「令和8年度大和町立小中学校学習者用コンピュータ等購入事業物品売買契約について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会7月随時会議で扱われた議案第60号「令和8年度大和町立小中学校学習者用コンピュータ等購入事業物品売買契約について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R807shinngi.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-1",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた報告第12号「専決処分の報告について（令和8年度大和町一般会計補正予算）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた報告第12号「専決処分の報告について（令和8年度大和町一般会計補正予算）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-2",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた報告第13号「専決処分の報告について（工事請負契約の変更について）」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた報告第13号「専決処分の報告について（工事請負契約の変更について）」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-3",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第61号「大和町放置自転車等処理条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第61号「大和町放置自転車等処理条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-4",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第62号「大和町印鑑の登録及び証明に関する条例及び大和町情報通信技術を活用した行政の推進等に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第62号「大和町印鑑の登録及び証明に関する条例及び大和町情報通信技術を活用した行政の推進等に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-5",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第63号「大和町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第63号「大和町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-6",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第64号「大和町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第64号「大和町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-7",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第65号「大和町廃棄物の処理及び清掃に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第65号「大和町廃棄物の処理及び清掃に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-8",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第66号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第66号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-9",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第67号「令和8年度大和町国民健康保険事業勘定特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第67号「令和8年度大和町国民健康保険事業勘定特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-10",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第68号「令和8年度大和町介護保険事業勘定特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第68号「令和8年度大和町介護保険事業勘定特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-11",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第69号「令和8年度大和町後期高齢者医療特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第69号「令和8年度大和町後期高齢者医療特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-12",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第70号「令和8年度大和町吉岡西部土地区画整理事業特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第70号「令和8年度大和町吉岡西部土地区画整理事業特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-13",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第71号「令和8年度大和町下水道事業会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第71号「令和8年度大和町下水道事業会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-14",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第72号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第72号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-15",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第73号「財産の取得について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第73号「財産の取得について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-16",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第74号「損害賠償の額を定め、調停を成立させることについて」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第74号「損害賠償の額を定め、調停を成立させることについて」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-17",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた報告第14号「令和7年度大和町健全化判断比率及び資金不足比率の報告について」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた報告第14号「令和7年度大和町健全化判断比率及び資金不足比率の報告について」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-18",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた番号なし「令和7年度大和町歳入歳出決算審査の報告について」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた番号なし「令和7年度大和町歳入歳出決算審査の報告について」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-19",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた番号なし「令和7年度財政健全化審査及び経営健全化審査の報告について」です。結果は報告のみ（議決なし）です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた番号なし「令和7年度財政健全化審査及び経営健全化審査の報告について」です。結果は報告のみ（議決なし）です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-20",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた番号なし「決算特別委員会の設置について」です。結果は決定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた番号なし「決算特別委員会の設置について」です。結果は決定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-21",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第1号「令和7年度大和町一般会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第1号「令和7年度大和町一般会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-22",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第2号「令和7年度大和町国民健康保険事業勘定特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第2号「令和7年度大和町国民健康保険事業勘定特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-23",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第3号「令和7年度大和町介護保険事業勘定特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第3号「令和7年度大和町介護保険事業勘定特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-24",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第4号「令和7年度大和町宮床財産区特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第4号「令和7年度大和町宮床財産区特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-25",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第5号「令和7年度大和町吉田財産区特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第5号「令和7年度大和町吉田財産区特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-26",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第6号「令和7年度大和町落合財産区特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第6号「令和7年度大和町落合財産区特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-27",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第7号「令和7年度大和町奨学事業特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第7号「令和7年度大和町奨学事業特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-28",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第8号「令和7年度大和町後期高齢者医療特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第8号「令和7年度大和町後期高齢者医療特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-29",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第9号「令和7年度大和町吉岡西部土地区画整理事業特別会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第9号「令和7年度大和町吉岡西部土地区画整理事業特別会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-30",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第10号「令和7年度大和町下水道事業会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第10号「令和7年度大和町下水道事業会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-31",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた認定第11号「令和7年度大和町水道事業会計歳入歳出決算の認定について」です。結果は認定です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた認定第11号「令和7年度大和町水道事業会計歳入歳出決算の認定について」です。結果は認定です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-32",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた議案第75号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた議案第75号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-33",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた同意第12号「教育委員会委員の任命について」です。結果は同意です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた同意第12号「教育委員会委員の任命について」です。結果は同意です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-09-item-34",
-   "level": "normal",
-   "summary": "令和8年大和町議会9月定例会議で扱われた委発第1号「大和町議会基本条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会9月定例会議で扱われた委発第1号「大和町議会基本条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809shinngikekka2.pdf"
-  },
-  {
-   "bill_id": "r8-11-item-1",
-   "level": "normal",
-   "summary": "令和8年大和町議会11月随時会議で扱われた報告第15号「専決処分の報告について（損害賠償の額を定め、和解することについて）」です。結果は原案可決です。",
-   "body": "令和8年大和町議会11月随時会議で扱われた報告第15号「専決処分の報告について（損害賠償の額を定め、和解することについて）」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-11-item-2",
-   "level": "normal",
-   "summary": "令和8年大和町議会11月随時会議で扱われた議案第76号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会11月随時会議で扱われた議案第76号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-11-item-3",
-   "level": "normal",
-   "summary": "令和8年大和町議会11月随時会議で扱われた議案第77号「令和8年度橋梁補修工事（七ツ森大橋）請負契約について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会11月随時会議で扱われた議案第77号「令和8年度橋梁補修工事（七ツ森大橋）請負契約について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-11-item-4",
-   "level": "normal",
-   "summary": "令和8年大和町議会11月随時会議で扱われた議案第78号「令和8年度道路改良工事（町道幕柳大平線）請負契約について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会11月随時会議で扱われた議案第78号「令和8年度道路改良工事（町道幕柳大平線）請負契約について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0811sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-1",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第79号「大和町特定乳児等通園支援事業の運営に関する基準を定める条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第79号「大和町特定乳児等通園支援事業の運営に関する基準を定める条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-2",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第80号「大和町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第80号「大和町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-3",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第81号「大和町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第81号「大和町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-4",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第82号「町議会等の要求により出頭又は参加した者に対する実費弁償に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第82号「町議会等の要求により出頭又は参加した者に対する実費弁償に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-5",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第83号「大和町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第83号「大和町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-6",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第84号「大和町職員の給与に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第84号「大和町職員の給与に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-7",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第85号「大和町職員等の旅費に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第85号「大和町職員等の旅費に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-8",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第86号「大和町財産区管理会委員の報酬及び費用弁償に関する条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第86号「大和町財産区管理会委員の報酬及び費用弁償に関する条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-9",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第87号「大和町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第87号「大和町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-10",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第88号「大和町施設使用料等の改定に伴う関係条例の整備に関する条例」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第88号「大和町施設使用料等の改定に伴う関係条例の整備に関する条例」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-11",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第89号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第89号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-12",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第90号「令和8年度大和町国民健康保険事業勘定特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第90号「令和8年度大和町国民健康保険事業勘定特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-13",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第91号「令和8年度大和町介護保険事業勘定特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第91号「令和8年度大和町介護保険事業勘定特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-14",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第92号「令和8年度大和町奨学事業特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第92号「令和8年度大和町奨学事業特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-15",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第93号「令和8年度大和町後期高齢者医療特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第93号「令和8年度大和町後期高齢者医療特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-16",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第94号「令和8年度大和町吉岡西部土地区画整理事業特別会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第94号「令和8年度大和町吉岡西部土地区画整理事業特別会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-17",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第95号「令和8年度大和町下水道事業会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第95号「令和8年度大和町下水道事業会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-18",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第96号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第96号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-19",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第97号「財産の無償譲渡について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第97号「財産の無償譲渡について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-20",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第98号「指定管理者の指定について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第98号「指定管理者の指定について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-21",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第99号「指定管理者の指定について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第99号「指定管理者の指定について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-22",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第100号「指定管理者の指定について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第100号「指定管理者の指定について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-23",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第101号「指定管理者の指定について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第101号「指定管理者の指定について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-24",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第102号「指定管理者の指定について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第102号「指定管理者の指定について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-25",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた委発第2号「大和町議会政務活動費の交付に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた委発第2号「大和町議会政務活動費の交付に関する条例の一部を改正する条例について」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-26",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第103号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第103号「令和8年度大和町一般会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
-  },
-  {
-   "bill_id": "r8-12-item-27",
-   "level": "normal",
-   "summary": "令和8年大和町議会12月定例会議で扱われた議案第104号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。",
-   "body": "令和8年大和町議会12月定例会議で扱われた議案第104号「令和8年度大和町水道事業会計補正予算」です。結果は原案可決です。 詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812sinngikekka.pdf"
+   "summary": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議会案第3号「地方自治法第180条第1項の規定に基づく市長の専決処分指定事項の一部変更について」です。結果は原案可決です。賛成10・反対4。反対は菊地利衛・戸村眞喜夫・日下七郎・八島定雄議員。議員提出議案です。",
+   "body": "角田市議会第439回定例会（令和8年9月定例会）で扱われた議会案第3号「地方自治法第180条第1項の規定に基づく市長の専決処分指定事項の一部変更について」です。結果は原案可決です。賛成10・反対4。反対は菊地利衛・戸村眞喜夫・日下七郎・八島定雄議員。議員提出議案です。 議長（馬場道晴議員）は採決に加わりません。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/17069_104869_misc.pdf"
   }
  ],
  "general_questions": [
   {
-   "session_id": "r8-06",
-   "member_name": "宮澤 光安",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "齋藤 克敏",
+   "faction": "無会派",
    "topics": [
-    "準用河川山田川について",
-    "宮城県環境事業公社クリーンプラザみやぎについて",
-    "子ども食堂について"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 1
   },
   {
-   "session_id": "r8-06",
-   "member_name": "櫻井 勝",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "菊地 利衛",
+   "faction": "会派一心",
    "topics": [
-    "大和町消防団員減少の抑制について",
-    "教育ふれあいセンターに保管されている収蔵文化財について"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 2
   },
   {
-   "session_id": "r8-06",
-   "member_name": "佐野 瑠津",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "湯村 勇",
+   "faction": "会派翔誠",
    "topics": [
-    "「親のみちしるべ」の早期導入を",
-    "学校給食における食育・食品ロス削減への取組みについて"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 3
   },
   {
-   "session_id": "r8-06",
-   "member_name": "堀籠 日出子",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "日下 七郎",
+   "faction": "日本共産党角田市議団",
    "topics": [
-    "不登校児童生徒の学校における健康診断について"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 4
   },
   {
-   "session_id": "r8-06",
-   "member_name": "本田 昭彦",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "八島 定雄",
+   "faction": "日本共産党角田市議団",
    "topics": [
-    "空家等対策について",
-    "街角に小さな休憩場所の設置を"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 5
   },
   {
-   "session_id": "r8-06",
-   "member_name": "馬場 良勝",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "戸村 眞喜夫",
+   "faction": "会派一心",
    "topics": [
-    "単身（独身）世帯への支援について",
-    "行政区長のなり手不足への対応について",
-    "こども基本法を踏まえた子どもの権利保障について"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 6
   },
   {
-   "session_id": "r8-06",
-   "member_name": "佐々木 久夫",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "瀧口 聖人",
+   "faction": "会派翔誠",
    "topics": [
-    "スクールバス利用拡大を図れ",
-    "支障木伐採を急げ"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 7
   },
   {
-   "session_id": "r8-06",
-   "member_name": "森 秀樹",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "柄目 孝治",
+   "faction": "無会派",
    "topics": [
-    "デジタル化に伴う児童生徒の健康課題への対策は",
-    "夏期の有害鳥獣捕獲の処理体制は"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 8
   },
   {
-   "session_id": "r8-06",
-   "member_name": "今野 信一",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "齋藤 強",
+   "faction": "会派翔誠",
    "topics": [
-    "ひきこもり支援について"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 9
   },
   {
-   "session_id": "r8-06",
-   "member_name": "渡辺 良雄",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "菅野 マホ",
+   "faction": "かくだ未来倶楽部",
    "topics": [
-    "マイクロバス等の貸出中における運転上の事故発生の対応策は十分か",
-    "安定した財政調整基金額の保持は大丈夫か"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 10
   },
   {
-   "session_id": "r8-06",
-   "member_name": "平渡 亮",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "武藤 広一",
+   "faction": "かくだ未来倶楽部",
    "topics": [
-    "高齢者外出支援事業の現状と今後の方向性について",
-    "台ヶ森焼を活用した地域文化教育について",
-    "ふるさと納税の戦略的推進について"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 11
   },
   {
-   "session_id": "r8-06",
-   "member_name": "犬飼 克子",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "渡邊 誠",
+   "faction": "会派一心",
    "topics": [
-    "ギャンブル依存症の対策を",
-    "防災会議における女性委員の登用促進を",
-    "リチウムイオン電池の安全な回収体制の強化を"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R806nitteitukokuteisei.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 12
   },
   {
-   "session_id": "r8-09",
-   "member_name": "犬飼 克子",
-   "faction": null,
+   "session_id": "r8-437",
+   "member_name": "星 隆悦",
+   "faction": "かくだ未来倶楽部",
    "topics": [
-    "大和町における再犯防止と更生支援の強化について",
-    "感震ブレーカーの普及を",
-    "リトルベビーへの支援について"
+    "一般質問項目・答弁要旨は議会だより第237号に掲載（縦組みPDFのため目視転記待ち）"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "佐々木 久夫",
-   "faction": null,
-   "topics": [
-    "希望の持てる一次産業へ",
-    "インフラ維持管理について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "児玉 金兵衞",
-   "faction": null,
-   "topics": [
-    "吉岡小学校も「運動会」行うべきでは"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "平渡 亮",
-   "faction": null,
-   "topics": [
-    "里山資本主義の視点による地域エネルギーの活用について",
-    "地域経済循環を高めるまちづくりについて",
-    "地域幸福度を高める町政運営について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "森 秀樹",
-   "faction": null,
-   "topics": [
-    "Ｊ-クレジット制度の活用を",
-    "不登校児童生徒への多様な学びの機会を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "佐野 瑠津",
-   "faction": null,
-   "topics": [
-    "コンテナ型チャレンジショップを",
-    "多様な視点からの避難所運営や防災対策を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "馬場 良勝",
-   "faction": null,
-   "topics": [
-    "豪雨時の道路被害と河川水害への対応強化を",
-    "町長就任３年間の成果と今後の町政運営について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "宮澤 光安",
-   "faction": null,
-   "topics": [
-    "植物を育てる教育を",
-    "本町に植栽されている街路樹について",
-    "公共事業における業者の破産と今後について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "渡辺 良雄",
-   "faction": null,
-   "topics": [
-    "危機管理体制の見直しは不断に行なわれているか"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "櫻井 勝",
-   "faction": null,
-   "topics": [
-    "蒜袋地区の３事業の一体化整備実現を",
-    "一級河川身洗川周辺の治水対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "本田 昭彦",
-   "faction": null,
-   "topics": [
-    "危険ブロック塀について",
-    "公共性の高い私道の整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-09",
-   "member_name": "槻田 雅之",
-   "faction": null,
-   "topics": [
-    "高齢者支援で訪問サービスの周知・充実と雪下し補助",
-    "渋滞対策について",
-    "庁舎の防犯体制について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0809ippannteisei.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "本田 昭彦",
-   "faction": null,
-   "topics": [
-    "子どもたちの防災意識の向上ついて",
-    "農作業中の事故防止と安全対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "佐々木 久夫",
-   "faction": null,
-   "topics": [
-    "障害者にやさしい町づくりを",
-    "ハラスメント対策は十分か"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "森 秀樹",
-   "faction": null,
-   "topics": [
-    "最低制限価格制度の運用課題と今後の対応は",
-    "モノの価値を知る教育とは",
-    "税収構造の実態把握について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "櫻井 勝",
-   "faction": null,
-   "topics": [
-    "商店街における夜間照明について",
-    "子どもたちがスポーツを楽しめる公園づくりについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "犬飼 克子",
-   "faction": null,
-   "topics": [
-    "多様性を尊重するまちづくりの推進について",
-    "若い世代への移住・定住施策の拡充について",
-    "離婚後の子どもの生活を守る養育支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "児玉 金兵衞",
-   "faction": null,
-   "topics": [
-    "消防団の装備品・資機材の迅速な補充を",
-    "民謡「お立ち酒」保存伝承へ新たな取り組みは"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "今野 信一",
-   "faction": null,
-   "topics": [
-    "地域別まちづくりの方針について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "槻田 雅之",
-   "faction": null,
-   "topics": [
-    "小規模多機能型居宅介護サービス開始への準備状況は",
-    "町道側溝の維持管理を地区との協力体制強化で委託を",
-    "「道の駅設置」の報道について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "渡辺 良雄",
-   "faction": null,
-   "topics": [
-    "ブランド化商品開発牽引を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "宮澤 光安",
-   "faction": null,
-   "topics": [
-    "大和町の獣害(イノシシ)対策について",
-    "町道沿いの環境整備と安全な維持管理を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "佐野 瑠津",
-   "faction": null,
-   "topics": [
-    "子どもの発達特性と可能性を伸ばす支援",
-    "持続可能な行政運営と職員の働き方について",
-    "データセンター誘致の影響は"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "平渡 亮",
-   "faction": null,
-   "topics": [
-    "一人ひとりの可能性を伸ばす義務教育の充実について",
-    "教育行政の充実と高校生への支援について",
-    "地域農業の持続的な発展と農業経営支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-12",
-   "member_name": "堀籠 日出子",
-   "faction": null,
-   "topics": [
-    "生活道路となっている農道の町道編入について",
-    "ペット同行避難訓練の拡充を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106884_misc.pdf",
    "sort_order": 13
   },
   {
-   "session_id": "r8-12",
-   "member_name": "馬場 良勝",
-   "faction": null,
+   "session_id": "r8-439",
+   "member_name": "戸村 眞喜夫",
+   "faction": "会派一心",
    "topics": [
-    "人口減少社会を見据えた下水道インフラのコンパクト化について",
-    "行政区の持続可能な運営について",
-    "令和９年度予算編成の基本方針と重点施策等について"
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "八島 定雄",
+   "faction": "日本共産党角田市議団",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "瀧口 聖人",
+   "faction": "会派翔誠",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "齋藤 強",
+   "faction": "会派翔誠",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "日下 七郎",
+   "faction": "日本共産党角田市議団",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "柄目 孝治",
+   "faction": "無会派",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "菅野 マホ",
+   "faction": "かくだ未来倶楽部",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "齋藤 克敏",
+   "faction": "無会派",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "星 隆悦",
+   "faction": "かくだ未来倶楽部",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "渡邊 誠",
+   "faction": "会派一心",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-439",
+   "member_name": "菊地 利衛",
+   "faction": "会派一心",
+   "topics": [
+    "一般質問項目・答弁要旨は議会だより第238号に掲載（縦組みPDFのため目視転記待ち）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.kakuda.lg.jp/uploaded/life/28636_106885_misc.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "日下 七郎",
+   "faction": "日本共産党角田市議団",
+   "topics": [
+    "債務負担行為等に関することについて",
+    "各地区地域づくり計画書について",
+    "地方自治法「第244条の5」・「第244条の6」に関することについて",
+    "クビアカツヤカミキリ対策に関することについて"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.taiwa.miyagi.jp/material/files/group/21/R0812ippannsitumonn.pdf",
-   "sort_order": 14
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "菊地 利衛",
+   "faction": "会派一心",
+   "topics": [
+    "角田高校を存続させるために",
+    "外国人労働者にも住みやすい角田市に",
+    "産業用地整備を急ぐべきだ"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "齋藤 克敏",
+   "faction": "無会派",
+   "topics": [
+    "中学校卒業後の子ども・若者の居場所づくりと支援体制について",
+    "子どもの体験機会と家族の時間を確保する「ラーケーション（こどもの休暇制度）」の導入について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "菅野 マホ",
+   "faction": "かくだ未来倶楽部",
+   "topics": [
+    "「みやぎ県立高校将来ビジョン」について",
+    "「宇宙と角田市の未来」（その3）について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "齋藤 強",
+   "faction": "会派翔誠",
+   "topics": [
+    "個人情報の適正管理について",
+    "認知症になっても安心して暮らせるまちづくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "戸村 眞喜夫",
+   "faction": "会派一心",
+   "topics": [
+    "選挙における電子投票の導入について",
+    "ケアラー（無償の介護者）支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "瀧口 聖人",
+   "faction": "会派翔誠",
+   "topics": [
+    "人口減少対策と地域の活性化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "八島 定雄",
+   "faction": "日本共産党角田市議団",
+   "topics": [
+    "「議員などからの働きかけへの対応」に関することについて",
+    "「通信インフラによる住民のデータ漏えい問題」について",
+    "会計年度任用職員制度の課題について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "柄目 孝治",
+   "faction": "無会派",
+   "topics": [
+    "角田地域医療体制構築に関する進捗状況について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-440",
+   "member_name": "星 隆悦",
+   "faction": "かくだ未来倶楽部",
+   "topics": [
+    "阿武隈急行引退車両（8100系）の角田市への受け入れ（保存・活用）について",
+    "ウェルビーイング（心身の健康や幸福）について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/29114.html",
+   "sort_order": 10
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "本田 昭彦",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "name": "堀田 孝一",
+   "role": "副議長",
+   "faction": "無会派",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 2,
-   "name": "佐野 瑠津",
+   "name": "齋藤 克敏",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "無会派",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 3,
-   "name": "宮澤 光安",
+   "name": "八島 定雄",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "日本共産党角田市議団",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 4,
-   "name": "平渡 亮",
+   "name": "日下 七郎",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "日本共産党角田市議団",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 5,
-   "name": "櫻井 勝",
+   "name": "湯村 勇",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "会派翔誠",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 6,
-   "name": "森 秀樹",
+   "name": "瀧口 聖人",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "会派翔誠",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 7,
-   "name": "佐々木 久夫",
+   "name": "戸村 眞喜夫",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "犬飼 克子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "会派一心",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 9,
-   "name": "馬場 良勝",
+   "name": "武藤 広一",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "かくだ未来倶楽部",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 10,
-   "name": "今野 信一",
+   "name": "菅野 マホ",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "かくだ未来倶楽部",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 11,
-   "name": "渡辺 良雄",
+   "name": "星 隆悦",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "かくだ未来倶楽部",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 12,
-   "name": "槻田 雅之",
+   "name": "齋藤 強",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "会派翔誠",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 13,
-   "name": "堀籠 日出子",
+   "name": "菊地 利衛",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "会派一心",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 14,
-   "name": "大須賀 啓",
+   "name": "渡邊 誠",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "会派一心",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 15,
-   "name": "児玉 金兵衞",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "name": "柄目 孝治",
+   "role": null,
+   "faction": "無会派",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   },
   {
    "seat_number": 16,
-   "name": "今野 善行",
+   "name": "馬場 道晴",
    "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kakushumeibo/3543.html"
+   "faction": "無会派",
+   "source_url": "https://www.city.kakuda.lg.jp/soshiki/19/88.html"
   }
  ]
 }

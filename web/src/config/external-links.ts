@@ -5,6 +5,6 @@ export const EXTERNAL_LINKS = {
   SOURCE_REPO: SOURCE_REPO_URL,
   REPORT: REPORT_ISSUES_URL,
   UPSTREAM_REPO: UPSTREAM_REPO_URL,
-  TAIWA_COUNCIL:
-    "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/gikai_joho/3/2833.html",
+  KAKUDA_COUNCIL:
+    "https://www.city.kakuda.lg.jp/life/3/27/129/",
 } as const;
