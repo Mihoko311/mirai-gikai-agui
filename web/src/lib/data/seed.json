@@ -1,1946 +1,1731 @@
 {
-  "sessions": [
-    {
-      "id": "r8-3",
-      "name": "令和8年第3回丸森町議会定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-10",
-      "ends_on": "2026-06-12",
-      "status": "held",
-      "summary": "令和8年6月10日から12日まで開かれた定例会です。公式の議決結果一覧に掲載された承認・報告・議案・請願等35件を掲載しています。選択的夫婦別姓制度の法制化を求める請願は賛成少数で不採択となりました（少数意見の留保・有）。議員別賛否は議会だより第276号の採決表に公表されていますが、縦書きPDFの抽出では各議員の記号を正確に転記できないため、結果のみを記録し目視確認が必要です。一般質問は7人です。答弁要旨は議会だより第276号に掲載されていますが、縦書きで正確に転記できないため未転記です。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "sort_order": 1
-    },
-    {
-      "id": "r8-4",
-      "name": "令和8年第4回丸森町議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-07-10",
-      "ends_on": "2026-07-10",
-      "status": "held",
-      "summary": "令和8年7月10日に開かれた臨時会です。公式の議決結果一覧に掲載された議案3件を掲載しています。一般質問はありません。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260723_175223.pdf",
-      "sort_order": 2
-    },
-    {
-      "id": "r8-5",
-      "name": "令和8年第5回丸森町議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-08-12",
-      "ends_on": "2026-08-12",
-      "status": "held",
-      "summary": "令和8年8月12日に開かれた臨時会です。公式の議決結果一覧に掲載された議案1件を掲載しています。一般質問はありません。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260817_194558.pdf",
-      "sort_order": 3
-    },
-    {
-      "id": "r8-6",
-      "name": "令和8年第6回丸森町議会定例会",
-      "kind": "定例会",
-      "starts_on": "2026-09-02",
-      "ends_on": "2026-09-15",
-      "status": "held",
-      "summary": "令和8年9月2日から15日まで開かれた定例会です。公式の議決結果一覧に掲載された報告・議案・認定・発議等37件を掲載しています。令和7年度各種会計決算9件はすべて認定されました。議員別賛否は議会だより第277号に公表されていますが、縦書きPDFの抽出では各議員の記号を正確に転記できないため、結果のみを記録し目視確認が必要です。一般質問は8人です。答弁要旨は議会だより第277号に掲載されていますが、縦書きで正確に転記できないため未転記です。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "sort_order": 4
-    },
-    {
-      "id": "r8-7",
-      "name": "令和8年第7回丸森町議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-10-22",
-      "ends_on": "2026-10-22",
-      "status": "held",
-      "summary": "令和8年10月22日に開かれた臨時会です。公式の議決結果一覧に掲載された議案5件を掲載しています。一般質問はありません。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf",
-      "sort_order": 5
-    },
-    {
-      "id": "r8-8",
-      "name": "令和8年第8回丸森町議会定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "summary": "令和8年12月の定例会です。一般質問通告一覧（9人）が公式サイトに公表されていますが、2026年12月21日時点で議決結果一覧にこの会期の議案・結果は掲載されておらず、会期日程も公式資料で確認できていないため、議案は掲載していません。一般質問は通告段階として掲載しています。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 6
-    },
-    {
-      "id": "r9-3",
-      "name": "令和9年3月丸森町議会定例会（開催予定）",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "summary": "公式サイトで「次の会議は令和9年3月を予定しています」と案内されている開催予定の定例会です。日程・議案等の資料は未公表のため掲載していません。",
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=451",
-      "sort_order": 7
-    }
-  ],
-  "bills": [
-    {
-      "id": "r8-3-item-1",
-      "session_id": "r8-3",
-      "number_label": "承認第1号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について（令和7年度丸森町一般会計補正予算（第7号））",
-      "result": "承認",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-3-item-2",
-      "session_id": "r8-3",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "専決処分の報告について（7企第1号 旧耕野小学校改修工事（建築））",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-3-item-3",
-      "session_id": "r8-3",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "専決処分の報告について（7橋修第1号 竹ノ内線（清水橋）ほか橋梁修繕工事）",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-3-item-4",
-      "session_id": "r8-3",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度丸森町一般会計繰越明許費繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-3-item-5",
-      "session_id": "r8-3",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度丸森町水道事業会計予算繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-3-item-6",
-      "session_id": "r8-3",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "令和7年度丸森町下水道事業会計予算繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-3-item-7",
-      "session_id": "r8-3",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について（丸森町町税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-3-item-8",
-      "session_id": "r8-3",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について（丸森町国民健康保険税条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-3-item-9",
-      "session_id": "r8-3",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について（丸森町地方活力向上地域における固定資産税の課税免除に関する条例の一部を改正する条例）",
-      "result": "承認",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-3-item-10",
-      "session_id": "r8-3",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-3-item-11",
-      "session_id": "r8-3",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-3-item-12",
-      "session_id": "r8-3",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-3-item-13",
-      "session_id": "r8-3",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-3-item-14",
-      "session_id": "r8-3",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-3-item-15",
-      "session_id": "r8-3",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-3-item-16",
-      "session_id": "r8-3",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "r8-3-item-17",
-      "session_id": "r8-3",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "r8-3-item-18",
-      "session_id": "r8-3",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "r8-3-item-19",
-      "session_id": "r8-3",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "r8-3-item-20",
-      "session_id": "r8-3",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "丸森町農業委員会の委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "r8-3-item-21",
-      "session_id": "r8-3",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "丸森町の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "r8-3-item-22",
-      "session_id": "r8-3",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "財産の取得について（小型消防ポンプ付軽積載車・2台）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "r8-3-item-23",
-      "session_id": "r8-3",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "財産の取得について（児童生徒用タブレット端末・268台）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "r8-3-item-24",
-      "session_id": "r8-3",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "丸森町耕野地域振興センターの指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "r8-3-item-25",
-      "session_id": "r8-3",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "丸森町MIZBEステーションの指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "r8-3-item-26",
-      "session_id": "r8-3",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（6総第6号 丸森町水防センター建設工事（建築））",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "r8-3-item-27",
-      "session_id": "r8-3",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（6総第4号 丸森町水防センター建設工事（電気設備））",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "r8-3-item-28",
-      "session_id": "r8-3",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（6総第5号 丸森町水防センター建設工事（機械設備））",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "r8-3-item-29",
-      "session_id": "r8-3",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和8年度丸森町一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "r8-3-item-30",
-      "session_id": "r8-3",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "令和8年度丸森町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "r8-3-item-31",
-      "session_id": "r8-3",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "令和8年度丸森町後期高齢者医療特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "r8-3-item-32",
-      "session_id": "r8-3",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度丸森町介護保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "r8-3-item-33",
-      "session_id": "r8-3",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "令和8年度丸森町病院事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "r8-3-item-34",
-      "session_id": "r8-3",
-      "number_label": "請願第8の1号",
-      "kind": "請願",
-      "title": "選択的夫婦別姓制度の法制化を求める請願",
-      "result": "不採択（賛成少数、少数意見の留保・有）",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "r8-3-item-35",
-      "session_id": "r8-3",
-      "number_label": "番号なし",
-      "kind": "報告",
-      "title": "丸森町議会七十年史編さん結果報告について",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "r8-4-item-1",
-      "session_id": "r8-4",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8林道第1号 川平線道路改良工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260723_175223.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-4-item-2",
-      "session_id": "r8-4",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8教委第2号 舘矢間小学校体育館長寿命化工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260723_175223.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-4-item-3",
-      "session_id": "r8-4",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和8年度丸森町一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260723_175223.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-5-item-1",
-      "session_id": "r8-5",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "丸森町監査委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260817_194558.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-6-item-1",
-      "session_id": "r8-6",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-6-item-2",
-      "session_id": "r8-6",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "専決処分の報告について（損害賠償の額の決定について）",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-6-item-3",
-      "session_id": "r8-6",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について（私債権 住宅使用料）",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-6-item-4",
-      "session_id": "r8-6",
-      "number_label": "報告第13号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について（私債権 診療費）",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-6-item-5",
-      "session_id": "r8-6",
-      "number_label": "報告第14号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について（私債権 水道料）",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-6-item-6",
-      "session_id": "r8-6",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "丸森町教育委員会教育長の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-6-item-7",
-      "session_id": "r8-6",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "丸森町教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-6-item-8",
-      "session_id": "r8-6",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "丸森町町税条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-6-item-9",
-      "session_id": "r8-6",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "丸森町印鑑条例の一部を改正する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-6-item-10",
-      "session_id": "r8-6",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "法令の改正に伴う関係条例の整理に関する条例制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-6-item-11",
-      "session_id": "r8-6",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "令和7年度丸森町水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-6-item-12",
-      "session_id": "r8-6",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和7年度丸森町下水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-6-item-13",
-      "session_id": "r8-6",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（7道改第5号 五福谷北山線（五福谷地区）道路改良工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-6-item-14",
-      "session_id": "r8-6",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（7道改第7号 赤崎線歩道設置工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-6-item-15",
-      "session_id": "r8-6",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8道改第5号 雉子尾山屋敷線（三代河原橋）橋梁下部工新設工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-6-item-16",
-      "session_id": "r8-6",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8橋修第1号 鳥屋竹谷線（竹谷橋）橋梁修繕工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "r8-6-item-17",
-      "session_id": "r8-6",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度丸森町一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "r8-6-item-18",
-      "session_id": "r8-6",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度丸森町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "r8-6-item-19",
-      "session_id": "r8-6",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度丸森町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "r8-6-item-20",
-      "session_id": "r8-6",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度丸森町介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "r8-6-item-21",
-      "session_id": "r8-6",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度丸森町宅地造成事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "r8-6-item-22",
-      "session_id": "r8-6",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度丸森町工場団地造成事業特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "r8-6-item-23",
-      "session_id": "r8-6",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度丸森町病院事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "r8-6-item-24",
-      "session_id": "r8-6",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度丸森町水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "r8-6-item-25",
-      "session_id": "r8-6",
-      "number_label": "認定第9号",
-      "kind": "認定",
-      "title": "令和7年度丸森町下水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "r8-6-item-26",
-      "session_id": "r8-6",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "令和7年度丸森町各種会計決算に関する要望決議",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "r8-6-item-27",
-      "session_id": "r8-6",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "丸森町監査委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "r8-6-item-28",
-      "session_id": "r8-6",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "令和8年度丸森町一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "r8-6-item-29",
-      "session_id": "r8-6",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "令和8年度丸森町国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "r8-6-item-30",
-      "session_id": "r8-6",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "令和8年度丸森町後期高齢者医療特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "r8-6-item-31",
-      "session_id": "r8-6",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "令和8年度丸森町介護保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "r8-6-item-32",
-      "session_id": "r8-6",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "令和8年度丸森町宅地造成事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "r8-6-item-33",
-      "session_id": "r8-6",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "令和8年度丸森町工場団地造成事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "r8-6-item-34",
-      "session_id": "r8-6",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "令和8年度丸森町水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "r8-6-item-35",
-      "session_id": "r8-6",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "令和8年度丸森町下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "r8-6-item-36",
-      "session_id": "r8-6",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "専決処分指定事項の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "r8-6-item-37",
-      "session_id": "r8-6",
-      "number_label": "番号なし",
-      "kind": "報告",
-      "title": "丸森町議会改革等調査特別委員会中間報告について",
-      "result": "報告",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf",
-      "source_is_pdf": true,
-      "sort_order": 37
-    },
-    {
-      "id": "r8-7-item-1",
-      "session_id": "r8-7",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8道改第13号 赤崎線歩道設置工事（1））",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-7-item-2",
-      "session_id": "r8-7",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8道改第14号 赤崎線歩道設置工事（2））",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-7-item-3",
-      "session_id": "r8-7",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8道改第15号 赤崎線歩道設置工事（3））",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-7-item-4",
-      "session_id": "r8-7",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（8総第1号 新川左岸緊急避難路整備工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-7-item-5",
-      "session_id": "r8-7",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "令和8年度丸森町一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "r8-3-item-1",
-      "level": "normal",
-      "summary": "承認第1号「専決処分した事件の承認について（令和7年度丸森町一般会計補正予算（第7号））」。結果は承認です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた承認第1号「専決処分した事件の承認について（令和7年度丸森町一般会計補正予算（第7号））」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-2",
-      "level": "normal",
-      "summary": "報告第5号「専決処分の報告について（7企第1号 旧耕野小学校改修工事（建築））」。結果は報告です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた報告第5号「専決処分の報告について（7企第1号 旧耕野小学校改修工事（建築））」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-3",
-      "level": "normal",
-      "summary": "報告第6号「専決処分の報告について（7橋修第1号 竹ノ内線（清水橋）ほか橋梁修繕工事）」。結果は報告です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた報告第6号「専決処分の報告について（7橋修第1号 竹ノ内線（清水橋）ほか橋梁修繕工事）」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-4",
-      "level": "normal",
-      "summary": "報告第7号「令和7年度丸森町一般会計繰越明許費繰越計算書について」。結果は報告です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた報告第7号「令和7年度丸森町一般会計繰越明許費繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-5",
-      "level": "normal",
-      "summary": "報告第8号「令和7年度丸森町水道事業会計予算繰越計算書について」。結果は報告です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた報告第8号「令和7年度丸森町水道事業会計予算繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-6",
-      "level": "normal",
-      "summary": "報告第9号「令和7年度丸森町下水道事業会計予算繰越計算書について」。結果は報告です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた報告第9号「令和7年度丸森町下水道事業会計予算繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-7",
-      "level": "normal",
-      "summary": "承認第2号「専決処分した事件の承認について（丸森町町税条例の一部を改正する条例）」。結果は承認です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた承認第2号「専決処分した事件の承認について（丸森町町税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-8",
-      "level": "normal",
-      "summary": "承認第3号「専決処分した事件の承認について（丸森町国民健康保険税条例の一部を改正する条例）」。結果は承認です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた承認第3号「専決処分した事件の承認について（丸森町国民健康保険税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-9",
-      "level": "normal",
-      "summary": "承認第4号「専決処分した事件の承認について（丸森町地方活力向上地域における固定資産税の課税免除に関する条例の一部を改正する条例）」。結果は承認です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた承認第4号「専決処分した事件の承認について（丸森町地方活力向上地域における固定資産税の課税免除に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-10",
-      "level": "normal",
-      "summary": "議案第31号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第31号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-11",
-      "level": "normal",
-      "summary": "議案第32号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第32号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-12",
-      "level": "normal",
-      "summary": "議案第33号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第33号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-13",
-      "level": "normal",
-      "summary": "議案第34号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第34号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-14",
-      "level": "normal",
-      "summary": "議案第35号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第35号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-15",
-      "level": "normal",
-      "summary": "議案第36号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第36号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-16",
-      "level": "normal",
-      "summary": "議案第37号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第37号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-17",
-      "level": "normal",
-      "summary": "議案第38号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第38号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-18",
-      "level": "normal",
-      "summary": "議案第39号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第39号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-19",
-      "level": "normal",
-      "summary": "議案第40号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第40号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-20",
-      "level": "normal",
-      "summary": "議案第41号「丸森町農業委員会の委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第41号「丸森町農業委員会の委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-21",
-      "level": "normal",
-      "summary": "議案第42号「丸森町の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例制定について」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第42号「丸森町の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-22",
-      "level": "normal",
-      "summary": "議案第43号「財産の取得について（小型消防ポンプ付軽積載車・2台）」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第43号「財産の取得について（小型消防ポンプ付軽積載車・2台）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-23",
-      "level": "normal",
-      "summary": "議案第44号「財産の取得について（児童生徒用タブレット端末・268台）」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第44号「財産の取得について（児童生徒用タブレット端末・268台）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-24",
-      "level": "normal",
-      "summary": "議案第45号「丸森町耕野地域振興センターの指定管理者の指定について」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第45号「丸森町耕野地域振興センターの指定管理者の指定について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-25",
-      "level": "normal",
-      "summary": "議案第46号「丸森町MIZBEステーションの指定管理者の指定について」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第46号「丸森町MIZBEステーションの指定管理者の指定について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-26",
-      "level": "normal",
-      "summary": "議案第47号「工事請負変更契約の締結について（6総第6号 丸森町水防センター建設工事（建築））」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第47号「工事請負変更契約の締結について（6総第6号 丸森町水防センター建設工事（建築））」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-27",
-      "level": "normal",
-      "summary": "議案第48号「工事請負変更契約の締結について（6総第4号 丸森町水防センター建設工事（電気設備））」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第48号「工事請負変更契約の締結について（6総第4号 丸森町水防センター建設工事（電気設備））」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-28",
-      "level": "normal",
-      "summary": "議案第49号「工事請負変更契約の締結について（6総第5号 丸森町水防センター建設工事（機械設備））」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第49号「工事請負変更契約の締結について（6総第5号 丸森町水防センター建設工事（機械設備））」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-29",
-      "level": "normal",
-      "summary": "議案第50号「令和8年度丸森町一般会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第50号「令和8年度丸森町一般会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-30",
-      "level": "normal",
-      "summary": "議案第51号「令和8年度丸森町国民健康保険特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第51号「令和8年度丸森町国民健康保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-31",
-      "level": "normal",
-      "summary": "議案第52号「令和8年度丸森町後期高齢者医療特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第52号「令和8年度丸森町後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-32",
-      "level": "normal",
-      "summary": "議案第53号「令和8年度丸森町介護保険特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第53号「令和8年度丸森町介護保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-33",
-      "level": "normal",
-      "summary": "議案第54号「令和8年度丸森町病院事業会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた議案第54号「令和8年度丸森町病院事業会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-34",
-      "level": "normal",
-      "summary": "請願第8の1号「選択的夫婦別姓制度の法制化を求める請願」。結果は不採択（賛成少数、少数意見の留保・有）です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた請願第8の1号「選択的夫婦別姓制度の法制化を求める請願」です。結果は不採択（賛成少数、少数意見の留保・有）です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-3-item-35",
-      "level": "normal",
-      "summary": "番号なし「丸森町議会七十年史編さん結果報告について」。結果は報告です。",
-      "body": "令和8年第3回丸森町議会定例会で扱われた番号なし「丸森町議会七十年史編さん結果報告について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260702_195828.pdf"
-    },
-    {
-      "bill_id": "r8-4-item-1",
-      "level": "normal",
-      "summary": "議案第55号「工事請負契約の締結について（8林道第1号 川平線道路改良工事）」。結果は原案可決です。",
-      "body": "令和8年第4回丸森町議会臨時会で扱われた議案第55号「工事請負契約の締結について（8林道第1号 川平線道路改良工事）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260723_175223.pdf"
-    },
-    {
-      "bill_id": "r8-4-item-2",
-      "level": "normal",
-      "summary": "議案第56号「工事請負契約の締結について（8教委第2号 舘矢間小学校体育館長寿命化工事）」。結果は原案可決です。",
-      "body": "令和8年第4回丸森町議会臨時会で扱われた議案第56号「工事請負契約の締結について（8教委第2号 舘矢間小学校体育館長寿命化工事）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260723_175223.pdf"
-    },
-    {
-      "bill_id": "r8-4-item-3",
-      "level": "normal",
-      "summary": "議案第57号「令和8年度丸森町一般会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年第4回丸森町議会臨時会で扱われた議案第57号「令和8年度丸森町一般会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260723_175223.pdf"
-    },
-    {
-      "bill_id": "r8-5-item-1",
-      "level": "normal",
-      "summary": "議案第58号「丸森町監査委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第5回丸森町議会臨時会で扱われた議案第58号「丸森町監査委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20260817_194558.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-1",
-      "level": "normal",
-      "summary": "報告第10号「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」。結果は報告です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた報告第10号「令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-2",
-      "level": "normal",
-      "summary": "報告第11号「専決処分の報告について（損害賠償の額の決定について）」。結果は報告です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた報告第11号「専決処分の報告について（損害賠償の額の決定について）」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-3",
-      "level": "normal",
-      "summary": "報告第12号「放棄した債権の報告について（私債権 住宅使用料）」。結果は報告です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた報告第12号「放棄した債権の報告について（私債権 住宅使用料）」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-4",
-      "level": "normal",
-      "summary": "報告第13号「放棄した債権の報告について（私債権 診療費）」。結果は報告です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた報告第13号「放棄した債権の報告について（私債権 診療費）」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-5",
-      "level": "normal",
-      "summary": "報告第14号「放棄した債権の報告について（私債権 水道料）」。結果は報告です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた報告第14号「放棄した債権の報告について（私債権 水道料）」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-6",
-      "level": "normal",
-      "summary": "議案第59号「丸森町教育委員会教育長の任命につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第59号「丸森町教育委員会教育長の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-7",
-      "level": "normal",
-      "summary": "議案第60号「丸森町教育委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第60号「丸森町教育委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-8",
-      "level": "normal",
-      "summary": "議案第61号「丸森町町税条例の一部を改正する条例制定について」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第61号「丸森町町税条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-9",
-      "level": "normal",
-      "summary": "議案第62号「丸森町印鑑条例の一部を改正する条例制定について」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第62号「丸森町印鑑条例の一部を改正する条例制定について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-10",
-      "level": "normal",
-      "summary": "議案第63号「法令の改正に伴う関係条例の整理に関する条例制定について」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第63号「法令の改正に伴う関係条例の整理に関する条例制定について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-11",
-      "level": "normal",
-      "summary": "議案第64号「令和7年度丸森町水道事業会計未処分利益剰余金の処分について」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第64号「令和7年度丸森町水道事業会計未処分利益剰余金の処分について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-12",
-      "level": "normal",
-      "summary": "議案第65号「令和7年度丸森町下水道事業会計未処分利益剰余金の処分について」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第65号「令和7年度丸森町下水道事業会計未処分利益剰余金の処分について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-13",
-      "level": "normal",
-      "summary": "議案第66号「工事請負変更契約の締結について（7道改第5号 五福谷北山線（五福谷地区）道路改良工事）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第66号「工事請負変更契約の締結について（7道改第5号 五福谷北山線（五福谷地区）道路改良工事）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-14",
-      "level": "normal",
-      "summary": "議案第67号「工事請負変更契約の締結について（7道改第7号 赤崎線歩道設置工事）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第67号「工事請負変更契約の締結について（7道改第7号 赤崎線歩道設置工事）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-15",
-      "level": "normal",
-      "summary": "議案第68号「工事請負契約の締結について（8道改第5号 雉子尾山屋敷線（三代河原橋）橋梁下部工新設工事）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第68号「工事請負契約の締結について（8道改第5号 雉子尾山屋敷線（三代河原橋）橋梁下部工新設工事）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-16",
-      "level": "normal",
-      "summary": "議案第69号「工事請負契約の締結について（8橋修第1号 鳥屋竹谷線（竹谷橋）橋梁修繕工事）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第69号「工事請負契約の締結について（8橋修第1号 鳥屋竹谷線（竹谷橋）橋梁修繕工事）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-17",
-      "level": "normal",
-      "summary": "認定第1号「令和7年度丸森町一般会計歳入歳出決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第1号「令和7年度丸森町一般会計歳入歳出決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-18",
-      "level": "normal",
-      "summary": "認定第2号「令和7年度丸森町国民健康保険特別会計歳入歳出決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第2号「令和7年度丸森町国民健康保険特別会計歳入歳出決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-19",
-      "level": "normal",
-      "summary": "認定第3号「令和7年度丸森町後期高齢者医療特別会計歳入歳出決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第3号「令和7年度丸森町後期高齢者医療特別会計歳入歳出決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-20",
-      "level": "normal",
-      "summary": "認定第4号「令和7年度丸森町介護保険特別会計歳入歳出決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第4号「令和7年度丸森町介護保険特別会計歳入歳出決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-21",
-      "level": "normal",
-      "summary": "認定第5号「令和7年度丸森町宅地造成事業特別会計歳入歳出決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第5号「令和7年度丸森町宅地造成事業特別会計歳入歳出決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-22",
-      "level": "normal",
-      "summary": "認定第6号「令和7年度丸森町工場団地造成事業特別会計歳入歳出決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第6号「令和7年度丸森町工場団地造成事業特別会計歳入歳出決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-23",
-      "level": "normal",
-      "summary": "認定第7号「令和7年度丸森町病院事業会計決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第7号「令和7年度丸森町病院事業会計決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-24",
-      "level": "normal",
-      "summary": "認定第8号「令和7年度丸森町水道事業会計決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第8号「令和7年度丸森町水道事業会計決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-25",
-      "level": "normal",
-      "summary": "認定第9号「令和7年度丸森町下水道事業会計決算の認定について」。結果は認定です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた認定第9号「令和7年度丸森町下水道事業会計決算の認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-26",
-      "level": "normal",
-      "summary": "発議第3号「令和7年度丸森町各種会計決算に関する要望決議」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた発議第3号「令和7年度丸森町各種会計決算に関する要望決議」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-27",
-      "level": "normal",
-      "summary": "議案第70号「丸森町監査委員の選任につき同意を求めることについて」。結果は同意です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第70号「丸森町監査委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-28",
-      "level": "normal",
-      "summary": "議案第71号「令和8年度丸森町一般会計補正予算（第3号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第71号「令和8年度丸森町一般会計補正予算（第3号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-29",
-      "level": "normal",
-      "summary": "議案第72号「令和8年度丸森町国民健康保険特別会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第72号「令和8年度丸森町国民健康保険特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-30",
-      "level": "normal",
-      "summary": "議案第73号「令和8年度丸森町後期高齢者医療特別会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第73号「令和8年度丸森町後期高齢者医療特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-31",
-      "level": "normal",
-      "summary": "議案第74号「令和8年度丸森町介護保険特別会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第74号「令和8年度丸森町介護保険特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-32",
-      "level": "normal",
-      "summary": "議案第75号「令和8年度丸森町宅地造成事業特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第75号「令和8年度丸森町宅地造成事業特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-33",
-      "level": "normal",
-      "summary": "議案第76号「令和8年度丸森町工場団地造成事業特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第76号「令和8年度丸森町工場団地造成事業特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-34",
-      "level": "normal",
-      "summary": "議案第77号「令和8年度丸森町水道事業会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第77号「令和8年度丸森町水道事業会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-35",
-      "level": "normal",
-      "summary": "議案第78号「令和8年度丸森町下水道事業会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた議案第78号「令和8年度丸森町下水道事業会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-36",
-      "level": "normal",
-      "summary": "発議第4号「専決処分指定事項の一部改正について」。結果は原案可決です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた発議第4号「専決処分指定事項の一部改正について」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-6-item-37",
-      "level": "normal",
-      "summary": "番号なし「丸森町議会改革等調査特別委員会中間報告について」。結果は報告です。",
-      "body": "令和8年第6回丸森町議会定例会で扱われた番号なし「丸森町議会改革等調査特別委員会中間報告について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261013_114854.pdf"
-    },
-    {
-      "bill_id": "r8-7-item-1",
-      "level": "normal",
-      "summary": "議案第79号「工事請負契約の締結について（8道改第13号 赤崎線歩道設置工事（1））」。結果は原案可決です。",
-      "body": "令和8年第7回丸森町議会臨時会で扱われた議案第79号「工事請負契約の締結について（8道改第13号 赤崎線歩道設置工事（1））」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf"
-    },
-    {
-      "bill_id": "r8-7-item-2",
-      "level": "normal",
-      "summary": "議案第80号「工事請負契約の締結について（8道改第14号 赤崎線歩道設置工事（2））」。結果は原案可決です。",
-      "body": "令和8年第7回丸森町議会臨時会で扱われた議案第80号「工事請負契約の締結について（8道改第14号 赤崎線歩道設置工事（2））」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf"
-    },
-    {
-      "bill_id": "r8-7-item-3",
-      "level": "normal",
-      "summary": "議案第81号「工事請負契約の締結について（8道改第15号 赤崎線歩道設置工事（3））」。結果は原案可決です。",
-      "body": "令和8年第7回丸森町議会臨時会で扱われた議案第81号「工事請負契約の締結について（8道改第15号 赤崎線歩道設置工事（3））」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf"
-    },
-    {
-      "bill_id": "r8-7-item-4",
-      "level": "normal",
-      "summary": "議案第82号「工事請負契約の締結について（8総第1号 新川左岸緊急避難路整備工事）」。結果は原案可決です。",
-      "body": "令和8年第7回丸森町議会臨時会で扱われた議案第82号「工事請負契約の締結について（8総第1号 新川左岸緊急避難路整備工事）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf"
-    },
-    {
-      "bill_id": "r8-7-item-5",
-      "level": "normal",
-      "summary": "議案第83号「令和8年度丸森町一般会計補正予算（第4号）」。結果は原案可決です。",
-      "body": "令和8年第7回丸森町議会臨時会で扱われた議案第83号「令和8年度丸森町一般会計補正予算（第4号）」です。結果は原案可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_104440.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-3",
-      "member_name": "渡辺 政巳",
-      "faction": "無会派",
-      "topics": [
-        "企業ニーズをどのように捉えているのか",
-        "企業誘致を今後どのように取り組むのか",
-        "町内企業への支援・対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-3",
-      "member_name": "山本 明德",
-      "faction": "無会派",
-      "topics": [
-        "住宅の耐震改修の促進を"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-3",
-      "member_name": "船山 俊一",
-      "faction": "無会派",
-      "topics": [
-        "選ばれる町への地域戦略は"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-3",
-      "member_name": "板橋 勇",
-      "faction": "無会派",
-      "topics": [
-        "丸森病院について問う"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-3",
-      "member_name": "大槻 正儀",
-      "faction": "無会派",
-      "topics": [
-        "地区活性化と住民生活環境の向上に再注力を"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-3",
-      "member_name": "石井 央",
-      "faction": "無会派",
-      "topics": [
-        "自主財源の拡大策",
-        "児童生徒のクラブ活動の地域展開について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-3",
-      "member_name": "大槻 孝雄",
-      "faction": "無会派",
-      "topics": [
-        "猟友会支援は、クマ対策"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_110042.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "渡辺 政巳",
-      "faction": "無会派",
-      "topics": [
-        "まちづくりに当たり重要と考えていることは何か伺う",
-        "二瓶屋敷を寄付したいと言う申し出を何故受けなかったのか伺う",
-        "MIZBEステーションへの交通アクセスについて伺う"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "金森 裕之",
-      "faction": "無会派",
-      "topics": [
-        "保科町政16年の総括と今後のまちづくりは"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "船山 俊一",
-      "faction": "無会派",
-      "topics": [
-        "人口減少時代、まちをどう変えるか"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "石井 央",
-      "faction": "無会派",
-      "topics": [
-        "第六次丸森町総合計画推進への覚悟、リーダーシップ",
-        "児童生徒のため健全な学校教育の確立"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "中津川 かおり",
-      "faction": "無会派",
-      "topics": [
-        "東日本台風の教訓を生かした防災対策は"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "山本 明德",
-      "faction": "無会派",
-      "topics": [
-        "特別障害者手当の周知は"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "板橋 勇",
-      "faction": "無会派",
-      "topics": [
-        "公共下水道雨水幹線「寺沢川」改築工事の進捗状況を問う",
-        "学校給食センターの町内産食材納入について問う",
-        "入札制度を問う、また、改善策を問う"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-6",
-      "member_name": "大槻 孝雄",
-      "faction": "無会派",
-      "topics": [
-        "財政改革と若者に選ばれるまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.marumori.miyagi.jp/town/detail.php?content=836",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "渡辺 政巳",
-      "faction": "無会派",
-      "topics": [
-        "結婚相談所はなぜやめたのか伺う",
-        "丸森ファンネットはなぜやめたのか伺う",
-        "認証制度はなぜ取りやめたのか伺う",
-        "過疎代行銅谷線はなぜ取り下げたのか伺う"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "一條 功",
-      "faction": "無会派",
-      "topics": [
-        "学校給食センターにおける食材購入について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "金森 裕之",
-      "faction": "無会派",
-      "topics": [
-        "次世代につなぐまちづくりは",
-        "少子化社会における学校の在り方について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "大槻 孝雄",
-      "faction": "無会派",
-      "topics": [
-        "災害復旧後の町活性化策は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "中津川 かおり",
-      "faction": "無会派",
-      "topics": [
-        "道路維持管理に行政支援を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "船山 俊一",
-      "faction": "無会派",
-      "topics": [
-        "町なか周遊促進で地域経済活性化へ"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "山本 明德",
-      "faction": "無会派",
-      "topics": [
-        "骨髄移植ドナー候補者への財政支援を",
-        "加齢性難聴者への補聴器購入費用助成制度を創出せよ"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "八巻 眞由",
-      "faction": "無会派",
-      "topics": [
-        "「子育て支援日本一」公約の総括は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-8",
-      "member_name": "板橋 勇",
-      "faction": "無会派",
-      "topics": [
-        "財政調整基金を取り崩し、米農家に支援を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261207_091514.pdf",
-      "sort_order": 9
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "西岡 恵豊",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 2,
-      "name": "清野 宏和",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 3,
-      "name": "市川 由美",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 4,
-      "name": "八巻 眞由",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 5,
-      "name": "中津川 かおり",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 6,
-      "name": "大槻 孝雄",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 7,
-      "name": "金森 裕之",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 8,
-      "name": "山本 明德",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 9,
-      "name": "一條 功",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "渡辺 政巳",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 11,
-      "name": "石井 央",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 12,
-      "name": "板橋 勇",
-      "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 13,
-      "name": "船山 俊一",
-      "role": "副議長",
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    },
-    {
-      "seat_number": 14,
-      "name": "佐藤 吉市",
-      "role": "議長",
-      "faction": "無会派",
-      "source_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20261102_130944.pdf"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-teirei2",
+   "name": "令和8年第2回山元町議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-06-05",
+   "ends_on": "2026-06-12",
+   "status": "held",
+   "summary": "令和8年6月5日から12日まで開かれた定例会です。公式の議決結果一覧と議会だより第215号に掲載された報告・承認・議案・委員会提出議案・陳情等25件を掲載しています。4月の町長選挙で再選された橋元町長の二期目最初の定例会で、当初骨格予算への肉付けとなる一般会計補正予算などが可決されました。陳情第1号「令和7年度振興策要望書」は採択され、陳情第2〜6号は配付のみでした。議員別賛否の公式公表は確認できていないため、賛否表は作っていません。一般質問は7人・12項目で、メガソーラー計画への慎重な対処を求める質問では町長の反問権行使もありました。答弁要旨は議会だより第215号に掲載されていますが、縦書きPDFの抽出では正確に転記できないため未転記です（会議録は公表済み）。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "sort_order": 1
+  },
+  {
+   "id": "r8-rinji2",
+   "name": "令和8年第2回山元町議会臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-07-24",
+   "ends_on": "2026-07-24",
+   "status": "held",
+   "summary": "令和8年7月24日に開かれた臨時会です。公式の議決結果一覧に掲載された報告・議案・同意等4件を掲載しています。副町長の選任同意も行われました。一般質問はありません。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
+   "sort_order": 2
+  },
+  {
+   "id": "r8-teirei3",
+   "name": "令和8年第3回山元町議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-09-04",
+   "ends_on": "2026-09-25",
+   "status": "held",
+   "summary": "令和8年9月4日から25日まで開かれた定例会です。公式の議決結果一覧に掲載された報告・認定・議案・同意・委員会提出議案・議員提出議案・陳情等24件を掲載しています。令和7年度各種会計決算6件はすべて認定されました。本会議参考人質疑における侮辱発言等に関する問責決議（委発第2号）と、ツキノワグマ出没対策の強化等を求める意見書（議発第2号）が可決されました。選択的夫婦別姓制度の法制化を求める陳情第7号は総務民生常任委員会付託・閉会中の継続審査となりました。議員別賛否の公式公表は確認できていないため、賛否表は作っていません。一般質問は6人・9項目です。答弁要旨は議会だより第216号に掲載されていますが、縦書きPDFの抽出では正確に転記できないため未転記です。会議録は2026年12月21日時点で未掲載です。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "sort_order": 3
+  },
+  {
+   "id": "r8-teirei4",
+   "name": "令和8年第4回山元町議会定例会",
+   "kind": "定例会",
+   "starts_on": "2026-12-04",
+   "ends_on": "2026-12-11",
+   "status": "held",
+   "summary": "令和8年12月4日から11日まで開かれた定例会です。公式の議決結果一覧に掲載された議案・同意・委員会提出議案・陳情等21件を掲載しています。陳情第7号と陳情第8号（全国一律最低賃金の創設等を求める陳情）は常任委員会付託・閉会中の継続審査となりました。議員別賛否の公式公表は確認できていないため、賛否表は作っていません。一般質問は6人・11項目で、答弁要旨・会議録・議会だより次号は2026年12月21日時点で未公表のため、通告段階として掲載しています。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "sort_order": 4
+  },
+  {
+   "id": "r9-teirei1",
+   "name": "令和9年第1回山元町議会定例会（開催予定）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "summary": "開催予定の定例会です。公式サイトの開催予定ページに令和9年の日程は2026年12月21日時点で掲載されておらず、日程・議案等の資料は未公表のため掲載していません。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/site/gikai/276.html",
+   "sort_order": 5
+  }
+ ],
+ "bills": [
+  {
+   "id": "r8-teirei2-item-1",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "繰越明許費繰越計算書について",
+   "result": "報告",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-teirei2-item-2",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "山元町水道事業会計予算繰越計算書について",
+   "result": "報告",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-teirei2-item-3",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "山元町下水道事業会計予算繰越計算書について",
+   "result": "報告",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-teirei2-item-4",
+   "session_id": "r8-teirei2",
+   "number_label": "承認第3号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（山元町町税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-teirei2-item-5",
+   "session_id": "r8-teirei2",
+   "number_label": "承認第4号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（山元町国民健康保険税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-teirei2-item-6",
+   "session_id": "r8-teirei2",
+   "number_label": "承認第5号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（東日本大震災に伴う山元町国民健康保険税の減免に関する条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-teirei2-item-7",
+   "session_id": "r8-teirei2",
+   "number_label": "承認第6号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（山元町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-teirei2-item-8",
+   "session_id": "r8-teirei2",
+   "number_label": "承認第7号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（山元町地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-teirei2-item-9",
+   "session_id": "r8-teirei2",
+   "number_label": "承認第8号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（令和7年度山元町一般会計補正予算・専決第4号）",
+   "result": "承認",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-teirei2-item-10",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第20号",
+   "kind": "議案",
+   "title": "山元町介護保険条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-teirei2-item-11",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第21号",
+   "kind": "議案",
+   "title": "山元町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-teirei2-item-12",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第22号",
+   "kind": "議案",
+   "title": "山元町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-teirei2-item-13",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第23号",
+   "kind": "議案",
+   "title": "山元町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-teirei2-item-14",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第24号",
+   "kind": "議案",
+   "title": "山元町都市計画マスタープラン（立地適正化計画を含む）について",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-teirei2-item-15",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第25号",
+   "kind": "議案",
+   "title": "令和8年度山元町立山元中学校給食室備品購入事業に係る物品購入契約の締結について",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-teirei2-item-16",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第26号",
+   "kind": "議案",
+   "title": "令和8年度山元町一般会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-teirei2-item-17",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第27号",
+   "kind": "議案",
+   "title": "令和8年度山元町介護保険事業特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-teirei2-item-18",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第28号",
+   "kind": "議案",
+   "title": "令和8年度山元町下水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-teirei2-item-19",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第1号",
+   "kind": "陳情",
+   "title": "令和7年度振興策要望書",
+   "result": "採択",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-teirei2-item-20",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第2号",
+   "kind": "陳情",
+   "title": "東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情",
+   "result": "配付のみ",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-teirei2-item-21",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第3号",
+   "kind": "陳情",
+   "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出について陳情書",
+   "result": "配付のみ",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "r8-teirei2-item-22",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第4号",
+   "kind": "陳情",
+   "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
+   "result": "配付のみ",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "r8-teirei2-item-23",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第5号",
+   "kind": "陳情",
+   "title": "国民健康保険財政への定率国庫負担の増額を求める陳情書",
+   "result": "配付のみ",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "r8-teirei2-item-24",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第6号",
+   "kind": "陳情",
+   "title": "消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書",
+   "result": "配付のみ",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "r8-teirei2-item-25",
+   "session_id": "r8-teirei2",
+   "number_label": "委発第1号",
+   "kind": "委員会提出議案",
+   "title": "山元町議会委員会条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21596.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "r8-rinji2-item-1",
+   "session_id": "r8-rinji2",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "専決処分の報告について（工事請負契約金額の変更）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-rinji2-item-2",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第29号",
+   "kind": "議案",
+   "title": "令和8年度山元町一般会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-rinji2-item-3",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "令和8年度山元町水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-rinji2-item-4",
+   "session_id": "r8-rinji2",
+   "number_label": "同意第2号",
+   "kind": "同意",
+   "title": "副町長の選任につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-teirei3-item-1",
+   "session_id": "r8-teirei3",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "令和7年度決算山元町健全化判断比率について",
+   "result": "報告",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-teirei3-item-2",
+   "session_id": "r8-teirei3",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和7年度決算山元町公営企業資金不足比率について",
+   "result": "報告",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-teirei3-item-3",
+   "session_id": "r8-teirei3",
+   "number_label": "認定第1号",
+   "kind": "認定",
+   "title": "令和7年度山元町一般会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-teirei3-item-4",
+   "session_id": "r8-teirei3",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度山元町国民健康保険事業特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-teirei3-item-5",
+   "session_id": "r8-teirei3",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度山元町後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-teirei3-item-6",
+   "session_id": "r8-teirei3",
+   "number_label": "認定第4号",
+   "kind": "認定",
+   "title": "令和7年度山元町介護保険事業特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-teirei3-item-7",
+   "session_id": "r8-teirei3",
+   "number_label": "認定第5号",
+   "kind": "認定",
+   "title": "令和7年度山元町水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-teirei3-item-8",
+   "session_id": "r8-teirei3",
+   "number_label": "認定第6号",
+   "kind": "認定",
+   "title": "令和7年度山元町下水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-teirei3-item-9",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "令和8年度（債務）道改1号町戸花線道路改良工事請負契約の締結について",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-teirei3-item-10",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "令和8年度山元町立小学校移動式エアコン等購入事業に係る物品購入契約の締結について",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-teirei3-item-11",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "令和8年度山元町一般会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-teirei3-item-12",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "令和8年度山元町国民健康保険事業特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-teirei3-item-13",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "令和8年度山元町後期高齢者医療特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-teirei3-item-14",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "令和8年度山元町介護保険事業特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-teirei3-item-15",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "令和8年度山元町水道事業会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-teirei3-item-16",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "令和8年度山元町下水道事業会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-teirei3-item-17",
+   "session_id": "r8-teirei3",
+   "number_label": "同意第3号",
+   "kind": "同意",
+   "title": "固定資産評価員の選任につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-teirei3-item-18",
+   "session_id": "r8-teirei3",
+   "number_label": "同意第4号",
+   "kind": "同意",
+   "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-teirei3-item-19",
+   "session_id": "r8-teirei3",
+   "number_label": "同意第5号",
+   "kind": "同意",
+   "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-teirei3-item-20",
+   "session_id": "r8-teirei3",
+   "number_label": "同意第6号",
+   "kind": "同意",
+   "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-teirei3-item-21",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "令和8年度（債務）農施1号（防災ため池整備）渋沢溜池改修工事請負契約の締結について",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "r8-teirei3-item-22",
+   "session_id": "r8-teirei3",
+   "number_label": "委発第2号",
+   "kind": "委員会提出議案",
+   "title": "本会議参考人質疑における侮辱発言等に関する問責決議",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "r8-teirei3-item-23",
+   "session_id": "r8-teirei3",
+   "number_label": "議発第2号",
+   "kind": "議員提出議案",
+   "title": "ツキノワグマ出没対策の強化及び住民安全確保に関する支援を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "r8-teirei3-item-24",
+   "session_id": "r8-teirei3",
+   "number_label": "陳情第7号",
+   "kind": "陳情",
+   "title": "選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書",
+   "result": "総務民生常任委員会付託・閉会中の継続審査",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "r8-teirei4-item-1",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-teirei4-item-2",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "山元町職員の給与に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-teirei4-item-3",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-teirei4-item-4",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "山元町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-teirei4-item-5",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "山元町公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-teirei4-item-6",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "令和8年度（債務）山元町立小・中学校屋内運動場空調設備工事請負契約の締結について",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-teirei4-item-7",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "令和8年度山元町一般会計補正予算（第4号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-teirei4-item-8",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "令和8年度山元町国民健康保険事業特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-teirei4-item-9",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "令和8年度山元町介護保険事業特別会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-teirei4-item-10",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "令和8年度山元町水道事業会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-teirei4-item-11",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "令和8年度山元町下水道事業会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-teirei4-item-12",
+   "session_id": "r8-teirei4",
+   "number_label": "同意第7号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-teirei4-item-13",
+   "session_id": "r8-teirei4",
+   "number_label": "同意第8号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-teirei4-item-14",
+   "session_id": "r8-teirei4",
+   "number_label": "同意第9号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-teirei4-item-15",
+   "session_id": "r8-teirei4",
+   "number_label": "同意第10号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-teirei4-item-16",
+   "session_id": "r8-teirei4",
+   "number_label": "同意第11号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-teirei4-item-17",
+   "session_id": "r8-teirei4",
+   "number_label": "同意第12号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-teirei4-item-18",
+   "session_id": "r8-teirei4",
+   "number_label": "同意第13号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-teirei4-item-19",
+   "session_id": "r8-teirei4",
+   "number_label": "委発第3号",
+   "kind": "委員会提出議案",
+   "title": "山元町議会の個人情報の保護に関する条例の一部を改正する条例",
+   "result": "可決",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-teirei4-item-20",
+   "session_id": "r8-teirei4",
+   "number_label": "陳情第7号",
+   "kind": "陳情",
+   "title": "選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書",
+   "result": "総務民生常任委員会付託・閉会中の継続審査",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-teirei4-item-21",
+   "session_id": "r8-teirei4",
+   "number_label": "陳情第8号",
+   "kind": "陳情",
+   "title": "全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書採択を求める陳情書の提出について",
+   "result": "産建教育常任委員会付託・閉会中の継続審査",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "r8-teirei2-item-1",
+   "level": "normal",
+   "summary": "報告第2号「繰越明許費繰越計算書について」。結果は報告です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた報告第2号「繰越明許費繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-2",
+   "level": "normal",
+   "summary": "報告第3号「山元町水道事業会計予算繰越計算書について」。結果は報告です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた報告第3号「山元町水道事業会計予算繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-3",
+   "level": "normal",
+   "summary": "報告第4号「山元町下水道事業会計予算繰越計算書について」。結果は報告です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた報告第4号「山元町下水道事業会計予算繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-4",
+   "level": "normal",
+   "summary": "承認第3号「専決処分の承認を求めることについて（山元町町税条例の一部を改正する条例）」。結果は承認です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた承認第3号「専決処分の承認を求めることについて（山元町町税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-5",
+   "level": "normal",
+   "summary": "承認第4号「専決処分の承認を求めることについて（山元町国民健康保険税条例の一部を改正する条例）」。結果は承認です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた承認第4号「専決処分の承認を求めることについて（山元町国民健康保険税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-6",
+   "level": "normal",
+   "summary": "承認第5号「専決処分の承認を求めることについて（東日本大震災に伴う山元町国民健康保険税の減免に関する条例の一部を改正する条例）」。結果は承認です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた承認第5号「専決処分の承認を求めることについて（東日本大震災に伴う山元町国民健康保険税の減免に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-7",
+   "level": "normal",
+   "summary": "承認第6号「専決処分の承認を求めることについて（山元町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）」。結果は承認です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた承認第6号「専決処分の承認を求めることについて（山元町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-8",
+   "level": "normal",
+   "summary": "承認第7号「専決処分の承認を求めることについて（山元町地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例）」。結果は承認です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた承認第7号「専決処分の承認を求めることについて（山元町地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-9",
+   "level": "normal",
+   "summary": "承認第8号「専決処分の承認を求めることについて（令和7年度山元町一般会計補正予算・専決第4号）」。結果は承認です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた承認第8号「専決処分の承認を求めることについて（令和7年度山元町一般会計補正予算・専決第4号）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-10",
+   "level": "normal",
+   "summary": "議案第20号「山元町介護保険条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第20号「山元町介護保険条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-11",
+   "level": "normal",
+   "summary": "議案第21号「山元町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第21号「山元町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-12",
+   "level": "normal",
+   "summary": "議案第22号「山元町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第22号「山元町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-13",
+   "level": "normal",
+   "summary": "議案第23号「山元町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第23号「山元町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-14",
+   "level": "normal",
+   "summary": "議案第24号「山元町都市計画マスタープラン（立地適正化計画を含む）について」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第24号「山元町都市計画マスタープラン（立地適正化計画を含む）について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-15",
+   "level": "normal",
+   "summary": "議案第25号「令和8年度山元町立山元中学校給食室備品購入事業に係る物品購入契約の締結について」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第25号「令和8年度山元町立山元中学校給食室備品購入事業に係る物品購入契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-16",
+   "level": "normal",
+   "summary": "議案第26号「令和8年度山元町一般会計補正予算（第1号）」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第26号「令和8年度山元町一般会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-17",
+   "level": "normal",
+   "summary": "議案第27号「令和8年度山元町介護保険事業特別会計補正予算（第1号）」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第27号「令和8年度山元町介護保険事業特別会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-18",
+   "level": "normal",
+   "summary": "議案第28号「令和8年度山元町下水道事業会計補正予算（第1号）」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた議案第28号「令和8年度山元町下水道事業会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-19",
+   "level": "normal",
+   "summary": "陳情第1号「令和7年度振興策要望書」。結果は採択です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた陳情第1号「令和7年度振興策要望書」です。結果は採択です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-20",
+   "level": "normal",
+   "summary": "陳情第2号「東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情」。結果は配付のみです。",
+   "body": "令和8年第2回山元町議会定例会で扱われた陳情第2号「東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-21",
+   "level": "normal",
+   "summary": "陳情第3号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について陳情書」。結果は配付のみです。",
+   "body": "令和8年第2回山元町議会定例会で扱われた陳情第3号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-22",
+   "level": "normal",
+   "summary": "陳情第4号「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」。結果は配付のみです。",
+   "body": "令和8年第2回山元町議会定例会で扱われた陳情第4号「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-23",
+   "level": "normal",
+   "summary": "陳情第5号「国民健康保険財政への定率国庫負担の増額を求める陳情書」。結果は配付のみです。",
+   "body": "令和8年第2回山元町議会定例会で扱われた陳情第5号「国民健康保険財政への定率国庫負担の増額を求める陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-24",
+   "level": "normal",
+   "summary": "陳情第6号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」。結果は配付のみです。",
+   "body": "令和8年第2回山元町議会定例会で扱われた陳情第6号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
+  },
+  {
+   "bill_id": "r8-teirei2-item-25",
+   "level": "normal",
+   "summary": "委発第1号「山元町議会委員会条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第2回山元町議会定例会で扱われた委発第1号「山元町議会委員会条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21596.pdf"
+  },
+  {
+   "bill_id": "r8-rinji2-item-1",
+   "level": "normal",
+   "summary": "報告第5号「専決処分の報告について（工事請負契約金額の変更）」。結果は可決です。",
+   "body": "令和8年第2回山元町議会臨時会で扱われた報告第5号「専決処分の報告について（工事請負契約金額の変更）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
+  },
+  {
+   "bill_id": "r8-rinji2-item-2",
+   "level": "normal",
+   "summary": "議案第29号「令和8年度山元町一般会計補正予算（第2号）」。結果は可決です。",
+   "body": "令和8年第2回山元町議会臨時会で扱われた議案第29号「令和8年度山元町一般会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
+  },
+  {
+   "bill_id": "r8-rinji2-item-3",
+   "level": "normal",
+   "summary": "議案第30号「令和8年度山元町水道事業会計補正予算（第1号）」。結果は可決です。",
+   "body": "令和8年第2回山元町議会臨時会で扱われた議案第30号「令和8年度山元町水道事業会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
+  },
+  {
+   "bill_id": "r8-rinji2-item-4",
+   "level": "normal",
+   "summary": "同意第2号「副町長の選任につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第2回山元町議会臨時会で扱われた同意第2号「副町長の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-1",
+   "level": "normal",
+   "summary": "報告第6号「令和7年度決算山元町健全化判断比率について」。結果は報告です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた報告第6号「令和7年度決算山元町健全化判断比率について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-2",
+   "level": "normal",
+   "summary": "報告第7号「令和7年度決算山元町公営企業資金不足比率について」。結果は報告です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた報告第7号「令和7年度決算山元町公営企業資金不足比率について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-3",
+   "level": "normal",
+   "summary": "認定第1号「令和7年度山元町一般会計歳入歳出決算認定について」。結果は認定です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた認定第1号「令和7年度山元町一般会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-4",
+   "level": "normal",
+   "summary": "認定第2号「令和7年度山元町国民健康保険事業特別会計歳入歳出決算認定について」。結果は認定です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた認定第2号「令和7年度山元町国民健康保険事業特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-5",
+   "level": "normal",
+   "summary": "認定第3号「令和7年度山元町後期高齢者医療特別会計歳入歳出決算認定について」。結果は認定です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた認定第3号「令和7年度山元町後期高齢者医療特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-6",
+   "level": "normal",
+   "summary": "認定第4号「令和7年度山元町介護保険事業特別会計歳入歳出決算認定について」。結果は認定です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた認定第4号「令和7年度山元町介護保険事業特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-7",
+   "level": "normal",
+   "summary": "認定第5号「令和7年度山元町水道事業会計決算認定について」。結果は認定です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた認定第5号「令和7年度山元町水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-8",
+   "level": "normal",
+   "summary": "認定第6号「令和7年度山元町下水道事業会計決算認定について」。結果は認定です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた認定第6号「令和7年度山元町下水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-9",
+   "level": "normal",
+   "summary": "議案第31号「令和8年度（債務）道改1号町戸花線道路改良工事請負契約の締結について」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第31号「令和8年度（債務）道改1号町戸花線道路改良工事請負契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-10",
+   "level": "normal",
+   "summary": "議案第32号「令和8年度山元町立小学校移動式エアコン等購入事業に係る物品購入契約の締結について」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第32号「令和8年度山元町立小学校移動式エアコン等購入事業に係る物品購入契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-11",
+   "level": "normal",
+   "summary": "議案第33号「令和8年度山元町一般会計補正予算（第3号）」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第33号「令和8年度山元町一般会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-12",
+   "level": "normal",
+   "summary": "議案第34号「令和8年度山元町国民健康保険事業特別会計補正予算（第1号）」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第34号「令和8年度山元町国民健康保険事業特別会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-13",
+   "level": "normal",
+   "summary": "議案第35号「令和8年度山元町後期高齢者医療特別会計補正予算（第1号）」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第35号「令和8年度山元町後期高齢者医療特別会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-14",
+   "level": "normal",
+   "summary": "議案第36号「令和8年度山元町介護保険事業特別会計補正予算（第2号）」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第36号「令和8年度山元町介護保険事業特別会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-15",
+   "level": "normal",
+   "summary": "議案第37号「令和8年度山元町水道事業会計補正予算（第2号）」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第37号「令和8年度山元町水道事業会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-16",
+   "level": "normal",
+   "summary": "議案第38号「令和8年度山元町下水道事業会計補正予算（第2号）」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第38号「令和8年度山元町下水道事業会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-17",
+   "level": "normal",
+   "summary": "同意第3号「固定資産評価員の選任につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた同意第3号「固定資産評価員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-18",
+   "level": "normal",
+   "summary": "同意第4号「固定資産評価審査委員会委員の選任につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた同意第4号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-19",
+   "level": "normal",
+   "summary": "同意第5号「固定資産評価審査委員会委員の選任につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた同意第5号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-20",
+   "level": "normal",
+   "summary": "同意第6号「固定資産評価審査委員会委員の選任につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた同意第6号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-21",
+   "level": "normal",
+   "summary": "議案第39号「令和8年度（債務）農施1号（防災ため池整備）渋沢溜池改修工事請負契約の締結について」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議案第39号「令和8年度（債務）農施1号（防災ため池整備）渋沢溜池改修工事請負契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-22",
+   "level": "normal",
+   "summary": "委発第2号「本会議参考人質疑における侮辱発言等に関する問責決議」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた委発第2号「本会議参考人質疑における侮辱発言等に関する問責決議」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-23",
+   "level": "normal",
+   "summary": "議発第2号「ツキノワグマ出没対策の強化及び住民安全確保に関する支援を求める意見書」。結果は可決です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた議発第2号「ツキノワグマ出没対策の強化及び住民安全確保に関する支援を求める意見書」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei3-item-24",
+   "level": "normal",
+   "summary": "陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」。結果は総務民生常任委員会付託・閉会中の継続審査です。",
+   "body": "令和8年第3回山元町議会定例会で扱われた陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」です。結果は総務民生常任委員会付託・閉会中の継続審査です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-1",
+   "level": "normal",
+   "summary": "議案第40号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第40号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-2",
+   "level": "normal",
+   "summary": "議案第41号「山元町職員の給与に関する条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第41号「山元町職員の給与に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-3",
+   "level": "normal",
+   "summary": "議案第42号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第42号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-4",
+   "level": "normal",
+   "summary": "議案第43号「山元町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第43号「山元町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-5",
+   "level": "normal",
+   "summary": "議案第44号「山元町公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第44号「山元町公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-6",
+   "level": "normal",
+   "summary": "議案第45号「令和8年度（債務）山元町立小・中学校屋内運動場空調設備工事請負契約の締結について」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第45号「令和8年度（債務）山元町立小・中学校屋内運動場空調設備工事請負契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-7",
+   "level": "normal",
+   "summary": "議案第46号「令和8年度山元町一般会計補正予算（第4号）」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第46号「令和8年度山元町一般会計補正予算（第4号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-8",
+   "level": "normal",
+   "summary": "議案第47号「令和8年度山元町国民健康保険事業特別会計補正予算（第2号）」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第47号「令和8年度山元町国民健康保険事業特別会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-9",
+   "level": "normal",
+   "summary": "議案第48号「令和8年度山元町介護保険事業特別会計補正予算（第3号）」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第48号「令和8年度山元町介護保険事業特別会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-10",
+   "level": "normal",
+   "summary": "議案第49号「令和8年度山元町水道事業会計補正予算（第3号）」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第49号「令和8年度山元町水道事業会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-11",
+   "level": "normal",
+   "summary": "議案第50号「令和8年度山元町下水道事業会計補正予算（第3号）」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた議案第50号「令和8年度山元町下水道事業会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-12",
+   "level": "normal",
+   "summary": "同意第7号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた同意第7号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-13",
+   "level": "normal",
+   "summary": "同意第8号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた同意第8号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-14",
+   "level": "normal",
+   "summary": "同意第9号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた同意第9号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-15",
+   "level": "normal",
+   "summary": "同意第10号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた同意第10号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-16",
+   "level": "normal",
+   "summary": "同意第11号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた同意第11号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-17",
+   "level": "normal",
+   "summary": "同意第12号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた同意第12号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-18",
+   "level": "normal",
+   "summary": "同意第13号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた同意第13号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-19",
+   "level": "normal",
+   "summary": "委発第3号「山元町議会の個人情報の保護に関する条例の一部を改正する条例」。結果は可決です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた委発第3号「山元町議会の個人情報の保護に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-20",
+   "level": "normal",
+   "summary": "陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」。結果は総務民生常任委員会付託・閉会中の継続審査です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」です。結果は総務民生常任委員会付託・閉会中の継続審査です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  },
+  {
+   "bill_id": "r8-teirei4-item-21",
+   "level": "normal",
+   "summary": "陳情第8号「全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書採択を求める陳情書の提出について」。結果は産建教育常任委員会付託・閉会中の継続審査です。",
+   "body": "令和8年第4回山元町議会定例会で扱われた陳情第8号「全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書採択を求める陳情書の提出について」です。結果は産建教育常任委員会付託・閉会中の継続審査です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "大和 晴美",
+   "faction": null,
+   "topics": [
+    "高齢者のワクチン接種管理について",
+    "町営住宅保証人の壁について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "渡邊 千恵美",
+   "faction": null,
+   "topics": [
+    "ゼロカーボンの取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "村野 里砂",
+   "faction": null,
+   "topics": [
+    "放課後児童クラブの利用環境整備について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "品堀 栄洋",
+   "faction": null,
+   "topics": [
+    "交通安全対策と関係法令の改正に伴う対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "岩佐 孝子",
+   "faction": null,
+   "topics": [
+    "町の魅力を発信し、来てみたくなるまちづくり",
+    "未来を担う人材育成を"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "遠藤 龍之",
+   "faction": null,
+   "topics": [
+    "障害福祉事業の取組について",
+    "学童保育事業の取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "齋藤 俊夫",
+   "faction": null,
+   "topics": [
+    "目指すまちづくりの共通理解について",
+    "果敢な施策による地域活性化について",
+    "メガソーラー計画の慎重な対処について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "大和 晴美",
+   "faction": null,
+   "topics": [
+    "学校内における冷水機設置について",
+    "空き家対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "村野 里砂",
+   "faction": null,
+   "topics": [
+    "子育て世代に選ばれるまちづくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "菊地 孝式",
+   "faction": null,
+   "topics": [
+    "カメムシ一斉防除の再開について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "竹内 和彦",
+   "faction": null,
+   "topics": [
+    "排水対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "遠藤 龍之",
+   "faction": null,
+   "topics": [
+    "財政問題について",
+    "介護保険制度の取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "齋藤 俊夫",
+   "faction": null,
+   "topics": [
+    "町長の公約実現について",
+    "公明正大なメガソーラー計画対処について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "岩佐 秀一",
+   "faction": null,
+   "topics": [
+    "既存町営住宅の管理運営について",
+    "東部地区の土地利活用促進対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "大和 晴美",
+   "faction": null,
+   "topics": [
+    "ラーケーション制度について",
+    "プレコンセプションケアの推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "丸子 直樹",
+   "faction": null,
+   "topics": [
+    "ふるさと納税の寄附額増加に向けた取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "日下 重紀",
+   "faction": null,
+   "topics": [
+    "本町独自の中小企業の振興策の強化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "遠藤 龍之",
+   "faction": null,
+   "topics": [
+    "町民の負担軽減対策について",
+    "アンダーパス対策について",
+    "外部業務委託の取組状況と対応は"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "齋藤 俊夫",
+   "faction": null,
+   "topics": [
+    "統制ある健全な組織運営について",
+    "信頼に足りる計画推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
+   "sort_order": 6
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "竹内 和彦",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 2,
+   "name": "村野 里砂",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 3,
+   "name": "遠藤 龍之",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 4,
+   "name": "丸子 直樹",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 5,
+   "name": "日下 重紀",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 6,
+   "name": "渡邊 千恵美",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 7,
+   "name": "菊地 孝式",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "品堀 栄洋",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 9,
+   "name": "岩佐 秀一",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 10,
+   "name": "齋藤 俊夫",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 11,
+   "name": "岩佐 孝子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 12,
+   "name": "大和 晴美",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  },
+  {
+   "seat_number": 13,
+   "name": "伊藤 貞悦",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
+  }
+ ]
 }
