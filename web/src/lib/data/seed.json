@@ -1,1731 +1,2345 @@
 {
- "sessions": [
-  {
-   "id": "r8-teirei2",
-   "name": "令和8年第2回山元町議会定例会",
-   "kind": "定例会",
-   "starts_on": "2026-06-05",
-   "ends_on": "2026-06-12",
-   "status": "held",
-   "summary": "令和8年6月5日から12日まで開かれた定例会です。公式の議決結果一覧と議会だより第215号に掲載された報告・承認・議案・委員会提出議案・陳情等25件を掲載しています。4月の町長選挙で再選された橋元町長の二期目最初の定例会で、当初骨格予算への肉付けとなる一般会計補正予算などが可決されました。陳情第1号「令和7年度振興策要望書」は採択され、陳情第2〜6号は配付のみでした。議員別賛否の公式公表は確認できていないため、賛否表は作っていません。一般質問は7人・12項目で、メガソーラー計画への慎重な対処を求める質問では町長の反問権行使もありました。答弁要旨は議会だより第215号に掲載されていますが、縦書きPDFの抽出では正確に転記できないため未転記です（会議録は公表済み）。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "sort_order": 1
-  },
-  {
-   "id": "r8-rinji2",
-   "name": "令和8年第2回山元町議会臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-07-24",
-   "ends_on": "2026-07-24",
-   "status": "held",
-   "summary": "令和8年7月24日に開かれた臨時会です。公式の議決結果一覧に掲載された報告・議案・同意等4件を掲載しています。副町長の選任同意も行われました。一般質問はありません。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
-   "sort_order": 2
-  },
-  {
-   "id": "r8-teirei3",
-   "name": "令和8年第3回山元町議会定例会",
-   "kind": "定例会",
-   "starts_on": "2026-09-04",
-   "ends_on": "2026-09-25",
-   "status": "held",
-   "summary": "令和8年9月4日から25日まで開かれた定例会です。公式の議決結果一覧に掲載された報告・認定・議案・同意・委員会提出議案・議員提出議案・陳情等24件を掲載しています。令和7年度各種会計決算6件はすべて認定されました。本会議参考人質疑における侮辱発言等に関する問責決議（委発第2号）と、ツキノワグマ出没対策の強化等を求める意見書（議発第2号）が可決されました。選択的夫婦別姓制度の法制化を求める陳情第7号は総務民生常任委員会付託・閉会中の継続審査となりました。議員別賛否の公式公表は確認できていないため、賛否表は作っていません。一般質問は6人・9項目です。答弁要旨は議会だより第216号に掲載されていますが、縦書きPDFの抽出では正確に転記できないため未転記です。会議録は2026年12月21日時点で未掲載です。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "sort_order": 3
-  },
-  {
-   "id": "r8-teirei4",
-   "name": "令和8年第4回山元町議会定例会",
-   "kind": "定例会",
-   "starts_on": "2026-12-04",
-   "ends_on": "2026-12-11",
-   "status": "held",
-   "summary": "令和8年12月4日から11日まで開かれた定例会です。公式の議決結果一覧に掲載された議案・同意・委員会提出議案・陳情等21件を掲載しています。陳情第7号と陳情第8号（全国一律最低賃金の創設等を求める陳情）は常任委員会付託・閉会中の継続審査となりました。議員別賛否の公式公表は確認できていないため、賛否表は作っていません。一般質問は6人・11項目で、答弁要旨・会議録・議会だより次号は2026年12月21日時点で未公表のため、通告段階として掲載しています。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "sort_order": 4
-  },
-  {
-   "id": "r9-teirei1",
-   "name": "令和9年第1回山元町議会定例会（開催予定）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "summary": "開催予定の定例会です。公式サイトの開催予定ページに令和9年の日程は2026年12月21日時点で掲載されておらず、日程・議案等の資料は未公表のため掲載していません。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/site/gikai/276.html",
-   "sort_order": 5
-  }
- ],
- "bills": [
-  {
-   "id": "r8-teirei2-item-1",
-   "session_id": "r8-teirei2",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "繰越明許費繰越計算書について",
-   "result": "報告",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-teirei2-item-2",
-   "session_id": "r8-teirei2",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "山元町水道事業会計予算繰越計算書について",
-   "result": "報告",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-teirei2-item-3",
-   "session_id": "r8-teirei2",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "山元町下水道事業会計予算繰越計算書について",
-   "result": "報告",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-teirei2-item-4",
-   "session_id": "r8-teirei2",
-   "number_label": "承認第3号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（山元町町税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-teirei2-item-5",
-   "session_id": "r8-teirei2",
-   "number_label": "承認第4号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（山元町国民健康保険税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-teirei2-item-6",
-   "session_id": "r8-teirei2",
-   "number_label": "承認第5号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（東日本大震災に伴う山元町国民健康保険税の減免に関する条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-teirei2-item-7",
-   "session_id": "r8-teirei2",
-   "number_label": "承認第6号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（山元町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-teirei2-item-8",
-   "session_id": "r8-teirei2",
-   "number_label": "承認第7号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（山元町地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-teirei2-item-9",
-   "session_id": "r8-teirei2",
-   "number_label": "承認第8号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度山元町一般会計補正予算・専決第4号）",
-   "result": "承認",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-teirei2-item-10",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第20号",
-   "kind": "議案",
-   "title": "山元町介護保険条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-teirei2-item-11",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第21号",
-   "kind": "議案",
-   "title": "山元町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-teirei2-item-12",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第22号",
-   "kind": "議案",
-   "title": "山元町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-teirei2-item-13",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第23号",
-   "kind": "議案",
-   "title": "山元町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-teirei2-item-14",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第24号",
-   "kind": "議案",
-   "title": "山元町都市計画マスタープラン（立地適正化計画を含む）について",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-teirei2-item-15",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第25号",
-   "kind": "議案",
-   "title": "令和8年度山元町立山元中学校給食室備品購入事業に係る物品購入契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-teirei2-item-16",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第26号",
-   "kind": "議案",
-   "title": "令和8年度山元町一般会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-teirei2-item-17",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第27号",
-   "kind": "議案",
-   "title": "令和8年度山元町介護保険事業特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-teirei2-item-18",
-   "session_id": "r8-teirei2",
-   "number_label": "議案第28号",
-   "kind": "議案",
-   "title": "令和8年度山元町下水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-teirei2-item-19",
-   "session_id": "r8-teirei2",
-   "number_label": "陳情第1号",
-   "kind": "陳情",
-   "title": "令和7年度振興策要望書",
-   "result": "採択",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-teirei2-item-20",
-   "session_id": "r8-teirei2",
-   "number_label": "陳情第2号",
-   "kind": "陳情",
-   "title": "東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情",
-   "result": "配付のみ",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-teirei2-item-21",
-   "session_id": "r8-teirei2",
-   "number_label": "陳情第3号",
-   "kind": "陳情",
-   "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出について陳情書",
-   "result": "配付のみ",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-teirei2-item-22",
-   "session_id": "r8-teirei2",
-   "number_label": "陳情第4号",
-   "kind": "陳情",
-   "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
-   "result": "配付のみ",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-teirei2-item-23",
-   "session_id": "r8-teirei2",
-   "number_label": "陳情第5号",
-   "kind": "陳情",
-   "title": "国民健康保険財政への定率国庫負担の増額を求める陳情書",
-   "result": "配付のみ",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-teirei2-item-24",
-   "session_id": "r8-teirei2",
-   "number_label": "陳情第6号",
-   "kind": "陳情",
-   "title": "消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書",
-   "result": "配付のみ",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-teirei2-item-25",
-   "session_id": "r8-teirei2",
-   "number_label": "委発第1号",
-   "kind": "委員会提出議案",
-   "title": "山元町議会委員会条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21596.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "r8-rinji2-item-1",
-   "session_id": "r8-rinji2",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "専決処分の報告について（工事請負契約金額の変更）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-rinji2-item-2",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "令和8年度山元町一般会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-rinji2-item-3",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "令和8年度山元町水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-rinji2-item-4",
-   "session_id": "r8-rinji2",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "副町長の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-teirei3-item-1",
-   "session_id": "r8-teirei3",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "令和7年度決算山元町健全化判断比率について",
-   "result": "報告",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-teirei3-item-2",
-   "session_id": "r8-teirei3",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度決算山元町公営企業資金不足比率について",
-   "result": "報告",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-teirei3-item-3",
-   "session_id": "r8-teirei3",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度山元町一般会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-teirei3-item-4",
-   "session_id": "r8-teirei3",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度山元町国民健康保険事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-teirei3-item-5",
-   "session_id": "r8-teirei3",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度山元町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-teirei3-item-6",
-   "session_id": "r8-teirei3",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度山元町介護保険事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-teirei3-item-7",
-   "session_id": "r8-teirei3",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度山元町水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-teirei3-item-8",
-   "session_id": "r8-teirei3",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度山元町下水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-teirei3-item-9",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "令和8年度（債務）道改1号町戸花線道路改良工事請負契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-teirei3-item-10",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "令和8年度山元町立小学校移動式エアコン等購入事業に係る物品購入契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-teirei3-item-11",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "令和8年度山元町一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-teirei3-item-12",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "令和8年度山元町国民健康保険事業特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-teirei3-item-13",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "令和8年度山元町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-teirei3-item-14",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "令和8年度山元町介護保険事業特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-teirei3-item-15",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和8年度山元町水道事業会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-teirei3-item-16",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和8年度山元町下水道事業会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-teirei3-item-17",
-   "session_id": "r8-teirei3",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "固定資産評価員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-teirei3-item-18",
-   "session_id": "r8-teirei3",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-teirei3-item-19",
-   "session_id": "r8-teirei3",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-teirei3-item-20",
-   "session_id": "r8-teirei3",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-teirei3-item-21",
-   "session_id": "r8-teirei3",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "令和8年度（債務）農施1号（防災ため池整備）渋沢溜池改修工事請負契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-teirei3-item-22",
-   "session_id": "r8-teirei3",
-   "number_label": "委発第2号",
-   "kind": "委員会提出議案",
-   "title": "本会議参考人質疑における侮辱発言等に関する問責決議",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-teirei3-item-23",
-   "session_id": "r8-teirei3",
-   "number_label": "議発第2号",
-   "kind": "議員提出議案",
-   "title": "ツキノワグマ出没対策の強化及び住民安全確保に関する支援を求める意見書",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-teirei3-item-24",
-   "session_id": "r8-teirei3",
-   "number_label": "陳情第7号",
-   "kind": "陳情",
-   "title": "選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書",
-   "result": "総務民生常任委員会付託・閉会中の継続審査",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-teirei4-item-1",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-teirei4-item-2",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "山元町職員の給与に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-teirei4-item-3",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-teirei4-item-4",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "山元町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-teirei4-item-5",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "山元町公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-teirei4-item-6",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "令和8年度（債務）山元町立小・中学校屋内運動場空調設備工事請負契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-teirei4-item-7",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "令和8年度山元町一般会計補正予算（第4号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-teirei4-item-8",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "令和8年度山元町国民健康保険事業特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-teirei4-item-9",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "令和8年度山元町介護保険事業特別会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-teirei4-item-10",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "令和8年度山元町水道事業会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-teirei4-item-11",
-   "session_id": "r8-teirei4",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "令和8年度山元町下水道事業会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-teirei4-item-12",
-   "session_id": "r8-teirei4",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-teirei4-item-13",
-   "session_id": "r8-teirei4",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-teirei4-item-14",
-   "session_id": "r8-teirei4",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-teirei4-item-15",
-   "session_id": "r8-teirei4",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-teirei4-item-16",
-   "session_id": "r8-teirei4",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-teirei4-item-17",
-   "session_id": "r8-teirei4",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-teirei4-item-18",
-   "session_id": "r8-teirei4",
-   "number_label": "同意第13号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-teirei4-item-19",
-   "session_id": "r8-teirei4",
-   "number_label": "委発第3号",
-   "kind": "委員会提出議案",
-   "title": "山元町議会の個人情報の保護に関する条例の一部を改正する条例",
-   "result": "可決",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-teirei4-item-20",
-   "session_id": "r8-teirei4",
-   "number_label": "陳情第7号",
-   "kind": "陳情",
-   "title": "選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書",
-   "result": "総務民生常任委員会付託・閉会中の継続審査",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-teirei4-item-21",
-   "session_id": "r8-teirei4",
-   "number_label": "陳情第8号",
-   "kind": "陳情",
-   "title": "全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書採択を求める陳情書の提出について",
-   "result": "産建教育常任委員会付託・閉会中の継続審査",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "r8-teirei2-item-1",
-   "level": "normal",
-   "summary": "報告第2号「繰越明許費繰越計算書について」。結果は報告です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた報告第2号「繰越明許費繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-2",
-   "level": "normal",
-   "summary": "報告第3号「山元町水道事業会計予算繰越計算書について」。結果は報告です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた報告第3号「山元町水道事業会計予算繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-3",
-   "level": "normal",
-   "summary": "報告第4号「山元町下水道事業会計予算繰越計算書について」。結果は報告です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた報告第4号「山元町下水道事業会計予算繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-4",
-   "level": "normal",
-   "summary": "承認第3号「専決処分の承認を求めることについて（山元町町税条例の一部を改正する条例）」。結果は承認です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた承認第3号「専決処分の承認を求めることについて（山元町町税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-5",
-   "level": "normal",
-   "summary": "承認第4号「専決処分の承認を求めることについて（山元町国民健康保険税条例の一部を改正する条例）」。結果は承認です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた承認第4号「専決処分の承認を求めることについて（山元町国民健康保険税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-6",
-   "level": "normal",
-   "summary": "承認第5号「専決処分の承認を求めることについて（東日本大震災に伴う山元町国民健康保険税の減免に関する条例の一部を改正する条例）」。結果は承認です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた承認第5号「専決処分の承認を求めることについて（東日本大震災に伴う山元町国民健康保険税の減免に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-7",
-   "level": "normal",
-   "summary": "承認第6号「専決処分の承認を求めることについて（山元町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）」。結果は承認です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた承認第6号「専決処分の承認を求めることについて（山元町復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-8",
-   "level": "normal",
-   "summary": "承認第7号「専決処分の承認を求めることについて（山元町地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例）」。結果は承認です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた承認第7号「専決処分の承認を求めることについて（山元町地方活力向上地域における固定資産税の特例に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-9",
-   "level": "normal",
-   "summary": "承認第8号「専決処分の承認を求めることについて（令和7年度山元町一般会計補正予算・専決第4号）」。結果は承認です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた承認第8号「専決処分の承認を求めることについて（令和7年度山元町一般会計補正予算・専決第4号）」です。結果は承認です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-10",
-   "level": "normal",
-   "summary": "議案第20号「山元町介護保険条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第20号「山元町介護保険条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-11",
-   "level": "normal",
-   "summary": "議案第21号「山元町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第21号「山元町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-12",
-   "level": "normal",
-   "summary": "議案第22号「山元町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第22号「山元町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-13",
-   "level": "normal",
-   "summary": "議案第23号「山元町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第23号「山元町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-14",
-   "level": "normal",
-   "summary": "議案第24号「山元町都市計画マスタープラン（立地適正化計画を含む）について」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第24号「山元町都市計画マスタープラン（立地適正化計画を含む）について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-15",
-   "level": "normal",
-   "summary": "議案第25号「令和8年度山元町立山元中学校給食室備品購入事業に係る物品購入契約の締結について」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第25号「令和8年度山元町立山元中学校給食室備品購入事業に係る物品購入契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-16",
-   "level": "normal",
-   "summary": "議案第26号「令和8年度山元町一般会計補正予算（第1号）」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第26号「令和8年度山元町一般会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-17",
-   "level": "normal",
-   "summary": "議案第27号「令和8年度山元町介護保険事業特別会計補正予算（第1号）」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第27号「令和8年度山元町介護保険事業特別会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-18",
-   "level": "normal",
-   "summary": "議案第28号「令和8年度山元町下水道事業会計補正予算（第1号）」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた議案第28号「令和8年度山元町下水道事業会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-19",
-   "level": "normal",
-   "summary": "陳情第1号「令和7年度振興策要望書」。結果は採択です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた陳情第1号「令和7年度振興策要望書」です。結果は採択です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-20",
-   "level": "normal",
-   "summary": "陳情第2号「東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情」。結果は配付のみです。",
-   "body": "令和8年第2回山元町議会定例会で扱われた陳情第2号「東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-21",
-   "level": "normal",
-   "summary": "陳情第3号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について陳情書」。結果は配付のみです。",
-   "body": "令和8年第2回山元町議会定例会で扱われた陳情第3号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-22",
-   "level": "normal",
-   "summary": "陳情第4号「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」。結果は配付のみです。",
-   "body": "令和8年第2回山元町議会定例会で扱われた陳情第4号「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-23",
-   "level": "normal",
-   "summary": "陳情第5号「国民健康保険財政への定率国庫負担の増額を求める陳情書」。結果は配付のみです。",
-   "body": "令和8年第2回山元町議会定例会で扱われた陳情第5号「国民健康保険財政への定率国庫負担の増額を求める陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-24",
-   "level": "normal",
-   "summary": "陳情第6号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」。結果は配付のみです。",
-   "body": "令和8年第2回山元町議会定例会で扱われた陳情第6号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」です。結果は配付のみです。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21410.pdf"
-  },
-  {
-   "bill_id": "r8-teirei2-item-25",
-   "level": "normal",
-   "summary": "委発第1号「山元町議会委員会条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第2回山元町議会定例会で扱われた委発第1号「山元町議会委員会条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21596.pdf"
-  },
-  {
-   "bill_id": "r8-rinji2-item-1",
-   "level": "normal",
-   "summary": "報告第5号「専決処分の報告について（工事請負契約金額の変更）」。結果は可決です。",
-   "body": "令和8年第2回山元町議会臨時会で扱われた報告第5号「専決処分の報告について（工事請負契約金額の変更）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
-  },
-  {
-   "bill_id": "r8-rinji2-item-2",
-   "level": "normal",
-   "summary": "議案第29号「令和8年度山元町一般会計補正予算（第2号）」。結果は可決です。",
-   "body": "令和8年第2回山元町議会臨時会で扱われた議案第29号「令和8年度山元町一般会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
-  },
-  {
-   "bill_id": "r8-rinji2-item-3",
-   "level": "normal",
-   "summary": "議案第30号「令和8年度山元町水道事業会計補正予算（第1号）」。結果は可決です。",
-   "body": "令和8年第2回山元町議会臨時会で扱われた議案第30号「令和8年度山元町水道事業会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
-  },
-  {
-   "bill_id": "r8-rinji2-item-4",
-   "level": "normal",
-   "summary": "同意第2号「副町長の選任につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第2回山元町議会臨時会で扱われた同意第2号「副町長の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21411.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-1",
-   "level": "normal",
-   "summary": "報告第6号「令和7年度決算山元町健全化判断比率について」。結果は報告です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた報告第6号「令和7年度決算山元町健全化判断比率について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-2",
-   "level": "normal",
-   "summary": "報告第7号「令和7年度決算山元町公営企業資金不足比率について」。結果は報告です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた報告第7号「令和7年度決算山元町公営企業資金不足比率について」です。結果は報告です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-3",
-   "level": "normal",
-   "summary": "認定第1号「令和7年度山元町一般会計歳入歳出決算認定について」。結果は認定です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた認定第1号「令和7年度山元町一般会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-4",
-   "level": "normal",
-   "summary": "認定第2号「令和7年度山元町国民健康保険事業特別会計歳入歳出決算認定について」。結果は認定です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた認定第2号「令和7年度山元町国民健康保険事業特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-5",
-   "level": "normal",
-   "summary": "認定第3号「令和7年度山元町後期高齢者医療特別会計歳入歳出決算認定について」。結果は認定です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた認定第3号「令和7年度山元町後期高齢者医療特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-6",
-   "level": "normal",
-   "summary": "認定第4号「令和7年度山元町介護保険事業特別会計歳入歳出決算認定について」。結果は認定です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた認定第4号「令和7年度山元町介護保険事業特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-7",
-   "level": "normal",
-   "summary": "認定第5号「令和7年度山元町水道事業会計決算認定について」。結果は認定です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた認定第5号「令和7年度山元町水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-8",
-   "level": "normal",
-   "summary": "認定第6号「令和7年度山元町下水道事業会計決算認定について」。結果は認定です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた認定第6号「令和7年度山元町下水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-9",
-   "level": "normal",
-   "summary": "議案第31号「令和8年度（債務）道改1号町戸花線道路改良工事請負契約の締結について」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第31号「令和8年度（債務）道改1号町戸花線道路改良工事請負契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-10",
-   "level": "normal",
-   "summary": "議案第32号「令和8年度山元町立小学校移動式エアコン等購入事業に係る物品購入契約の締結について」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第32号「令和8年度山元町立小学校移動式エアコン等購入事業に係る物品購入契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-11",
-   "level": "normal",
-   "summary": "議案第33号「令和8年度山元町一般会計補正予算（第3号）」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第33号「令和8年度山元町一般会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-12",
-   "level": "normal",
-   "summary": "議案第34号「令和8年度山元町国民健康保険事業特別会計補正予算（第1号）」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第34号「令和8年度山元町国民健康保険事業特別会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-13",
-   "level": "normal",
-   "summary": "議案第35号「令和8年度山元町後期高齢者医療特別会計補正予算（第1号）」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第35号「令和8年度山元町後期高齢者医療特別会計補正予算（第1号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-14",
-   "level": "normal",
-   "summary": "議案第36号「令和8年度山元町介護保険事業特別会計補正予算（第2号）」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第36号「令和8年度山元町介護保険事業特別会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-15",
-   "level": "normal",
-   "summary": "議案第37号「令和8年度山元町水道事業会計補正予算（第2号）」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第37号「令和8年度山元町水道事業会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-16",
-   "level": "normal",
-   "summary": "議案第38号「令和8年度山元町下水道事業会計補正予算（第2号）」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第38号「令和8年度山元町下水道事業会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-17",
-   "level": "normal",
-   "summary": "同意第3号「固定資産評価員の選任につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた同意第3号「固定資産評価員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-18",
-   "level": "normal",
-   "summary": "同意第4号「固定資産評価審査委員会委員の選任につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた同意第4号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-19",
-   "level": "normal",
-   "summary": "同意第5号「固定資産評価審査委員会委員の選任につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた同意第5号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-20",
-   "level": "normal",
-   "summary": "同意第6号「固定資産評価審査委員会委員の選任につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた同意第6号「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-21",
-   "level": "normal",
-   "summary": "議案第39号「令和8年度（債務）農施1号（防災ため池整備）渋沢溜池改修工事請負契約の締結について」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議案第39号「令和8年度（債務）農施1号（防災ため池整備）渋沢溜池改修工事請負契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-22",
-   "level": "normal",
-   "summary": "委発第2号「本会議参考人質疑における侮辱発言等に関する問責決議」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた委発第2号「本会議参考人質疑における侮辱発言等に関する問責決議」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-23",
-   "level": "normal",
-   "summary": "議発第2号「ツキノワグマ出没対策の強化及び住民安全確保に関する支援を求める意見書」。結果は可決です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた議発第2号「ツキノワグマ出没対策の強化及び住民安全確保に関する支援を求める意見書」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei3-item-24",
-   "level": "normal",
-   "summary": "陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」。結果は総務民生常任委員会付託・閉会中の継続審査です。",
-   "body": "令和8年第3回山元町議会定例会で扱われた陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」です。結果は総務民生常任委員会付託・閉会中の継続審査です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21806.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-1",
-   "level": "normal",
-   "summary": "議案第40号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第40号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-2",
-   "level": "normal",
-   "summary": "議案第41号「山元町職員の給与に関する条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第41号「山元町職員の給与に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-3",
-   "level": "normal",
-   "summary": "議案第42号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第42号「山元町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-4",
-   "level": "normal",
-   "summary": "議案第43号「山元町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第43号「山元町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-5",
-   "level": "normal",
-   "summary": "議案第44号「山元町公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第44号「山元町公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-6",
-   "level": "normal",
-   "summary": "議案第45号「令和8年度（債務）山元町立小・中学校屋内運動場空調設備工事請負契約の締結について」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第45号「令和8年度（債務）山元町立小・中学校屋内運動場空調設備工事請負契約の締結について」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-7",
-   "level": "normal",
-   "summary": "議案第46号「令和8年度山元町一般会計補正予算（第4号）」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第46号「令和8年度山元町一般会計補正予算（第4号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-8",
-   "level": "normal",
-   "summary": "議案第47号「令和8年度山元町国民健康保険事業特別会計補正予算（第2号）」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第47号「令和8年度山元町国民健康保険事業特別会計補正予算（第2号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-9",
-   "level": "normal",
-   "summary": "議案第48号「令和8年度山元町介護保険事業特別会計補正予算（第3号）」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第48号「令和8年度山元町介護保険事業特別会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-10",
-   "level": "normal",
-   "summary": "議案第49号「令和8年度山元町水道事業会計補正予算（第3号）」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第49号「令和8年度山元町水道事業会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-11",
-   "level": "normal",
-   "summary": "議案第50号「令和8年度山元町下水道事業会計補正予算（第3号）」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた議案第50号「令和8年度山元町下水道事業会計補正予算（第3号）」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-12",
-   "level": "normal",
-   "summary": "同意第7号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた同意第7号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-13",
-   "level": "normal",
-   "summary": "同意第8号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた同意第8号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-14",
-   "level": "normal",
-   "summary": "同意第9号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた同意第9号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-15",
-   "level": "normal",
-   "summary": "同意第10号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた同意第10号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-16",
-   "level": "normal",
-   "summary": "同意第11号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた同意第11号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-17",
-   "level": "normal",
-   "summary": "同意第12号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた同意第12号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-18",
-   "level": "normal",
-   "summary": "同意第13号「農業委員会委員の任命につき同意を求めることについて」。結果は同意です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた同意第13号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-19",
-   "level": "normal",
-   "summary": "委発第3号「山元町議会の個人情報の保護に関する条例の一部を改正する条例」。結果は可決です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた委発第3号「山元町議会の個人情報の保護に関する条例の一部を改正する条例」です。結果は可決です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-20",
-   "level": "normal",
-   "summary": "陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」。結果は総務民生常任委員会付託・閉会中の継続審査です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた陳情第7号「選択的夫婦別姓制度の法制化を求める意見書の採択を求める陳情書」です。結果は総務民生常任委員会付託・閉会中の継続審査です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  },
-  {
-   "bill_id": "r8-teirei4-item-21",
-   "level": "normal",
-   "summary": "陳情第8号「全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書採択を求める陳情書の提出について」。結果は産建教育常任委員会付託・閉会中の継続審査です。",
-   "body": "令和8年第4回山元町議会定例会で扱われた陳情第8号「全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書採択を求める陳情書の提出について」です。結果は産建教育常任委員会付託・閉会中の継続審査です。詳しい審議の経過は公式の議決結果一覧・議会だよりで確認できます。",
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22232.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-teirei2",
-   "member_name": "大和 晴美",
-   "faction": null,
-   "topics": [
-    "高齢者のワクチン接種管理について",
-    "町営住宅保証人の壁について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-teirei2",
-   "member_name": "渡邊 千恵美",
-   "faction": null,
-   "topics": [
-    "ゼロカーボンの取組について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-teirei2",
-   "member_name": "村野 里砂",
-   "faction": null,
-   "topics": [
-    "放課後児童クラブの利用環境整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-teirei2",
-   "member_name": "品堀 栄洋",
-   "faction": null,
-   "topics": [
-    "交通安全対策と関係法令の改正に伴う対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-teirei2",
-   "member_name": "岩佐 孝子",
-   "faction": null,
-   "topics": [
-    "町の魅力を発信し、来てみたくなるまちづくり",
-    "未来を担う人材育成を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-teirei2",
-   "member_name": "遠藤 龍之",
-   "faction": null,
-   "topics": [
-    "障害福祉事業の取組について",
-    "学童保育事業の取組について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-teirei2",
-   "member_name": "齋藤 俊夫",
-   "faction": null,
-   "topics": [
-    "目指すまちづくりの共通理解について",
-    "果敢な施策による地域活性化について",
-    "メガソーラー計画の慎重な対処について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/20989.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-teirei3",
-   "member_name": "大和 晴美",
-   "faction": null,
-   "topics": [
-    "学校内における冷水機設置について",
-    "空き家対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-teirei3",
-   "member_name": "村野 里砂",
-   "faction": null,
-   "topics": [
-    "子育て世代に選ばれるまちづくりについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-teirei3",
-   "member_name": "菊地 孝式",
-   "faction": null,
-   "topics": [
-    "カメムシ一斉防除の再開について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-teirei3",
-   "member_name": "竹内 和彦",
-   "faction": null,
-   "topics": [
-    "排水対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-teirei3",
-   "member_name": "遠藤 龍之",
-   "faction": null,
-   "topics": [
-    "財政問題について",
-    "介護保険制度の取組について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-teirei3",
-   "member_name": "齋藤 俊夫",
-   "faction": null,
-   "topics": [
-    "町長の公約実現について",
-    "公明正大なメガソーラー計画対処について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21713.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-teirei4",
-   "member_name": "岩佐 秀一",
-   "faction": null,
-   "topics": [
-    "既存町営住宅の管理運営について",
-    "東部地区の土地利活用促進対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-teirei4",
-   "member_name": "大和 晴美",
-   "faction": null,
-   "topics": [
-    "ラーケーション制度について",
-    "プレコンセプションケアの推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-teirei4",
-   "member_name": "丸子 直樹",
-   "faction": null,
-   "topics": [
-    "ふるさと納税の寄附額増加に向けた取組について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-teirei4",
-   "member_name": "日下 重紀",
-   "faction": null,
-   "topics": [
-    "本町独自の中小企業の振興策の強化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-teirei4",
-   "member_name": "遠藤 龍之",
-   "faction": null,
-   "topics": [
-    "町民の負担軽減対策について",
-    "アンダーパス対策について",
-    "外部業務委託の取組状況と対応は"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-teirei4",
-   "member_name": "齋藤 俊夫",
-   "faction": null,
-   "topics": [
-    "統制ある健全な組織運営について",
-    "信頼に足りる計画推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/22139.pdf",
-   "sort_order": 6
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "竹内 和彦",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 2,
-   "name": "村野 里砂",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 3,
-   "name": "遠藤 龍之",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 4,
-   "name": "丸子 直樹",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 5,
-   "name": "日下 重紀",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 6,
-   "name": "渡邊 千恵美",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 7,
-   "name": "菊地 孝式",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 8,
-   "name": "品堀 栄洋",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "岩佐 秀一",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 10,
-   "name": "齋藤 俊夫",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 11,
-   "name": "岩佐 孝子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 12,
-   "name": "大和 晴美",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  },
-  {
-   "seat_number": 13,
-   "name": "伊藤 貞悦",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.yamamoto.miyagi.jp/uploaded/attachment/21433.pdf"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-teirei14",
+      "name": "令和8年6月第14回亘理町議会定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "summary": "令和8年6月に開かれた定例会です（議決日は6月22日、会期の開始日は公式資料で未確認）。公式の審議結果表に掲載された議案・承認・報告・議発・委員会申出27件を掲載しています（議会だより第172号の提出議案24件に委員会申出3件を加えた数）。5月の町長選挙・町議会議員再選挙・補欠選挙を経て16名体制となり、新議長に佐藤正司氏が就きました。骨格予算への肉付けとなる一般会計補正予算（第2号）などが全会一致で可決されました。議員別賛否は公式審議結果表で公表されており、全件賛成15・反対0でした。一般質問は10人で、町立給食センターの衛生管理、町有地の無償貸与、ワクチン接種の情報提供などが取り上げられました。答弁要旨は議会だより第172号に掲載されていますが、縦書きPDFの抽出では正確に転記できないため未転記です。陳情等は議会だよりに7件掲載され、うち3件が委員会付託、残りは議員配付でした（番号は公式資料で未確認のため議案一覧には入れていません）。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "sort_order": 1
+    },
+    {
+      "id": "r8-rinji15",
+      "name": "令和8年7月第15回亘理町議会臨時会",
+      "kind": "臨時会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "summary": "令和8年7月に開かれた臨時会です（開催日は公式資料で未確認）。提出議案は副町長の選任1件で、千葉文彦副町長の再任が全会一致（賛成15・反対0）で同意されました。議員別賛否は議会だより第173号の採決状況一覧で公表されています。一般質問はありませんでした。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 2
+    },
+    {
+      "id": "r8-teirei16",
+      "name": "令和8年9月第16回亘理町議会定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "summary": "令和8年9月に開かれた定例会です（議決日は9月10日・18日、会期の開始日は公式資料で未確認）。公式の審議結果表に掲載された議案・諮問・報告・認定・陳情・委員会申出37件を掲載しています（議会だより第173号の提出議案34件に委員会申出3件を加えた数）。令和7年度決算11件はすべて全会一致で認定されました。議員別賛否は公式審議結果表で公表されており、意見が分かれたのは陳情2件で、学校施設を活用した放課後の居場所づくりに関する陳情第4号は賛成0・反対15、選択的夫婦別姓制度の法制化を求める陳情第7号は賛成5・反対10でいずれも不採択となりました。非核三原則の厳守を求める陳情第3号は全会一致で採択されました。一般質問は10人で、鳥の海エリアの全体像、公共施設の将来負担、AI活用と高齢者支援などが取り上げられました。答弁要旨は議会だより第173号に掲載されていますが、縦書きPDFの抽出では正確に転記できないため未転記です。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "sort_order": 3
+    },
+    {
+      "id": "r8-teirei17",
+      "name": "令和8年12月第17回亘理町議会定例会",
+      "kind": "定例会",
+      "starts_on": "2026-12-03",
+      "ends_on": "2026-12-10",
+      "status": "held",
+      "summary": "令和8年12月3日から10日まで開かれた定例会です（日程は議会だより第173号の予定表記、一般質問は12月8日・9日予定）。公式の提出議案資料に掲載された議案40件・報告2件の計42件を掲載していますが、審議結果表と議会だより第174号は2026年12月21日時点で公式サイトに未公表のため、結果はすべて「結果は公式サイトで未公表」とし、一般質問の質問者・項目も未掲載です。交流センター設置条例の新規制定、施設使用料の改定、農業委員会委員15名の任命などが提出されました。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "sort_order": 4
+    },
+    {
+      "id": "r9-teirei18",
+      "name": "令和9年3月第18回亘理町議会定例会（開催予定）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "summary": "令和9年3月に開催が予定される定例会です。日程・提出議案は公式サイトで未公表のため、予定としてのみ掲載しています。",
+      "source_url": "https://www.town.watari.miyagi.jp/council/",
+      "sort_order": 5
+    }
+  ],
+  "bills": [
+    {
+      "id": "r8-teirei14-item-1",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "亘理町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-teirei14-item-2",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "亘理町職員等の旅費に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-teirei14-item-3",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "亘理町立学校給食センター条例の一部を改正する条例",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-teirei14-item-4",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "訴えの提起について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-teirei14-item-5",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度亘理町一般会計補正予算（第2号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-teirei14-item-6",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "令和8年度亘理町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-teirei14-item-7",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "令和8年度亘理町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-teirei14-item-8",
+      "session_id": "r8-teirei14",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "令和8年度亘理町公共下水道事業会計補正予算（第1号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-teirei14-item-9",
+      "session_id": "r8-teirei14",
+      "number_label": "承認第1号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（亘理町地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）",
+      "result": "原案承認（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-teirei14-item-10",
+      "session_id": "r8-teirei14",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（亘理町国民健康保険税条例の一部を改正する条例）",
+      "result": "原案承認（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-teirei14-item-11",
+      "session_id": "r8-teirei14",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（東日本大震災による被災者に対する亘理町国民健康保険税の減免に関する条例の一部を改正する条例）",
+      "result": "原案承認（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-teirei14-item-12",
+      "session_id": "r8-teirei14",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度亘理町一般会計補正予算（第9号））",
+      "result": "原案承認（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-teirei14-item-13",
+      "session_id": "r8-teirei14",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度亘理町国民健康保険特別会計補正予算（第4号））",
+      "result": "原案承認（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-teirei14-item-14",
+      "session_id": "r8-teirei14",
+      "number_label": "承認第6号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度亘理町後期高齢者医療特別会計補正予算（第3号））",
+      "result": "原案承認（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-teirei14-item-15",
+      "session_id": "r8-teirei14",
+      "number_label": "承認第7号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度亘理町工業用地等造成事業特別会計補正予算（第2号））",
+      "result": "原案承認（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-teirei14-item-16",
+      "session_id": "r8-teirei14",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について（亘理町町税条例の一部を改正する条例）",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-teirei14-item-17",
+      "session_id": "r8-teirei14",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "専決処分の報告について（亘理町都市計画税条例の一部を改正する条例）",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-teirei14-item-18",
+      "session_id": "r8-teirei14",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "専決処分の報告について（工事請負変更契約）",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-teirei14-item-19",
+      "session_id": "r8-teirei14",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度亘理町一般会計予算繰越明許費繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-teirei14-item-20",
+      "session_id": "r8-teirei14",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度亘理町工業用地等造成事業特別会計予算繰越明許費繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-teirei14-item-21",
+      "session_id": "r8-teirei14",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度亘理町水道事業会計予算繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-teirei14-item-22",
+      "session_id": "r8-teirei14",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度亘理町公共下水道事業会計予算繰越計算書について",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-teirei14-item-23",
+      "session_id": "r8-teirei14",
+      "number_label": "議発第3号",
+      "kind": "議発",
+      "title": "亘理町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-teirei14-item-24",
+      "session_id": "r8-teirei14",
+      "number_label": "議発第4号",
+      "kind": "議発",
+      "title": "町長の専決処分事項の追加指定について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-teirei14-item-25",
+      "session_id": "r8-teirei14",
+      "number_label": "委員会申出",
+      "kind": "申出",
+      "title": "委員会の閉会中の継続審査申出について",
+      "result": "決定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "r8-teirei14-item-26",
+      "session_id": "r8-teirei14",
+      "number_label": "委員会申出",
+      "kind": "申出",
+      "title": "委員会の閉会中の継続調査申出について",
+      "result": "決定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "r8-teirei14-item-27",
+      "session_id": "r8-teirei14",
+      "number_label": "委員会申出",
+      "kind": "申出",
+      "title": "委員会の閉会中の先進地調査申出について",
+      "result": "決定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "r8-rinji15-item-1",
+      "session_id": "r8-rinji15",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "副町長の選任について",
+      "result": "原案同意（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-teirei16-item-1",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "亘理町地域福祉活動センター条例",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-teirei16-item-2",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-teirei16-item-3",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-teirei16-item-4",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "工事請負変更契約の締結について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-teirei16-item-5",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "公の施設における指定管理者の指定について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-teirei16-item-6",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和8年度亘理町一般会計補正予算（第3号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-teirei16-item-7",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度亘理町国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-teirei16-item-8",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度亘理町介護保険特別会計補正予算（第2号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-teirei16-item-9",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度わたり温泉鳥の海特別会計補正予算（第1号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-teirei16-item-10",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度亘理町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-teirei16-item-11",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度亘理町水道事業会計補正予算（第1号）",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-teirei16-item-12",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和7年度亘理町水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-teirei16-item-13",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和7年度亘理町公共下水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-teirei16-item-14",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-teirei16-item-15",
+      "session_id": "r8-teirei16",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "原案答申（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-teirei16-item-16",
+      "session_id": "r8-teirei16",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "原案答申（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-teirei16-item-17",
+      "session_id": "r8-teirei16",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "令和7年度亘理町健全化判断比率及び資金不足比率について",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-teirei16-item-18",
+      "session_id": "r8-teirei16",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和7年度亘理町水道事業会計の資金不足比率について",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-teirei16-item-19",
+      "session_id": "r8-teirei16",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "令和7年度亘理町公共下水道事業会計の資金不足比率について",
+      "result": "報告受理",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-teirei16-item-20",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度亘理町一般会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-teirei16-item-21",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度亘理町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-teirei16-item-22",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度亘理町奨学資金貸付特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-teirei16-item-23",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度亘理町土地取得特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-teirei16-item-24",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度亘理町介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-teirei16-item-25",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度亘理町介護認定審査会特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "r8-teirei16-item-26",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度わたり温泉鳥の海特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "r8-teirei16-item-27",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度亘理町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "r8-teirei16-item-28",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和7年度亘理町工業用地等造成事業特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "r8-teirei16-item-29",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第10号",
+      "kind": "認定",
+      "title": "令和7年度亘理町水道事業会計決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "r8-teirei16-item-30",
+      "session_id": "r8-teirei16",
+      "number_label": "認定第11号",
+      "kind": "認定",
+      "title": "令和7年度亘理町公共下水道事業会計決算認定について",
+      "result": "原案認定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "r8-teirei16-item-31",
+      "session_id": "r8-teirei16",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "教育委員会委員の任命について",
+      "result": "原案同意（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "r8-teirei16-item-32",
+      "session_id": "r8-teirei16",
+      "number_label": "陳情第3号",
+      "kind": "陳情",
+      "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出についての陳情",
+      "result": "採択（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "r8-teirei16-item-33",
+      "session_id": "r8-teirei16",
+      "number_label": "陳情第4号",
+      "kind": "陳情",
+      "title": "学校施設を活用した放課後の居場所づくりに関する先進自治体視察等についての陳情",
+      "result": "不採択（賛成0・反対15）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "r8-teirei16-item-34",
+      "session_id": "r8-teirei16",
+      "number_label": "陳情第7号",
+      "kind": "陳情",
+      "title": "選択的夫婦別姓制度の法制化を求める意見書採択を求める陳情",
+      "result": "不採択（賛成5・反対10）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "r8-teirei16-item-35",
+      "session_id": "r8-teirei16",
+      "number_label": "委員会申出",
+      "kind": "申出",
+      "title": "委員会の閉会中の継続審査申出について",
+      "result": "決定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "r8-teirei16-item-36",
+      "session_id": "r8-teirei16",
+      "number_label": "委員会申出",
+      "kind": "申出",
+      "title": "委員会の閉会中の継続調査申出について",
+      "result": "決定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "r8-teirei16-item-37",
+      "session_id": "r8-teirei16",
+      "number_label": "委員会申出",
+      "kind": "申出",
+      "title": "委員会の閉会中の先進地調査申出について",
+      "result": "決定（賛成15・反対0）",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "r8-teirei17-item-1",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "亘理町交流センター設置条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-teirei17-item-2",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "亘理町社会教育委員に関する条例等の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-teirei17-item-3",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "亘理町職員の給与に関する条例及び亘理町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-teirei17-item-4",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "亘理町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-teirei17-item-5",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "亘理町町税条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-teirei17-item-6",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "亘理町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-teirei17-item-7",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "亘理町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-teirei17-item-8",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "亘理町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-teirei17-item-9",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "亘理町荒浜漁港フィッシャリーナ条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-teirei17-item-10",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "わたり温泉鳥の海設置及び管理に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-teirei17-item-11",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "亘理町自転車等駐車場条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-teirei17-item-12",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "亘理町都市公園条例等の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-teirei17-item-13",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-teirei17-item-14",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "土地の取得について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-teirei17-item-15",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "公の施設における指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-teirei17-item-16",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "公の施設における指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-teirei17-item-17",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "公の施設における指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-teirei17-item-18",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "令和8年度亘理町一般会計補正予算（第4号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-teirei17-item-19",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "令和8年度亘理町国民健康保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-teirei17-item-20",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "令和8年度亘理町介護保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-teirei17-item-21",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "令和8年度わたり温泉鳥の海特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-teirei17-item-22",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "令和8年度亘理町後期高齢者医療特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-teirei17-item-23",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "令和8年度亘理町工業用地等造成事業特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-teirei17-item-24",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "令和8年度亘理町水道事業会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-teirei17-item-25",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "令和8年度亘理町公共下水道事業会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "r8-teirei17-item-26",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "r8-teirei17-item-27",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "r8-teirei17-item-28",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "r8-teirei17-item-29",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "r8-teirei17-item-30",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "r8-teirei17-item-31",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "r8-teirei17-item-32",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "r8-teirei17-item-33",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "r8-teirei17-item-34",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "r8-teirei17-item-35",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "r8-teirei17-item-36",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "r8-teirei17-item-37",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "r8-teirei17-item-38",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "r8-teirei17-item-39",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 39
+    },
+    {
+      "id": "r8-teirei17-item-40",
+      "session_id": "r8-teirei17",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 40
+    },
+    {
+      "id": "r8-teirei17-item-41",
+      "session_id": "r8-teirei17",
+      "number_label": "報告第15号",
+      "kind": "報告",
+      "title": "専決処分の報告について（亘理町上下水道事業の設置等に関する条例等の一部を改正する条例）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 41
+    },
+    {
+      "id": "r8-teirei17-item-42",
+      "session_id": "r8-teirei17",
+      "number_label": "報告第16号",
+      "kind": "報告",
+      "title": "専決処分の報告について（事故に係る和解について）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf",
+      "source_is_pdf": true,
+      "sort_order": 42
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "r8-teirei14-item-1",
+      "level": "normal",
+      "summary": "議案第33号「亘理町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第33号「亘理町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-2",
+      "level": "normal",
+      "summary": "議案第34号「亘理町職員等の旅費に関する条例の一部を改正する条例」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第34号「亘理町職員等の旅費に関する条例の一部を改正する条例」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-3",
+      "level": "normal",
+      "summary": "議案第35号「亘理町立学校給食センター条例の一部を改正する条例」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第35号「亘理町立学校給食センター条例の一部を改正する条例」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-4",
+      "level": "normal",
+      "summary": "議案第36号「訴えの提起について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第36号「訴えの提起について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-5",
+      "level": "normal",
+      "summary": "議案第37号「令和8年度亘理町一般会計補正予算（第2号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第37号「令和8年度亘理町一般会計補正予算（第2号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-6",
+      "level": "normal",
+      "summary": "議案第38号「令和8年度亘理町国民健康保険特別会計補正予算（第1号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第38号「令和8年度亘理町国民健康保険特別会計補正予算（第1号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-7",
+      "level": "normal",
+      "summary": "議案第39号「令和8年度亘理町介護保険特別会計補正予算（第1号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第39号「令和8年度亘理町介護保険特別会計補正予算（第1号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-8",
+      "level": "normal",
+      "summary": "議案第40号「令和8年度亘理町公共下水道事業会計補正予算（第1号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議案第40号「令和8年度亘理町公共下水道事業会計補正予算（第1号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-9",
+      "level": "normal",
+      "summary": "承認第1号「専決処分の承認を求めることについて（亘理町地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）」。結果は原案承認（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた承認第1号「専決処分の承認を求めることについて（亘理町地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）」です。結果は原案承認（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-10",
+      "level": "normal",
+      "summary": "承認第2号「専決処分の承認を求めることについて（亘理町国民健康保険税条例の一部を改正する条例）」。結果は原案承認（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた承認第2号「専決処分の承認を求めることについて（亘理町国民健康保険税条例の一部を改正する条例）」です。結果は原案承認（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-11",
+      "level": "normal",
+      "summary": "承認第3号「専決処分の承認を求めることについて（東日本大震災による被災者に対する亘理町国民健康保険税の減免に関する条例の一部を改正する条例）」。結果は原案承認（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた承認第3号「専決処分の承認を求めることについて（東日本大震災による被災者に対する亘理町国民健康保険税の減免に関する条例の一部を改正する条例）」です。結果は原案承認（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-12",
+      "level": "normal",
+      "summary": "承認第4号「専決処分の承認を求めることについて（令和7年度亘理町一般会計補正予算（第9号））」。結果は原案承認（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた承認第4号「専決処分の承認を求めることについて（令和7年度亘理町一般会計補正予算（第9号））」です。結果は原案承認（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-13",
+      "level": "normal",
+      "summary": "承認第5号「専決処分の承認を求めることについて（令和7年度亘理町国民健康保険特別会計補正予算（第4号））」。結果は原案承認（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた承認第5号「専決処分の承認を求めることについて（令和7年度亘理町国民健康保険特別会計補正予算（第4号））」です。結果は原案承認（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-14",
+      "level": "normal",
+      "summary": "承認第6号「専決処分の承認を求めることについて（令和7年度亘理町後期高齢者医療特別会計補正予算（第3号））」。結果は原案承認（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた承認第6号「専決処分の承認を求めることについて（令和7年度亘理町後期高齢者医療特別会計補正予算（第3号））」です。結果は原案承認（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-15",
+      "level": "normal",
+      "summary": "承認第7号「専決処分の承認を求めることについて（令和7年度亘理町工業用地等造成事業特別会計補正予算（第2号））」。結果は原案承認（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた承認第7号「専決処分の承認を求めることについて（令和7年度亘理町工業用地等造成事業特別会計補正予算（第2号））」です。結果は原案承認（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-16",
+      "level": "normal",
+      "summary": "報告第5号「専決処分の報告について（亘理町町税条例の一部を改正する条例）」。結果は報告受理です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた報告第5号「専決処分の報告について（亘理町町税条例の一部を改正する条例）」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-17",
+      "level": "normal",
+      "summary": "報告第6号「専決処分の報告について（亘理町都市計画税条例の一部を改正する条例）」。結果は報告受理です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた報告第6号「専決処分の報告について（亘理町都市計画税条例の一部を改正する条例）」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-18",
+      "level": "normal",
+      "summary": "報告第7号「専決処分の報告について（工事請負変更契約）」。結果は報告受理です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた報告第7号「専決処分の報告について（工事請負変更契約）」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-19",
+      "level": "normal",
+      "summary": "報告第8号「令和7年度亘理町一般会計予算繰越明許費繰越計算書について」。結果は報告受理です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた報告第8号「令和7年度亘理町一般会計予算繰越明許費繰越計算書について」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-20",
+      "level": "normal",
+      "summary": "報告第9号「令和7年度亘理町工業用地等造成事業特別会計予算繰越明許費繰越計算書について」。結果は報告受理です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた報告第9号「令和7年度亘理町工業用地等造成事業特別会計予算繰越明許費繰越計算書について」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-21",
+      "level": "normal",
+      "summary": "報告第10号「令和7年度亘理町水道事業会計予算繰越計算書について」。結果は報告受理です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた報告第10号「令和7年度亘理町水道事業会計予算繰越計算書について」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-22",
+      "level": "normal",
+      "summary": "報告第11号「令和7年度亘理町公共下水道事業会計予算繰越計算書について」。結果は報告受理です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた報告第11号「令和7年度亘理町公共下水道事業会計予算繰越計算書について」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-23",
+      "level": "normal",
+      "summary": "議発第3号「亘理町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議発第3号「亘理町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-24",
+      "level": "normal",
+      "summary": "議発第4号「町長の専決処分事項の追加指定について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた議発第4号「町長の専決処分事項の追加指定について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-25",
+      "level": "normal",
+      "summary": "委員会申出「委員会の閉会中の継続審査申出について」。結果は決定（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた委員会申出「委員会の閉会中の継続審査申出について」です。結果は決定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-26",
+      "level": "normal",
+      "summary": "委員会申出「委員会の閉会中の継続調査申出について」。結果は決定（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた委員会申出「委員会の閉会中の継続調査申出について」です。結果は決定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-teirei14-item-27",
+      "level": "normal",
+      "summary": "委員会申出「委員会の閉会中の先進地調査申出について」。結果は決定（賛成15・反対0）です。",
+      "body": "令和8年6月第14回亘理町議会定例会で扱われた委員会申出「委員会の閉会中の先進地調査申出について」です。結果は決定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260624_120647.pdf"
+    },
+    {
+      "bill_id": "r8-rinji15-item-1",
+      "level": "normal",
+      "summary": "議案第41号「副町長の選任について」。結果は原案同意（賛成15・反対0）です。",
+      "body": "令和8年7月第15回亘理町議会臨時会で扱われた議案第41号「副町長の選任について」です。結果は原案同意（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-1",
+      "level": "normal",
+      "summary": "議案第42号「亘理町地域福祉活動センター条例」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第42号「亘理町地域福祉活動センター条例」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-2",
+      "level": "normal",
+      "summary": "議案第43号「物品購入契約の締結について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第43号「物品購入契約の締結について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-3",
+      "level": "normal",
+      "summary": "議案第44号「物品購入契約の締結について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第44号「物品購入契約の締結について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-4",
+      "level": "normal",
+      "summary": "議案第45号「工事請負変更契約の締結について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第45号「工事請負変更契約の締結について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-5",
+      "level": "normal",
+      "summary": "議案第46号「公の施設における指定管理者の指定について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第46号「公の施設における指定管理者の指定について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-6",
+      "level": "normal",
+      "summary": "議案第47号「令和8年度亘理町一般会計補正予算（第3号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第47号「令和8年度亘理町一般会計補正予算（第3号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-7",
+      "level": "normal",
+      "summary": "議案第48号「令和8年度亘理町国民健康保険特別会計補正予算（第2号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第48号「令和8年度亘理町国民健康保険特別会計補正予算（第2号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-8",
+      "level": "normal",
+      "summary": "議案第49号「令和8年度亘理町介護保険特別会計補正予算（第2号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第49号「令和8年度亘理町介護保険特別会計補正予算（第2号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-9",
+      "level": "normal",
+      "summary": "議案第50号「令和8年度わたり温泉鳥の海特別会計補正予算（第1号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第50号「令和8年度わたり温泉鳥の海特別会計補正予算（第1号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-10",
+      "level": "normal",
+      "summary": "議案第51号「令和8年度亘理町後期高齢者医療特別会計補正予算（第1号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第51号「令和8年度亘理町後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-11",
+      "level": "normal",
+      "summary": "議案第52号「令和8年度亘理町水道事業会計補正予算（第1号）」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第52号「令和8年度亘理町水道事業会計補正予算（第1号）」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-12",
+      "level": "normal",
+      "summary": "議案第53号「令和7年度亘理町水道事業会計未処分利益剰余金の処分について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第53号「令和7年度亘理町水道事業会計未処分利益剰余金の処分について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-13",
+      "level": "normal",
+      "summary": "議案第54号「令和7年度亘理町公共下水道事業会計未処分利益剰余金の処分について」。結果は原案可決（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第54号「令和7年度亘理町公共下水道事業会計未処分利益剰余金の処分について」です。結果は原案可決（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-14",
+      "level": "normal",
+      "summary": "議案第55号「農業委員会委員の任命について」。結果は原案同意（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第55号「農業委員会委員の任命について」です。結果は原案同意（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-15",
+      "level": "normal",
+      "summary": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて」。結果は原案答申（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた諮問第1号「人権擁護委員の推薦につき意見を求めることについて」です。結果は原案答申（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-16",
+      "level": "normal",
+      "summary": "諮問第2号「人権擁護委員の推薦につき意見を求めることについて」。結果は原案答申（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた諮問第2号「人権擁護委員の推薦につき意見を求めることについて」です。結果は原案答申（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-17",
+      "level": "normal",
+      "summary": "報告第12号「令和7年度亘理町健全化判断比率及び資金不足比率について」。結果は報告受理です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた報告第12号「令和7年度亘理町健全化判断比率及び資金不足比率について」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-18",
+      "level": "normal",
+      "summary": "報告第13号「令和7年度亘理町水道事業会計の資金不足比率について」。結果は報告受理です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた報告第13号「令和7年度亘理町水道事業会計の資金不足比率について」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-19",
+      "level": "normal",
+      "summary": "報告第14号「令和7年度亘理町公共下水道事業会計の資金不足比率について」。結果は報告受理です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた報告第14号「令和7年度亘理町公共下水道事業会計の資金不足比率について」です。結果は報告受理です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-20",
+      "level": "normal",
+      "summary": "認定第1号「令和7年度亘理町一般会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第1号「令和7年度亘理町一般会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-21",
+      "level": "normal",
+      "summary": "認定第2号「令和7年度亘理町国民健康保険特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第2号「令和7年度亘理町国民健康保険特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-22",
+      "level": "normal",
+      "summary": "認定第3号「令和7年度亘理町奨学資金貸付特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第3号「令和7年度亘理町奨学資金貸付特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-23",
+      "level": "normal",
+      "summary": "認定第4号「令和7年度亘理町土地取得特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第4号「令和7年度亘理町土地取得特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-24",
+      "level": "normal",
+      "summary": "認定第5号「令和7年度亘理町介護保険特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第5号「令和7年度亘理町介護保険特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-25",
+      "level": "normal",
+      "summary": "認定第6号「令和7年度亘理町介護認定審査会特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第6号「令和7年度亘理町介護認定審査会特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-26",
+      "level": "normal",
+      "summary": "認定第7号「令和7年度わたり温泉鳥の海特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第7号「令和7年度わたり温泉鳥の海特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-27",
+      "level": "normal",
+      "summary": "認定第8号「令和7年度亘理町後期高齢者医療特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第8号「令和7年度亘理町後期高齢者医療特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-28",
+      "level": "normal",
+      "summary": "認定第9号「令和7年度亘理町工業用地等造成事業特別会計歳入歳出決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第9号「令和7年度亘理町工業用地等造成事業特別会計歳入歳出決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-29",
+      "level": "normal",
+      "summary": "認定第10号「令和7年度亘理町水道事業会計決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第10号「令和7年度亘理町水道事業会計決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-30",
+      "level": "normal",
+      "summary": "認定第11号「令和7年度亘理町公共下水道事業会計決算認定について」。結果は原案認定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた認定第11号「令和7年度亘理町公共下水道事業会計決算認定について」です。結果は原案認定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-31",
+      "level": "normal",
+      "summary": "議案第56号「教育委員会委員の任命について」。結果は原案同意（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた議案第56号「教育委員会委員の任命について」です。結果は原案同意（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-32",
+      "level": "normal",
+      "summary": "陳情第3号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出についての陳情」。結果は採択（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた陳情第3号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出についての陳情」です。結果は採択（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-33",
+      "level": "normal",
+      "summary": "陳情第4号「学校施設を活用した放課後の居場所づくりに関する先進自治体視察等についての陳情」。結果は不採択（賛成0・反対15）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた陳情第4号「学校施設を活用した放課後の居場所づくりに関する先進自治体視察等についての陳情」です。結果は不採択（賛成0・反対15）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-34",
+      "level": "normal",
+      "summary": "陳情第7号「選択的夫婦別姓制度の法制化を求める意見書採択を求める陳情」。結果は不採択（賛成5・反対10）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた陳情第7号「選択的夫婦別姓制度の法制化を求める意見書採択を求める陳情」です。結果は不採択（賛成5・反対10）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-35",
+      "level": "normal",
+      "summary": "委員会申出「委員会の閉会中の継続審査申出について」。結果は決定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた委員会申出「委員会の閉会中の継続審査申出について」です。結果は決定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-36",
+      "level": "normal",
+      "summary": "委員会申出「委員会の閉会中の継続調査申出について」。結果は決定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた委員会申出「委員会の閉会中の継続調査申出について」です。結果は決定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei16-item-37",
+      "level": "normal",
+      "summary": "委員会申出「委員会の閉会中の先進地調査申出について」。結果は決定（賛成15・反対0）です。",
+      "body": "令和8年9月第16回亘理町議会定例会で扱われた委員会申出「委員会の閉会中の先進地調査申出について」です。結果は決定（賛成15・反対0）です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260918_180120.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-1",
+      "level": "normal",
+      "summary": "議案第57号「亘理町交流センター設置条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第57号「亘理町交流センター設置条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-2",
+      "level": "normal",
+      "summary": "議案第58号「亘理町社会教育委員に関する条例等の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第58号「亘理町社会教育委員に関する条例等の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-3",
+      "level": "normal",
+      "summary": "議案第59号「亘理町職員の給与に関する条例及び亘理町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第59号「亘理町職員の給与に関する条例及び亘理町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-4",
+      "level": "normal",
+      "summary": "議案第60号「亘理町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第60号「亘理町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-5",
+      "level": "normal",
+      "summary": "議案第61号「亘理町町税条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第61号「亘理町町税条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-6",
+      "level": "normal",
+      "summary": "議案第62号「亘理町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第62号「亘理町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-7",
+      "level": "normal",
+      "summary": "議案第63号「亘理町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第63号「亘理町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-8",
+      "level": "normal",
+      "summary": "議案第64号「亘理町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第64号「亘理町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-9",
+      "level": "normal",
+      "summary": "議案第65号「亘理町荒浜漁港フィッシャリーナ条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第65号「亘理町荒浜漁港フィッシャリーナ条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-10",
+      "level": "normal",
+      "summary": "議案第66号「わたり温泉鳥の海設置及び管理に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第66号「わたり温泉鳥の海設置及び管理に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-11",
+      "level": "normal",
+      "summary": "議案第67号「亘理町自転車等駐車場条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第67号「亘理町自転車等駐車場条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-12",
+      "level": "normal",
+      "summary": "議案第68号「亘理町都市公園条例等の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第68号「亘理町都市公園条例等の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-13",
+      "level": "normal",
+      "summary": "議案第69号「物品購入契約の締結について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第69号「物品購入契約の締結について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-14",
+      "level": "normal",
+      "summary": "議案第70号「土地の取得について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第70号「土地の取得について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-15",
+      "level": "normal",
+      "summary": "議案第71号「公の施設における指定管理者の指定について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第71号「公の施設における指定管理者の指定について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-16",
+      "level": "normal",
+      "summary": "議案第72号「公の施設における指定管理者の指定について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第72号「公の施設における指定管理者の指定について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-17",
+      "level": "normal",
+      "summary": "議案第73号「公の施設における指定管理者の指定について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第73号「公の施設における指定管理者の指定について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-18",
+      "level": "normal",
+      "summary": "議案第74号「令和8年度亘理町一般会計補正予算（第4号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第74号「令和8年度亘理町一般会計補正予算（第4号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-19",
+      "level": "normal",
+      "summary": "議案第75号「令和8年度亘理町国民健康保険特別会計補正予算（第3号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第75号「令和8年度亘理町国民健康保険特別会計補正予算（第3号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-20",
+      "level": "normal",
+      "summary": "議案第76号「令和8年度亘理町介護保険特別会計補正予算（第3号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第76号「令和8年度亘理町介護保険特別会計補正予算（第3号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-21",
+      "level": "normal",
+      "summary": "議案第77号「令和8年度わたり温泉鳥の海特別会計補正予算（第2号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第77号「令和8年度わたり温泉鳥の海特別会計補正予算（第2号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-22",
+      "level": "normal",
+      "summary": "議案第78号「令和8年度亘理町後期高齢者医療特別会計補正予算（第2号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第78号「令和8年度亘理町後期高齢者医療特別会計補正予算（第2号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-23",
+      "level": "normal",
+      "summary": "議案第79号「令和8年度亘理町工業用地等造成事業特別会計補正予算（第1号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第79号「令和8年度亘理町工業用地等造成事業特別会計補正予算（第1号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-24",
+      "level": "normal",
+      "summary": "議案第80号「令和8年度亘理町水道事業会計補正予算（第2号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第80号「令和8年度亘理町水道事業会計補正予算（第2号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-25",
+      "level": "normal",
+      "summary": "議案第81号「令和8年度亘理町公共下水道事業会計補正予算（第2号）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第81号「令和8年度亘理町公共下水道事業会計補正予算（第2号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-26",
+      "level": "normal",
+      "summary": "議案第82号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第82号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-27",
+      "level": "normal",
+      "summary": "議案第83号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第83号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-28",
+      "level": "normal",
+      "summary": "議案第84号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第84号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-29",
+      "level": "normal",
+      "summary": "議案第85号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第85号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-30",
+      "level": "normal",
+      "summary": "議案第86号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第86号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-31",
+      "level": "normal",
+      "summary": "議案第87号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第87号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-32",
+      "level": "normal",
+      "summary": "議案第88号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第88号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-33",
+      "level": "normal",
+      "summary": "議案第89号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第89号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-34",
+      "level": "normal",
+      "summary": "議案第90号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第90号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-35",
+      "level": "normal",
+      "summary": "議案第91号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第91号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-36",
+      "level": "normal",
+      "summary": "議案第92号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第92号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-37",
+      "level": "normal",
+      "summary": "議案第93号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第93号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-38",
+      "level": "normal",
+      "summary": "議案第94号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第94号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-39",
+      "level": "normal",
+      "summary": "議案第95号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第95号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-40",
+      "level": "normal",
+      "summary": "議案第96号「農業委員会委員の任命について」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた議案第96号「農業委員会委員の任命について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-41",
+      "level": "normal",
+      "summary": "報告第15号「専決処分の報告について（亘理町上下水道事業の設置等に関する条例等の一部を改正する条例）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた報告第15号「専決処分の報告について（亘理町上下水道事業の設置等に関する条例等の一部を改正する条例）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    },
+    {
+      "bill_id": "r8-teirei17-item-42",
+      "level": "normal",
+      "summary": "報告第16号「専決処分の報告について（事故に係る和解について）」。結果は結果は公式サイトで未公表です。",
+      "body": "令和8年12月第17回亘理町議会定例会で扱われた報告第16号「専決処分の報告について（事故に係る和解について）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果表・議会だよりで確認できます。",
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261208_141654.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "鈴木 邦昭",
+      "faction": null,
+      "topics": [
+        "町立給食センターの衛生管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "高野 進",
+      "faction": null,
+      "topics": [
+        "町有地の無償貸与について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "大槻 和弘",
+      "faction": null,
+      "topics": [
+        "ゴミ集積所の未加入者の使用について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "増田 勝郎",
+      "faction": null,
+      "topics": [
+        "移住と子育て支援の充実について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "結城 喜和",
+      "faction": null,
+      "topics": [
+        "町内各施設の料金設定について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "鈴木 秀一",
+      "faction": null,
+      "topics": [
+        "タブレットの窓口活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "小野 明子",
+      "faction": null,
+      "topics": [
+        "ひきこもり・障がい者支援の状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "小野 一雄",
+      "faction": null,
+      "topics": [
+        "吉田体育館への卓球台5台整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "鈴木 花",
+      "faction": null,
+      "topics": [
+        "ワクチン接種の情報提供について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-teirei14",
+      "member_name": "大沼 克哉",
+      "faction": null,
+      "topics": [
+        "賑わい創出に向けた地域おこし協力隊の採用について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260729_163149.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "木村 満",
+      "faction": null,
+      "topics": [
+        "鳥の海エリアの全体像について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "高野 進",
+      "faction": null,
+      "topics": [
+        "町の花「さざんか」の管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "大沼 克哉",
+      "faction": null,
+      "topics": [
+        "公共施設の将来負担について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "鈴木 邦昭",
+      "faction": null,
+      "topics": [
+        "小・中学校の防火点検について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "大槻 和弘",
+      "faction": null,
+      "topics": [
+        "町内にある石碑の活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "佐藤 邦彦",
+      "faction": null,
+      "topics": [
+        "役員のなり手不足と行政区再編について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "増田 勝郎",
+      "faction": null,
+      "topics": [
+        "AI活用と高齢者支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "小野 明子",
+      "faction": null,
+      "topics": [
+        "5歳児健診導入の予定について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "鈴木 花",
+      "faction": null,
+      "topics": [
+        "農業を次世代につなぐ取り組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-teirei16",
+      "member_name": "清水谷 結香",
+      "faction": null,
+      "topics": [
+        "夏まつりへのシャトルバス運行について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.watari.miyagi.jp/common/img/content/content_20261028_142831.pdf",
+      "sort_order": 10
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "大槻 和弘",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 2,
+      "name": "高野 進",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 3,
+      "name": "結城 喜和",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 4,
+      "name": "鈴木 高行",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 5,
+      "name": "増田 勝郎",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 6,
+      "name": "佐藤 邦彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 7,
+      "name": "鈴木 秀一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 8,
+      "name": "小野 一雄",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 9,
+      "name": "鈴木 花",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 10,
+      "name": "小野 明子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 11,
+      "name": "木村 満",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 12,
+      "name": "安藤 美重子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 13,
+      "name": "清水谷 結香",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 14,
+      "name": "大沼 克哉",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 15,
+      "name": "鈴木 邦昭",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    },
+    {
+      "seat_number": 16,
+      "name": "佐藤 正司",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.watari.miyagi.jp/council/detail.php?content=128"
+    }
+  ]
 }
