@@ -1,7 +1,7 @@
-:root{--ink:#17202a;--muted:#36455a;--navy:#3d4a1f;--navy-dark:#293312;--accent:#8a5a00;--line:#6d7d8f;--bg:#fff;--panel:#eef0e0;--focus:#8a4b00}
+:root{--ink:#17202a;--muted:#36455a;--navy:#2e2a5c;--navy-dark:#1f1c42;--accent:#8a5a00;--line:#6d7d8f;--bg:#fff;--panel:#e9e8f4;--focus:#8a4b00}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
-a{color:#42570f;text-decoration:underline;text-underline-offset:2px}
+a{color:#3b3480;text-decoration:underline;text-underline-offset:2px}
 a:hover{color:var(--navy-dark)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 header.site{background:var(--navy);color:#fff;padding:14px 20px}

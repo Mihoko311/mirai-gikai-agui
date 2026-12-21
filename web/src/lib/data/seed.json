@@ -1,1277 +1,2018 @@
 {
   "sessions": [
     {
-      "id": "r8-jun",
-      "name": "令和8年6月利府町議会定例会",
+      "id": "r8-2",
+      "name": "令和8年第2回富谷市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-12",
+      "starts_on": "2026-06-12",
+      "ends_on": "2026-07-16",
       "status": "held",
-      "summary": "議案等29件（報告6件・承認1件・議案19件・請願3件）を掲載しています。一般質問は9人・18項目です。答弁要旨はりふ議会だより第202号に掲載されていますが、縦組みPDFの抽出が崩れて正確に転記できないため未転記です。議案第33号（一般会計補正予算）は賛成12・反対2で可決され、反対討論では移住体験用住宅のサウナ改修の必要性が問われました。その他の採決案件は賛成14・反対0で、議員別採決状況は議会だより第202号で公表されています。請願3件は常任委員会に付託され閉会中継続審査となりました。",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/gikai/1/5/8204.html",
+      "summary": "議案等27件（議案16件・承認10件・発議1件）を掲載しています。一般質問は12人・19項目です。答弁要旨はとみや議会だより第40号に掲載されていますが、縦組みPDFの抽出が崩れて正確に転記できないため未転記です。議員別採決状況は議会だより第40号で公表され、全件賛成16・反対0でした。否決・不認定はありません。陳情の件名・処理結果は公式資料から確定できないため掲載していません。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/information/2026/06/1e582116115c48bc50c284029c6bcf9eb5328c0b.html",
       "sort_order": 1
     },
     {
-      "id": "r8-sep",
-      "name": "令和8年9月利府町議会定例会",
+      "id": "r8-3",
+      "name": "令和8年第3回富谷市議会定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-11",
+      "starts_on": "2026-09-07",
+      "ends_on": "2026-09-25",
       "status": "held",
-      "summary": "議案等22件（報告4件・認定7件・議案11件）を掲載しています。一般質問は6人・15項目です。答弁要旨はりふ議会だより第203号に掲載されていますが、縦組みPDFの抽出が崩れて正確に転記できないため未転記です。令和7年度一般会計決算と国民健康保険特別会計決算の認定は賛成12・反対2、その他の採決案件は賛成14・反対0でした。議員別採決状況は議会だより第203号で公表されています。会議録は2026年12月21日時点で未公表のため、件名は議会だよりの表記によっています。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "summary": "議案等26件（議案15件・諮問4件・認定7件）を掲載しています。一般質問は12人・18項目です。答弁要旨はとみや議会だより第41号に掲載されていますが、縦組みPDFの抽出が崩れて正確に転記できないため未転記です。議員別採決状況は議会だより第41号で公表され、全件賛成16・反対0でした。否決・不認定はありません。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/information/2026/08/ad5b24269338cba297ff1c6ad3fcbed42779a779.html",
       "sort_order": 2
     },
     {
-      "id": "r8-dec",
-      "name": "令和8年12月利府町議会定例会",
+      "id": "r8-4",
+      "name": "令和8年第4回富谷市議会定例会",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-11-30",
+      "ends_on": "2026-12-14",
       "status": "held",
-      "summary": "令和8年12月定例会で児童館とスポーツ施設等の指定管理者指定が議決されたことが町の公式ページで確認できます。ただし2026年12月21日時点で、会期、審議日程表、一般質問通告一覧、会議録、議会だより12月定例会号はいずれも公式サイトで確認できないため、全議案・一般質問・採決状況は未公表として扱い、推定の議案は掲載していません。",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/kodomoshien/kodomokikaku/3/8729.html",
+      "summary": "議案等23件（議案22件・発議1件）を掲載しています。一般質問は14人・20項目で、議会だより次号が未発行のため通告段階です。議決結果は公式サイトで公表されていますが、議員別賛否は2026年12月21日時点で未公表です。否決・不認定はありません。陳情の件名・結果は公式資料で確認できないため掲載していません。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/information/2026/11/ef4b8e3c8e23555f507d08ada1cac01f2779228f.html",
       "sort_order": 3
     },
     {
-      "id": "r9-mar",
-      "name": "令和9年3月利府町議会定例会（開催予定）",
+      "id": "r9-1",
+      "name": "令和9年第1回富谷市議会定例会（開催予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "summary": "利府町議会の定例会は3月・6月・9月・12月に開催されます。令和9年3月定例会の具体的な会期は2026年12月21日時点で公式に確認できないため、開催予定としてのみ掲載し、資料は入れていません。",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/gikai/1/1/2920.html",
+      "summary": "定例会は年4回（2月・6月・9月・12月）と公式に説明されていますが、令和9年第1回定例会の具体的な会期は2026年12月21日時点で公式サイトに確認できないため、開催予定としてのみ掲載し、資料は入れていません。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/information/shisei/shigikai/nittei/",
       "sort_order": 4
     }
   ],
   "bills": [
     {
-      "id": "r8-jun-item-1",
-      "session_id": "r8-jun",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-1",
+      "session_id": "r8-2",
+      "number_label": "議案第1号",
+      "kind": "議案",
+      "title": "富谷市印鑑登録及び証明に関する条例の一部改正について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "r8-jun-item-2",
-      "session_id": "r8-jun",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "継続費繰越計算書について",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-2",
+      "session_id": "r8-2",
+      "number_label": "議案第2号",
+      "kind": "議案",
+      "title": "富谷市森林等における火入れの規制に関する条例の一部改正について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "r8-jun-item-3",
-      "session_id": "r8-jun",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "繰越明許費繰越計算書について",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-3",
+      "session_id": "r8-2",
+      "number_label": "議案第3号",
+      "kind": "議案",
+      "title": "富谷市水道事業の設置等に関する条例及び富谷市下水道事業の設置等に関する条例の一部改正について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "r8-jun-item-4",
-      "session_id": "r8-jun",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "事故繰越し繰越計算書について",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-4",
+      "session_id": "r8-2",
+      "number_label": "議案第4号",
+      "kind": "議案",
+      "title": "令和8年度富谷市一般会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "r8-jun-item-5",
-      "session_id": "r8-jun",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "水道事業会計予算繰越計算書について",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-5",
+      "session_id": "r8-2",
+      "number_label": "議案第5号",
+      "kind": "議案",
+      "title": "令和8年度富谷市市営墓地特別会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "r8-jun-item-6",
-      "session_id": "r8-jun",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "下水道事業会計予算繰越計算書について",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-6",
+      "session_id": "r8-2",
+      "number_label": "議案第6号",
+      "kind": "議案",
+      "title": "令和8年度富谷市国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "r8-jun-item-7",
-      "session_id": "r8-jun",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて",
-      "result": "原案承認（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-7",
+      "session_id": "r8-2",
+      "number_label": "議案第7号",
+      "kind": "議案",
+      "title": "令和8年度富谷市介護保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "r8-jun-item-8",
-      "session_id": "r8-jun",
-      "number_label": "議案第30号",
+      "id": "r8-2-item-8",
+      "session_id": "r8-2",
+      "number_label": "議案第8号",
       "kind": "議案",
-      "title": "利府町町税条例の一部を改正する条例",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "令和8年度富谷市下水道事業会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "r8-jun-item-9",
-      "session_id": "r8-jun",
-      "number_label": "議案第31号",
+      "id": "r8-2-item-9",
+      "session_id": "r8-2",
+      "number_label": "議案第9号",
       "kind": "議案",
-      "title": "利府町特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "令和8年度富谷市水道事業会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "r8-jun-item-10",
-      "session_id": "r8-jun",
-      "number_label": "議案第32号",
+      "id": "r8-2-item-10",
+      "session_id": "r8-2",
+      "number_label": "議案第10号",
       "kind": "議案",
-      "title": "利府町家庭的保育事業等の設備及び運営に関する基準を定める条例及び利府町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "r8-jun-item-11",
-      "session_id": "r8-jun",
-      "number_label": "議案第33号",
+      "id": "r8-2-item-11",
+      "session_id": "r8-2",
+      "number_label": "議案第11号",
       "kind": "議案",
-      "title": "令和8年度利府町一般会計補正予算",
-      "result": "原案可決（賛成12：反対2）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "r8-jun-item-12",
-      "session_id": "r8-jun",
-      "number_label": "議案第34号",
+      "id": "r8-2-item-12",
+      "session_id": "r8-2",
+      "number_label": "議案第12号",
       "kind": "議案",
-      "title": "令和8年度利府町国民健康保険特別会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "r8-jun-item-13",
-      "session_id": "r8-jun",
-      "number_label": "議案第35号",
+      "id": "r8-2-item-13",
+      "session_id": "r8-2",
+      "number_label": "議案第13号",
       "kind": "議案",
-      "title": "令和8年度利府町介護保険特別会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "r8-jun-item-14",
-      "session_id": "r8-jun",
-      "number_label": "議案第36号",
+      "id": "r8-2-item-14",
+      "session_id": "r8-2",
+      "number_label": "議案第14号",
       "kind": "議案",
-      "title": "令和8年度利府町水道事業会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "r8-jun-item-15",
-      "session_id": "r8-jun",
-      "number_label": "議案第37号",
+      "id": "r8-2-item-15",
+      "session_id": "r8-2",
+      "number_label": "議案第15号",
       "kind": "議案",
-      "title": "令和8年度利府町下水道事業会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "r8-jun-item-16",
-      "session_id": "r8-jun",
-      "number_label": "議案第38号",
+      "id": "r8-2-item-16",
+      "session_id": "r8-2",
+      "number_label": "議案第16号",
       "kind": "議案",
-      "title": "利府町の特定の事務を取り扱う郵便局の指定について",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "title": "農業委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "r8-jun-item-17",
-      "session_id": "r8-jun",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "監査委員の選任について",
-      "result": "同意（無記名投票、賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-17",
+      "session_id": "r8-2",
+      "number_label": "承認第1号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（富谷市税条例の一部を改正する条例）",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "r8-jun-item-18",
-      "session_id": "r8-jun",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-18",
+      "session_id": "r8-2",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（富谷市国民健康保険税条例の一部を改正する条例）",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "r8-jun-item-19",
-      "session_id": "r8-jun",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-19",
+      "session_id": "r8-2",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（富谷市地方活力向上地域における固定資産税の課税免除等に関する条例の一部を改正する条例）",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "r8-jun-item-20",
-      "session_id": "r8-jun",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-20",
+      "session_id": "r8-2",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（富谷市介護保険条例の一部を改正する条例）",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "r8-jun-item-21",
-      "session_id": "r8-jun",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-21",
+      "session_id": "r8-2",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度富谷市一般会計補正予算（第11号））",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "r8-jun-item-22",
-      "session_id": "r8-jun",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-22",
+      "session_id": "r8-2",
+      "number_label": "承認第6号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度富谷市市営墓地特別会計補正予算（第3号））",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "r8-jun-item-23",
-      "session_id": "r8-jun",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-23",
+      "session_id": "r8-2",
+      "number_label": "承認第7号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度富谷市国民健康保険特別会計補正予算（第5号））",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "r8-jun-item-24",
-      "session_id": "r8-jun",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-24",
+      "session_id": "r8-2",
+      "number_label": "承認第8号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度富谷市介護保険特別会計補正予算（第6号））",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "r8-jun-item-25",
-      "session_id": "r8-jun",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-25",
+      "session_id": "r8-2",
+      "number_label": "承認第9号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度富谷市後期高齢者医療特別会計補正予算（第3号））",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "r8-jun-item-26",
-      "session_id": "r8-jun",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "利府町農業委員会委員の任命について",
-      "result": "同意（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-26",
+      "session_id": "r8-2",
+      "number_label": "承認第10号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（令和7年度富谷市水道事業会計補正予算（第4号））",
+      "result": "原案承認（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "r8-jun-item-27",
-      "session_id": "r8-jun",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願",
-      "result": "議決なし（教育福祉常任委員会付託・閉会中継続審査）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "id": "r8-2-item-27",
+      "session_id": "r8-2",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "富谷市議会議員政治倫理条例施行規則の一部改正について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "r8-jun-item-28",
-      "session_id": "r8-jun",
-      "number_label": "請願第2号",
-      "kind": "請願",
-      "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
-      "result": "議決なし（総務企画常任委員会付託・閉会中継続審査）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "r8-jun-item-29",
-      "session_id": "r8-jun",
-      "number_label": "請願第3号",
-      "kind": "請願",
-      "title": "国民健康保険財政への定率国庫負担の増額を求める請願",
-      "result": "議決なし（総務企画常任委員会付託・閉会中継続審査）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "r8-sep-item-1",
-      "session_id": "r8-sep",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "専決処分",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-1",
+      "session_id": "r8-3",
+      "number_label": "議案第1号",
+      "kind": "議案",
+      "title": "富谷市監査委員条例の一部改正について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "r8-sep-item-2",
-      "session_id": "r8-sep",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "健全化判断比率及び資金不足比率",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-2",
+      "session_id": "r8-3",
+      "number_label": "議案第2号",
+      "kind": "議案",
+      "title": "富谷市立学校の設置に関する条例の一部改正について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "r8-sep-item-3",
-      "session_id": "r8-sep",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "放棄した債権の報告",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-3",
+      "session_id": "r8-3",
+      "number_label": "議案第3号",
+      "kind": "議案",
+      "title": "富谷市立幼稚園授業料徴収条例の廃止について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "r8-sep-item-4",
-      "session_id": "r8-sep",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "専決処分",
-      "result": "議決なし（報告のみ）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-4",
+      "session_id": "r8-3",
+      "number_label": "議案第4号",
+      "kind": "議案",
+      "title": "富谷市立幼稚園預かり保育条例の廃止について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "r8-sep-item-5",
-      "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度一般会計決算",
-      "result": "認定（賛成12：反対2）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-5",
+      "session_id": "r8-3",
+      "number_label": "議案第5号",
+      "kind": "議案",
+      "title": "富谷市立幼稚園運営審議会条例の廃止について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "r8-sep-item-6",
-      "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度国民健康保険特別会計決算",
-      "result": "認定（賛成12：反対2）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-6",
+      "session_id": "r8-3",
+      "number_label": "議案第6号",
+      "kind": "議案",
+      "title": "令和8年度富谷市一般会計補正予算（第2号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "r8-sep-item-7",
-      "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度介護保険特別会計決算",
-      "result": "認定（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-7",
+      "session_id": "r8-3",
+      "number_label": "議案第7号",
+      "kind": "議案",
+      "title": "令和8年度富谷市市営墓地特別会計補正予算（第2号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "r8-sep-item-8",
-      "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度後期高齢者医療特別会計決算",
-      "result": "認定（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-8",
+      "session_id": "r8-3",
+      "number_label": "議案第8号",
+      "kind": "議案",
+      "title": "令和8年度富谷市国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "r8-sep-item-9",
-      "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度町営墓地特別会計決算",
-      "result": "認定（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-9",
+      "session_id": "r8-3",
+      "number_label": "議案第9号",
+      "kind": "議案",
+      "title": "令和8年度富谷市介護保険特別会計補正予算（第2号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "r8-sep-item-10",
-      "session_id": "r8-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度水道事業会計決算",
-      "result": "認定（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-10",
+      "session_id": "r8-3",
+      "number_label": "議案第10号",
+      "kind": "議案",
+      "title": "令和8年度富谷市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "r8-sep-item-11",
-      "session_id": "r8-sep",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度下水道事業会計決算",
-      "result": "認定（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-11",
+      "session_id": "r8-3",
+      "number_label": "議案第11号",
+      "kind": "議案",
+      "title": "令和8年度富谷市下水道事業会計補正予算（第2号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "r8-sep-item-12",
-      "session_id": "r8-sep",
-      "number_label": "議案第49号",
+      "id": "r8-3-item-12",
+      "session_id": "r8-3",
+      "number_label": "議案第12号",
       "kind": "議案",
-      "title": "特別職職員で非常勤の報酬及び費用弁償に関する条例の改正",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "title": "財産の無償譲渡について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "r8-sep-item-13",
-      "session_id": "r8-sep",
-      "number_label": "議案第50号",
+      "id": "r8-3-item-13",
+      "session_id": "r8-3",
+      "number_label": "議案第13号",
       "kind": "議案",
-      "title": "利府町町営住宅条例の一部を改正する条例",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/40/R8kouhourifu10-6.pdf",
+      "title": "和解及び損害賠償額の決定について",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "r8-sep-item-14",
-      "session_id": "r8-sep",
-      "number_label": "議案第51号",
+      "id": "r8-3-item-14",
+      "session_id": "r8-3",
+      "number_label": "議案第14号",
       "kind": "議案",
-      "title": "令和8年度利府町一般会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "title": "教育委員会委員の任命につき同意を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "r8-sep-item-15",
-      "session_id": "r8-sep",
-      "number_label": "議案第52号",
+      "id": "r8-3-item-15",
+      "session_id": "r8-3",
+      "number_label": "議案第15号",
       "kind": "議案",
-      "title": "令和8年度利府町国民健康保険特別会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "title": "令和8年度富谷市一般会計補正予算（第3号）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "r8-sep-item-16",
-      "session_id": "r8-sep",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度利府町介護保険特別会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-16",
+      "session_id": "r8-3",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "r8-sep-item-17",
-      "session_id": "r8-sep",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "令和8年度利府町後期高齢者医療特別会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-17",
+      "session_id": "r8-3",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "r8-sep-item-18",
-      "session_id": "r8-sep",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和8年度利府町町営墓地特別会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-18",
+      "session_id": "r8-3",
+      "number_label": "諮問第3号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "r8-sep-item-19",
-      "session_id": "r8-sep",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "令和8年度利府町水道事業会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-19",
+      "session_id": "r8-3",
+      "number_label": "諮問第4号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
+      "result": "原案同意（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "r8-sep-item-20",
-      "session_id": "r8-sep",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和8年度利府町下水道事業会計補正予算",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-20",
+      "session_id": "r8-3",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度富谷市一般会計歳入歳出決算の認定について",
+      "result": "原案認定（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "r8-sep-item-21",
-      "session_id": "r8-sep",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "工事請負契約の締結",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-21",
+      "session_id": "r8-3",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度富谷市市営墓地特別会計歳入歳出決算の認定について",
+      "result": "原案認定（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "r8-sep-item-22",
-      "session_id": "r8-sep",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "和解について",
-      "result": "原案可決（賛成14：反対0）",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "id": "r8-3-item-22",
+      "session_id": "r8-3",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度富谷市国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
       "source_is_pdf": true,
       "sort_order": 22
+    },
+    {
+      "id": "r8-3-item-23",
+      "session_id": "r8-3",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度富谷市介護保険特別会計歳入歳出決算の認定について",
+      "result": "原案認定（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-3-item-24",
+      "session_id": "r8-3",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度富谷市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "原案認定（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-3-item-25",
+      "session_id": "r8-3",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度富谷市下水道事業会計利益処分及び決算の認定について",
+      "result": "原案認定（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "r8-3-item-26",
+      "session_id": "r8-3",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度富谷市水道事業会計利益処分及び決算の認定について",
+      "result": "原案認定（賛成16・反対0）",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "r8-4-item-1",
+      "session_id": "r8-4",
+      "number_label": "議案第1号",
+      "kind": "議案",
+      "title": "催促手数料の廃止に伴う関係条例の整備に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-4-item-2",
+      "session_id": "r8-4",
+      "number_label": "議案第2号",
+      "kind": "議案",
+      "title": "職員の給与に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-4-item-3",
+      "session_id": "r8-4",
+      "number_label": "議案第3号",
+      "kind": "議案",
+      "title": "議会議員の議員報酬，費用弁償及び期末手当に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-4-item-4",
+      "session_id": "r8-4",
+      "number_label": "議案第4号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-4-item-5",
+      "session_id": "r8-4",
+      "number_label": "議案第5号",
+      "kind": "議案",
+      "title": "富谷市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-4-item-6",
+      "session_id": "r8-4",
+      "number_label": "議案第6号",
+      "kind": "議案",
+      "title": "富谷市非常勤消防団員の定員，任免，給与，服務等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-4-item-7",
+      "session_id": "r8-4",
+      "number_label": "議案第7号",
+      "kind": "議案",
+      "title": "富谷市印鑑登録及び証明に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-4-item-8",
+      "session_id": "r8-4",
+      "number_label": "議案第8号",
+      "kind": "議案",
+      "title": "富谷市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-4-item-9",
+      "session_id": "r8-4",
+      "number_label": "議案第9号",
+      "kind": "議案",
+      "title": "富谷市心身障害者医療費の助成に関する条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-4-item-10",
+      "session_id": "r8-4",
+      "number_label": "議案第10号",
+      "kind": "議案",
+      "title": "富谷市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-4-item-11",
+      "session_id": "r8-4",
+      "number_label": "議案第11号",
+      "kind": "議案",
+      "title": "富谷市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-4-item-12",
+      "session_id": "r8-4",
+      "number_label": "議案第12号",
+      "kind": "議案",
+      "title": "富谷市企業立地促進条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-4-item-13",
+      "session_id": "r8-4",
+      "number_label": "議案第13号",
+      "kind": "議案",
+      "title": "令和8年度富谷市一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-4-item-14",
+      "session_id": "r8-4",
+      "number_label": "議案第14号",
+      "kind": "議案",
+      "title": "令和8年度富谷市市営墓地特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-4-item-15",
+      "session_id": "r8-4",
+      "number_label": "議案第15号",
+      "kind": "議案",
+      "title": "令和8年度富谷市国民健康保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-4-item-16",
+      "session_id": "r8-4",
+      "number_label": "議案第16号",
+      "kind": "議案",
+      "title": "令和8年度富谷市介護保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-4-item-17",
+      "session_id": "r8-4",
+      "number_label": "議案第17号",
+      "kind": "議案",
+      "title": "令和8年度富谷市下水道事業会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-4-item-18",
+      "session_id": "r8-4",
+      "number_label": "議案第18号",
+      "kind": "議案",
+      "title": "令和8年度富谷市水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-4-item-19",
+      "session_id": "r8-4",
+      "number_label": "議案第19号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-4-item-20",
+      "session_id": "r8-4",
+      "number_label": "議案第20号",
+      "kind": "議案",
+      "title": "富谷市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "原案同意",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-4-item-21",
+      "session_id": "r8-4",
+      "number_label": "議案第21号",
+      "kind": "議案",
+      "title": "市長及び副市長の給料の月額の特例に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-4-item-22",
+      "session_id": "r8-4",
+      "number_label": "議案第22号",
+      "kind": "議案",
+      "title": "令和8年度富谷市一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-4-item-23",
+      "session_id": "r8-4",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "富谷市議会の個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "r8-jun-item-1",
+      "bill_id": "r8-2-item-1",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた報告第3号「専決処分の報告について」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた報告第3号「専決処分の報告について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第1号「富谷市印鑑登録及び証明に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第1号「富谷市印鑑登録及び証明に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-2",
+      "bill_id": "r8-2-item-2",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた報告第4号「継続費繰越計算書について」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた報告第4号「継続費繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第2号「富谷市森林等における火入れの規制に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第2号「富谷市森林等における火入れの規制に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-3",
+      "bill_id": "r8-2-item-3",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた報告第5号「繰越明許費繰越計算書について」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた報告第5号「繰越明許費繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第3号「富谷市水道事業の設置等に関する条例及び富谷市下水道事業の設置等に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第3号「富谷市水道事業の設置等に関する条例及び富谷市下水道事業の設置等に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-4",
+      "bill_id": "r8-2-item-4",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた報告第6号「事故繰越し繰越計算書について」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた報告第6号「事故繰越し繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第4号「令和8年度富谷市一般会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第4号「令和8年度富谷市一般会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-5",
+      "bill_id": "r8-2-item-5",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた報告第7号「水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた報告第7号「水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第5号「令和8年度富谷市市営墓地特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第5号「令和8年度富谷市市営墓地特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-6",
+      "bill_id": "r8-2-item-6",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた報告第8号「下水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた報告第8号「下水道事業会計予算繰越計算書について」です。結果は議決なし（報告のみ）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第6号「令和8年度富谷市国民健康保険特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第6号「令和8年度富谷市国民健康保険特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-7",
+      "bill_id": "r8-2-item-7",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた承認第2号「専決処分の承認を求めることについて」です。結果は原案承認（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた承認第2号「専決処分の承認を求めることについて」です。結果は原案承認（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第7号「令和8年度富谷市介護保険特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第7号「令和8年度富谷市介護保険特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-8",
+      "bill_id": "r8-2-item-8",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第30号「利府町町税条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第30号「利府町町税条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第8号「令和8年度富谷市下水道事業会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第8号「令和8年度富谷市下水道事業会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-9",
+      "bill_id": "r8-2-item-9",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第31号「利府町特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第31号「利府町特定復興産業集積区域における固定資産税の課税免除に関する条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第9号「令和8年度富谷市水道事業会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第9号「令和8年度富谷市水道事業会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-10",
+      "bill_id": "r8-2-item-10",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第32号「利府町家庭的保育事業等の設備及び運営に関する基準を定める条例及び利府町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第32号「利府町家庭的保育事業等の設備及び運営に関する基準を定める条例及び利府町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 質疑では保育施設の基準変更の意味が問われ、町はA型基準や定員19人までであることなどを説明しました。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第10号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第10号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-11",
+      "bill_id": "r8-2-item-11",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第33号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成12：反対2）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第33号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成12：反対2）です。 反対討論では浅川紀明議員が移住体験用住宅のサウナ改修の必要性に納得できないと述べ、賛成討論では鈴木晴子議員が補正予算全体は適切に計上されておりサウナ改修のみを理由とする反対には賛同できないと述べました。議会だより第202号の採決状況一覧では反対は浅川紀明議員と高久時男議員です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第11号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第11号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-12",
+      "bill_id": "r8-2-item-12",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第34号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第34号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第12号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第12号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-13",
+      "bill_id": "r8-2-item-13",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第35号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第35号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第13号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第13号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-14",
+      "bill_id": "r8-2-item-14",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第36号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第36号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第14号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第14号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-15",
+      "bill_id": "r8-2-item-15",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第37号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第37号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第15号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第15号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-16",
+      "bill_id": "r8-2-item-16",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第38号「利府町の特定の事務を取り扱う郵便局の指定について」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第38号「利府町の特定の事務を取り扱う郵便局の指定について」です。結果は原案可決（賛成14：反対0）です。 質疑ではマイナンバーカード関係事務を郵便局に委託することについて、窓口混雑の緩和や利便性向上、町民への周知が取り上げられました。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた議案第16号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた議案第16号「農業委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-17",
+      "bill_id": "r8-2-item-17",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第39号「監査委員の選任について」です。結果は同意（無記名投票、賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第39号「監査委員の選任について」です。結果は同意（無記名投票、賛成14：反対0）です。 無記名投票で投票総数14票、有効投票14票、無効投票0票、賛成14票、反対0票でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第1号「専決処分の承認を求めることについて（富谷市税条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第1号「専決処分の承認を求めることについて（富谷市税条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-18",
+      "bill_id": "r8-2-item-18",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第40号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第40号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは庄司安伸氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第2号「専決処分の承認を求めることについて（富谷市国民健康保険税条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第2号「専決処分の承認を求めることについて（富谷市国民健康保険税条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-19",
+      "bill_id": "r8-2-item-19",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第41号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第41号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは渡邊 賢氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第3号「専決処分の承認を求めることについて（富谷市地方活力向上地域における固定資産税の課税免除等に関する条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第3号「専決処分の承認を求めることについて（富谷市地方活力向上地域における固定資産税の課税免除等に関する条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-20",
+      "bill_id": "r8-2-item-20",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第42号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第42号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは櫻井昭彦氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第4号「専決処分の承認を求めることについて（富谷市介護保険条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第4号「専決処分の承認を求めることについて（富谷市介護保険条例の一部を改正する条例）」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-21",
+      "bill_id": "r8-2-item-21",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第43号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第43号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは伊藤信一氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第5号「専決処分の承認を求めることについて（令和7年度富谷市一般会計補正予算（第11号））」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第5号「専決処分の承認を求めることについて（令和7年度富谷市一般会計補正予算（第11号））」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-22",
+      "bill_id": "r8-2-item-22",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第44号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第44号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは鈴木ハマ子氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第6号「専決処分の承認を求めることについて（令和7年度富谷市市営墓地特別会計補正予算（第3号））」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第6号「専決処分の承認を求めることについて（令和7年度富谷市市営墓地特別会計補正予算（第3号））」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-23",
+      "bill_id": "r8-2-item-23",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第45号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第45号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは赤間良一氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第7号「専決処分の承認を求めることについて（令和7年度富谷市国民健康保険特別会計補正予算（第5号））」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第7号「専決処分の承認を求めることについて（令和7年度富谷市国民健康保険特別会計補正予算（第5号））」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-24",
+      "bill_id": "r8-2-item-24",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第46号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第46号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは髙橋信博氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第8号「専決処分の承認を求めることについて（令和7年度富谷市介護保険特別会計補正予算（第6号））」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第8号「専決処分の承認を求めることについて（令和7年度富谷市介護保険特別会計補正予算（第6号））」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-25",
+      "bill_id": "r8-2-item-25",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第47号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第47号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは小幡康子氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第9号「専決処分の承認を求めることについて（令和7年度富谷市後期高齢者医療特別会計補正予算（第3号））」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第9号「専決処分の承認を求めることについて（令和7年度富谷市後期高齢者医療特別会計補正予算（第3号））」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-26",
+      "bill_id": "r8-2-item-26",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた議案第48号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた議案第48号「利府町農業委員会委員の任命について」です。結果は同意（賛成14：反対0）です。 任命に同意されたのは郷家百合子氏です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた承認第10号「専決処分の承認を求めることについて（令和7年度富谷市水道事業会計補正予算（第4号））」です。結果は原案承認（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた承認第10号「専決処分の承認を求めることについて（令和7年度富谷市水道事業会計補正予算（第4号））」です。結果は原案承認（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-27",
+      "bill_id": "r8-2-item-27",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた請願第1号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」です。結果は議決なし（教育福祉常任委員会付託・閉会中継続審査）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた請願第1号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」です。結果は議決なし（教育福祉常任委員会付託・閉会中継続審査）です。 紹介議員は金萬文雄議員です。質疑では具体的な措置を求める声があり、紹介議員は具体策は国や委員会での議論による旨を述べました。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第2回富谷市議会定例会で扱われた発議第1号「富谷市議会議員政治倫理条例施行規則の一部改正について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第2回富谷市議会定例会で扱われた発議第1号「富谷市議会議員政治倫理条例施行規則の一部改正について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a22c62fa8b146373801e010984628a29bf9ef4.pdf"
     },
     {
-      "bill_id": "r8-jun-item-28",
+      "bill_id": "r8-3-item-1",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた請願第2号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた請願第2号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第1号「富谷市監査委員条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第1号「富谷市監査委員条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-jun-item-29",
+      "bill_id": "r8-3-item-2",
       "level": "normal",
-      "summary": "令和8年6月利府町議会定例会で扱われた請願第3号「国民健康保険財政への定率国庫負担の増額を求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。",
-      "body": "令和8年6月利府町議会定例会で扱われた請願第3号「国民健康保険財政への定率国庫負担の増額を求める請願」です。結果は議決なし（総務企画常任委員会付託・閉会中継続審査）です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第2号「富谷市立学校の設置に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第2号「富谷市立学校の設置に関する条例の一部改正について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-1",
+      "bill_id": "r8-3-item-3",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた報告第9号「専決処分」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた報告第9号「専決処分」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第3号「富谷市立幼稚園授業料徴収条例の廃止について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第3号「富谷市立幼稚園授業料徴収条例の廃止について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-2",
+      "bill_id": "r8-3-item-4",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた報告第10号「健全化判断比率及び資金不足比率」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた報告第10号「健全化判断比率及び資金不足比率」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第4号「富谷市立幼稚園預かり保育条例の廃止について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第4号「富谷市立幼稚園預かり保育条例の廃止について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-3",
+      "bill_id": "r8-3-item-5",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた報告第11号「放棄した債権の報告」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた報告第11号「放棄した債権の報告」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第5号「富谷市立幼稚園運営審議会条例の廃止について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第5号「富谷市立幼稚園運営審議会条例の廃止について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-4",
+      "bill_id": "r8-3-item-6",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた報告第12号「専決処分」です。結果は議決なし（報告のみ）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた報告第12号「専決処分」です。結果は議決なし（報告のみ）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第6号「令和8年度富谷市一般会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第6号「令和8年度富谷市一般会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-5",
+      "bill_id": "r8-3-item-7",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた認定第1号「令和7年度一般会計決算」です。結果は認定（賛成12：反対2）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた認定第1号「令和7年度一般会計決算」です。結果は認定（賛成12：反対2）です。 反対2名がありましたが、反対議員の氏名は縦組みPDF抽出の崩れのため確定できておらず、会議録またはPDF目視での再確認対象です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第7号「令和8年度富谷市市営墓地特別会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第7号「令和8年度富谷市市営墓地特別会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-6",
+      "bill_id": "r8-3-item-8",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた認定第2号「令和7年度国民健康保険特別会計決算」です。結果は認定（賛成12：反対2）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた認定第2号「令和7年度国民健康保険特別会計決算」です。結果は認定（賛成12：反対2）です。 反対2名がありましたが、反対議員の氏名は縦組みPDF抽出の崩れのため確定できておらず、会議録またはPDF目視での再確認対象です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第8号「令和8年度富谷市国民健康保険特別会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第8号「令和8年度富谷市国民健康保険特別会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-7",
+      "bill_id": "r8-3-item-9",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた認定第3号「令和7年度介護保険特別会計決算」です。結果は認定（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた認定第3号「令和7年度介護保険特別会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第9号「令和8年度富谷市介護保険特別会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第9号「令和8年度富谷市介護保険特別会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-8",
+      "bill_id": "r8-3-item-10",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた認定第4号「令和7年度後期高齢者医療特別会計決算」です。結果は認定（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた認定第4号「令和7年度後期高齢者医療特別会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第10号「令和8年度富谷市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第10号「令和8年度富谷市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-9",
+      "bill_id": "r8-3-item-11",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた認定第5号「令和7年度町営墓地特別会計決算」です。結果は認定（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた認定第5号「令和7年度町営墓地特別会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第11号「令和8年度富谷市下水道事業会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第11号「令和8年度富谷市下水道事業会計補正予算（第2号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-10",
+      "bill_id": "r8-3-item-12",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた認定第6号「令和7年度水道事業会計決算」です。結果は認定（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた認定第6号「令和7年度水道事業会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第12号「財産の無償譲渡について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第12号「財産の無償譲渡について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-11",
+      "bill_id": "r8-3-item-13",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた認定第7号「令和7年度下水道事業会計決算」です。結果は認定（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた認定第7号「令和7年度下水道事業会計決算」です。結果は認定（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第13号「和解及び損害賠償額の決定について」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第13号「和解及び損害賠償額の決定について」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-12",
+      "bill_id": "r8-3-item-14",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第49号「特別職職員で非常勤の報酬及び費用弁償に関する条例の改正」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第49号「特別職職員で非常勤の報酬及び費用弁償に関する条例の改正」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第14号「教育委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第14号「教育委員会委員の任命につき同意を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-13",
+      "bill_id": "r8-3-item-15",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第50号「利府町町営住宅条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第50号「利府町町営住宅条例の一部を改正する条例」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/40/R8kouhourifu10-6.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた議案第15号「令和8年度富谷市一般会計補正予算（第3号）」です。結果は原案可決（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた議案第15号「令和8年度富谷市一般会計補正予算（第3号）」です。結果は原案可決（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-14",
+      "bill_id": "r8-3-item-16",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第51号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第51号「令和8年度利府町一般会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた諮問第1号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた諮問第1号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-15",
+      "bill_id": "r8-3-item-17",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第52号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第52号「令和8年度利府町国民健康保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた諮問第2号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた諮問第2号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-16",
+      "bill_id": "r8-3-item-18",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第53号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第53号「令和8年度利府町介護保険特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた諮問第3号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた諮問第3号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-17",
+      "bill_id": "r8-3-item-19",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第54号「令和8年度利府町後期高齢者医療特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第54号「令和8年度利府町後期高齢者医療特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた諮問第4号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた諮問第4号「人権擁護委員の候補者の推薦につき意見を求めることについて」です。結果は原案同意（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-18",
+      "bill_id": "r8-3-item-20",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第55号「令和8年度利府町町営墓地特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第55号「令和8年度利府町町営墓地特別会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた認定第1号「令和7年度富谷市一般会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた認定第1号「令和7年度富谷市一般会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-19",
+      "bill_id": "r8-3-item-21",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第56号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第56号「令和8年度利府町水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた認定第2号「令和7年度富谷市市営墓地特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた認定第2号「令和7年度富谷市市営墓地特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-20",
+      "bill_id": "r8-3-item-22",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第57号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第57号「令和8年度利府町下水道事業会計補正予算」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた認定第3号「令和7年度富谷市国民健康保険特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた認定第3号「令和7年度富谷市国民健康保険特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-21",
+      "bill_id": "r8-3-item-23",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第58号「工事請負契約の締結」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第58号「工事請負契約の締結」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた認定第4号「令和7年度富谷市介護保険特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた認定第4号「令和7年度富谷市介護保険特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
     },
     {
-      "bill_id": "r8-sep-item-22",
+      "bill_id": "r8-3-item-24",
       "level": "normal",
-      "summary": "令和8年9月利府町議会定例会で扱われた議案第59号「和解について」です。結果は原案可決（賛成14：反対0）です。",
-      "body": "令和8年9月利府町議会定例会で扱われた議案第59号「和解について」です。結果は原案可決（賛成14：反対0）です。 件名はりふ議会だより第203号の表記によっています。正式件名は会議録公開後に確認します。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf"
+      "summary": "令和8年第3回富谷市議会定例会で扱われた認定第5号「令和7年度富谷市後期高齢者医療特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた認定第5号「令和7年度富谷市後期高齢者医療特別会計歳入歳出決算の認定について」です。結果は原案認定（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
+    },
+    {
+      "bill_id": "r8-3-item-25",
+      "level": "normal",
+      "summary": "令和8年第3回富谷市議会定例会で扱われた認定第6号「令和7年度富谷市下水道事業会計利益処分及び決算の認定について」です。結果は原案認定（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた認定第6号「令和7年度富谷市下水道事業会計利益処分及び決算の認定について」です。結果は原案認定（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
+    },
+    {
+      "bill_id": "r8-3-item-26",
+      "level": "normal",
+      "summary": "令和8年第3回富谷市議会定例会で扱われた認定第7号「令和7年度富谷市水道事業会計利益処分及び決算の認定について」です。結果は原案認定（賛成16・反対0）です。",
+      "body": "令和8年第3回富谷市議会定例会で扱われた認定第7号「令和7年度富谷市水道事業会計利益処分及び決算の認定について」です。結果は原案認定（賛成16・反対0）です。議員別採決状況は議会だよりで公表され、賛成16・反対0でした。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/42b7a80ffd6894d6ff03da80d6857e96d31fabd9.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-1",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第1号「催促手数料の廃止に伴う関係条例の整備に関する条例の制定について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第1号「催促手数料の廃止に伴う関係条例の整備に関する条例の制定について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-2",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第2号「職員の給与に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第2号「職員の給与に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-3",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第3号「議会議員の議員報酬，費用弁償及び期末手当に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第3号「議会議員の議員報酬，費用弁償及び期末手当に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-4",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第4号「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第4号「特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-5",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第5号「富谷市一般職の任期付職員の採用等に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第5号「富谷市一般職の任期付職員の採用等に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-6",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第6号「富谷市非常勤消防団員の定員，任免，給与，服務等に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第6号「富谷市非常勤消防団員の定員，任免，給与，服務等に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-7",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第7号「富谷市印鑑登録及び証明に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第7号「富谷市印鑑登録及び証明に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-8",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第8号「富谷市廃棄物の処理及び清掃に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第8号「富谷市廃棄物の処理及び清掃に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-9",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第9号「富谷市心身障害者医療費の助成に関する条例等の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第9号「富谷市心身障害者医療費の助成に関する条例等の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-10",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第10号「富谷市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第10号「富谷市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-11",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第11号「富谷市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第11号「富谷市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-12",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第12号「富谷市企業立地促進条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第12号「富谷市企業立地促進条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-13",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第13号「令和8年度富谷市一般会計補正予算（第4号）」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第13号「令和8年度富谷市一般会計補正予算（第4号）」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-14",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第14号「令和8年度富谷市市営墓地特別会計補正予算（第3号）」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第14号「令和8年度富谷市市営墓地特別会計補正予算（第3号）」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-15",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第15号「令和8年度富谷市国民健康保険特別会計補正予算（第3号）」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第15号「令和8年度富谷市国民健康保険特別会計補正予算（第3号）」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-16",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第16号「令和8年度富谷市介護保険特別会計補正予算（第3号）」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第16号「令和8年度富谷市介護保険特別会計補正予算（第3号）」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-17",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第17号「令和8年度富谷市下水道事業会計補正予算（第3号）」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第17号「令和8年度富谷市下水道事業会計補正予算（第3号）」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-18",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第18号「令和8年度富谷市水道事業会計補正予算（第2号）」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第18号「令和8年度富谷市水道事業会計補正予算（第2号）」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-19",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第19号「指定管理者の指定について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第19号「指定管理者の指定について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-20",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第20号「富谷市固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は原案同意です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第20号「富谷市固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は原案同意です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-21",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第21号「市長及び副市長の給料の月額の特例に関する条例の制定について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第21号「市長及び副市長の給料の月額の特例に関する条例の制定について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-22",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた議案第22号「令和8年度富谷市一般会計補正予算（第5号）」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた議案第22号「令和8年度富谷市一般会計補正予算（第5号）」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
+    },
+    {
+      "bill_id": "r8-4-item-23",
+      "level": "normal",
+      "summary": "令和8年第4回富谷市議会定例会で扱われた発議第2号「富谷市議会の個人情報の保護に関する条例の一部改正について」です。結果は原案可決です。",
+      "body": "令和8年第4回富谷市議会定例会で扱われた発議第2号「富谷市議会の個人情報の保護に関する条例の一部改正について」です。結果は原案可決です。議員別賛否は2026年12月21日時点で未公表です。 詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a6457b1ee4d9e2089f322853aba479d3134c662.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-jun",
-      "member_name": "浅川 紀明",
-      "faction": "高志会",
+      "session_id": "r8-2",
+      "member_name": "村上 治",
+      "faction": null,
       "topics": [
-        "平和教育及び偏向の無い健全な教育について",
-        "学校給食について",
-        "より謙虚に町民の声に耳を傾ける町長の覚悟について"
+        "クマ対策の現状と今後について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-01-0609.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "須田 聡宏",
-      "faction": "チーム リスペクト",
+      "session_id": "r8-2",
+      "member_name": "金子 透",
+      "faction": null,
       "topics": [
-        "部活動の地域展開について"
+        "小学校の卒業式について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-01-0609.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "高久 時男",
-      "faction": "陽明の会",
+      "session_id": "r8-2",
+      "member_name": "青柳 信義",
+      "faction": null,
       "topics": [
-        "防犯灯の今後について",
-        "行政文書の配布方式について",
-        "北部地域包括支援センターが入居している建物の老朽化について"
+        "本市における空き家対策について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-01-0609.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "小渕 洋一郎",
-      "faction": "虹",
+      "session_id": "r8-2",
+      "member_name": "須藤 義",
+      "faction": null,
       "topics": [
-        "大規模な山林火災が発生した場合、町は如何に対処するのか",
-        "児童生徒の生命を守るために"
+        "指定ごみ袋、供給に問題はないか",
+        "農園型障害者雇用促進の提案",
+        "英検・漢検・数検の受検支援を"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "郷右近 佑悟",
-      "faction": "希望",
+      "session_id": "r8-2",
+      "member_name": "渡邊 俊一",
+      "faction": null,
       "topics": [
-        "自転車の安全対策と利用環境の整備"
+        "県道仙台三本木線の今泉地区拡幅について伺う",
+        "志戸田野田線の整備について伺う"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "今野 隆之",
-      "faction": "ガンバ利府",
+      "session_id": "r8-2",
+      "member_name": "出川 博一",
+      "faction": null,
       "topics": [
-        "学期制と学習評価の在り方について",
-        "孤独・孤立対策の推進について"
+        "病院立地の動きはいかに",
+        "総合計画・人口フレームの推進は"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "金萬 文雄",
-      "faction": "日本共産党利府町議員団",
+      "session_id": "r8-2",
+      "member_name": "荒谷 敏",
+      "faction": null,
       "topics": [
-        "帯状疱疹ワクチン予防接種の自己負担の軽減について",
-        "公共交通の利便性向上について"
+        "市が行う宣言及び協定締結の意義と実効性について",
+        "あけの平から大清水・上桜木地区の交通安全対策と道路整備"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-02-0610.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "鈴木 晴子",
-      "faction": "希望",
+      "session_id": "r8-2",
+      "member_name": "長谷川 る美",
+      "faction": null,
       "topics": [
-        "「いのち支え合う利府町」への取り組みについて",
-        "犬との共生を通じた公園づくりについて"
+        "とみぱすのさらなる利便性について",
+        "鳥獣被害防止電気柵等設置事業補助金の補助対象者の考え方について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "土村 秀俊",
-      "faction": "日本共産党利府町議員団",
+      "session_id": "r8-2",
+      "member_name": "畠山 由美",
+      "faction": null,
       "topics": [
-        "中東情勢による物価高騰・資材不足等への対策について",
-        "不登校への支援について"
+        "事前防災と防災人材育成の強化を"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/r08-06t-03-0612.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
       "sort_order": 9
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "小渕 洋一郎",
-      "faction": "虹",
+      "session_id": "r8-2",
+      "member_name": "佐藤 浩崇",
+      "faction": null,
       "topics": [
-        "避難所の環境改善",
-        "通電火災対策"
+        "子育て世帯の教育費負担軽減について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "浅野 直子",
+      "faction": null,
+      "topics": [
+        "今後の富谷市観光資源について",
+        "ギャンブル依存症について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-2",
+      "member_name": "塩田 智明",
+      "faction": null,
+      "topics": [
+        "道路標識、路面標示の早期改善を"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/dc67bad747513dc41b37d1277828bcfbdcd71941.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "菅原 福治",
+      "faction": null,
+      "topics": [
+        "「産業創出」と「地域経済の活性化」について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "金萬 文雄",
-      "faction": "日本共産党利府町議員団",
+      "session_id": "r8-3",
+      "member_name": "青柳 信義",
+      "faction": null,
       "topics": [
-        "地域防災計画の見直し",
-        "避難所の環境整備"
+        "身寄りのない高齢者等サポート事業について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "浅川 紀明",
-      "faction": "高志会",
+      "session_id": "r8-3",
+      "member_name": "渡邊 俊一",
+      "faction": null,
       "topics": [
-        "学力向上の教育",
-        "自治体DX推進",
-        "芸術文化のさらなる振興"
+        "市民の安全安心のため、防犯カメラの設置・増設について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "郷右近 佑悟",
-      "faction": "希望",
+      "session_id": "r8-3",
+      "member_name": "畠山 由美",
+      "faction": null,
       "topics": [
-        "農業用ため池の安全管理",
-        "環境美化への取り組み",
-        "財政全般"
+        "熱中症対策について",
+        "低出生体重児と家族に対する支援の充実について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "土村 秀俊",
-      "faction": "日本共産党利府町議員団",
+      "session_id": "r8-3",
+      "member_name": "須藤 義",
+      "faction": null,
       "topics": [
-        "入札制度",
-        "利府町こども計画の推進"
+        "子どもホスピス整備の検討を",
+        "学校の開門時間、本市の見解は"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "鈴木 晴子",
-      "faction": "希望",
+      "session_id": "r8-3",
+      "member_name": "浅野 直子",
+      "faction": null,
       "topics": [
-        "持続可能な農業基盤の維持管理",
-        "スポーツ振興による地域活性化",
-        "中学校の楽器の適切な管理"
+        "健康寿命の延伸と社会参加の推進",
+        "高齢者の移動支援について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.rifu.miyagi.jp/material/files/group/57/gikaidayori203.pdf",
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
       "sort_order": 6
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "荒谷 敏",
+      "faction": null,
+      "topics": [
+        "市内スポーツ施設の整備推進と環境の充実について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "出川 博一",
+      "faction": null,
+      "topics": [
+        "新商品開発補助金のその後は",
+        "市民センター移行のその後は"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "長谷川 る美",
+      "faction": null,
+      "topics": [
+        "「ブックスタート事業」の導入について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "菊池 美穂",
+      "faction": null,
+      "topics": [
+        "高齢者のごみ出し支援について",
+        "ごみ屋敷対策・放置車両対策について",
+        "路線バスを維持するための連携強化について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "渡邊 清美",
+      "faction": null,
+      "topics": [
+        "災害時の避難所運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-3",
+      "member_name": "伊藤 嘉樹",
+      "faction": null,
+      "topics": [
+        "我が市の子育て・教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e2cba0fbda32a8ddffc2a390c39ca256ac19d7ac.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "塩田 智明",
+      "faction": null,
+      "topics": [
+        "市長３期目の実績と今後の市政運営について",
+        "新たな住宅地整備に伴う行政課題への対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "菅原 福治",
+      "faction": null,
+      "topics": [
+        "軽度認知障害・ＭＣＩに気づくために"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "青柳 信義",
+      "faction": null,
+      "topics": [
+        "本市のクマ対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "佐藤 浩崇",
+      "faction": null,
+      "topics": [
+        "待機児童の解消に向けた保育環境の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "須藤 義",
+      "faction": null,
+      "topics": [
+        "資源３種ごみの収集回数は適切か",
+        "学校での発達障がいへの対応は"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "金子 透",
+      "faction": null,
+      "topics": [
+        "本市の消防力の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "浅野 直子",
+      "faction": null,
+      "topics": [
+        "母子保健ＤＸの導入について",
+        "物価高騰による市民生活支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "荒谷 敏",
+      "faction": null,
+      "topics": [
+        "行政ＤＸ化の進捗と市民サービスの向上について",
+        "小中学校体育館や市民センター等公共施設トイレの洋式化と利用環境の改善について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "渡邊 俊一",
+      "faction": null,
+      "topics": [
+        "開発指導要綱と市街化区域内の用途、改定見直しについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "出川 博一",
+      "faction": null,
+      "topics": [
+        "令和９年度予算編成方針と主要事業の環境対策は",
+        "ゼロカーボンについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "長谷川 る美",
+      "faction": null,
+      "topics": [
+        "市営墓地における合葬墓地の今後のあり方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "畠山 由美",
+      "faction": null,
+      "topics": [
+        "学校給食の残食率削減に向けて",
+        "元気な高齢者への支援と見守り体制の充実について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "菊池 美穂",
+      "faction": null,
+      "topics": [
+        "こどもたちを犯罪から守り抜くために"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-4",
+      "member_name": "伊藤 嘉樹",
+      "faction": null,
+      "topics": [
+        "電子投票の早期導入を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e320bf27d3c4b15d10863b4bf214912fcc48093e.pdf",
+      "sort_order": 14
     }
   ],
   "councilors": [
     {
-      "seat_number": 1,
-      "name": "郷右近 佑悟",
-      "role": null,
-      "faction": "希望",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
-    },
-    {
       "seat_number": 2,
-      "name": "皆川 祐治",
+      "name": "須藤 義",
       "role": null,
-      "faction": "希望",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 3,
-      "name": "伊藤 司",
+      "name": "伊藤 嘉樹",
       "role": null,
-      "faction": "希望",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 4,
-      "name": "鈴木 晴子",
-      "role": "副議長",
-      "faction": "希望",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "name": "畠山 由美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 5,
-      "name": "須田 聡宏",
+      "name": "荒谷 敏",
       "role": null,
-      "faction": "チーム リスペクト",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 6,
-      "name": "高木 綾子",
+      "name": "菊池 美穂",
       "role": null,
-      "faction": "チーム リスペクト",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 7,
-      "name": "金萬 文雄",
+      "name": "渡邊 清美",
       "role": null,
-      "faction": "日本共産党利府町議員団",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 8,
-      "name": "土村 秀俊",
+      "name": "佐藤 浩崇",
       "role": null,
-      "faction": "日本共産党利府町議員団",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 9,
-      "name": "鈴木 忠美",
+      "name": "塩田 智明",
       "role": null,
-      "faction": "希望",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 10,
-      "name": "羽川 喜冨",
+      "name": "菅原 福治",
       "role": null,
-      "faction": "希望",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 11,
-      "name": "浅川 紀明",
+      "name": "金子 透",
       "role": null,
-      "faction": "高志会",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 12,
-      "name": "今野 隆之",
+      "name": "浅野 直子",
       "role": null,
-      "faction": "ガンバ利府",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 13,
-      "name": "小渕 洋一郎",
+      "name": "長谷川 る美",
       "role": null,
-      "faction": "虹",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 14,
-      "name": "高久 時男",
+      "name": "出川 博一",
       "role": null,
-      "faction": "陽明の会",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "青柳 信義",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     },
     {
       "seat_number": 16,
-      "name": "永野 渉",
+      "name": "渡邊 俊一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
+    },
+    {
+      "seat_number": 17,
+      "name": "村上 治",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
+    },
+    {
+      "seat_number": 18,
+      "name": "畑山 和晴",
       "role": "議長",
-      "faction": "フォワード",
-      "source_url": "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/4/4814.html"
+      "faction": null,
+      "source_url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/giinmeibo/gmeibo.html"
     }
   ]
 }
