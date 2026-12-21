@@ -1,16 +1,16 @@
 // このfork版自身の公開リポジトリ（AGPL-3.0）。Vercel環境変数 NEXT_PUBLIC_SOURCE_REPO_URL でも上書き可能。
 export const SOURCE_REPO_URL =
   process.env.NEXT_PUBLIC_SOURCE_REPO_URL ??
-  "https://github.com/Mihoko311/mirai-gikai-kakuda";
+  "https://github.com/Mihoko311/mirai-gikai-kurihara";
 export const REPORT_ISSUES_URL = `${SOURCE_REPO_URL}/issues`;
 export const UPSTREAM_REPO_URL = "https://github.com/team-mirai/mirai-gikai";
-export const SITE_TITLE = "みらい議会＠角田市";
-// トップ画像はAI生成画像に差し替える。差し替え時は hero-kakuda.webp を置き換え、
+export const SITE_TITLE = "みらい議会＠栗原市";
+// トップ画像はAI生成画像に差し替える。差し替え時は hero-kurihara.webp を置き換え、
 // HERO_IS_AI_GENERATED を true にすること（キャプションが「AIが生成した画像です」になる）。
 // 現在は仮置きの抽象画像であり、実在の写真ではない。
-export const HERO_IMAGE_PATH = "/images/hero-kakuda.webp";
+export const HERO_IMAGE_PATH = "/images/hero-kurihara.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "阿武隈川と田園、蔵王連峰を望む丘陵の角田市らしい風景のイラスト";
+  "伊豆沼・内沼と田園、栗駒山を望む丘陵の栗原市らしい風景のイラスト";
 export const LAST_UPDATED = "2026-12-21";
 export const NEXT_UPDATE = "2026-12-28";
