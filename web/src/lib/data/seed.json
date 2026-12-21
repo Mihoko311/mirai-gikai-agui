@@ -1,1311 +1,877 @@
 {
   "sessions": [
     {
-      "id": "r8-04",
-      "name": "令和8年蔵王町議会定例会4月会議",
-      "kind": "定例会",
-      "starts_on": "2026-04-21",
-      "ends_on": "2026-04-21",
+      "id": "r8-rinji3",
+      "name": "令和8年七ヶ宿町議会第3回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-04-28",
+      "ends_on": "2026-04-28",
       "status": "held",
-      "summary": "通年議会（会期は1月5日から12月28日まで）の4月会議。議員派遣の件1件を掲載しています。一般質問はありません。議会だより第189号の採決一覧では賛成12・反対0で可決と公表されています（議長は採決に加わりません）。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080421.pdf",
+      "summary": "令和8年4月28日に開かれた臨時会です。議会だより第259号の審議結果表に掲載された議案第38号（監査委員の選任について）1件を掲載しています。一般質問はありません。議員別賛否は議会だよりの審議結果表に公表されていますが、縦書きPDFの抽出では各議員の賛否を正確に転記できないため、結果のみを記録し、目視確認が必要です。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
       "sort_order": 1
     },
     {
-      "id": "r8-06",
-      "name": "令和8年蔵王町議会定例会6月会議",
+      "id": "r8-teirei2",
+      "name": "令和8年七ヶ宿町議会第2回定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-06-10",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-05",
       "status": "held",
-      "summary": "報告4件・常任委員会調査報告1件・議案第35〜53号・議発案第2号・議員派遣2件・議案第46号修正案の計28件を掲載しています。一般質問は5人・7項目です。議案第46号（一般会計補正予算第2号）にはオンライン施設予約システム導入費の削除を求める修正案が出され、起立採決で賛成2・反対10で否決、原案は賛成10・反対2で可決されました。その他は全会一致です。陳情第1〜5号は写しの配付をもって報告とされ、件名が公式資料で確認できないため掲載していません。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
+      "summary": "令和8年6月3日から5日まで開かれた定例会です。専決処分の承認4件、農業委員会委員の任命6件、補正予算4件など議案等19件を掲載しています。一般質問は5人が行い、答弁要旨は議会だより第259号に掲載されていますが、縦書きPDFの抽出では正確に転記できないため、目視転記が必要です。意見書1件が採択されました。否決・不認定はありません。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
       "sort_order": 2
     },
     {
-      "id": "r8-07",
-      "name": "令和8年蔵王町議会定例会7月会議",
-      "kind": "定例会",
-      "starts_on": "2026-07-10",
-      "ends_on": "2026-07-10",
+      "id": "r8-rinji4",
+      "name": "令和8年七ヶ宿町議会第4回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-07-07",
+      "ends_on": "2026-07-07",
       "status": "held",
-      "summary": "議案第54・55号と議員派遣の件の計3件を掲載しています。一般質問はありません。いずれも賛成12・反対0で可決されました。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
+      "summary": "令和8年7月7日に開かれた臨時会です（議会だより第260号の議会・議長の動向で確認）。議案・審議結果は議会だよりで確認できていないため、推定では掲載していません。公式資料で確認でき次第追加します。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/d195fda1478c779b768e9680ee3ce9de0f673906.pdf",
       "sort_order": 3
     },
     {
-      "id": "r8-09",
-      "name": "令和8年蔵王町議会定例会9月会議",
+      "id": "r8-teirei3",
+      "name": "令和8年七ヶ宿町議会第3回定例会",
       "kind": "定例会",
-      "starts_on": "2026-08-27",
-      "ends_on": "2026-09-11",
+      "starts_on": "2026-08-19",
+      "ends_on": "2026-08-27",
       "status": "held",
-      "summary": "8月27日に再開し9月11日までの16日間。委員会調査報告2件と議案第56〜77号の計24件を掲載しています（件名は議会だより第190号採決一覧の表記）。一般質問は5人・6項目です。決算認定8件を含め全件、賛成11・反対0（1人欠席）で認定・同意・可決されました。会議録は2026-12-21時点で公式サイトに未掲載です。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "summary": "町長・議員改選を9月に控え、令和8年8月19日から27日まで9日間開かれた定例会です。令和7年度決算認定9件は決算特別委員会で3日間にわたり審査され、すべて認定されました。人事案2件と補正予算2件を合わせ議案13件を掲載しています。議会だより第260号に一般質問の掲載はなく、決算特別委員会の質疑が中心でした。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
       "sort_order": 4
     },
     {
-      "id": "r8-10",
-      "name": "令和8年蔵王町議会定例会10月会議",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "id": "r8-rinji9",
+      "name": "令和8年七ヶ宿町議会9月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-09-30",
+      "ends_on": "2026-09-30",
       "status": "held",
-      "summary": "議会だより第190号の議会日程に10月会議の開催が掲載されていますが、議案・審議結果・一般質問の公式資料は2026-12-21時点で確認できていません。確認でき次第掲載します。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_sinsa.htm",
+      "summary": "令和8年9月24日に任期が始まった新しい議会（議長 五十嵐敏夫、副議長 髙橋きく子）のもとで開かれた臨時会です。議会だより第260号では監査委員（議会選出）の選任について同意されたことが掲載されています。回次の表記は議会だより目次と動向表で食い違うため、公式資料での確認が必要です。議案番号も未確認です。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/b17de0f0f1e5d5a246ac4250a714e0d31c7db309.pdf",
       "sort_order": 5
     },
     {
-      "id": "r8-12",
-      "name": "令和8年蔵王町議会定例会12月会議",
+      "id": "r8-teirei4",
+      "name": "令和8年七ヶ宿町議会第4回定例会",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-04",
       "status": "held",
-      "summary": "12月は通年議会の定例月です。議案・審議結果・一般質問通告・会議録・議会だよりは2026-12-21時点で公式サイトに未掲載のため、資料は掲載していません。公表され次第掲載します。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gikai.html",
+      "summary": "令和8年12月2日から4日まで開かれた定例会です。議会通信（令和8年12月1日発行）では条例6件・その他2件・補正予算5件・議員発議1件・決議2件・行政の報告と案内されていますが、議案の件名と審議結果は公式サイトで未公表のため、推定では掲載していません。一般質問5人は通告段階として掲載しています。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/upload_images/8dd8556d9020617a79e53c7849ce3805cf22a0b6.pdf",
       "sort_order": 6
     },
     {
-      "id": "r9-03",
-      "name": "令和9年蔵王町議会定例会3月会議（開催予定）",
+      "id": "r9-teirei1",
+      "name": "令和9年七ヶ宿町議会第1回定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "summary": "令和8年度分の3月会議は開催予定です。日程・資料は公式に公表され次第掲載します。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gikai.html",
+      "summary": "開催予定の定例会です。七ヶ宿町議会の定例会は年4回（3月、6月、9月、12月）開かれます。日程・議案等は公式サイトで未公表のため、予定としてのみ掲載しています。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/about-gikai.html",
       "sort_order": 7
     }
   ],
   "bills": [
     {
-      "id": "r8-04-item-1",
-      "session_id": "r8-04",
-      "number_label": "議員派遣の件",
-      "kind": "議員派遣",
-      "title": "議員派遣の件（全国正副議長研修会へ女性議員3名を講師派遣）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080421.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-06-item-1",
-      "session_id": "r8-06",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "議会の委任による専決処分の報告について（蔵王町町税賦課徴収条例の一部改正）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-06-item-2",
-      "session_id": "r8-06",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "議会の委任による専決処分の報告について（令和7年度蔵王町一般会計補正予算（第11号））",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-06-item-3",
-      "session_id": "r8-06",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度蔵王町一般会計繰越明許費繰越計算書の報告について",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-06-item-4",
-      "session_id": "r8-06",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7年度蔵王町水道事業会計予算繰越計算書の報告について",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-06-item-5",
-      "session_id": "r8-06",
-      "number_label": "常任委員会調査報告",
-      "kind": "報告",
-      "title": "常任委員会調査報告（総務経済・教育民生）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-06-item-6",
-      "session_id": "r8-06",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-06-item-7",
-      "session_id": "r8-06",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-06-item-8",
-      "session_id": "r8-06",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-06-item-9",
-      "session_id": "r8-06",
+      "id": "r8-rinji3-item-1",
+      "session_id": "r8-rinji3",
       "number_label": "議案第38号",
       "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "title": "監査委員の選任について（伊藤良氏）",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
       "source_is_pdf": true,
-      "sort_order": 9
+      "sort_order": 1
     },
     {
-      "id": "r8-06-item-10",
-      "session_id": "r8-06",
+      "id": "r8-teirei2-item-1",
+      "session_id": "r8-teirei2",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "令和7年度七ヶ宿町一般会計歳出予算繰越明許費繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-teirei2-item-2",
+      "session_id": "r8-teirei2",
       "number_label": "議案第39号",
       "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "title": "専決処分の報告及び承認を求めることについて（令和8年度七ヶ宿町一般会計補正予算（第1号））",
+      "result": "承認",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
       "source_is_pdf": true,
-      "sort_order": 10
+      "sort_order": 2
     },
     {
-      "id": "r8-06-item-11",
-      "session_id": "r8-06",
+      "id": "r8-teirei2-item-3",
+      "session_id": "r8-teirei2",
       "number_label": "議案第40号",
       "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "title": "専決処分の報告及び承認を求めることについて（七ヶ宿町税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
       "source_is_pdf": true,
-      "sort_order": 11
+      "sort_order": 3
     },
     {
-      "id": "r8-06-item-12",
-      "session_id": "r8-06",
+      "id": "r8-teirei2-item-4",
+      "session_id": "r8-teirei2",
       "number_label": "議案第41号",
       "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "title": "専決処分の報告及び承認を求めることについて（七ヶ宿町国民健康保険税条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
       "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-06-item-13",
-      "session_id": "r8-06",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-06-item-14",
-      "session_id": "r8-06",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
-      "result": "同意（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-06-item-15",
-      "session_id": "r8-06",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "蔵王町介護保険条例の一部を改正することについて",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-06-item-16",
-      "session_id": "r8-06",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "蔵王町の特定の事務を取り扱う郵便局の指定について",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "r8-06-item-17",
-      "session_id": "r8-06",
-      "number_label": "議案第46号修正案",
-      "kind": "修正案",
-      "title": "令和8年度蔵王町一般会計補正予算（第2号）に対する修正案（オンライン施設予約システム導入業務委託料の削除）",
-      "result": "否決（賛成2・反対10）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "r8-06-item-18",
-      "session_id": "r8-06",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和8年度蔵王町一般会計補正予算（第2号）",
-      "result": "可決（賛成10・反対2）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "r8-06-item-19",
-      "session_id": "r8-06",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "令和8年度蔵王町介護保険特別会計補正予算（第1号）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "r8-06-item-20",
-      "session_id": "r8-06",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "令和8年度蔵王町国民健康保険蔵王病院事業会計補正予算（第1号）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "r8-06-item-21",
-      "session_id": "r8-06",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和8年度蔵王町水道事業会計補正予算（第1号）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "r8-06-item-22",
-      "session_id": "r8-06",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和8年度蔵王町下水道事業会計補正予算（第1号）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "r8-06-item-23",
-      "session_id": "r8-06",
-      "number_label": "議員派遣の件",
-      "kind": "議員派遣",
-      "title": "議員派遣の件（全国地方議会サミットへ2名派遣）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "r8-06-item-24",
-      "session_id": "r8-06",
-      "number_label": "議員派遣の件",
-      "kind": "議員派遣",
-      "title": "議員派遣の件（宮城県各女性団体連絡協議会へ1名講師派遣）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "r8-06-item-25",
-      "session_id": "r8-06",
-      "number_label": "議発案第2号",
-      "kind": "発議",
-      "title": "地方議会議員の厚生年金加入のための法整備を求める意見書案の提出について",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "r8-06-item-26",
-      "session_id": "r8-06",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "動産を取得することについて（小型動力消防ポンプ付軽積載車）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "r8-06-item-27",
-      "session_id": "r8-06",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "動産を取得することについて（教育用タブレット端末一式）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "r8-06-item-28",
-      "session_id": "r8-06",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度蔵王町一般会計補正予算（第3号）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "r8-07-item-1",
-      "session_id": "r8-07",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "蔵王町こども未来応援基金条例を制定することについて",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-07-item-2",
-      "session_id": "r8-07",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和8年度蔵王町一般会計補正予算（第4号）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-07-item-3",
-      "session_id": "r8-07",
-      "number_label": "議員派遣の件",
-      "kind": "議員派遣",
-      "title": "議員派遣の件（全国市町村国際文化研修所へ2名派遣）",
-      "result": "可決（賛成12・反対0）",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-09-item-1",
-      "session_id": "r8-09",
-      "number_label": "常任委員会調査報告",
-      "kind": "報告",
-      "title": "常任委員会調査報告（総務経済・教育民生）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-09-item-2",
-      "session_id": "r8-09",
-      "number_label": "委員会調査報告",
-      "kind": "報告",
-      "title": "委員会調査報告（議会運営委員会）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-09-item-3",
-      "session_id": "r8-09",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "令和7年度一般会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-09-item-4",
-      "session_id": "r8-09",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和7年度国保会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "r8-09-item-5",
-      "session_id": "r8-09",
-      "number_label": "議案第58号",
+      "id": "r8-teirei2-item-5",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "令和7年度宮財産区会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "専決処分の報告及び承認を求めることについて（七ヶ宿町介護保険条例の一部を改正する条例）",
+      "result": "承認",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "r8-09-item-6",
-      "session_id": "r8-09",
-      "number_label": "議案第59号",
+      "id": "r8-teirei2-item-6",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "令和7年度介護保険会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "七ヶ宿町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "r8-09-item-7",
-      "session_id": "r8-09",
-      "number_label": "議案第60号",
+      "id": "r8-teirei2-item-7",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第44号",
       "kind": "議案",
-      "title": "令和7年度後期高齢者医療会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "七ヶ宿町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "r8-09-item-8",
-      "session_id": "r8-09",
-      "number_label": "議案第61号",
+      "id": "r8-teirei2-item-8",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "令和7年度蔵王病院事業会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "七ヶ宿町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "r8-09-item-9",
-      "session_id": "r8-09",
-      "number_label": "議案第62号",
+      "id": "r8-teirei2-item-9",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "令和7年度水道事業会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "七ヶ宿町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "r8-09-item-10",
-      "session_id": "r8-09",
-      "number_label": "議案第63号",
+      "id": "r8-teirei2-item-10",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "令和7年度下水道事業会計決算認定",
-      "result": "認定（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "七ヶ宿町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "r8-09-item-11",
-      "session_id": "r8-09",
-      "number_label": "議案第64号",
+      "id": "r8-teirei2-item-11",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "教育委員会委員の任命同意",
-      "result": "同意（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "七ヶ宿町農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "r8-09-item-12",
-      "session_id": "r8-09",
-      "number_label": "議案第65号",
+      "id": "r8-teirei2-item-12",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "動産取得（防災倉庫・防災機材）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "七ヶ宿町過疎地域の持続的発展の支援に関する特別措置法に基づく固定資産税の課税免除に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "r8-09-item-13",
-      "session_id": "r8-09",
-      "number_label": "議案第66号",
+      "id": "r8-teirei2-item-13",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第50号",
       "kind": "議案",
-      "title": "動産取得（統合中学校備品）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "字の区域を新たに画することについて",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "r8-09-item-14",
-      "session_id": "r8-09",
-      "number_label": "議案第67号",
+      "id": "r8-teirei2-item-14",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "行政手続における個人番号利用及び特定個人情報の提供に関する条例の一部改正",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "字の区域を変更することについて",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "r8-09-item-15",
-      "session_id": "r8-09",
-      "number_label": "議案第68号",
+      "id": "r8-teirei2-item-15",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "印鑑の登録及び証明に関する条例の一部改正",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "令和8年度七ヶ宿町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "r8-09-item-16",
-      "session_id": "r8-09",
-      "number_label": "議案第69号",
+      "id": "r8-teirei2-item-16",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "宿泊税基金条例制定",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "令和8年度七ヶ宿町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "r8-09-item-17",
-      "session_id": "r8-09",
-      "number_label": "議案第70号",
+      "id": "r8-teirei2-item-17",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "令和8年度一般会計補正予算（第5号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "令和8年度七ヶ宿町介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "r8-09-item-18",
-      "session_id": "r8-09",
-      "number_label": "議案第71号",
+      "id": "r8-teirei2-item-18",
+      "session_id": "r8-teirei2",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "令和8年度国保会計補正予算（第1号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "title": "令和8年度七ヶ宿町介護サービス特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "r8-09-item-19",
-      "session_id": "r8-09",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "令和8年度宮財産区会計補正予算（第1号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
+      "id": "r8-teirei2-item-19",
+      "session_id": "r8-teirei2",
+      "number_label": "意見第1号",
+      "kind": "意見書",
+      "title": "地方議会議員の厚生年金制度への加入を求める意見書の提出について",
+      "result": "採択",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "r8-09-item-20",
-      "session_id": "r8-09",
-      "number_label": "議案第73号",
+      "id": "r8-teirei3-item-1",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "令和8年度介護保険会計補正予算（第2号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 20
+      "title": "令和7年度七ヶ宿町一般会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
     },
     {
-      "id": "r8-09-item-21",
-      "session_id": "r8-09",
-      "number_label": "議案第74号",
+      "id": "r8-teirei3-item-2",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "令和8年度後期高齢者医療会計補正予算（第1号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 21
+      "title": "令和7年度七ヶ宿町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     },
     {
-      "id": "r8-09-item-22",
-      "session_id": "r8-09",
-      "number_label": "議案第75号",
+      "id": "r8-teirei3-item-3",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第60号",
       "kind": "議案",
-      "title": "令和8年度蔵王病院事業会計補正予算（第2号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 22
+      "title": "令和7年度七ヶ宿町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
     },
     {
-      "id": "r8-09-item-23",
-      "session_id": "r8-09",
-      "number_label": "議案第76号",
+      "id": "r8-teirei3-item-4",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "令和8年度水道事業会計補正予算（第2号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 23
+      "title": "令和7年度七ヶ宿町介護保険特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     },
     {
-      "id": "r8-09-item-24",
-      "session_id": "r8-09",
-      "number_label": "議案第77号",
+      "id": "r8-teirei3-item-5",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第62号",
       "kind": "議案",
-      "title": "令和8年度下水道事業会計補正予算（第2号）",
-      "result": "可決（賛成11・反対0、1人欠席）",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
-      "source_is_pdf": false,
-      "sort_order": 24
+      "title": "令和7年度七ヶ宿町介護サービス特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-teirei3-item-6",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "令和7年度七ヶ宿町町営バス特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-teirei3-item-7",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "令和7年度七ヶ宿町七ヶ宿ダム自然休養公園特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-teirei3-item-8",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "令和7年度七ヶ宿町簡易水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-teirei3-item-9",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "令和7年度七ヶ宿町下水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-teirei3-item-10",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "固定資産評価審査委員会委員の選任について（吉田芳会氏）",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-teirei3-item-11",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-teirei3-item-12",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "令和8年度七ヶ宿町一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-teirei3-item-13",
+      "session_id": "r8-teirei3",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "令和8年度七ヶ宿町介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-rinji9-item-1",
+      "session_id": "r8-rinji9",
+      "number_label": "議案（番号は公式資料で未確認）",
+      "kind": "議案",
+      "title": "監査委員の選任について（髙橋茂美氏）",
+      "result": "同意",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/b17de0f0f1e5d5a246ac4250a714e0d31c7db309.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "r8-04-item-1",
+      "bill_id": "r8-rinji3-item-1",
       "level": "normal",
-      "summary": "議員派遣の件「議員派遣の件（全国正副議長研修会へ女性議員3名を講師派遣）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会4月会議で扱われた議員派遣の件「議員派遣の件（全国正副議長研修会へ女性議員3名を講師派遣）」です。結果は可決（賛成12・反対0）です。女性模擬議会を機に当選した女性議員3名が、全国町村議長・副議長研修会で蔵王町の取組を発表するための派遣です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080421.pdf"
+      "summary": "議案第38号「監査委員の選任について（伊藤良氏）」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第3回臨時会で扱われた議案第38号「監査委員の選任について（伊藤良氏）」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-1",
+      "bill_id": "r8-teirei2-item-1",
       "level": "normal",
-      "summary": "報告第2号「議会の委任による専決処分の報告について（蔵王町町税賦課徴収条例の一部改正）」。結果は議決なし（報告）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第2号「議会の委任による専決処分の報告について（蔵王町町税賦課徴収条例の一部改正）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+      "summary": "報告第1号「令和7年度七ヶ宿町一般会計歳出予算繰越明許費繰越計算書の報告について」。結果は議決なし（報告）です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた報告第1号「令和7年度七ヶ宿町一般会計歳出予算繰越明許費繰越計算書の報告について」です。結果は議決なし（報告）です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-2",
+      "bill_id": "r8-teirei2-item-2",
       "level": "normal",
-      "summary": "報告第3号「議会の委任による専決処分の報告について（令和7年度蔵王町一般会計補正予算（第11号））」。結果は議決なし（報告）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第3号「議会の委任による専決処分の報告について（令和7年度蔵王町一般会計補正予算（第11号））」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+      "summary": "議案第39号「専決処分の報告及び承認を求めることについて（令和8年度七ヶ宿町一般会計補正予算（第1号））」。結果は承認です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第39号「専決処分の報告及び承認を求めることについて（令和8年度七ヶ宿町一般会計補正予算（第1号））」です。結果は承認です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-3",
+      "bill_id": "r8-teirei2-item-3",
       "level": "normal",
-      "summary": "報告第4号「令和7年度蔵王町一般会計繰越明許費繰越計算書の報告について」。結果は議決なし（報告）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第4号「令和7年度蔵王町一般会計繰越明許費繰越計算書の報告について」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+      "summary": "議案第40号「専決処分の報告及び承認を求めることについて（七ヶ宿町税条例の一部を改正する条例）」。結果は承認です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第40号「専決処分の報告及び承認を求めることについて（七ヶ宿町税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-4",
+      "bill_id": "r8-teirei2-item-4",
       "level": "normal",
-      "summary": "報告第5号「令和7年度蔵王町水道事業会計予算繰越計算書の報告について」。結果は議決なし（報告）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第5号「令和7年度蔵王町水道事業会計予算繰越計算書の報告について」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+      "summary": "議案第41号「専決処分の報告及び承認を求めることについて（七ヶ宿町国民健康保険税条例の一部を改正する条例）」。結果は承認です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第41号「専決処分の報告及び承認を求めることについて（七ヶ宿町国民健康保険税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-5",
+      "bill_id": "r8-teirei2-item-5",
       "level": "normal",
-      "summary": "常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」。結果は議決なし（報告）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+      "summary": "議案第42号「専決処分の報告及び承認を求めることについて（七ヶ宿町介護保険条例の一部を改正する条例）」。結果は承認です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第42号「専決処分の報告及び承認を求めることについて（七ヶ宿町介護保険条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-6",
+      "bill_id": "r8-teirei2-item-6",
       "level": "normal",
-      "summary": "議案第35号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第35号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第43号「七ヶ宿町農業委員会委員の任命について」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第43号「七ヶ宿町農業委員会委員の任命について」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-7",
+      "bill_id": "r8-teirei2-item-7",
       "level": "normal",
-      "summary": "議案第36号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第36号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第44号「七ヶ宿町農業委員会委員の任命について」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第44号「七ヶ宿町農業委員会委員の任命について」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-8",
+      "bill_id": "r8-teirei2-item-8",
       "level": "normal",
-      "summary": "議案第37号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第37号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第45号「七ヶ宿町農業委員会委員の任命について」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第45号「七ヶ宿町農業委員会委員の任命について」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-9",
+      "bill_id": "r8-teirei2-item-9",
       "level": "normal",
-      "summary": "議案第38号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第38号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第46号「七ヶ宿町農業委員会委員の任命について」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第46号「七ヶ宿町農業委員会委員の任命について」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-10",
+      "bill_id": "r8-teirei2-item-10",
       "level": "normal",
-      "summary": "議案第39号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第39号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第47号「七ヶ宿町農業委員会委員の任命について」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第47号「七ヶ宿町農業委員会委員の任命について」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-11",
+      "bill_id": "r8-teirei2-item-11",
       "level": "normal",
-      "summary": "議案第40号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第40号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第48号「七ヶ宿町農業委員会委員の任命について」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第48号「七ヶ宿町農業委員会委員の任命について」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-12",
+      "bill_id": "r8-teirei2-item-12",
       "level": "normal",
-      "summary": "議案第41号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第41号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第49号「七ヶ宿町過疎地域の持続的発展の支援に関する特別措置法に基づく固定資産税の課税免除に関する条例の一部を改正する条例について」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第49号「七ヶ宿町過疎地域の持続的発展の支援に関する特別措置法に基づく固定資産税の課税免除に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-13",
+      "bill_id": "r8-teirei2-item-13",
       "level": "normal",
-      "summary": "議案第42号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第42号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第50号「字の区域を新たに画することについて」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第50号「字の区域を新たに画することについて」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-14",
+      "bill_id": "r8-teirei2-item-14",
       "level": "normal",
-      "summary": "議案第43号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第43号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第51号「字の区域を変更することについて」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第51号「字の区域を変更することについて」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-15",
+      "bill_id": "r8-teirei2-item-15",
       "level": "normal",
-      "summary": "議案第44号「蔵王町介護保険条例の一部を改正することについて」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第44号「蔵王町介護保険条例の一部を改正することについて」です。結果は可決（賛成12・反対0）です。税制改正の影響で保険料段階が上がる一部の第1号被保険者について、令和8年度に限り保険料を減免する規定を定めるものです。対象人数はシステム改修後に確定すると答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第52号「令和8年度七ヶ宿町一般会計補正予算（第2号）」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第52号「令和8年度七ヶ宿町一般会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-16",
+      "bill_id": "r8-teirei2-item-16",
       "level": "normal",
-      "summary": "議案第45号「蔵王町の特定の事務を取り扱う郵便局の指定について」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第45号「蔵王町の特定の事務を取り扱う郵便局の指定について」です。結果は可決（賛成12・反対0）です。町内3郵便局にマイナンバーカードの電子証明書更新事務を追加するものです。個人情報の取扱いについて質疑があり、研修等で慎重に対応すると答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第53号「令和8年度七ヶ宿町国民健康保険特別会計補正予算（第1号）」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第53号「令和8年度七ヶ宿町国民健康保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-17",
+      "bill_id": "r8-teirei2-item-17",
       "level": "normal",
-      "summary": "議案第46号修正案「令和8年度蔵王町一般会計補正予算（第2号）に対する修正案（オンライン施設予約システム導入業務委託料の削除）」。結果は否決（賛成2・反対10）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第46号修正案「令和8年度蔵王町一般会計補正予算（第2号）に対する修正案（オンライン施設予約システム導入業務委託料の削除）」です。結果は否決（賛成2・反対10）です。平間徹也議員・藤澤麻衣子議員が提出。費用対効果と財政状況を理由にオンライン施設予約システム導入費の削除を求めましたが、起立採決で否決されました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第54号「令和8年度七ヶ宿町介護保険特別会計補正予算（第1号）」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第54号「令和8年度七ヶ宿町介護保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-18",
+      "bill_id": "r8-teirei2-item-18",
       "level": "normal",
-      "summary": "議案第46号「令和8年度蔵王町一般会計補正予算（第2号）」。結果は可決（賛成10・反対2）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第46号「令和8年度蔵王町一般会計補正予算（第2号）」です。結果は可決（賛成10・反対2）です。歳入歳出に2億1,935万7,000円を追加する補正予算です。オンライン施設予約システム導入費をめぐって修正案が出され否決された後、原案が起立採決で可決されました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第55号「令和8年度七ヶ宿町介護サービス特別会計補正予算（第1号）」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた議案第55号「令和8年度七ヶ宿町介護サービス特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-19",
+      "bill_id": "r8-teirei2-item-19",
       "level": "normal",
-      "summary": "議案第47号「令和8年度蔵王町介護保険特別会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第47号「令和8年度蔵王町介護保険特別会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "意見第1号「地方議会議員の厚生年金制度への加入を求める意見書の提出について」。結果は採択です。",
+      "body": "令和8年七ヶ宿町議会第2回定例会で扱われた意見第1号「地方議会議員の厚生年金制度への加入を求める意見書の提出について」です。結果は採択です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/48996e1b79830c1683dcc6d85717014646e52924.pdf"
     },
     {
-      "bill_id": "r8-06-item-20",
+      "bill_id": "r8-teirei3-item-1",
       "level": "normal",
-      "summary": "議案第48号「令和8年度蔵王町国民健康保険蔵王病院事業会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第48号「令和8年度蔵王町国民健康保険蔵王病院事業会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第58号「令和7年度七ヶ宿町一般会計歳入歳出決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第58号「令和7年度七ヶ宿町一般会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-21",
+      "bill_id": "r8-teirei3-item-2",
       "level": "normal",
-      "summary": "議案第49号「令和8年度蔵王町水道事業会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第49号「令和8年度蔵王町水道事業会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第59号「令和7年度七ヶ宿町国民健康保険特別会計歳入歳出決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第59号「令和7年度七ヶ宿町国民健康保険特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-22",
+      "bill_id": "r8-teirei3-item-3",
       "level": "normal",
-      "summary": "議案第50号「令和8年度蔵王町下水道事業会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第50号「令和8年度蔵王町下水道事業会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+      "summary": "議案第60号「令和7年度七ヶ宿町後期高齢者医療特別会計歳入歳出決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第60号「令和7年度七ヶ宿町後期高齢者医療特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-23",
+      "bill_id": "r8-teirei3-item-4",
       "level": "normal",
-      "summary": "議員派遣の件「議員派遣の件（全国地方議会サミットへ2名派遣）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議員派遣の件「議員派遣の件（全国地方議会サミットへ2名派遣）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+      "summary": "議案第61号「令和7年度七ヶ宿町介護保険特別会計歳入歳出決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第61号「令和7年度七ヶ宿町介護保険特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-24",
+      "bill_id": "r8-teirei3-item-5",
       "level": "normal",
-      "summary": "議員派遣の件「議員派遣の件（宮城県各女性団体連絡協議会へ1名講師派遣）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議員派遣の件「議員派遣の件（宮城県各女性団体連絡協議会へ1名講師派遣）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+      "summary": "議案第62号「令和7年度七ヶ宿町介護サービス特別会計歳入歳出決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第62号「令和7年度七ヶ宿町介護サービス特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-25",
+      "bill_id": "r8-teirei3-item-6",
       "level": "normal",
-      "summary": "議発案第2号「地方議会議員の厚生年金加入のための法整備を求める意見書案の提出について」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議発案第2号「地方議会議員の厚生年金加入のための法整備を求める意見書案の提出について」です。結果は可決（賛成12・反対0）です。議員のなり手不足対策として、地方議会議員の厚生年金加入の法整備を国に求める意見書です。起立全員で可決されました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+      "summary": "議案第63号「令和7年度七ヶ宿町町営バス特別会計歳入歳出決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第63号「令和7年度七ヶ宿町町営バス特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-26",
+      "bill_id": "r8-teirei3-item-7",
       "level": "normal",
-      "summary": "議案第51号「動産を取得することについて（小型動力消防ポンプ付軽積載車）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第51号「動産を取得することについて（小型動力消防ポンプ付軽積載車）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+      "summary": "議案第64号「令和7年度七ヶ宿町七ヶ宿ダム自然休養公園特別会計歳入歳出決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第64号「令和7年度七ヶ宿町七ヶ宿ダム自然休養公園特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-27",
+      "bill_id": "r8-teirei3-item-8",
       "level": "normal",
-      "summary": "議案第52号「動産を取得することについて（教育用タブレット端末一式）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第52号「動産を取得することについて（教育用タブレット端末一式）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+      "summary": "議案第65号「令和7年度七ヶ宿町簡易水道事業会計決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第65号「令和7年度七ヶ宿町簡易水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-06-item-28",
+      "bill_id": "r8-teirei3-item-9",
       "level": "normal",
-      "summary": "議案第53号「令和8年度蔵王町一般会計補正予算（第3号）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第53号「令和8年度蔵王町一般会計補正予算（第3号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+      "summary": "議案第66号「令和7年度七ヶ宿町下水道事業会計決算認定について」。結果は認定です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第66号「令和7年度七ヶ宿町下水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-07-item-1",
+      "bill_id": "r8-teirei3-item-10",
       "level": "normal",
-      "summary": "議案第54号「蔵王町こども未来応援基金条例を制定することについて」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会7月会議で扱われた議案第54号「蔵王町こども未来応援基金条例を制定することについて」です。結果は可決（賛成12・反対0）です。子育て支援への一般寄附金を積み立てる基金を設置する条例です。ふるさと納税とは税制上の取扱いが異なるため分けて管理すると答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf"
+      "summary": "議案第67号「固定資産評価審査委員会委員の選任について（吉田芳会氏）」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第67号「固定資産評価審査委員会委員の選任について（吉田芳会氏）」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-07-item-2",
+      "bill_id": "r8-teirei3-item-11",
       "level": "normal",
-      "summary": "議案第55号「令和8年度蔵王町一般会計補正予算（第4号）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会7月会議で扱われた議案第55号「令和8年度蔵王町一般会計補正予算（第4号）」です。結果は可決（賛成12・反対0）です。物価高騰対応の交付金を活用し、子育て世帯応援給付金や中小企業振興資金の利子補給などを計上する補正予算です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf"
+      "summary": "議案第68号「人権擁護委員候補者の推薦について」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第68号「人権擁護委員候補者の推薦について」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-07-item-3",
+      "bill_id": "r8-teirei3-item-12",
       "level": "normal",
-      "summary": "議員派遣の件「議員派遣の件（全国市町村国際文化研修所へ2名派遣）」。結果は可決（賛成12・反対0）です。",
-      "body": "令和8年蔵王町議会定例会7月会議で扱われた議員派遣の件「議員派遣の件（全国市町村国際文化研修所へ2名派遣）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf"
+      "summary": "議案第69号「令和8年度七ヶ宿町一般会計補正予算（第3号）」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第69号「令和8年度七ヶ宿町一般会計補正予算（第3号）」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-09-item-1",
+      "bill_id": "r8-teirei3-item-13",
       "level": "normal",
-      "summary": "常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」。結果は議決なし（報告）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+      "summary": "議案第70号「令和8年度七ヶ宿町介護保険特別会計補正予算（第2号）」。結果は原案可決です。",
+      "body": "令和8年七ヶ宿町議会第3回定例会で扱われた議案第70号「令和8年度七ヶ宿町介護保険特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/52f6e510156725d76c5b3a4ca2726785e561666d.pdf"
     },
     {
-      "bill_id": "r8-09-item-2",
+      "bill_id": "r8-rinji9-item-1",
       "level": "normal",
-      "summary": "委員会調査報告「委員会調査報告（議会運営委員会）」。結果は議決なし（報告）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた委員会調査報告「委員会調査報告（議会運営委員会）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-3",
-      "level": "normal",
-      "summary": "議案第56号「令和7年度一般会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第56号「令和7年度一般会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-4",
-      "level": "normal",
-      "summary": "議案第57号「令和7年度国保会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第57号「令和7年度国保会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-5",
-      "level": "normal",
-      "summary": "議案第58号「令和7年度宮財産区会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第58号「令和7年度宮財産区会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-6",
-      "level": "normal",
-      "summary": "議案第59号「令和7年度介護保険会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第59号「令和7年度介護保険会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-7",
-      "level": "normal",
-      "summary": "議案第60号「令和7年度後期高齢者医療会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第60号「令和7年度後期高齢者医療会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-8",
-      "level": "normal",
-      "summary": "議案第61号「令和7年度蔵王病院事業会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第61号「令和7年度蔵王病院事業会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-9",
-      "level": "normal",
-      "summary": "議案第62号「令和7年度水道事業会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第62号「令和7年度水道事業会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-10",
-      "level": "normal",
-      "summary": "議案第63号「令和7年度下水道事業会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第63号「令和7年度下水道事業会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-11",
-      "level": "normal",
-      "summary": "議案第64号「教育委員会委員の任命同意」。結果は同意（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第64号「教育委員会委員の任命同意」です。結果は同意（賛成11・反対0、1人欠席）です。平間達広氏を教育委員会委員に任命することへの同意です。任期は令和12年9月30日までの4年間です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-12",
-      "level": "normal",
-      "summary": "議案第65号「動産取得（防災倉庫・防災機材）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第65号「動産取得（防災倉庫・防災機材）」です。結果は可決（賛成11・反対0、1人欠席）です。B&G財団の支援を受け、防災倉庫1棟や救助艇などの防災機材を2,444万2千円で購入するものです。資格取得や訓練の計画について質疑がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-13",
-      "level": "normal",
-      "summary": "議案第66号「動産取得（統合中学校備品）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第66号「動産取得（統合中学校備品）」です。結果は可決（賛成11・反対0、1人欠席）です。蔵王中学校の学校備品一式を1億1,660万円で購入するものです。入札参加が1社だったことについて質疑があり、落札率は約85％と答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-14",
-      "level": "normal",
-      "summary": "議案第67号「行政手続における個人番号利用及び特定個人情報の提供に関する条例の一部改正」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第67号「行政手続における個人番号利用及び特定個人情報の提供に関する条例の一部改正」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-15",
-      "level": "normal",
-      "summary": "議案第68号「印鑑の登録及び証明に関する条例の一部改正」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第68号「印鑑の登録及び証明に関する条例の一部改正」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-16",
-      "level": "normal",
-      "summary": "議案第69号「宿泊税基金条例制定」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第69号「宿泊税基金条例制定」です。結果は可決（賛成11・反対0、1人欠席）です。宮城県から交付される宿泊税市町村交付金の一部を積み立てる基金条例です。民間ホテル・旅館の改修には使わないと答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-17",
-      "level": "normal",
-      "summary": "議案第70号「令和8年度一般会計補正予算（第5号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第70号「令和8年度一般会計補正予算（第5号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-18",
-      "level": "normal",
-      "summary": "議案第71号「令和8年度国保会計補正予算（第1号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第71号「令和8年度国保会計補正予算（第1号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-19",
-      "level": "normal",
-      "summary": "議案第72号「令和8年度宮財産区会計補正予算（第1号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第72号「令和8年度宮財産区会計補正予算（第1号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-20",
-      "level": "normal",
-      "summary": "議案第73号「令和8年度介護保険会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第73号「令和8年度介護保険会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-21",
-      "level": "normal",
-      "summary": "議案第74号「令和8年度後期高齢者医療会計補正予算（第1号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第74号「令和8年度後期高齢者医療会計補正予算（第1号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-22",
-      "level": "normal",
-      "summary": "議案第75号「令和8年度蔵王病院事業会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第75号「令和8年度蔵王病院事業会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-23",
-      "level": "normal",
-      "summary": "議案第76号「令和8年度水道事業会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第76号「令和8年度水道事業会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
-    },
-    {
-      "bill_id": "r8-09-item-24",
-      "level": "normal",
-      "summary": "議案第77号「令和8年度下水道事業会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
-      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第77号「令和8年度下水道事業会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+      "summary": "議案（番号は公式資料で未確認）「監査委員の選任について（髙橋茂美氏）」。結果は同意です。",
+      "body": "令和8年七ヶ宿町議会9月臨時会で扱われた議案（番号は公式資料で未確認）「監査委員の選任について（髙橋茂美氏）」です。結果は同意です。詳しい審議の経過は公式の議会だよりで確認できます。",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/upload_images/b17de0f0f1e5d5a246ac4250a714e0d31c7db309.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-06",
-      "member_name": "村上 正文",
-      "faction": null,
+      "session_id": "r8-teirei2",
+      "member_name": "五十嵐 敏夫",
+      "faction": "無所属",
       "topics": [
-        "宮城DCの対応について",
-        "観光案内所の改修について"
+        "高齢者に優しい交通支援対策は"
       ],
-      "answer_summary": "町長は、庁内横断の推進体制と関係団体との協議の場を設け、温泉・食・こけし体験・広域周遊を柱に誘客を図り、観光と農業の連携を具体化すると答弁しました。観光案内所の改修については、屋内での案内対応や非常口、職員休憩スペースの確保が可能か、設計・手法・財政面を調査して検討すると答弁しました。",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/2026/08/259.html",
       "sort_order": 1
     },
     {
-      "session_id": "r8-06",
-      "member_name": "藤澤 麻衣子",
-      "faction": null,
+      "session_id": "r8-teirei2",
+      "member_name": "髙橋 浩之",
+      "faction": "無所属",
       "topics": [
-        "360度評価について",
-        "ざおうさまひろばのさらなる環境整備について"
+        "七ヶ宿町の自然、歴史、文化を観光資源に"
       ],
-      "answer_summary": "町長は、若手職員の育成と環境整備を最重要課題とし、指導員配置やストレスチェックで対応していると答弁。360度評価は小規模な職場では評価者が推測されやすく人間関係悪化のリスクがあると述べました。ざおうさまひろばの喫煙所は移設を前向きに検討し、授乳室・おむつ替えスペースも利用者の声を踏まえ検討すると答弁しました。",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon02.htm",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/2026/08/259.html",
       "sort_order": 2
     },
     {
-      "session_id": "r8-06",
-      "member_name": "今 千佳",
-      "faction": null,
+      "session_id": "r8-teirei2",
+      "member_name": "吉田 修",
+      "faction": "日本共産党",
       "topics": [
-        "「町民や訪れる方に寄り添い続ける本庁舎」について"
+        "水源の町として不法投棄の問題をどう考えるか"
       ],
-      "answer_summary": "町長は、本庁舎1階西側空きスペースについて多額の予算を伴わない有効活用策を考えると答弁。バリアフリー化は一定程度図っており、車椅子利用者が1階で用事を済ませられる環境を整えると述べ、階段の落下防止ネットは設計・予算措置を含め速やかに対応すると答弁しました。",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon03.htm",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/2026/08/259.html",
       "sort_order": 3
     },
     {
-      "session_id": "r8-06",
-      "member_name": "松﨑 良一",
-      "faction": null,
+      "session_id": "r8-teirei2",
+      "member_name": "渡部 英幸",
+      "faction": "無所属",
       "topics": [
-        "使用済み天ぷら油系の回収等の推進について"
+        "七ヶ宿町のインフラを含めた大型事業の進め方は"
       ],
-      "answer_summary": "町長は、廃食油の正しい処理方法を広報などで繰り返し発信し、回収拠点や民間事業者との連携、資源化の方法について調査研究を行うと答弁しました。教育長は、学校給食の時間に環境教育のメッセージを伝えていると答弁しました。",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon04.htm",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/2026/08/259.html",
       "sort_order": 4
     },
     {
-      "session_id": "r8-06",
-      "member_name": "平間 徹也",
-      "faction": null,
+      "session_id": "r8-teirei2",
+      "member_name": "髙橋 きく子",
+      "faction": "無所属",
       "topics": [
-        "町の伝統工芸品産業と伝統産業会館のあり方について"
+        "指定管理団体の独立採算経営を"
       ],
-      "answer_summary": "町長は、こけし工人の自立に向け販路拡大や情報発信、ふるさと納税返礼品などの支援を行い、国の指定を受けていない工芸・手仕事についても把握して可能な限り支援すると答弁しました。こけし館の売上げについては、観光誘客事業の成果として宿泊・飲食など周辺への波及も含め捉えていると答弁しました。",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon05.htm",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/2026/08/259.html",
       "sort_order": 5
     },
     {
-      "session_id": "r8-09",
-      "member_name": "村上 正文",
-      "faction": null,
+      "session_id": "r8-teirei4",
+      "member_name": "吉田 修",
+      "faction": "日本共産党",
       "topics": [
-        "［追跡質問］町道等草刈り体制の見直しについて"
+        "物価高騰対策について"
       ],
-      "answer_summary": "町長は、アンケートや検討会は実施していないが説明会等で実態把握に努めたと答弁。自走式草刈機は2台導入し好評だったとし、今後は小学校単位で区長や実務者と話し合って検討すると答弁しました。",
-      "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon01.htm",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.shichikashuku.miyagi.jp/upload_images/8dd8556d9020617a79e53c7849ce3805cf22a0b6.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-09",
-      "member_name": "平間 徹也",
-      "faction": null,
+      "session_id": "r8-teirei4",
+      "member_name": "髙橋 茂美",
+      "faction": "無所属",
       "topics": [
-        "蔵王町におけるスポーツ環境・体育施設のあり方について"
+        "子育て支援について"
       ],
-      "answer_summary": "町長は、小学校体育館のトイレ改修や移動式エアコンの移設、勤労者体育館の老朽化対策を進めると答弁。スクールバスの夏休みプール送迎や部活動練習試合への使用は考えていないとし、町民バスのルート組み込みを検討すると答弁しました。",
-      "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon02.htm",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.shichikashuku.miyagi.jp/upload_images/8dd8556d9020617a79e53c7849ce3805cf22a0b6.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-09",
-      "member_name": "伊藤 雅代",
-      "faction": null,
+      "session_id": "r8-teirei4",
+      "member_name": "髙橋 浩之",
+      "faction": "無所属",
       "topics": [
-        "小学生の頭を守るための防災グッズについて",
-        "幼稚園の今後について"
+        "町の観光拠点の役割を明確に"
       ],
-      "answer_summary": "町長は、防災頭巾やヘルメットは保管・管理の問題があるとしつつ、再度検討すると答弁しました。教育長は、遠刈田幼稚園について園児が5人に満たない場合は休園とするなど今後明確にしていくと答弁しました。",
-      "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon03.htm",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.shichikashuku.miyagi.jp/upload_images/8dd8556d9020617a79e53c7849ce3805cf22a0b6.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-09",
-      "member_name": "松﨑 良一",
-      "faction": null,
+      "session_id": "r8-teirei4",
+      "member_name": "石井 俊祐",
+      "faction": "無所属",
       "topics": [
-        "補助金制度の在り方について"
+        "町長の町政運営と今後の町づくりについて"
       ],
-      "answer_summary": "町長は、新規補助金は原則3年を終期として継続・見直し・廃止を検討する仕組みとし、統一チェックシートは他自治体の事例を研究して町共通様式を検討すると答弁しました。",
-      "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon04.htm",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.shichikashuku.miyagi.jp/upload_images/8dd8556d9020617a79e53c7849ce3805cf22a0b6.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-09",
-      "member_name": "村上 一郎",
-      "faction": null,
+      "session_id": "r8-teirei4",
+      "member_name": "渡部 英幸",
+      "faction": "無所属",
       "topics": [
-        "若者から選ばれる持続可能となるまちづくりに向けて"
+        "学校建設への財政計画は"
       ],
-      "answer_summary": "町長は、人口減少率が県内で最も大きいことを重く受け止め、仕事・住まい・子育て・医療・福祉を一体的に捉えて取り組むと答弁。次期総合計画では現計画を総括し、町民アンケート等を踏まえて反映すると答弁しました。",
-      "notice_only": false,
-      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon05.htm",
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://town.shichikashuku.miyagi.jp/upload_images/8dd8556d9020617a79e53c7849ce3805cf22a0b6.pdf",
       "sort_order": 5
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "平間 徹也",
+      "name": "石井 俊祐",
       "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+      "faction": "無所属",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
     },
     {
       "seat_number": 2,
-      "name": "宇田川 敬之",
+      "name": "髙橋 浩之",
       "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+      "faction": "無所属",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
     },
     {
       "seat_number": 3,
-      "name": "佐藤 敏文",
+      "name": "渡部 英幸",
       "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+      "faction": "無所属",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "吉田 修",
+      "role": null,
+      "faction": "日本共産党",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
     },
     {
       "seat_number": 5,
-      "name": "藤澤 麻衣子",
+      "name": "今野 三喜男",
       "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+      "faction": "無所属",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
     },
     {
       "seat_number": 6,
-      "name": "葛西 清",
+      "name": "髙橋 茂美",
       "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+      "faction": "無所属",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
     },
     {
       "seat_number": 7,
-      "name": "馬場 勝彦",
-      "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+      "name": "髙橋 きく子",
+      "role": "副議長",
+      "faction": "無所属",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
     },
     {
       "seat_number": 8,
-      "name": "村上 正文",
-      "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "今 千佳",
-      "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "松﨑 良一",
-      "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
-    },
-    {
-      "seat_number": 11,
-      "name": "外門 清",
-      "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "伊藤 雅代",
-      "role": null,
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "村上 一郎",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "佐藤 長成",
+      "name": "五十嵐 敏夫",
       "role": "議長",
-      "faction": null,
-      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+      "faction": "無所属",
+      "source_url": "https://town.shichikashuku.miyagi.jp/town/gikai/giin.html"
     }
   ]
 }
