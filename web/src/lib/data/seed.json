@@ -1,3339 +1,1311 @@
 {
- "sessions": [
-  {
-   "id": "r8-3",
-   "name": "令和8年第3回栗原市議会定例会（令和8年6月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-06-09",
-   "ends_on": "2026-06-24",
-   "status": "held",
-   "summary": "議案等61件（報告3件・承認9件・議案第35〜82号・発議第4号）を掲載しています。一般質問は19人です。質問項目は公式の発言順番・通告票から掲載し、答弁要旨は議会だより第91号（2026年7月31日発行）に掲載されていますが、縦組みPDFで正確に転記できず未転記です。否決はありません。陳情7件が提出されたことが議会だよりで確認できますが、件名・結果の一覧を確認できなかったため掲載していません。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "sort_order": 1
-  },
-  {
-   "id": "r8-4",
-   "name": "令和8年第4回栗原市議会臨時会（令和8年8月臨時会）",
-   "kind": "臨時会",
-   "starts_on": "2026-08-03",
-   "ends_on": "2026-08-03",
-   "status": "held",
-   "summary": "議案等2件（承認第11号・議案第83号）を掲載しています。一般質問はありません。否決はありません。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260803/PAGE000000000000015248.html",
-   "sort_order": 2
-  },
-  {
-   "id": "r8-5",
-   "name": "令和8年第5回栗原市議会定例会（令和8年9月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-09-08",
-   "ends_on": "2026-10-05",
-   "status": "held",
-   "summary": "議案等31件（報告1件・議案第84〜96号・諮問6件・認定8件・発議第5号・発委第1〜2号）を掲載しています。一般質問は19人です。質問項目は公式の発言順番・通告票から掲載し、答弁要旨は議会だより第92号（2026年11月16日発行）に掲載されていますが、縦組みPDFで正確に転記できず未転記です。決算認定8件はすべて認定され、否決・不認定はありません。請願審査が行われたことは審議日程で確認できますが、件名・結果の一覧を確認できなかったため掲載していません。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "sort_order": 3
-  },
-  {
-   "id": "r8-6",
-   "name": "令和8年第6回栗原市議会定例会（令和8年12月定例会）",
-   "kind": "定例会",
-   "starts_on": "2026-12-01",
-   "ends_on": "2026-12-16",
-   "status": "held",
-   "summary": "議案等34件（報告1件・承認第12号・議案第97〜124号・発議第6〜7号・発委第3〜4号）を掲載しています。一般質問は20人で、議会だより次号が未発行のため通告段階です。否決はありません。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "sort_order": 4
-  },
-  {
-   "id": "r9-2",
-   "name": "令和9年2月栗原市議会定例会（開催予定）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "summary": "開催予定です。会期・回数は公式日程に未掲載のため、資料は掲載していません。",
-   "source_url": "https://www.kuriharacity.jp/li/030/050/index.html",
-   "sort_order": 5
-  }
- ],
- "bills": [
-  {
-   "id": "r8-3-item-1",
-   "session_id": "r8-3",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度栗原市一般会計繰越明許費繰越計算書について",
-   "result": "報告",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-3-item-2",
-   "session_id": "r8-3",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "令和7年度栗原市水道事業会計予算繰越計算書について",
-   "result": "報告",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-3-item-3",
-   "session_id": "r8-3",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "令和7年度栗原市一般会計事故繰越し繰越計算書について",
-   "result": "報告",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-3-item-4",
-   "session_id": "r8-3",
-   "number_label": "承認第2号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度栗原市一般会計補正予算（第10号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-3-item-5",
-   "session_id": "r8-3",
-   "number_label": "承認第3号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度栗原市国民健康保険特別会計（事業勘定）補正予算（第4号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-3-item-6",
-   "session_id": "r8-3",
-   "number_label": "承認第4号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度栗原市介護保険特別会計補正予算（第4号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-3-item-7",
-   "session_id": "r8-3",
-   "number_label": "承認第5号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度栗原市診療所特別会計補正予算（第3号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-3-item-8",
-   "session_id": "r8-3",
-   "number_label": "承認第6号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度栗原市水道事業会計補正予算（第5号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-3-item-9",
-   "session_id": "r8-3",
-   "number_label": "承認第7号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和7年度栗原市病院事業会計補正予算（第4号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-3-item-10",
-   "session_id": "r8-3",
-   "number_label": "承認第8号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（栗原市税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-3-item-11",
-   "session_id": "r8-3",
-   "number_label": "承認第9号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（栗原市国民健康保険税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-3-item-12",
-   "session_id": "r8-3",
-   "number_label": "承認第10号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（栗原市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-3-item-13",
-   "session_id": "r8-3",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "令和8年度栗原市一般会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-3-item-14",
-   "session_id": "r8-3",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "令和8年度栗原市国民健康保険特別会計（事業勘定）補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-3-item-15",
-   "session_id": "r8-3",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "栗原市長等の給料の特例に関する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-3-item-16",
-   "session_id": "r8-3",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "栗駒山観光交流拠点施設条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-3-item-17",
-   "session_id": "r8-3",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "地方自治法の改正に伴う関係条例の整理に関する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-3-item-18",
-   "session_id": "r8-3",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "栗原市職員の懲戒の手続及び効果に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-3-item-19",
-   "session_id": "r8-3",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "栗原市職員の特殊勤務手当に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-3-item-20",
-   "session_id": "r8-3",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "栗原市国民健康保険税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-3-item-21",
-   "session_id": "r8-3",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "栗原市コミュニティ施設条例の一部を改正する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-3-item-22",
-   "session_id": "r8-3",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "栗原市介護保険条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-3-item-23",
-   "session_id": "r8-3",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "栗原市森林等における火入れの規制に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-3-item-24",
-   "session_id": "r8-3",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "栗原市県営土地改良事業分担金徴収条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-3-item-25",
-   "session_id": "r8-3",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "栗原市少人数学級編制の実施に係る任期付市費負担教員の採用等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "r8-3-item-26",
-   "session_id": "r8-3",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "栗原市公民館条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "r8-3-item-27",
-   "session_id": "r8-3",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "栗原市若柳地区県営ほ場整備事業非農用地売渡代金管理条例を廃止する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "r8-3-item-28",
-   "session_id": "r8-3",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "金成総合支所空調設備等改修工事請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "r8-3-item-29",
-   "session_id": "r8-3",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "築館多目的競技場改修工事請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "r8-3-item-30",
-   "session_id": "r8-3",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "栗駒山観光交流拠点施設整備事業工事請負契約について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 30
-  },
-  {
-   "id": "r8-3-item-31",
-   "session_id": "r8-3",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "除雪グレーダの取得について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 31
-  },
-  {
-   "id": "r8-3-item-32",
-   "session_id": "r8-3",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "消防ポンプ自動車CD－1型の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 32
-  },
-  {
-   "id": "r8-3-item-33",
-   "session_id": "r8-3",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 33
-  },
-  {
-   "id": "r8-3-item-34",
-   "session_id": "r8-3",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 34
-  },
-  {
-   "id": "r8-3-item-35",
-   "session_id": "r8-3",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 35
-  },
-  {
-   "id": "r8-3-item-36",
-   "session_id": "r8-3",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 36
-  },
-  {
-   "id": "r8-3-item-37",
-   "session_id": "r8-3",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 37
-  },
-  {
-   "id": "r8-3-item-38",
-   "session_id": "r8-3",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 38
-  },
-  {
-   "id": "r8-3-item-39",
-   "session_id": "r8-3",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 39
-  },
-  {
-   "id": "r8-3-item-40",
-   "session_id": "r8-3",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 40
-  },
-  {
-   "id": "r8-3-item-41",
-   "session_id": "r8-3",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 41
-  },
-  {
-   "id": "r8-3-item-42",
-   "session_id": "r8-3",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 42
-  },
-  {
-   "id": "r8-3-item-43",
-   "session_id": "r8-3",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 43
-  },
-  {
-   "id": "r8-3-item-44",
-   "session_id": "r8-3",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 44
-  },
-  {
-   "id": "r8-3-item-45",
-   "session_id": "r8-3",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 45
-  },
-  {
-   "id": "r8-3-item-46",
-   "session_id": "r8-3",
-   "number_label": "議案第68号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 46
-  },
-  {
-   "id": "r8-3-item-47",
-   "session_id": "r8-3",
-   "number_label": "議案第69号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 47
-  },
-  {
-   "id": "r8-3-item-48",
-   "session_id": "r8-3",
-   "number_label": "議案第70号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 48
-  },
-  {
-   "id": "r8-3-item-49",
-   "session_id": "r8-3",
-   "number_label": "議案第71号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 49
-  },
-  {
-   "id": "r8-3-item-50",
-   "session_id": "r8-3",
-   "number_label": "議案第72号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 50
-  },
-  {
-   "id": "r8-3-item-51",
-   "session_id": "r8-3",
-   "number_label": "議案第73号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 51
-  },
-  {
-   "id": "r8-3-item-52",
-   "session_id": "r8-3",
-   "number_label": "議案第74号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 52
-  },
-  {
-   "id": "r8-3-item-53",
-   "session_id": "r8-3",
-   "number_label": "議案第75号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 53
-  },
-  {
-   "id": "r8-3-item-54",
-   "session_id": "r8-3",
-   "number_label": "議案第76号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 54
-  },
-  {
-   "id": "r8-3-item-55",
-   "session_id": "r8-3",
-   "number_label": "議案第77号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 55
-  },
-  {
-   "id": "r8-3-item-56",
-   "session_id": "r8-3",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 56
-  },
-  {
-   "id": "r8-3-item-57",
-   "session_id": "r8-3",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 57
-  },
-  {
-   "id": "r8-3-item-58",
-   "session_id": "r8-3",
-   "number_label": "議案第80号",
-   "kind": "議案",
-   "title": "農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 58
-  },
-  {
-   "id": "r8-3-item-59",
-   "session_id": "r8-3",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "固定資産評価員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 59
-  },
-  {
-   "id": "r8-3-item-60",
-   "session_id": "r8-3",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "令和8年度学習者用コンピュータ等の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 60
-  },
-  {
-   "id": "r8-3-item-61",
-   "session_id": "r8-3",
-   "number_label": "発議第4号",
-   "kind": "発議",
-   "title": "栗原市議会議員政治倫理条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 61
-  },
-  {
-   "id": "r8-4-item-1",
-   "session_id": "r8-4",
-   "number_label": "承認第11号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和8年度栗原市一般会計補正予算（第2号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260803/PAGE000000000000015248.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-4-item-2",
-   "session_id": "r8-4",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "令和8年度栗原市一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260803/PAGE000000000000015248.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-5-item-1",
-   "session_id": "r8-5",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-5-item-2",
-   "session_id": "r8-5",
-   "number_label": "議案第84号",
-   "kind": "議案",
-   "title": "令和8年度栗原市一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-5-item-3",
-   "session_id": "r8-5",
-   "number_label": "議案第85号",
-   "kind": "議案",
-   "title": "令和8年度栗原市介護保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-5-item-4",
-   "session_id": "r8-5",
-   "number_label": "議案第86号",
-   "kind": "議案",
-   "title": "令和8年度栗原市病院事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-5-item-5",
-   "session_id": "r8-5",
-   "number_label": "議案第87号",
-   "kind": "議案",
-   "title": "栗原市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-5-item-6",
-   "session_id": "r8-5",
-   "number_label": "議案第88号",
-   "kind": "議案",
-   "title": "栗原市印鑑の登録及び証明に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-5-item-7",
-   "session_id": "r8-5",
-   "number_label": "議案第89号",
-   "kind": "議案",
-   "title": "栗原市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-5-item-8",
-   "session_id": "r8-5",
-   "number_label": "議案第90号",
-   "kind": "議案",
-   "title": "栗原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-5-item-9",
-   "session_id": "r8-5",
-   "number_label": "議案第91号",
-   "kind": "議案",
-   "title": "栗原市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-5-item-10",
-   "session_id": "r8-5",
-   "number_label": "議案第92号",
-   "kind": "議案",
-   "title": "栗原市母子生活支援施設条例を廃止する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-5-item-11",
-   "session_id": "r8-5",
-   "number_label": "議案第93号",
-   "kind": "議案",
-   "title": "有害鳥獣減容化処理設備の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-5-item-12",
-   "session_id": "r8-5",
-   "number_label": "議案第94号",
-   "kind": "議案",
-   "title": "令和8年度指導者用コンピュータ等の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-5-item-13",
-   "session_id": "r8-5",
-   "number_label": "議案第95号",
-   "kind": "議案",
-   "title": "字の区域を新たに画することについて",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-5-item-14",
-   "session_id": "r8-5",
-   "number_label": "議案第96号",
-   "kind": "議案",
-   "title": "字の区域を新たに画することについて",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-5-item-15",
-   "session_id": "r8-5",
-   "number_label": "諮問第4号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-5-item-16",
-   "session_id": "r8-5",
-   "number_label": "諮問第5号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-5-item-17",
-   "session_id": "r8-5",
-   "number_label": "諮問第6号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-5-item-18",
-   "session_id": "r8-5",
-   "number_label": "諮問第7号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-5-item-19",
-   "session_id": "r8-5",
-   "number_label": "諮問第8号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-5-item-20",
-   "session_id": "r8-5",
-   "number_label": "諮問第9号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-5-item-21",
-   "session_id": "r8-5",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度栗原市一般会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-5-item-22",
-   "session_id": "r8-5",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度栗原市国民健康保険特別会計（事業勘定）歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-5-item-23",
-   "session_id": "r8-5",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度栗原市介護保険特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-5-item-24",
-   "session_id": "r8-5",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度栗原市後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-5-item-25",
-   "session_id": "r8-5",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度栗原市診療所特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "r8-5-item-26",
-   "session_id": "r8-5",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度栗原市水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "r8-5-item-27",
-   "session_id": "r8-5",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度栗原市下水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "r8-5-item-28",
-   "session_id": "r8-5",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "令和7年度栗原市病院事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "r8-5-item-29",
-   "session_id": "r8-5",
-   "number_label": "発議第5号",
-   "kind": "発議",
-   "title": "非核三原則の堅持、実行を求める意見書について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "r8-5-item-30",
-   "session_id": "r8-5",
-   "number_label": "発委第1号",
-   "kind": "発委",
-   "title": "持続可能な地域農業の確立と安定した米政策を求める意見書について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 30
-  },
-  {
-   "id": "r8-5-item-31",
-   "session_id": "r8-5",
-   "number_label": "発委第2号",
-   "kind": "発委",
-   "title": "学校給食費の無償化を求める意見書",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html",
-   "source_is_pdf": false,
-   "sort_order": 31
-  },
-  {
-   "id": "r8-6-item-1",
-   "session_id": "r8-6",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "r8-6-item-2",
-   "session_id": "r8-6",
-   "number_label": "承認第12号",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（令和8年度栗原市病院事業会計補正予算（第2号））",
-   "result": "承認",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "r8-6-item-3",
-   "session_id": "r8-6",
-   "number_label": "議案第97号",
-   "kind": "議案",
-   "title": "令和8年度栗原市一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "r8-6-item-4",
-   "session_id": "r8-6",
-   "number_label": "議案第98号",
-   "kind": "議案",
-   "title": "令和8年度栗原市国民健康保険特別会計（事業勘定）補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "r8-6-item-5",
-   "session_id": "r8-6",
-   "number_label": "議案第99号",
-   "kind": "議案",
-   "title": "令和8年度栗原市介護保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "r8-6-item-6",
-   "session_id": "r8-6",
-   "number_label": "議案第100号",
-   "kind": "議案",
-   "title": "令和8年度栗原市後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "r8-6-item-7",
-   "session_id": "r8-6",
-   "number_label": "議案第101号",
-   "kind": "議案",
-   "title": "令和8年度栗原市診療所特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "r8-6-item-8",
-   "session_id": "r8-6",
-   "number_label": "議案第102号",
-   "kind": "議案",
-   "title": "令和8年度栗原市水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "r8-6-item-9",
-   "session_id": "r8-6",
-   "number_label": "議案第103号",
-   "kind": "議案",
-   "title": "令和8年度栗原市下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "r8-6-item-10",
-   "session_id": "r8-6",
-   "number_label": "議案第104号",
-   "kind": "議案",
-   "title": "令和8年度栗原市病院事業会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "r8-6-item-11",
-   "session_id": "r8-6",
-   "number_label": "議案第105号",
-   "kind": "議案",
-   "title": "第3次栗原市総合計画基本構想の策定について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "r8-6-item-12",
-   "session_id": "r8-6",
-   "number_label": "議案第106号",
-   "kind": "議案",
-   "title": "栗原市下水道条例等の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "r8-6-item-13",
-   "session_id": "r8-6",
-   "number_label": "議案第107号",
-   "kind": "議案",
-   "title": "栗原市職員定数条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "r8-6-item-14",
-   "session_id": "r8-6",
-   "number_label": "議案第108号",
-   "kind": "議案",
-   "title": "栗原市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "r8-6-item-15",
-   "session_id": "r8-6",
-   "number_label": "議案第109号",
-   "kind": "議案",
-   "title": "栗原市職員の給与に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "r8-6-item-16",
-   "session_id": "r8-6",
-   "number_label": "議案第110号",
-   "kind": "議案",
-   "title": "栗原市保育所、幼稚園及び認定こども園における任期付職員の採用等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "r8-6-item-17",
-   "session_id": "r8-6",
-   "number_label": "議案第111号",
-   "kind": "議案",
-   "title": "栗原市職員等の旅費に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "r8-6-item-18",
-   "session_id": "r8-6",
-   "number_label": "議案第112号",
-   "kind": "議案",
-   "title": "栗原市放課後児童クラブ設置条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "r8-6-item-19",
-   "session_id": "r8-6",
-   "number_label": "議案第113号",
-   "kind": "議案",
-   "title": "栗原市水道事業給水条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "r8-6-item-20",
-   "session_id": "r8-6",
-   "number_label": "議案第114号",
-   "kind": "議案",
-   "title": "栗原市火災予防条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 20
-  },
-  {
-   "id": "r8-6-item-21",
-   "session_id": "r8-6",
-   "number_label": "議案第115号",
-   "kind": "議案",
-   "title": "栗原市少人数学級編制の実施に係る任期付市費負担教員の採用等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "r8-6-item-22",
-   "session_id": "r8-6",
-   "number_label": "議案第116号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市市民活動支援センター）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "r8-6-item-23",
-   "session_id": "r8-6",
-   "number_label": "議案第117号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市若柳認定こども園）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "r8-6-item-24",
-   "session_id": "r8-6",
-   "number_label": "議案第118号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市若柳特産物直売センター）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "r8-6-item-25",
-   "session_id": "r8-6",
-   "number_label": "議案第119号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市湖畔のみせ旬彩）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "r8-6-item-26",
-   "session_id": "r8-6",
-   "number_label": "議案第120号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市築館有機肥料センターほか2施設）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "r8-6-item-27",
-   "session_id": "r8-6",
-   "number_label": "議案第121号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市若柳総合体育館ほか3施設）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "r8-6-item-28",
-   "session_id": "r8-6",
-   "number_label": "議案第122号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市志波姫公民館）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "r8-6-item-29",
-   "session_id": "r8-6",
-   "number_label": "議案第123号",
-   "kind": "議案",
-   "title": "指定管理者の指定について（栗原市文字郷土文化保存伝習館）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "r8-6-item-30",
-   "session_id": "r8-6",
-   "number_label": "議案第124号",
-   "kind": "議案",
-   "title": "令和8年度栗原市一般会計補正予算（第6号）",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 30
-  },
-  {
-   "id": "r8-6-item-31",
-   "session_id": "r8-6",
-   "number_label": "発議第6号",
-   "kind": "発議",
-   "title": "栗原市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 31
-  },
-  {
-   "id": "r8-6-item-32",
-   "session_id": "r8-6",
-   "number_label": "発議第7号",
-   "kind": "発議",
-   "title": "栗原市議会個人情報保護条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 32
-  },
-  {
-   "id": "r8-6-item-33",
-   "session_id": "r8-6",
-   "number_label": "発委第3号",
-   "kind": "発委",
-   "title": "野生鳥獣被害対策に係る財源の確保及び支援制度の拡充を求める意見書について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 33
-  },
-  {
-   "id": "r8-6-item-34",
-   "session_id": "r8-6",
-   "number_label": "発委第4号",
-   "kind": "発委",
-   "title": "公立小・中学校の体育館等における空調設備の整備促進及び財政支援の拡充を求める意見書について",
-   "result": "原案可決",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html",
-   "source_is_pdf": false,
-   "sort_order": 34
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "r8-3-item-1",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた報告第2号「令和7年度栗原市一般会計繰越明許費繰越計算書について」です。結果は報告です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた報告第2号「令和7年度栗原市一般会計繰越明許費繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-2",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた報告第3号「令和7年度栗原市水道事業会計予算繰越計算書について」です。結果は報告です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた報告第3号「令和7年度栗原市水道事業会計予算繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-3",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた報告第4号「令和7年度栗原市一般会計事故繰越し繰越計算書について」です。結果は報告です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた報告第4号「令和7年度栗原市一般会計事故繰越し繰越計算書について」です。結果は報告です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-4",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第2号「専決処分の承認を求めることについて（令和7年度栗原市一般会計補正予算（第10号））」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第2号「専決処分の承認を求めることについて（令和7年度栗原市一般会計補正予算（第10号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-5",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第3号「専決処分の承認を求めることについて（令和7年度栗原市国民健康保険特別会計（事業勘定）補正予算（第4号））」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第3号「専決処分の承認を求めることについて（令和7年度栗原市国民健康保険特別会計（事業勘定）補正予算（第4号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-6",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第4号「専決処分の承認を求めることについて（令和7年度栗原市介護保険特別会計補正予算（第4号））」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第4号「専決処分の承認を求めることについて（令和7年度栗原市介護保険特別会計補正予算（第4号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-7",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第5号「専決処分の承認を求めることについて（令和7年度栗原市診療所特別会計補正予算（第3号））」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第5号「専決処分の承認を求めることについて（令和7年度栗原市診療所特別会計補正予算（第3号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-8",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第6号「専決処分の承認を求めることについて（令和7年度栗原市水道事業会計補正予算（第5号））」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第6号「専決処分の承認を求めることについて（令和7年度栗原市水道事業会計補正予算（第5号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-9",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第7号「専決処分の承認を求めることについて（令和7年度栗原市病院事業会計補正予算（第4号））」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第7号「専決処分の承認を求めることについて（令和7年度栗原市病院事業会計補正予算（第4号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-10",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第8号「専決処分の承認を求めることについて（栗原市税条例の一部を改正する条例）」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第8号「専決処分の承認を求めることについて（栗原市税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-11",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第9号「専決処分の承認を求めることについて（栗原市国民健康保険税条例の一部を改正する条例）」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第9号「専決処分の承認を求めることについて（栗原市国民健康保険税条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-12",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第10号「専決処分の承認を求めることについて（栗原市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）」です。結果は承認です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた承認第10号「専決処分の承認を求めることについて（栗原市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-13",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第35号「令和8年度栗原市一般会計補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第35号「令和8年度栗原市一般会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-14",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第36号「令和8年度栗原市国民健康保険特別会計（事業勘定）補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第36号「令和8年度栗原市国民健康保険特別会計（事業勘定）補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-15",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第37号「栗原市長等の給料の特例に関する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第37号「栗原市長等の給料の特例に関する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-16",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第38号「栗駒山観光交流拠点施設条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第38号「栗駒山観光交流拠点施設条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-17",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第39号「地方自治法の改正に伴う関係条例の整理に関する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第39号「地方自治法の改正に伴う関係条例の整理に関する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-18",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第40号「栗原市職員の懲戒の手続及び効果に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第40号「栗原市職員の懲戒の手続及び効果に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-19",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第41号「栗原市職員の特殊勤務手当に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第41号「栗原市職員の特殊勤務手当に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-20",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第42号「栗原市国民健康保険税条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第42号「栗原市国民健康保険税条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-21",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第43号「栗原市コミュニティ施設条例の一部を改正する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第43号「栗原市コミュニティ施設条例の一部を改正する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-22",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第44号「栗原市介護保険条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第44号「栗原市介護保険条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-23",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第45号「栗原市森林等における火入れの規制に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第45号「栗原市森林等における火入れの規制に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-24",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第46号「栗原市県営土地改良事業分担金徴収条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第46号「栗原市県営土地改良事業分担金徴収条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-25",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第47号「栗原市少人数学級編制の実施に係る任期付市費負担教員の採用等に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第47号「栗原市少人数学級編制の実施に係る任期付市費負担教員の採用等に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-26",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第48号「栗原市公民館条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第48号「栗原市公民館条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-27",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第49号「栗原市若柳地区県営ほ場整備事業非農用地売渡代金管理条例を廃止する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第49号「栗原市若柳地区県営ほ場整備事業非農用地売渡代金管理条例を廃止する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-28",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第50号「金成総合支所空調設備等改修工事請負契約について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第50号「金成総合支所空調設備等改修工事請負契約について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-29",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第51号「築館多目的競技場改修工事請負契約について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第51号「築館多目的競技場改修工事請負契約について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-30",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第52号「栗駒山観光交流拠点施設整備事業工事請負契約について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第52号「栗駒山観光交流拠点施設整備事業工事請負契約について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-31",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第53号「除雪グレーダの取得について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第53号「除雪グレーダの取得について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-32",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第54号「消防ポンプ自動車CD－1型の取得について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第54号「消防ポンプ自動車CD－1型の取得について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-33",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第55号「指定管理者の指定について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第55号「指定管理者の指定について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-34",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第56号「市道路線の認定について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第56号「市道路線の認定について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-35",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第57号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第57号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-36",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第58号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第58号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-37",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第59号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第59号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-38",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第60号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第60号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-39",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第61号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第61号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-40",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第62号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第62号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-41",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第63号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第63号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-42",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第64号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第64号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-43",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第65号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第65号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-44",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第66号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第66号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-45",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第67号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第67号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-46",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第68号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第68号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-47",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第69号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第69号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-48",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第70号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第70号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-49",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第71号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第71号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-50",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第72号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第72号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-51",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第73号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第73号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-52",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第74号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第74号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-53",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第75号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第75号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-54",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第76号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第76号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-55",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第77号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第77号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-56",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第78号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第78号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-57",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第79号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第79号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-58",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第80号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第80号「農業委員会委員の任命につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-59",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第81号「固定資産評価員の選任につき同意を求めることについて」です。結果は同意です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第81号「固定資産評価員の選任につき同意を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-60",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第82号「令和8年度学習者用コンピュータ等の取得について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた議案第82号「令和8年度学習者用コンピュータ等の取得について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-3-item-61",
-   "level": "normal",
-   "summary": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた発議第4号「栗原市議会議員政治倫理条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第3回栗原市議会定例会（令和8年6月定例会）で扱われた発議第4号「栗原市議会議員政治倫理条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-4-item-1",
-   "level": "normal",
-   "summary": "令和8年第4回栗原市議会臨時会（令和8年8月臨時会）で扱われた承認第11号「専決処分の承認を求めることについて（令和8年度栗原市一般会計補正予算（第2号））」です。結果は承認です。",
-   "body": "令和8年第4回栗原市議会臨時会（令和8年8月臨時会）で扱われた承認第11号「専決処分の承認を求めることについて（令和8年度栗原市一般会計補正予算（第2号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260803/PAGE000000000000015248.html"
-  },
-  {
-   "bill_id": "r8-4-item-2",
-   "level": "normal",
-   "summary": "令和8年第4回栗原市議会臨時会（令和8年8月臨時会）で扱われた議案第83号「令和8年度栗原市一般会計補正予算（第3号）」です。結果は原案可決です。",
-   "body": "令和8年第4回栗原市議会臨時会（令和8年8月臨時会）で扱われた議案第83号「令和8年度栗原市一般会計補正予算（第3号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260803/PAGE000000000000015248.html"
-  },
-  {
-   "bill_id": "r8-5-item-1",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた報告第5号「専決処分の報告について」です。結果は報告です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた報告第5号「専決処分の報告について」です。結果は報告です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-2",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第84号「令和8年度栗原市一般会計補正予算（第4号）」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第84号「令和8年度栗原市一般会計補正予算（第4号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-3",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第85号「令和8年度栗原市介護保険特別会計補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第85号「令和8年度栗原市介護保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-4",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第86号「令和8年度栗原市病院事業会計補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第86号「令和8年度栗原市病院事業会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-5",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第87号「栗原市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第87号「栗原市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-6",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第88号「栗原市印鑑の登録及び証明に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第88号「栗原市印鑑の登録及び証明に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-7",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第89号「栗原市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第89号「栗原市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-8",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第90号「栗原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第90号「栗原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-9",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第91号「栗原市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第91号「栗原市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-10",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第92号「栗原市母子生活支援施設条例を廃止する条例について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第92号「栗原市母子生活支援施設条例を廃止する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-11",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第93号「有害鳥獣減容化処理設備の取得について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第93号「有害鳥獣減容化処理設備の取得について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-12",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第94号「令和8年度指導者用コンピュータ等の取得について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第94号「令和8年度指導者用コンピュータ等の取得について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-13",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第95号「字の区域を新たに画することについて」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第95号「字の区域を新たに画することについて」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-14",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第96号「字の区域を新たに画することについて」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた議案第96号「字の区域を新たに画することについて」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-15",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第4号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第4号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-16",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第5号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第5号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-17",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第6号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第6号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-18",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第7号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第7号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-19",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第8号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第8号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-20",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第9号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた諮問第9号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-21",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第1号「令和7年度栗原市一般会計歳入歳出決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第1号「令和7年度栗原市一般会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-22",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第2号「令和7年度栗原市国民健康保険特別会計（事業勘定）歳入歳出決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第2号「令和7年度栗原市国民健康保険特別会計（事業勘定）歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-23",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第3号「令和7年度栗原市介護保険特別会計歳入歳出決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第3号「令和7年度栗原市介護保険特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-24",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第4号「令和7年度栗原市後期高齢者医療特別会計歳入歳出決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第4号「令和7年度栗原市後期高齢者医療特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-25",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第5号「令和7年度栗原市診療所特別会計歳入歳出決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第5号「令和7年度栗原市診療所特別会計歳入歳出決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-26",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第6号「令和7年度栗原市水道事業会計決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第6号「令和7年度栗原市水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-27",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第7号「令和7年度栗原市下水道事業会計決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第7号「令和7年度栗原市下水道事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-28",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第8号「令和7年度栗原市病院事業会計決算認定について」です。結果は認定です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた認定第8号「令和7年度栗原市病院事業会計決算認定について」です。結果は認定です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-29",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた発議第5号「非核三原則の堅持、実行を求める意見書について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた発議第5号「非核三原則の堅持、実行を求める意見書について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-30",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた発委第1号「持続可能な地域農業の確立と安定した米政策を求める意見書について」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた発委第1号「持続可能な地域農業の確立と安定した米政策を求める意見書について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-5-item-31",
-   "level": "normal",
-   "summary": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた発委第2号「学校給食費の無償化を求める意見書」です。結果は原案可決です。",
-   "body": "令和8年第5回栗原市議会定例会（令和8年9月定例会）で扱われた発委第2号「学校給食費の無償化を求める意見書」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/PAGE000000000000014480.html"
-  },
-  {
-   "bill_id": "r8-6-item-1",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた報告第6号「専決処分の報告について」です。結果は報告です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた報告第6号「専決処分の報告について」です。結果は報告です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-2",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた承認第12号「専決処分の承認を求めることについて（令和8年度栗原市病院事業会計補正予算（第2号））」です。結果は承認です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた承認第12号「専決処分の承認を求めることについて（令和8年度栗原市病院事業会計補正予算（第2号））」です。結果は承認です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-3",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第97号「令和8年度栗原市一般会計補正予算（第5号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第97号「令和8年度栗原市一般会計補正予算（第5号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-4",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第98号「令和8年度栗原市国民健康保険特別会計（事業勘定）補正予算（第2号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第98号「令和8年度栗原市国民健康保険特別会計（事業勘定）補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-5",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第99号「令和8年度栗原市介護保険特別会計補正予算（第2号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第99号「令和8年度栗原市介護保険特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-6",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第100号「令和8年度栗原市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第100号「令和8年度栗原市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-7",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第101号「令和8年度栗原市診療所特別会計補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第101号「令和8年度栗原市診療所特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-8",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第102号「令和8年度栗原市水道事業会計補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第102号「令和8年度栗原市水道事業会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-9",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第103号「令和8年度栗原市下水道事業会計補正予算（第1号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第103号「令和8年度栗原市下水道事業会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-10",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第104号「令和8年度栗原市病院事業会計補正予算（第3号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第104号「令和8年度栗原市病院事業会計補正予算（第3号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-11",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第105号「第3次栗原市総合計画基本構想の策定について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第105号「第3次栗原市総合計画基本構想の策定について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-12",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第106号「栗原市下水道条例等の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第106号「栗原市下水道条例等の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-13",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第107号「栗原市職員定数条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第107号「栗原市職員定数条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-14",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第108号「栗原市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第108号「栗原市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-15",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第109号「栗原市職員の給与に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第109号「栗原市職員の給与に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-16",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第110号「栗原市保育所、幼稚園及び認定こども園における任期付職員の採用等に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第110号「栗原市保育所、幼稚園及び認定こども園における任期付職員の採用等に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-17",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第111号「栗原市職員等の旅費に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第111号「栗原市職員等の旅費に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-18",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第112号「栗原市放課後児童クラブ設置条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第112号「栗原市放課後児童クラブ設置条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-19",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第113号「栗原市水道事業給水条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第113号「栗原市水道事業給水条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-20",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第114号「栗原市火災予防条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第114号「栗原市火災予防条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-21",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第115号「栗原市少人数学級編制の実施に係る任期付市費負担教員の採用等に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第115号「栗原市少人数学級編制の実施に係る任期付市費負担教員の採用等に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-22",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第116号「指定管理者の指定について（栗原市市民活動支援センター）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第116号「指定管理者の指定について（栗原市市民活動支援センター）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-23",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第117号「指定管理者の指定について（栗原市若柳認定こども園）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第117号「指定管理者の指定について（栗原市若柳認定こども園）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-24",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第118号「指定管理者の指定について（栗原市若柳特産物直売センター）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第118号「指定管理者の指定について（栗原市若柳特産物直売センター）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-25",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第119号「指定管理者の指定について（栗原市湖畔のみせ旬彩）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第119号「指定管理者の指定について（栗原市湖畔のみせ旬彩）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-26",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第120号「指定管理者の指定について（栗原市築館有機肥料センターほか2施設）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第120号「指定管理者の指定について（栗原市築館有機肥料センターほか2施設）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-27",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第121号「指定管理者の指定について（栗原市若柳総合体育館ほか3施設）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第121号「指定管理者の指定について（栗原市若柳総合体育館ほか3施設）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-28",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第122号「指定管理者の指定について（栗原市志波姫公民館）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第122号「指定管理者の指定について（栗原市志波姫公民館）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-29",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第123号「指定管理者の指定について（栗原市文字郷土文化保存伝習館）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第123号「指定管理者の指定について（栗原市文字郷土文化保存伝習館）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-30",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第124号「令和8年度栗原市一般会計補正予算（第6号）」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた議案第124号「令和8年度栗原市一般会計補正予算（第6号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-31",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発議第6号「栗原市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発議第6号「栗原市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-32",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発議第7号「栗原市議会個人情報保護条例の一部を改正する条例について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発議第7号「栗原市議会個人情報保護条例の一部を改正する条例について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-33",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発委第3号「野生鳥獣被害対策に係る財源の確保及び支援制度の拡充を求める意見書について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発委第3号「野生鳥獣被害対策に係る財源の確保及び支援制度の拡充を求める意見書について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  },
-  {
-   "bill_id": "r8-6-item-34",
-   "level": "normal",
-   "summary": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発委第4号「公立小・中学校の体育館等における空調設備の整備促進及び財政支援の拡充を求める意見書について」です。結果は原案可決です。",
-   "body": "令和8年第6回栗原市議会定例会（令和8年12月定例会）で扱われた発委第4号「公立小・中学校の体育館等における空調設備の整備促進及び財政支援の拡充を求める意見書について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・会議録・議会だよりで確認できます。",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/PAGE000000000000015078.html"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-3",
-   "member_name": "阿部 貞光",
-   "faction": "re：born",
-   "topics": [
-    "農業は継続できるか",
-    "豪雨災害対応を未然防止",
-    "自転車の安全確保を",
-    "宮城県発注の栗原地域関係人口拡大業務は",
-    "部活動の地域展開について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "菅原 直人",
-   "faction": "新風の声",
-   "topics": [
-    "鳥獣対策における予防的な地域管理について〜市民と来訪者の安心につなげる取り組み〜",
-    "瀬峰公民館整備計画に見る、公共施設等整備や計画策定における住民参画と政策形成プロセスのあり方について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "長谷川 敬",
-   "faction": "新風の声",
-   "topics": [
-    "データセンター誘致と民間活力活用について",
-    "金利上昇局面における基金運用の在り方とリスク管理について",
-    "栗原市キッズランド整備計画の推進と実効性について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "三浦 孝志",
-   "faction": "新風の声",
-   "topics": [
-    "桜の保全対策について",
-    "介護人材の確保について",
-    "フレイル対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "曽根 優輝",
-   "faction": "新風の声",
-   "topics": [
-    "結婚支援と少子化対策について",
-    "挑戦する組織づくりについて",
-    "GIGAスクール端末の更新後のタブレット"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "高橋 渉",
-   "faction": "Next くりはら",
-   "topics": [
-    "サッカー関連施設の整備",
-    "クマ対策に「ガバメントハンター」の育成",
-    "市道の維持・管理の現状と対策"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "相馬 勝義",
-   "faction": "政策フォーラム",
-   "topics": [
-    "地域資源を活用した観光振興について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "菅原 麻紀",
-   "faction": "re：born",
-   "topics": [
-    "児童虐待の早期発見と相談体制について",
-    "学校における児童生徒の心のケアについて",
-    "不登校支援と校内サポートルームについて",
-    "各部署の市民対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "佐藤 千昭",
-   "faction": "Next くりはら",
-   "topics": [
-    "千年クロベの国の天然記念物について",
-    "石油価格急騰、どうする栗原市政",
-    "栗原市の国土調査の実態は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "菊地 広志",
-   "faction": "Next くりはら",
-   "topics": [
-    "最終処分場の整備予定計画",
-    "測量業務委託の不適切事務処理",
-    "若柳病院再編と地域医療の将来",
-    "貸し切りバス代を補助する制度"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "衡田 達彦",
-   "faction": "新風の声",
-   "topics": [
-    "コミュニティ組織運営と一括交付金の活用で市が目指すもの",
-    "緊急時における市民への情報伝達方法の検証と改善について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "小野 久一",
-   "faction": "日本共産党栗原市議団",
-   "topics": [
-    "市立栗駒病院の入院病棟を継続すべき",
-    "キッズランド整備事業は既存施設の活用を",
-    "栗駒山観光交流拠点施設整備事業について",
-    "十分なイノシシ対策の実施を",
-    "中東情勢に伴う物価高騰から市民の暮らしを守れ"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "菅原 勇喜",
-   "faction": "日本共産党栗原市議団",
-   "topics": [
-    "市立病院の統合・再編について",
-    "クマ対策について",
-    "民俗資料館 今後の進め方は",
-    "金成歴史民俗資料館に空調設備の設置を",
-    "ふるさと納税について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 13
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "高橋 一久",
-   "faction": "新風の声",
-   "topics": [
-    "市長定例記者会見の情報発信と市民への公開について",
-    "学校再編に伴う閉校施設の解体と、跡地の有効活用（宅地開発）について",
-    "若柳・金成地区におけるテニスコート整備事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 14
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "高橋 勝男",
-   "faction": "無会派",
-   "topics": [
-    "栗駒及び若柳病院の廃止、栗原中央病院への統合について",
-    "第51回衆議院議員総選挙の期日前投票の実績について",
-    "林野火災への注意喚起、看板設置を",
-    "買い物困難者支援事業の現状は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 15
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "三塚 東",
-   "faction": "政策フォーラム",
-   "topics": [
-    "「遠隔診療車両」の導入で持続可能な地域医療を",
-    "完了したのか2014年度に発注した測量業務"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 16
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "三浦 善浩",
-   "faction": "無会派",
-   "topics": [
-    "どうなる、中東情勢の影響は",
-    "クマ対策の現在地は",
-    "新たに表彰の制度を創設しては"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 17
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "藤原 峻",
-   "faction": "新風の声",
-   "topics": [
-    "循環型栗原モデル構築は急務では",
-    "地域おこし協力隊の受入体制の充実が必要では"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 18
-  },
-  {
-   "session_id": "r8-3",
-   "member_name": "高橋 将",
-   "faction": "re：born",
-   "topics": [
-    "くりこま高原駅前開発におけるキッズランド整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260605/R080612_hatugennjunnbann.pdf",
-   "sort_order": 19
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "菅原 直人",
-   "faction": "新風の声",
-   "topics": [
-    "くりこま高原駅周辺から考える、これからの栗原市のまちづくりについて",
-    "瀬峰地区の冠水から考える、これからの水害対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "長谷川 敬",
-   "faction": "新風の声",
-   "topics": [
-    "公共施設へのネーミングライツ制度導入について",
-    "小中学校体育館と特別教室へのエアコン設置について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "阿部 貞光",
-   "faction": "re：born",
-   "topics": [
-    "クマ・イノシシ・シカ対策は万全か",
-    "継続できるか、農業経営",
-    "改正道路交通法について",
-    "子どもの睡眠"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "高橋 将",
-   "faction": "re：born",
-   "topics": [
-    "くりこま高原駅前開発におけるキッズランド整備の判断材料の明確化について",
-    "公務員の副業・兼業を活かした人材確保と地域貢献について",
-    "保育所への紙おむつ定額制サービスの導入について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "三浦 孝志",
-   "faction": "新風の声",
-   "topics": [
-    "市営住宅の空室解消と有効活用について",
-    "伊豆沼・内沼の環境保全対策と周辺整備について",
-    "市内パークゴルフ場利用拡大のための施設運営補助制度の創設について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "高橋 渉",
-   "faction": "Next くりはら",
-   "topics": [
-    "火山防災の備えを",
-    "再度問う、市道の維持・管理",
-    "市立病院の再編について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "曽根 優輝",
-   "faction": "新風の声",
-   "topics": [
-    "子どもの成長に応じた家庭教育支援",
-    "不登校児童生徒への食の支援と学校給食の活用"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "相馬 勝義",
-   "faction": "政策フォーラム",
-   "topics": [
-    "キッズランド整備について",
-    "東北職業能力開発大学校の移転について",
-    "自然エネルギーと企業誘致について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "佐藤 千昭",
-   "faction": "Next くりはら",
-   "topics": [
-    "北辰一刀流の開祖千葉周作の生誕地について",
-    "国道398号の整備要望について",
-    "二地域居住推進で過疎対策と市の活性化を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "菅原 麻紀",
-   "faction": "re：born",
-   "topics": [
-    "地域防災力の強化と防災人材・ドローンの活用について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "菊地 広志",
-   "faction": "Next くりはら",
-   "topics": [
-    "高齢者等が避難できる体制づくりを",
-    "若柳川北地区の浸水対策は",
-    "キッズランド整備事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "菅原 勇喜",
-   "faction": "日本共産党栗原市議団",
-   "topics": [
-    "「平和国家」のたゆみない歩みを",
-    "市立病院再編の進捗状況は",
-    "公営住宅入居時「連帯保証人制度」の廃止を",
-    "公共施設は雨漏りしない建物建設を",
-    "上下水道料金引き上げについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "高橋 一久",
-   "faction": "新風の声",
-   "topics": [
-    "大相撲を通じた栗原市の地域活性化について",
-    "くりでんミュージアム市民講座での気づきについて",
-    "栗原市図書館への電子図書館の導入について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 13
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "衡田 達彦",
-   "faction": "新風の声",
-   "topics": [
-    "基幹産業である農業の稼ぐ力を地域経済へ",
-    "笑顔が生まれる栗原市役所へ"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 14
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "小野 久一",
-   "faction": "日本共産党栗原市議団",
-   "topics": [
-    "食料・農業・農家を守る農政の確立を",
-    "くりこま高原駅周辺の土地利用について",
-    "タクシー利用助成のあり方について",
-    "キッズランド整備事業について",
-    "指定避難所に冷房設備の設置を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 15
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "高橋 勝男",
-   "faction": "無会派",
-   "topics": [
-    "放射性物質に汚染された廃棄物の処分に向けた対応について",
-    "岩ヶ崎高校の存続に向けて",
-    "栗原市立病院の再編について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 16
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "三浦 善浩",
-   "faction": "無会派",
-   "topics": [
-    "高齢者にやさしいまちを",
-    "物価高騰、米価下落、どうなる市民生活は",
-    "電子投票導入で開票時間の短縮を",
-    "（仮称）くりはらふるさと検定の導入を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 17
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "加藤 桂子",
-   "faction": "新風の声",
-   "topics": [
-    "集落支援員制度の積極的な導入について",
-    "メルカリ等を活用した新たな財源確保とごみ減量の取組み推進について",
-    "市民が準備したごみ袋の暫定的な使用容認について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 18
-  },
-  {
-   "session_id": "r8-5",
-   "member_name": "藤原 峻",
-   "faction": "新風の声",
-   "topics": [
-    "栗駒岩ケ崎地区の活性化策を問う",
-    "農家への支援策強化を",
-    "合併特例債の活用策は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20260908/R080911_hatugennjunnbann.pdf",
-   "sort_order": 19
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "長谷川 敬",
-   "faction": "新風の声",
-   "topics": [
-    "高校再編を見据えた本市の教育環境と小中学校の将来ビジョンについて",
-    "マイクロバス貸出廃止後の市民活動への影響と新たな移動支援策について",
-    "市内事業所を取り巻く厳しい経営環境の現状認識と事業継続支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "菅原 直人",
-   "faction": "新風の声",
-   "topics": [
-    "市内中小企業への支援と雇用の場の確保について",
-    "一次産業の振興と地域農業の担い手について",
-    "市民とつくる、暮らしたい栗原のまちづくりについて",
-    "生活拠点をつなぐ地域交通について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "阿部 貞光",
-   "faction": "re：born",
-   "topics": [
-    "新たな水田政策・農業は持続可能か",
-    "児童虐待の対応は",
-    "除雪・融雪対策は万全か"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "相馬 勝義",
-   "faction": "政策フォーラム",
-   "topics": [
-    "学びの多様化学校について",
-    "栗原市の水田維持計画と10年後について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "三浦 孝志",
-   "faction": "新風の声",
-   "topics": [
-    "野生鳥獣保護センター設置に向けて",
-    "火葬場の24時間予約導入について",
-    "市道川北花泉線の道路整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "曽根 優輝",
-   "faction": "新風の声",
-   "topics": [
-    "くりこま高原駅周辺の開発と誘致",
-    "学校給食を利用できない児童生徒への支援",
-    "不登校児童生徒のタブレットを活用した学習機会の確保"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "菅原 麻紀",
-   "faction": "re：born",
-   "topics": [
-    "文化施設の利用促進と市民目線の施設運営について",
-    "公共施設を核とした地域コミュニティづくりについて",
-    "公共施設の地域による管理・運営について",
-    "農業における女性参画と若手農業者の育成について",
-    "不登校や発達に不安を抱える子どもと保護者の相談、交流支援について",
-    "小中学校の校庭の維持管理と教育環境について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "高橋 将",
-   "faction": "re：born",
-   "topics": [
-    "栗原市、3万人社会への挑戦を",
-    "くりこま高原駅前開発の進め方について",
-    "こども性暴力防止法（日本版DBS）の施行に伴う本市の対応について",
-    "暖房費高騰に伴う市民生活への支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "佐藤 千昭",
-   "faction": "Next くりはら",
-   "topics": [
-    "花山小学校の学びの多様化学校について",
-    "ゼロカーボンシティの実現に向けた市の取り組みは",
-    "栗原市のご当地キャラクターについて",
-    "AEDの貸付けをより多くの集まりに広げてほしい"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "菊地 広志",
-   "faction": "Next くりはら",
-   "topics": [
-    "栗原市観光振興ビジョン（第2期）の実効性と今後の取組",
-    "くりこま高原駅周辺整備と各地区の生活機能",
-    "キッズランド整備事業の公募条件と契約前の検証",
-    "若柳川北地区の冠水対策の進捗状況"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "小野 久一",
-   "faction": "日本共産党栗原市議団",
-   "topics": [
-    "農業者・農村を守る施策と行動を",
-    "市民バスの運行停止の経緯と対応について",
-    "タクシー利用助成事業について",
-    "市内会社・法人の破産と物価高対策について",
-    "市、ごみの出し方について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "加藤 桂子",
-   "faction": "新風の声",
-   "topics": [
-    "誰もが使いやすいタクシー利用へ",
-    "安全安心な通学環境の構築とスクールバスの見直しについて",
-    "初等教育における外国人指導体制の充実と英語教育の環境整備"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "三塚 東",
-   "faction": "政策フォーラム",
-   "topics": [
-    "十分な説明が必要「くりこま高原駅」周辺の開発",
-    "清水和兵衛の「紀功碑」の移転はどうなっているのか"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 13
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "高橋 渉",
-   "faction": "Next くりはら",
-   "topics": [
-    "若柳・栗駒両病院の今後について",
-    "行政代執行費用の回収について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 14
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "衡田 達彦",
-   "faction": "新風の声",
-   "topics": [
-    "市立病院再編後の入院受入体制は",
-    "私道等整備助成事業の対象要件の見直し",
-    "駅周辺整備の情報発信と愛称募集を通じた市民参加を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 15
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "高橋 勝男",
-   "faction": "無会派",
-   "topics": [
-    "栗原市の持続可能で便利な公共交通の充実に向けて",
-    "栗駒中学校及び栗原西中学校の建て替えはどうするのか",
-    "もやせるごみ指定袋不足への対応について",
-    "カスハラ対策における職員保護と行政サービスの両立に向けて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 16
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "高橋 一久",
-   "faction": "新風の声",
-   "topics": [
-    "「第3次栗原市総合計画」の着実な推進と、持続可能なまちづくりについて",
-    "スクールバスによる子育て支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 17
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "菅原 勇喜",
-   "faction": "日本共産党栗原市議団",
-   "topics": [
-    "キッズランド整備事業について",
-    "栗原市立病院の再編について",
-    "米価暴落、物価高の今、なぜ公共料金の引き上げか",
-    "旧町史増補版発刊の進捗状況は"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 18
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "藤原 峻",
-   "faction": "新風の声",
-   "topics": [
-    "地域医療体制は大丈夫か",
-    "高校の統廃合に対する市の考えは",
-    "歴史政策の充実を",
-    "冬場の相撲環境について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 19
-  },
-  {
-   "session_id": "r8-6",
-   "member_name": "三浦 善浩",
-   "faction": "無会派",
-   "topics": [
-    "身寄りのない高齢者への支援は",
-    "（仮称）“敬老祝い券”の配布を",
-    "温泉施設の有効利用で健康に"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/020/008/20261106/R081204_hatugennjunnbann.pdf",
-   "sort_order": 20
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "藤原 峻",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "佐藤 千昭",
-   "role": null,
-   "faction": "Next くりはら",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "菅原 直人",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "相馬 勝義",
-   "role": null,
-   "faction": "政策フォーラム",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "三浦 孝志",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "菅原 麻紀",
-   "role": null,
-   "faction": "re：born",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "阿部 貞光",
-   "role": null,
-   "faction": "re：born",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "高橋 将",
-   "role": null,
-   "faction": "re：born",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "三塚 東",
-   "role": null,
-   "faction": "政策フォーラム",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "菊地 広志",
-   "role": null,
-   "faction": "Next くりはら",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "高橋 渉",
-   "role": null,
-   "faction": "Next くりはら",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "高橋 一久",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "曽根 優輝",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "小野 久一",
-   "role": null,
-   "faction": "日本共産党栗原市議団",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 15,
-   "name": "高橋 勝男",
-   "role": null,
-   "faction": "無会派",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 16,
-   "name": "三浦 善浩",
-   "role": null,
-   "faction": "無会派",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 17,
-   "name": "衡田 達彦",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 18,
-   "name": "長谷川 敬",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 19,
-   "name": "加藤 桂子",
-   "role": null,
-   "faction": "新風の声",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 20,
-   "name": "菅原 勇喜",
-   "role": "副議長",
-   "faction": "日本共産党栗原市議団",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  },
-  {
-   "seat_number": 21,
-   "name": "尾形 勝通",
-   "role": "議長",
-   "faction": "無会派",
-   "source_url": "https://www.kuriharacity.jp/w032/010/010/050/050/302.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-04",
+      "name": "令和8年蔵王町議会定例会4月会議",
+      "kind": "定例会",
+      "starts_on": "2026-04-21",
+      "ends_on": "2026-04-21",
+      "status": "held",
+      "summary": "通年議会（会期は1月5日から12月28日まで）の4月会議。議員派遣の件1件を掲載しています。一般質問はありません。議会だより第189号の採決一覧では賛成12・反対0で可決と公表されています（議長は採決に加わりません）。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080421.pdf",
+      "sort_order": 1
+    },
+    {
+      "id": "r8-06",
+      "name": "令和8年蔵王町議会定例会6月会議",
+      "kind": "定例会",
+      "starts_on": "2026-06-04",
+      "ends_on": "2026-06-10",
+      "status": "held",
+      "summary": "報告4件・常任委員会調査報告1件・議案第35〜53号・議発案第2号・議員派遣2件・議案第46号修正案の計28件を掲載しています。一般質問は5人・7項目です。議案第46号（一般会計補正予算第2号）にはオンライン施設予約システム導入費の削除を求める修正案が出され、起立採決で賛成2・反対10で否決、原案は賛成10・反対2で可決されました。その他は全会一致です。陳情第1〜5号は写しの配付をもって報告とされ、件名が公式資料で確認できないため掲載していません。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
+      "sort_order": 2
+    },
+    {
+      "id": "r8-07",
+      "name": "令和8年蔵王町議会定例会7月会議",
+      "kind": "定例会",
+      "starts_on": "2026-07-10",
+      "ends_on": "2026-07-10",
+      "status": "held",
+      "summary": "議案第54・55号と議員派遣の件の計3件を掲載しています。一般質問はありません。いずれも賛成12・反対0で可決されました。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
+      "sort_order": 3
+    },
+    {
+      "id": "r8-09",
+      "name": "令和8年蔵王町議会定例会9月会議",
+      "kind": "定例会",
+      "starts_on": "2026-08-27",
+      "ends_on": "2026-09-11",
+      "status": "held",
+      "summary": "8月27日に再開し9月11日までの16日間。委員会調査報告2件と議案第56〜77号の計24件を掲載しています（件名は議会だより第190号採決一覧の表記）。一般質問は5人・6項目です。決算認定8件を含め全件、賛成11・反対0（1人欠席）で認定・同意・可決されました。会議録は2026-12-21時点で公式サイトに未掲載です。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "sort_order": 4
+    },
+    {
+      "id": "r8-10",
+      "name": "令和8年蔵王町議会定例会10月会議",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "summary": "議会だより第190号の議会日程に10月会議の開催が掲載されていますが、議案・審議結果・一般質問の公式資料は2026-12-21時点で確認できていません。確認でき次第掲載します。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_sinsa.htm",
+      "sort_order": 5
+    },
+    {
+      "id": "r8-12",
+      "name": "令和8年蔵王町議会定例会12月会議",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "summary": "12月は通年議会の定例月です。議案・審議結果・一般質問通告・会議録・議会だよりは2026-12-21時点で公式サイトに未掲載のため、資料は掲載していません。公表され次第掲載します。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gikai.html",
+      "sort_order": 6
+    },
+    {
+      "id": "r9-03",
+      "name": "令和9年蔵王町議会定例会3月会議（開催予定）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "summary": "令和8年度分の3月会議は開催予定です。日程・資料は公式に公表され次第掲載します。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gikai.html",
+      "sort_order": 7
+    }
+  ],
+  "bills": [
+    {
+      "id": "r8-04-item-1",
+      "session_id": "r8-04",
+      "number_label": "議員派遣の件",
+      "kind": "議員派遣",
+      "title": "議員派遣の件（全国正副議長研修会へ女性議員3名を講師派遣）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080421.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-06-item-1",
+      "session_id": "r8-06",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "議会の委任による専決処分の報告について（蔵王町町税賦課徴収条例の一部改正）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-06-item-2",
+      "session_id": "r8-06",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "議会の委任による専決処分の報告について（令和7年度蔵王町一般会計補正予算（第11号））",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-06-item-3",
+      "session_id": "r8-06",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度蔵王町一般会計繰越明許費繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-06-item-4",
+      "session_id": "r8-06",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度蔵王町水道事業会計予算繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-06-item-5",
+      "session_id": "r8-06",
+      "number_label": "常任委員会調査報告",
+      "kind": "報告",
+      "title": "常任委員会調査報告（総務経済・教育民生）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-06-item-6",
+      "session_id": "r8-06",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-06-item-7",
+      "session_id": "r8-06",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-06-item-8",
+      "session_id": "r8-06",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-06-item-9",
+      "session_id": "r8-06",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-06-item-10",
+      "session_id": "r8-06",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-06-item-11",
+      "session_id": "r8-06",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-06-item-12",
+      "session_id": "r8-06",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-06-item-13",
+      "session_id": "r8-06",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-06-item-14",
+      "session_id": "r8-06",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命に関し議会の同意を求めることについて",
+      "result": "同意（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-06-item-15",
+      "session_id": "r8-06",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "蔵王町介護保険条例の一部を改正することについて",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-06-item-16",
+      "session_id": "r8-06",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "蔵王町の特定の事務を取り扱う郵便局の指定について",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-06-item-17",
+      "session_id": "r8-06",
+      "number_label": "議案第46号修正案",
+      "kind": "修正案",
+      "title": "令和8年度蔵王町一般会計補正予算（第2号）に対する修正案（オンライン施設予約システム導入業務委託料の削除）",
+      "result": "否決（賛成2・反対10）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-06-item-18",
+      "session_id": "r8-06",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度蔵王町一般会計補正予算（第2号）",
+      "result": "可決（賛成10・反対2）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-06-item-19",
+      "session_id": "r8-06",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和8年度蔵王町介護保険特別会計補正予算（第1号）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-06-item-20",
+      "session_id": "r8-06",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度蔵王町国民健康保険蔵王病院事業会計補正予算（第1号）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-06-item-21",
+      "session_id": "r8-06",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度蔵王町水道事業会計補正予算（第1号）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-06-item-22",
+      "session_id": "r8-06",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度蔵王町下水道事業会計補正予算（第1号）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-06-item-23",
+      "session_id": "r8-06",
+      "number_label": "議員派遣の件",
+      "kind": "議員派遣",
+      "title": "議員派遣の件（全国地方議会サミットへ2名派遣）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-06-item-24",
+      "session_id": "r8-06",
+      "number_label": "議員派遣の件",
+      "kind": "議員派遣",
+      "title": "議員派遣の件（宮城県各女性団体連絡協議会へ1名講師派遣）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-06-item-25",
+      "session_id": "r8-06",
+      "number_label": "議発案第2号",
+      "kind": "発議",
+      "title": "地方議会議員の厚生年金加入のための法整備を求める意見書案の提出について",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "r8-06-item-26",
+      "session_id": "r8-06",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "動産を取得することについて（小型動力消防ポンプ付軽積載車）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "r8-06-item-27",
+      "session_id": "r8-06",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "動産を取得することについて（教育用タブレット端末一式）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "r8-06-item-28",
+      "session_id": "r8-06",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和8年度蔵王町一般会計補正予算（第3号）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "r8-07-item-1",
+      "session_id": "r8-07",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "蔵王町こども未来応援基金条例を制定することについて",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-07-item-2",
+      "session_id": "r8-07",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度蔵王町一般会計補正予算（第4号）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-07-item-3",
+      "session_id": "r8-07",
+      "number_label": "議員派遣の件",
+      "kind": "議員派遣",
+      "title": "議員派遣の件（全国市町村国際文化研修所へ2名派遣）",
+      "result": "可決（賛成12・反対0）",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-09-item-1",
+      "session_id": "r8-09",
+      "number_label": "常任委員会調査報告",
+      "kind": "報告",
+      "title": "常任委員会調査報告（総務経済・教育民生）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "r8-09-item-2",
+      "session_id": "r8-09",
+      "number_label": "委員会調査報告",
+      "kind": "報告",
+      "title": "委員会調査報告（議会運営委員会）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "r8-09-item-3",
+      "session_id": "r8-09",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和7年度一般会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "r8-09-item-4",
+      "session_id": "r8-09",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和7年度国保会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "r8-09-item-5",
+      "session_id": "r8-09",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和7年度宮財産区会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "r8-09-item-6",
+      "session_id": "r8-09",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和7年度介護保険会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "r8-09-item-7",
+      "session_id": "r8-09",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和7年度後期高齢者医療会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "r8-09-item-8",
+      "session_id": "r8-09",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "令和7年度蔵王病院事業会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "r8-09-item-9",
+      "session_id": "r8-09",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "令和7年度水道事業会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "r8-09-item-10",
+      "session_id": "r8-09",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "令和7年度下水道事業会計決算認定",
+      "result": "認定（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "r8-09-item-11",
+      "session_id": "r8-09",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "教育委員会委員の任命同意",
+      "result": "同意（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "r8-09-item-12",
+      "session_id": "r8-09",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "動産取得（防災倉庫・防災機材）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "r8-09-item-13",
+      "session_id": "r8-09",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "動産取得（統合中学校備品）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "r8-09-item-14",
+      "session_id": "r8-09",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "行政手続における個人番号利用及び特定個人情報の提供に関する条例の一部改正",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "r8-09-item-15",
+      "session_id": "r8-09",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "印鑑の登録及び証明に関する条例の一部改正",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "r8-09-item-16",
+      "session_id": "r8-09",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "宿泊税基金条例制定",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "r8-09-item-17",
+      "session_id": "r8-09",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第5号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-09-item-18",
+      "session_id": "r8-09",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "令和8年度国保会計補正予算（第1号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-09-item-19",
+      "session_id": "r8-09",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "令和8年度宮財産区会計補正予算（第1号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-09-item-20",
+      "session_id": "r8-09",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "令和8年度介護保険会計補正予算（第2号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-09-item-21",
+      "session_id": "r8-09",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "令和8年度後期高齢者医療会計補正予算（第1号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-09-item-22",
+      "session_id": "r8-09",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "令和8年度蔵王病院事業会計補正予算（第2号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-09-item-23",
+      "session_id": "r8-09",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "令和8年度水道事業会計補正予算（第2号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-09-item-24",
+      "session_id": "r8-09",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "令和8年度下水道事業会計補正予算（第2号）",
+      "result": "可決（賛成11・反対0、1人欠席）",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm",
+      "source_is_pdf": false,
+      "sort_order": 24
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "r8-04-item-1",
+      "level": "normal",
+      "summary": "議員派遣の件「議員派遣の件（全国正副議長研修会へ女性議員3名を講師派遣）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会4月会議で扱われた議員派遣の件「議員派遣の件（全国正副議長研修会へ女性議員3名を講師派遣）」です。結果は可決（賛成12・反対0）です。女性模擬議会を機に当選した女性議員3名が、全国町村議長・副議長研修会で蔵王町の取組を発表するための派遣です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080421.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-1",
+      "level": "normal",
+      "summary": "報告第2号「議会の委任による専決処分の報告について（蔵王町町税賦課徴収条例の一部改正）」。結果は議決なし（報告）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第2号「議会の委任による専決処分の報告について（蔵王町町税賦課徴収条例の一部改正）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-2",
+      "level": "normal",
+      "summary": "報告第3号「議会の委任による専決処分の報告について（令和7年度蔵王町一般会計補正予算（第11号））」。結果は議決なし（報告）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第3号「議会の委任による専決処分の報告について（令和7年度蔵王町一般会計補正予算（第11号））」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-3",
+      "level": "normal",
+      "summary": "報告第4号「令和7年度蔵王町一般会計繰越明許費繰越計算書の報告について」。結果は議決なし（報告）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第4号「令和7年度蔵王町一般会計繰越明許費繰越計算書の報告について」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-4",
+      "level": "normal",
+      "summary": "報告第5号「令和7年度蔵王町水道事業会計予算繰越計算書の報告について」。結果は議決なし（報告）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた報告第5号「令和7年度蔵王町水道事業会計予算繰越計算書の報告について」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-5",
+      "level": "normal",
+      "summary": "常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」。結果は議決なし（報告）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080604.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-6",
+      "level": "normal",
+      "summary": "議案第35号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第35号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-7",
+      "level": "normal",
+      "summary": "議案第36号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第36号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-8",
+      "level": "normal",
+      "summary": "議案第37号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第37号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-9",
+      "level": "normal",
+      "summary": "議案第38号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第38号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-10",
+      "level": "normal",
+      "summary": "議案第39号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第39号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-11",
+      "level": "normal",
+      "summary": "議案第40号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第40号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-12",
+      "level": "normal",
+      "summary": "議案第41号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第41号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-13",
+      "level": "normal",
+      "summary": "議案第42号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第42号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-14",
+      "level": "normal",
+      "summary": "議案第43号「農業委員会委員の任命に関し議会の同意を求めることについて」。結果は同意（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第43号「農業委員会委員の任命に関し議会の同意を求めることについて」です。結果は同意（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-15",
+      "level": "normal",
+      "summary": "議案第44号「蔵王町介護保険条例の一部を改正することについて」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第44号「蔵王町介護保険条例の一部を改正することについて」です。結果は可決（賛成12・反対0）です。税制改正の影響で保険料段階が上がる一部の第1号被保険者について、令和8年度に限り保険料を減免する規定を定めるものです。対象人数はシステム改修後に確定すると答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-16",
+      "level": "normal",
+      "summary": "議案第45号「蔵王町の特定の事務を取り扱う郵便局の指定について」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第45号「蔵王町の特定の事務を取り扱う郵便局の指定について」です。結果は可決（賛成12・反対0）です。町内3郵便局にマイナンバーカードの電子証明書更新事務を追加するものです。個人情報の取扱いについて質疑があり、研修等で慎重に対応すると答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-17",
+      "level": "normal",
+      "summary": "議案第46号修正案「令和8年度蔵王町一般会計補正予算（第2号）に対する修正案（オンライン施設予約システム導入業務委託料の削除）」。結果は否決（賛成2・反対10）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第46号修正案「令和8年度蔵王町一般会計補正予算（第2号）に対する修正案（オンライン施設予約システム導入業務委託料の削除）」です。結果は否決（賛成2・反対10）です。平間徹也議員・藤澤麻衣子議員が提出。費用対効果と財政状況を理由にオンライン施設予約システム導入費の削除を求めましたが、起立採決で否決されました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-18",
+      "level": "normal",
+      "summary": "議案第46号「令和8年度蔵王町一般会計補正予算（第2号）」。結果は可決（賛成10・反対2）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第46号「令和8年度蔵王町一般会計補正予算（第2号）」です。結果は可決（賛成10・反対2）です。歳入歳出に2億1,935万7,000円を追加する補正予算です。オンライン施設予約システム導入費をめぐって修正案が出され否決された後、原案が起立採決で可決されました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-19",
+      "level": "normal",
+      "summary": "議案第47号「令和8年度蔵王町介護保険特別会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第47号「令和8年度蔵王町介護保険特別会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-20",
+      "level": "normal",
+      "summary": "議案第48号「令和8年度蔵王町国民健康保険蔵王病院事業会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第48号「令和8年度蔵王町国民健康保険蔵王病院事業会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-21",
+      "level": "normal",
+      "summary": "議案第49号「令和8年度蔵王町水道事業会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第49号「令和8年度蔵王町水道事業会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-22",
+      "level": "normal",
+      "summary": "議案第50号「令和8年度蔵王町下水道事業会計補正予算（第1号）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第50号「令和8年度蔵王町下水道事業会計補正予算（第1号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080605.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-23",
+      "level": "normal",
+      "summary": "議員派遣の件「議員派遣の件（全国地方議会サミットへ2名派遣）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議員派遣の件「議員派遣の件（全国地方議会サミットへ2名派遣）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-24",
+      "level": "normal",
+      "summary": "議員派遣の件「議員派遣の件（宮城県各女性団体連絡協議会へ1名講師派遣）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議員派遣の件「議員派遣の件（宮城県各女性団体連絡協議会へ1名講師派遣）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-25",
+      "level": "normal",
+      "summary": "議発案第2号「地方議会議員の厚生年金加入のための法整備を求める意見書案の提出について」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議発案第2号「地方議会議員の厚生年金加入のための法整備を求める意見書案の提出について」です。結果は可決（賛成12・反対0）です。議員のなり手不足対策として、地方議会議員の厚生年金加入の法整備を国に求める意見書です。起立全員で可決されました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-26",
+      "level": "normal",
+      "summary": "議案第51号「動産を取得することについて（小型動力消防ポンプ付軽積載車）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第51号「動産を取得することについて（小型動力消防ポンプ付軽積載車）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-27",
+      "level": "normal",
+      "summary": "議案第52号「動産を取得することについて（教育用タブレット端末一式）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第52号「動産を取得することについて（教育用タブレット端末一式）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+    },
+    {
+      "bill_id": "r8-06-item-28",
+      "level": "normal",
+      "summary": "議案第53号「令和8年度蔵王町一般会計補正予算（第3号）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会6月会議で扱われた議案第53号「令和8年度蔵王町一般会計補正予算（第3号）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf"
+    },
+    {
+      "bill_id": "r8-07-item-1",
+      "level": "normal",
+      "summary": "議案第54号「蔵王町こども未来応援基金条例を制定することについて」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会7月会議で扱われた議案第54号「蔵王町こども未来応援基金条例を制定することについて」です。結果は可決（賛成12・反対0）です。子育て支援への一般寄附金を積み立てる基金を設置する条例です。ふるさと納税とは税制上の取扱いが異なるため分けて管理すると答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf"
+    },
+    {
+      "bill_id": "r8-07-item-2",
+      "level": "normal",
+      "summary": "議案第55号「令和8年度蔵王町一般会計補正予算（第4号）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会7月会議で扱われた議案第55号「令和8年度蔵王町一般会計補正予算（第4号）」です。結果は可決（賛成12・反対0）です。物価高騰対応の交付金を活用し、子育て世帯応援給付金や中小企業振興資金の利子補給などを計上する補正予算です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf"
+    },
+    {
+      "bill_id": "r8-07-item-3",
+      "level": "normal",
+      "summary": "議員派遣の件「議員派遣の件（全国市町村国際文化研修所へ2名派遣）」。結果は可決（賛成12・反対0）です。",
+      "body": "令和8年蔵王町議会定例会7月会議で扱われた議員派遣の件「議員派遣の件（全国市町村国際文化研修所へ2名派遣）」です。結果は可決（賛成12・反対0）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080710.pdf"
+    },
+    {
+      "bill_id": "r8-09-item-1",
+      "level": "normal",
+      "summary": "常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」。結果は議決なし（報告）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた常任委員会調査報告「常任委員会調査報告（総務経済・教育民生）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-2",
+      "level": "normal",
+      "summary": "委員会調査報告「委員会調査報告（議会運営委員会）」。結果は議決なし（報告）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた委員会調査報告「委員会調査報告（議会運営委員会）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-3",
+      "level": "normal",
+      "summary": "議案第56号「令和7年度一般会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第56号「令和7年度一般会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-4",
+      "level": "normal",
+      "summary": "議案第57号「令和7年度国保会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第57号「令和7年度国保会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-5",
+      "level": "normal",
+      "summary": "議案第58号「令和7年度宮財産区会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第58号「令和7年度宮財産区会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-6",
+      "level": "normal",
+      "summary": "議案第59号「令和7年度介護保険会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第59号「令和7年度介護保険会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-7",
+      "level": "normal",
+      "summary": "議案第60号「令和7年度後期高齢者医療会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第60号「令和7年度後期高齢者医療会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-8",
+      "level": "normal",
+      "summary": "議案第61号「令和7年度蔵王病院事業会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第61号「令和7年度蔵王病院事業会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-9",
+      "level": "normal",
+      "summary": "議案第62号「令和7年度水道事業会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第62号「令和7年度水道事業会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-10",
+      "level": "normal",
+      "summary": "議案第63号「令和7年度下水道事業会計決算認定」。結果は認定（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第63号「令和7年度下水道事業会計決算認定」です。結果は認定（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-11",
+      "level": "normal",
+      "summary": "議案第64号「教育委員会委員の任命同意」。結果は同意（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第64号「教育委員会委員の任命同意」です。結果は同意（賛成11・反対0、1人欠席）です。平間達広氏を教育委員会委員に任命することへの同意です。任期は令和12年9月30日までの4年間です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-12",
+      "level": "normal",
+      "summary": "議案第65号「動産取得（防災倉庫・防災機材）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第65号「動産取得（防災倉庫・防災機材）」です。結果は可決（賛成11・反対0、1人欠席）です。B&G財団の支援を受け、防災倉庫1棟や救助艇などの防災機材を2,444万2千円で購入するものです。資格取得や訓練の計画について質疑がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-13",
+      "level": "normal",
+      "summary": "議案第66号「動産取得（統合中学校備品）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第66号「動産取得（統合中学校備品）」です。結果は可決（賛成11・反対0、1人欠席）です。蔵王中学校の学校備品一式を1億1,660万円で購入するものです。入札参加が1社だったことについて質疑があり、落札率は約85％と答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-14",
+      "level": "normal",
+      "summary": "議案第67号「行政手続における個人番号利用及び特定個人情報の提供に関する条例の一部改正」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第67号「行政手続における個人番号利用及び特定個人情報の提供に関する条例の一部改正」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-15",
+      "level": "normal",
+      "summary": "議案第68号「印鑑の登録及び証明に関する条例の一部改正」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第68号「印鑑の登録及び証明に関する条例の一部改正」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-16",
+      "level": "normal",
+      "summary": "議案第69号「宿泊税基金条例制定」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第69号「宿泊税基金条例制定」です。結果は可決（賛成11・反対0、1人欠席）です。宮城県から交付される宿泊税市町村交付金の一部を積み立てる基金条例です。民間ホテル・旅館の改修には使わないと答弁がありました。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-17",
+      "level": "normal",
+      "summary": "議案第70号「令和8年度一般会計補正予算（第5号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第70号「令和8年度一般会計補正予算（第5号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-18",
+      "level": "normal",
+      "summary": "議案第71号「令和8年度国保会計補正予算（第1号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第71号「令和8年度国保会計補正予算（第1号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-19",
+      "level": "normal",
+      "summary": "議案第72号「令和8年度宮財産区会計補正予算（第1号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第72号「令和8年度宮財産区会計補正予算（第1号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-20",
+      "level": "normal",
+      "summary": "議案第73号「令和8年度介護保険会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第73号「令和8年度介護保険会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-21",
+      "level": "normal",
+      "summary": "議案第74号「令和8年度後期高齢者医療会計補正予算（第1号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第74号「令和8年度後期高齢者医療会計補正予算（第1号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-22",
+      "level": "normal",
+      "summary": "議案第75号「令和8年度蔵王病院事業会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第75号「令和8年度蔵王病院事業会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-23",
+      "level": "normal",
+      "summary": "議案第76号「令和8年度水道事業会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第76号「令和8年度水道事業会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    },
+    {
+      "bill_id": "r8-09-item-24",
+      "level": "normal",
+      "summary": "議案第77号「令和8年度下水道事業会計補正予算（第2号）」。結果は可決（賛成11・反対0、1人欠席）です。",
+      "body": "令和8年蔵王町議会定例会9月会議で扱われた議案第77号「令和8年度下水道事業会計補正予算（第2号）」です。結果は可決（賛成11・反対0、1人欠席）です。詳しい審議の経過は公式の会議録・議会だよりで確認できます。",
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_saiketsu.htm"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-06",
+      "member_name": "村上 正文",
+      "faction": null,
+      "topics": [
+        "宮城DCの対応について",
+        "観光案内所の改修について"
+      ],
+      "answer_summary": "町長は、庁内横断の推進体制と関係団体との協議の場を設け、温泉・食・こけし体験・広域周遊を柱に誘客を図り、観光と農業の連携を具体化すると答弁しました。観光案内所の改修については、屋内での案内対応や非常口、職員休憩スペースの確保が可能か、設計・手法・財政面を調査して検討すると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/gijiroku/gijiroku_R8.files/r080610.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-06",
+      "member_name": "藤澤 麻衣子",
+      "faction": null,
+      "topics": [
+        "360度評価について",
+        "ざおうさまひろばのさらなる環境整備について"
+      ],
+      "answer_summary": "町長は、若手職員の育成と環境整備を最重要課題とし、指導員配置やストレスチェックで対応していると答弁。360度評価は小規模な職場では評価者が推測されやすく人間関係悪化のリスクがあると述べました。ざおうさまひろばの喫煙所は移設を前向きに検討し、授乳室・おむつ替えスペースも利用者の声を踏まえ検討すると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon02.htm",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-06",
+      "member_name": "今 千佳",
+      "faction": null,
+      "topics": [
+        "「町民や訪れる方に寄り添い続ける本庁舎」について"
+      ],
+      "answer_summary": "町長は、本庁舎1階西側空きスペースについて多額の予算を伴わない有効活用策を考えると答弁。バリアフリー化は一定程度図っており、車椅子利用者が1階で用事を済ませられる環境を整えると述べ、階段の落下防止ネットは設計・予算措置を含め速やかに対応すると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon03.htm",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-06",
+      "member_name": "松﨑 良一",
+      "faction": null,
+      "topics": [
+        "使用済み天ぷら油系の回収等の推進について"
+      ],
+      "answer_summary": "町長は、廃食油の正しい処理方法を広報などで繰り返し発信し、回収拠点や民間事業者との連携、資源化の方法について調査研究を行うと答弁しました。教育長は、学校給食の時間に環境教育のメッセージを伝えていると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon04.htm",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-06",
+      "member_name": "平間 徹也",
+      "faction": null,
+      "topics": [
+        "町の伝統工芸品産業と伝統産業会館のあり方について"
+      ],
+      "answer_summary": "町長は、こけし工人の自立に向け販路拡大や情報発信、ふるさと納税返礼品などの支援を行い、国の指定を受けていない工芸・手仕事についても把握して可能な限り支援すると答弁しました。こけし館の売上げについては、観光誘客事業の成果として宿泊・飲食など周辺への波及も含め捉えていると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai189/zg189_situmon05.htm",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-09",
+      "member_name": "村上 正文",
+      "faction": null,
+      "topics": [
+        "［追跡質問］町道等草刈り体制の見直しについて"
+      ],
+      "answer_summary": "町長は、アンケートや検討会は実施していないが説明会等で実態把握に努めたと答弁。自走式草刈機は2台導入し好評だったとし、今後は小学校単位で区長や実務者と話し合って検討すると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon01.htm",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-09",
+      "member_name": "平間 徹也",
+      "faction": null,
+      "topics": [
+        "蔵王町におけるスポーツ環境・体育施設のあり方について"
+      ],
+      "answer_summary": "町長は、小学校体育館のトイレ改修や移動式エアコンの移設、勤労者体育館の老朽化対策を進めると答弁。スクールバスの夏休みプール送迎や部活動練習試合への使用は考えていないとし、町民バスのルート組み込みを検討すると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon02.htm",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-09",
+      "member_name": "伊藤 雅代",
+      "faction": null,
+      "topics": [
+        "小学生の頭を守るための防災グッズについて",
+        "幼稚園の今後について"
+      ],
+      "answer_summary": "町長は、防災頭巾やヘルメットは保管・管理の問題があるとしつつ、再度検討すると答弁しました。教育長は、遠刈田幼稚園について園児が5人に満たない場合は休園とするなど今後明確にしていくと答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon03.htm",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-09",
+      "member_name": "松﨑 良一",
+      "faction": null,
+      "topics": [
+        "補助金制度の在り方について"
+      ],
+      "answer_summary": "町長は、新規補助金は原則3年を終期として継続・見直し・廃止を検討する仕組みとし、統一チェックシートは他自治体の事例を研究して町共通様式を検討すると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon04.htm",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-09",
+      "member_name": "村上 一郎",
+      "faction": null,
+      "topics": [
+        "若者から選ばれる持続可能となるまちづくりに向けて"
+      ],
+      "answer_summary": "町長は、人口減少率が県内で最も大きいことを重く受け止め、仕事・住まい・子育て・医療・福祉を一体的に捉えて取り組むと答弁。次期総合計画では現計画を総括し、町民アンケート等を踏まえて反映すると答弁しました。",
+      "notice_only": false,
+      "source_url": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/zaogikai190/zg190_situmon05.htm",
+      "sort_order": 5
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "平間 徹也",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "宇田川 敬之",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "佐藤 敏文",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "藤澤 麻衣子",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "葛西 清",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "馬場 勝彦",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "村上 正文",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "今 千佳",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "松﨑 良一",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "外門 清",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "伊藤 雅代",
+      "role": null,
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "村上 一郎",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "佐藤 長成",
+      "role": "議長",
+      "faction": null,
+      "source_url": "http://www.town.zao.miyagi.jp/kurashi_guide/gikai_senkyo/gikai/giin.html"
+    }
+  ]
 }
