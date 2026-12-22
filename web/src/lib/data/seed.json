@@ -2,69 +2,47 @@
   "sessions": [
     {
       "id": "r8-jun",
-      "name": "令和8年川崎町議会定例会6月会議",
+      "name": "第476回白石市議会定例会（令和8年6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-12",
+      "starts_on": "2026-06-15",
+      "ends_on": "2026-06-26",
       "status": "held",
-      "summary": "通年議会の令和8年度最初の会議です。報告7件（専決処分2件、繰越計算5件）と議案9件（財産取得、条例改正5件、補正予算3件）計16件を掲載しています。議案はすべて原案可決でした。議員別賛否の公式公表は確認できなかったため賛否表は作っていません。一般質問は8人で、松並木の保存、女性防災リーダー、婚活支援、道の駅構想、情報端末と生成AI、川崎第二小学校統廃合の意見書、集会施設の椅子、小学校建て替えなどが取り上げられました。答弁要旨は議会情報便第243号に掲載されています（佐藤昭光議員分は同号の一般質問欄に掲載を確認できず未転記）。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
+      "summary": "令和8年度最初の定例会です。報告5件、議案18件、議員提出議案1件の計24件を掲載しています。公式審議結果では「議案は全会一致で認められました」とされ、否決・不認定はありませんでした。一般質問は7人・14項目で、仙台南部工業団地、楽天2軍拠点誘致、地球共創大学院大学、白石城観光、障害福祉の虐待防止、ペット同行避難、不登校、ナフサ不足、異常気象、職員体制などが取り上げられました。答弁要旨は市議会だより第222号に掲載されています。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "sort_order": 1
     },
     {
-      "id": "r8-jul",
-      "name": "令和8年川崎町議会定例会7月会議",
+      "id": "r8-sep",
+      "name": "第477回白石市議会定例会（令和8年9月）",
       "kind": "定例会",
-      "starts_on": "2026-07-14",
-      "ends_on": "2026-07-14",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-28",
       "status": "held",
-      "summary": "1日間の会議で、令和8年度一般会計補正予算（第2号）1件が原案可決されました。一般質問はありませんでした。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
+      "summary": "報告4件と議案15件の計19件を掲載しています。令和7年度決算3件は決算審査特別委員会に付託され認定されました。公式審議結果では「議案は全会一致で認められました」とされ、否決・不認定はありませんでした。一般質問は9人・13項目で、工業団地の分譲方式見直し、高齢者の移動手段、地域雇用マッチング、身寄りのない単身高齢者、総合計画の成果指標、公共交通、人的受援計画、地球温暖化、小中学校のあり方、入札契約事務などが取り上げられました。答弁要旨は市議会だより第223号に掲載されています。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "sort_order": 2
     },
     {
-      "id": "r8-sep",
-      "name": "令和8年川崎町議会定例会9月会議",
+      "id": "r8-dec",
+      "name": "第478回白石市議会定例会（令和8年12月）",
       "kind": "定例会",
-      "starts_on": "2026-09-08",
-      "ends_on": "2026-09-17",
+      "starts_on": "2026-12-09",
+      "ends_on": "2026-12-22",
       "status": "held",
-      "summary": "令和7年度決算認定8件を決算審査特別委員会で審査し、すべて原案認定されました。条例改正1件、補正予算5件、諮問1件を合わせ計15件で、すべて原案可決・原案認定・原案同意でした。議員別賛否の公式公表は確認できなかったため賛否表は作っていません。一般質問は7人で、松並木の保存とがん検診、地域開放型図書館と川崎町ブランド、広域連携、スマート・シュリンク、伝統文化と支倉常長、公共交通、学校改築とスキー場圧雪車が取り上げられ、答弁要旨は議会情報便第244号に掲載されています。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
+      "summary": "12月9日から22日までの会期です。提出議案23件（議案第76号〜第98号）と議員提出議案2件の計25件を掲載しています。審議結果は公式サイトで未公表のため、全件「結果は公式サイトで未公表」としています。病院事業会計補正予算（議案第91号）には、指定管理者との事前協議と費用負担の明確化を求める付帯決議案（議提第4号）が提出されています。一般質問は10人・15項目で、通告段階です。答弁要旨は市議会だより次号・会議録が未公表のため未掲載です。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/563.html",
       "sort_order": 3
     },
     {
-      "id": "r8-nov",
-      "name": "令和8年川崎町議会定例会11月会議",
-      "kind": "定例会",
-      "starts_on": "2026-11-05",
-      "ends_on": "2026-11-05",
-      "status": "held",
-      "summary": "1日間の会議で、財産の取得2件が上程されました。審議結果は公式サイトで未公表のため、結果は未公表と明記しています。一般質問はありませんでした。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "sort_order": 4
-    },
-    {
-      "id": "r8-dec",
-      "name": "令和8年川崎町議会定例会12月会議",
-      "kind": "定例会",
-      "starts_on": "2026-12-01",
-      "ends_on": "2026-12-04",
-      "status": "held",
-      "summary": "条例改正など議案16件がすべて原案可決・原案同意されました。議員別賛否の公式公表は確認できなかったため賛否表は作っていません。一般質問は8人で、相続登記とクマ対策、観光交流施設支援と県立高校再編、シビックプライドとプレコンセプションケア、林業の担い手、町の魅力発信、企業誘致、鳥獣被害と災害協定、人口減少対策とスキー場借地が取り上げられました。答弁要旨を載せる議会情報便の次号は未発行のため、一般質問は通告段階として掲載しています。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "sort_order": 5
-    },
-    {
-      "id": "r9-mar",
-      "name": "令和9年川崎町議会定例会3月会議",
+      "id": "r9-feb",
+      "name": "令和9年2月定例会（開催予定）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "summary": "開催予定としてのみ掲載しています。日程は公式サイトで未公表です。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "sort_order": 6
+      "summary": "次回定例会は開催予定としてのみ掲載しています。日程・議案等は公式サイトで未公表です。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/563.html",
+      "sort_order": 4
     }
   ],
   "bills": [
@@ -73,10 +51,10 @@
       "session_id": "r8-jun",
       "number_label": "報告第2号",
       "kind": "報告",
-      "title": "川崎町税条例の一部を改正する条例の専決処分について",
+      "title": "令和7年度白石市一般会計予算繰越明許費繰越計算書について",
       "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
@@ -84,10 +62,10 @@
       "session_id": "r8-jun",
       "number_label": "報告第3号",
       "kind": "報告",
-      "title": "川崎町国民健康保険税条例の一部を改正する条例の専決処分について",
+      "title": "令和7年度白石市一般会計予算事故繰越し繰越計算書について",
       "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
@@ -95,10 +73,10 @@
       "session_id": "r8-jun",
       "number_label": "報告第4号",
       "kind": "報告",
-      "title": "令和7年度川崎町一般会計繰越明許費繰越計算について",
+      "title": "令和7年度白石市水道事業会計予算繰越計算書について",
       "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
@@ -106,10 +84,10 @@
       "session_id": "r8-jun",
       "number_label": "報告第5号",
       "kind": "報告",
-      "title": "令和7年度川崎町病院事業会計予算繰越計算について",
+      "title": "令和7年度白石市下水道事業会計予算繰越計算書について",
       "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
@@ -117,1240 +95,1626 @@
       "session_id": "r8-jun",
       "number_label": "報告第6号",
       "kind": "報告",
-      "title": "令和7年度川崎町水道事業会計予算繰越計算について",
+      "title": "令和7年度白石市病院事業会計予算繰越計算書について",
       "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
       "id": "r8-jun-item-6",
       "session_id": "r8-jun",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度川崎町公共下水道事業会計予算繰越計算について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "教育委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
       "id": "r8-jun-item-7",
       "session_id": "r8-jun",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度川崎町公共下水道事業会計予算事故繰越計算について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
       "id": "r8-jun-item-8",
       "session_id": "r8-jun",
-      "number_label": "議案第28号",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第2号）（白石市市税条例の一部を改正する条例）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
       "id": "r8-jun-item-9",
       "session_id": "r8-jun",
-      "number_label": "議案第29号",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "川崎町地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第3号）（平成23年東日本大震災による災害被害者に対する白石市税の減免に関する条例の一部を改正する条例）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
       "id": "r8-jun-item-10",
       "session_id": "r8-jun",
-      "number_label": "議案第30号",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "川崎町立かわさきこども園設置条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第4号）（平成23年東日本大震災による災害被害者に対する白石市介護保険料の減免に関する条例の一部を改正する条例）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
       "id": "r8-jun-item-11",
       "session_id": "r8-jun",
-      "number_label": "議案第31号",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "川崎町介護保険条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第5号）（白石市国民健康保険税条例の一部を改正する条例）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
       "id": "r8-jun-item-12",
       "session_id": "r8-jun",
-      "number_label": "議案第32号",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "ようこそ川崎町へ企業立地応援条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第6号）（白石市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
       "id": "r8-jun-item-13",
       "session_id": "r8-jun",
-      "number_label": "議案第33号",
+      "number_label": "議案第50号",
       "kind": "議案",
-      "title": "川崎町道路占用料条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第7号）（令和7年度白石市一般会計補正予算）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
       "id": "r8-jun-item-14",
       "session_id": "r8-jun",
-      "number_label": "議案第34号",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "令和8年度川崎町一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第8号）（令和7年度白石市国民健康保険特別会計補正予算）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
       "id": "r8-jun-item-15",
       "session_id": "r8-jun",
-      "number_label": "議案第35号",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "令和8年度川崎町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "専決処分の承認を求めることについて（専決第9号）（令和7年度白石市病院事業会計補正予算）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
       "id": "r8-jun-item-16",
       "session_id": "r8-jun",
-      "number_label": "議案第36号",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "令和8年度川崎町後期高齢者医療保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf",
+      "title": "財産の取得について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "r8-jul-item-1",
-      "session_id": "r8-jul",
-      "number_label": "議案第37号",
+      "id": "r8-jun-item-17",
+      "session_id": "r8-jun",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "令和8年度川崎町一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9801.pdf",
+      "title": "白石市森林等における火入れの規制に関する条例の一部を改正する条例",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 17
+    },
+    {
+      "id": "r8-jun-item-18",
+      "session_id": "r8-jun",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "白石市営住宅管理条例の一部を改正する条例",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-jun-item-19",
+      "session_id": "r8-jun",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度白石市一般会計補正予算（第2号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-jun-item-20",
+      "session_id": "r8-jun",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和8年度白石市国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-jun-item-21",
+      "session_id": "r8-jun",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和8年度白石市介護保険特別会計補正予算（第1号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-jun-item-22",
+      "session_id": "r8-jun",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "小型動力消防ポンプ積載車（軽四輪駆動車）の取得について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-jun-item-23",
+      "session_id": "r8-jun",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和8年度白石市下水道事業会計補正予算（第1号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-jun-item-24",
+      "session_id": "r8-jun",
+      "number_label": "議提第2号",
+      "kind": "議員提出議案",
+      "title": "免税軽油制度の継続を求める意見書",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
     },
     {
       "id": "r8-sep-item-1",
       "session_id": "r8-sep",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "川崎町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "損害賠償額の決定及び和解について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
       "id": "r8-sep-item-2",
       "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度川崎町一般会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "白石市新型インフルエンザ等対策行動計画の改定について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
       "id": "r8-sep-item-3",
       "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度川崎町国民健康保険特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度白石市健全化判断比率及び資金不足比率について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
       "id": "r8-sep-item-4",
       "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度川崎町後期高齢者医療保険特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "私債権の放棄について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
       "id": "r8-sep-item-5",
       "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度川崎町介護保険特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
       "id": "r8-sep-item-6",
       "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度川崎町温泉事業特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "専決処分の承認を求めることについて（専決第10号）（令和8年度白石市一般会計補正予算）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
       "id": "r8-sep-item-7",
       "session_id": "r8-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度川崎町病院事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "専決処分の承認を求めることについて（専決第11号）（令和8年度白石市介護保険特別会計補正予算）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
       "id": "r8-sep-item-8",
       "session_id": "r8-sep",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度川崎町水道事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "令和7年度白石市一般会計及び特別会計歳入歳出決算の認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
       "id": "r8-sep-item-9",
       "session_id": "r8-sep",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度川崎町公共下水道事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "令和7年度白石市水道事業会計利益の処分及び決算の認定並びに白石市下水道事業会計決算の認定について",
+      "result": "原案可決及び認定（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
       "id": "r8-sep-item-10",
       "session_id": "r8-sep",
-      "number_label": "議案第39号",
+      "number_label": "議案第66号",
       "kind": "議案",
-      "title": "令和8年度川崎町一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "title": "令和7年度白石市病院事業会計決算の認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
       "id": "r8-sep-item-11",
       "session_id": "r8-sep",
-      "number_label": "議案第40号",
+      "number_label": "議案第67号",
       "kind": "議案",
-      "title": "令和8年度川崎町国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "title": "財産の取得について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
       "id": "r8-sep-item-12",
       "session_id": "r8-sep",
-      "number_label": "議案第41号",
+      "number_label": "議案第68号",
       "kind": "議案",
-      "title": "令和8年度川崎町後期高齢者医療保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
       "id": "r8-sep-item-13",
       "session_id": "r8-sep",
-      "number_label": "議案第42号",
+      "number_label": "議案第69号",
       "kind": "議案",
-      "title": "令和8年度川崎町介護保険特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "title": "白石市廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
       "id": "r8-sep-item-14",
       "session_id": "r8-sep",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "白石市景観条例の一部を改正する条例",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
       "id": "r8-sep-item-15",
       "session_id": "r8-sep",
-      "number_label": "議案第43号",
+      "number_label": "議案第71号",
       "kind": "議案",
-      "title": "令和8年度川崎町一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf",
+      "title": "令和8年度白石市一般会計補正予算（第3号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "r8-nov-item-1",
-      "session_id": "r8-nov",
-      "number_label": "議案第44号",
+      "id": "r8-sep-item-16",
+      "session_id": "r8-sep",
+      "number_label": "議案第72号",
       "kind": "議案",
-      "title": "財産の取得について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
-      "sort_order": 1
+      "title": "令和8年度白石市国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
     },
     {
-      "id": "r8-nov-item-2",
-      "session_id": "r8-nov",
-      "number_label": "議案第45号",
+      "id": "r8-sep-item-17",
+      "session_id": "r8-sep",
+      "number_label": "議案第73号",
       "kind": "議案",
-      "title": "財産の取得について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html",
-      "source_is_pdf": false,
-      "sort_order": 2
+      "title": "令和8年度白石市介護保険特別会計補正予算（第2号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-sep-item-18",
+      "session_id": "r8-sep",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "令和8年度白石市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-sep-item-19",
+      "session_id": "r8-sep",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "令和8年度白石市下水道事業会計補正予算（第2号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
     },
     {
       "id": "r8-dec-item-1",
       "session_id": "r8-dec",
-      "number_label": "議案第46号",
+      "number_label": "議案第76号",
       "kind": "議案",
       "title": "仙南地域広域行政事務組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
       "id": "r8-dec-item-2",
       "session_id": "r8-dec",
-      "number_label": "議案第47号",
+      "number_label": "議案第77号",
       "kind": "議案",
-      "title": "川崎町行政手続条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "（仮称）道の駅しろいし整備事業に関する事業契約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
       "id": "r8-dec-item-3",
       "session_id": "r8-dec",
-      "number_label": "議案第48号",
+      "number_label": "議案第78号",
       "kind": "議案",
-      "title": "川崎町一般職の職員の給与に関する条例及び職員の勤務時間、休暇等に関する条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "旧白石市いきいきプラザ解体工事請負契約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
       "id": "r8-dec-item-4",
       "session_id": "r8-dec",
-      "number_label": "議案第49号",
+      "number_label": "議案第79号",
       "kind": "議案",
-      "title": "川崎町立学校条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市水道給水条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
       "id": "r8-dec-item-5",
       "session_id": "r8-dec",
-      "number_label": "議案第50号",
+      "number_label": "議案第80号",
       "kind": "議案",
-      "title": "川崎町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市下水道条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
       "id": "r8-dec-item-6",
       "session_id": "r8-dec",
-      "number_label": "議案第51号",
+      "number_label": "議案第81号",
       "kind": "議案",
-      "title": "川崎町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市農業集落排水事業条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
       "id": "r8-dec-item-7",
       "session_id": "r8-dec",
-      "number_label": "議案第52号",
+      "number_label": "議案第82号",
       "kind": "議案",
-      "title": "川崎町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市立学校の設置に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
       "id": "r8-dec-item-8",
       "session_id": "r8-dec",
-      "number_label": "議案第53号",
+      "number_label": "議案第83号",
       "kind": "議案",
-      "title": "川崎町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
       "id": "r8-dec-item-9",
       "session_id": "r8-dec",
-      "number_label": "議案第54号",
+      "number_label": "議案第84号",
       "kind": "議案",
-      "title": "令和8年度川崎町一般会計補正予算（第5号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
       "id": "r8-dec-item-10",
       "session_id": "r8-dec",
-      "number_label": "議案第55号",
+      "number_label": "議案第85号",
       "kind": "議案",
-      "title": "令和8年度川崎町介護保険特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
       "id": "r8-dec-item-11",
       "session_id": "r8-dec",
-      "number_label": "議案第56号",
+      "number_label": "議案第86号",
       "kind": "議案",
-      "title": "令和8年度川崎町病院事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "白石市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
       "id": "r8-dec-item-12",
       "session_id": "r8-dec",
-      "number_label": "議案第57号",
+      "number_label": "議案第87号",
       "kind": "議案",
-      "title": "財産の無償譲渡について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "指定管理者の指定について（みやぎ蔵王白石スキー場）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
       "id": "r8-dec-item-13",
       "session_id": "r8-dec",
-      "number_label": "議案第58号",
+      "number_label": "議案第88号",
       "kind": "議案",
-      "title": "財産の無償貸付について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "指定管理者の指定について（白石市南蔵王休憩所）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
       "id": "r8-dec-item-14",
       "session_id": "r8-dec",
-      "number_label": "議案第59号",
+      "number_label": "議案第89号",
       "kind": "議案",
-      "title": "川崎町固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "原案同意",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "令和8年度白石市一般会計補正予算（第4号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
       "id": "r8-dec-item-15",
       "session_id": "r8-dec",
-      "number_label": "議案第60号",
+      "number_label": "議案第90号",
       "kind": "議案",
-      "title": "町長の給与の特例に関する条例",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "令和8年度白石市介護保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
       "id": "r8-dec-item-16",
       "session_id": "r8-dec",
-      "number_label": "議案第61号",
+      "number_label": "議案第91号",
       "kind": "議案",
-      "title": "令和8年度川崎町一般会計補正予算（第6号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf",
+      "title": "令和8年度白石市病院事業会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf",
       "source_is_pdf": true,
       "sort_order": 16
+    },
+    {
+      "id": "r8-dec-item-17",
+      "session_id": "r8-dec",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "白石市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "r8-dec-item-18",
+      "session_id": "r8-dec",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "白石市特別職の職員の給与に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "r8-dec-item-19",
+      "session_id": "r8-dec",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "白石市職員の給与に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "r8-dec-item-20",
+      "session_id": "r8-dec",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "令和8年度白石市一般会計補正予算（第5号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "r8-dec-item-21",
+      "session_id": "r8-dec",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "令和8年度白石市国民健康保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "r8-dec-item-22",
+      "session_id": "r8-dec",
+      "number_label": "議案第97号",
+      "kind": "議案",
+      "title": "令和8年度白石市介護保険特別会計補正予算（第4号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "r8-dec-item-23",
+      "session_id": "r8-dec",
+      "number_label": "議案第98号",
+      "kind": "議案",
+      "title": "令和8年度白石市後期高齢者医療特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "r8-dec-item-24",
+      "session_id": "r8-dec",
+      "number_label": "議提第3号",
+      "kind": "議員提出議案",
+      "title": "白石市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31835.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "r8-dec-item-25",
+      "session_id": "r8-dec",
+      "number_label": "議提第4号",
+      "kind": "議員提出議案",
+      "title": "「議案第91号令和8年度白石市病院事業会計補正予算（第1号）」に対する付帯決議",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31880.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
     }
   ],
   "bill_contents": [
     {
       "bill_id": "r8-jun-item-1",
       "level": "normal",
-      "summary": "報告第2号「川崎町税条例の一部を改正する条例の専決処分について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた報告第2号「川崎町税条例の一部を改正する条例の専決処分について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "報告第2号「令和7年度白石市一般会計予算繰越明許費繰越計算書について」。結果は報告のみ（議決なし）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた報告第2号「令和7年度白石市一般会計予算繰越明許費繰越計算書について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-2",
       "level": "normal",
-      "summary": "報告第3号「川崎町国民健康保険税条例の一部を改正する条例の専決処分について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた報告第3号「川崎町国民健康保険税条例の一部を改正する条例の専決処分について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "報告第3号「令和7年度白石市一般会計予算事故繰越し繰越計算書について」。結果は報告のみ（議決なし）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた報告第3号「令和7年度白石市一般会計予算事故繰越し繰越計算書について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-3",
       "level": "normal",
-      "summary": "報告第4号「令和7年度川崎町一般会計繰越明許費繰越計算について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた報告第4号「令和7年度川崎町一般会計繰越明許費繰越計算について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "報告第4号「令和7年度白石市水道事業会計予算繰越計算書について」。結果は報告のみ（議決なし）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた報告第4号「令和7年度白石市水道事業会計予算繰越計算書について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-4",
       "level": "normal",
-      "summary": "報告第5号「令和7年度川崎町病院事業会計予算繰越計算について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた報告第5号「令和7年度川崎町病院事業会計予算繰越計算について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "報告第5号「令和7年度白石市下水道事業会計予算繰越計算書について」。結果は報告のみ（議決なし）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた報告第5号「令和7年度白石市下水道事業会計予算繰越計算書について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-5",
       "level": "normal",
-      "summary": "報告第6号「令和7年度川崎町水道事業会計予算繰越計算について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた報告第6号「令和7年度川崎町水道事業会計予算繰越計算について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "報告第6号「令和7年度白石市病院事業会計予算繰越計算書について」。結果は報告のみ（議決なし）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた報告第6号「令和7年度白石市病院事業会計予算繰越計算書について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-6",
       "level": "normal",
-      "summary": "報告第7号「令和7年度川崎町公共下水道事業会計予算繰越計算について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた報告第7号「令和7年度川崎町公共下水道事業会計予算繰越計算について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "議案第43号「教育委員会委員の任命について」。結果は同意（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第43号「教育委員会委員の任命について」です。結果は同意（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-7",
       "level": "normal",
-      "summary": "報告第8号「令和7年度川崎町公共下水道事業会計予算事故繰越計算について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた報告第8号「令和7年度川崎町公共下水道事業会計予算事故繰越計算について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "議案第44号「農業委員会委員の任命について」。結果は同意（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第44号「農業委員会委員の任命について」です。結果は同意（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-8",
       "level": "normal",
-      "summary": "議案第28号「財産の取得について」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第28号「財産の取得について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第45号「専決処分の承認を求めることについて（専決第2号）（白石市市税条例の一部を改正する条例）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第45号「専決処分の承認を求めることについて（専決第2号）（白石市市税条例の一部を改正する条例）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-9",
       "level": "normal",
-      "summary": "議案第29号「川崎町地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第29号「川崎町地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第46号「専決処分の承認を求めることについて（専決第3号）（平成23年東日本大震災による災害被害者に対する白石市税の減免に関する条例の一部を改正する条例）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第46号「専決処分の承認を求めることについて（専決第3号）（平成23年東日本大震災による災害被害者に対する白石市税の減免に関する条例の一部を改正する条例）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-10",
       "level": "normal",
-      "summary": "議案第30号「川崎町立かわさきこども園設置条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第30号「川崎町立かわさきこども園設置条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第47号「専決処分の承認を求めることについて（専決第4号）（平成23年東日本大震災による災害被害者に対する白石市介護保険料の減免に関する条例の一部を改正する条例）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第47号「専決処分の承認を求めることについて（専決第4号）（平成23年東日本大震災による災害被害者に対する白石市介護保険料の減免に関する条例の一部を改正する条例）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-11",
       "level": "normal",
-      "summary": "議案第31号「川崎町介護保険条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第31号「川崎町介護保険条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第48号「専決処分の承認を求めることについて（専決第5号）（白石市国民健康保険税条例の一部を改正する条例）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第48号「専決処分の承認を求めることについて（専決第5号）（白石市国民健康保険税条例の一部を改正する条例）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-12",
       "level": "normal",
-      "summary": "議案第32号「ようこそ川崎町へ企業立地応援条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第32号「ようこそ川崎町へ企業立地応援条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第49号「専決処分の承認を求めることについて（専決第6号）（白石市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第49号「専決処分の承認を求めることについて（専決第6号）（白石市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-13",
       "level": "normal",
-      "summary": "議案第33号「川崎町道路占用料条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第33号「川崎町道路占用料条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第50号「専決処分の承認を求めることについて（専決第7号）（令和7年度白石市一般会計補正予算）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第50号「専決処分の承認を求めることについて（専決第7号）（令和7年度白石市一般会計補正予算）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-14",
       "level": "normal",
-      "summary": "議案第34号「令和8年度川崎町一般会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第34号「令和8年度川崎町一般会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第51号「専決処分の承認を求めることについて（専決第8号）（令和7年度白石市国民健康保険特別会計補正予算）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第51号「専決処分の承認を求めることについて（専決第8号）（令和7年度白石市国民健康保険特別会計補正予算）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-15",
       "level": "normal",
-      "summary": "議案第35号「令和8年度川崎町国民健康保険特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第35号「令和8年度川崎町国民健康保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第52号「専決処分の承認を求めることについて（専決第9号）（令和7年度白石市病院事業会計補正予算）」。結果は承認（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第52号「専決処分の承認を求めることについて（専決第9号）（令和7年度白石市病院事業会計補正予算）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-jun-item-16",
       "level": "normal",
-      "summary": "議案第36号「令和8年度川崎町後期高齢者医療保険特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会6月会議で扱われた議案第36号「令和8年度川崎町後期高齢者医療保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9490.pdf"
+      "summary": "議案第53号「財産の取得について」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第53号「財産の取得について」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
-      "bill_id": "r8-jul-item-1",
+      "bill_id": "r8-jun-item-17",
       "level": "normal",
-      "summary": "議案第37号「令和8年度川崎町一般会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会7月会議で扱われた議案第37号「令和8年度川崎町一般会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9801.pdf"
+      "summary": "議案第54号「白石市森林等における火入れの規制に関する条例の一部を改正する条例」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第54号「白石市森林等における火入れの規制に関する条例の一部を改正する条例」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-18",
+      "level": "normal",
+      "summary": "議案第55号「白石市営住宅管理条例の一部を改正する条例」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第55号「白石市営住宅管理条例の一部を改正する条例」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-19",
+      "level": "normal",
+      "summary": "議案第56号「令和8年度白石市一般会計補正予算（第2号）」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第56号「令和8年度白石市一般会計補正予算（第2号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-20",
+      "level": "normal",
+      "summary": "議案第57号「令和8年度白石市国民健康保険特別会計補正予算（第1号）」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第57号「令和8年度白石市国民健康保険特別会計補正予算（第1号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-21",
+      "level": "normal",
+      "summary": "議案第58号「令和8年度白石市介護保険特別会計補正予算（第1号）」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第58号「令和8年度白石市介護保険特別会計補正予算（第1号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-22",
+      "level": "normal",
+      "summary": "議案第59号「小型動力消防ポンプ積載車（軽四輪駆動車）の取得について」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第59号「小型動力消防ポンプ積載車（軽四輪駆動車）の取得について」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-23",
+      "level": "normal",
+      "summary": "議案第60号「令和8年度白石市下水道事業会計補正予算（第1号）」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議案第60号「令和8年度白石市下水道事業会計補正予算（第1号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
+    },
+    {
+      "bill_id": "r8-jun-item-24",
+      "level": "normal",
+      "summary": "議提第2号「免税軽油制度の継続を求める意見書」。結果は原案可決（全会一致）です。",
+      "body": "第476回白石市議会定例会（令和8年6月）で扱われた議提第2号「免税軽油制度の継続を求める意見書」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30129.pdf"
     },
     {
       "bill_id": "r8-sep-item-1",
       "level": "normal",
-      "summary": "議案第38号「川崎町廃棄物の処理及び清掃に関する条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた議案第38号「川崎町廃棄物の処理及び清掃に関する条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "報告第7号「損害賠償額の決定及び和解について」。結果は報告のみ（議決なし）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた報告第7号「損害賠償額の決定及び和解について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-2",
       "level": "normal",
-      "summary": "認定第1号「令和7年度川崎町一般会計歳入歳出決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第1号「令和7年度川崎町一般会計歳入歳出決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "報告第8号「白石市新型インフルエンザ等対策行動計画の改定について」。結果は報告のみ（議決なし）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた報告第8号「白石市新型インフルエンザ等対策行動計画の改定について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-3",
       "level": "normal",
-      "summary": "認定第2号「令和7年度川崎町国民健康保険特別会計歳入歳出決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第2号「令和7年度川崎町国民健康保険特別会計歳入歳出決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "報告第9号「令和7年度白石市健全化判断比率及び資金不足比率について」。結果は報告のみ（議決なし）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた報告第9号「令和7年度白石市健全化判断比率及び資金不足比率について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-4",
       "level": "normal",
-      "summary": "認定第3号「令和7年度川崎町後期高齢者医療保険特別会計歳入歳出決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第3号「令和7年度川崎町後期高齢者医療保険特別会計歳入歳出決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "報告第10号「私債権の放棄について」。結果は報告のみ（議決なし）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた報告第10号「私債権の放棄について」です。結果は報告のみ（議決なし）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-5",
       "level": "normal",
-      "summary": "認定第4号「令和7年度川崎町介護保険特別会計歳入歳出決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第4号「令和7年度川崎町介護保険特別会計歳入歳出決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第61号「人権擁護委員候補者の推薦につき意見を求めることについて」。結果は同意（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第61号「人権擁護委員候補者の推薦につき意見を求めることについて」です。結果は同意（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-6",
       "level": "normal",
-      "summary": "認定第5号「令和7年度川崎町温泉事業特別会計歳入歳出決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第5号「令和7年度川崎町温泉事業特別会計歳入歳出決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第62号「専決処分の承認を求めることについて（専決第10号）（令和8年度白石市一般会計補正予算）」。結果は承認（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第62号「専決処分の承認を求めることについて（専決第10号）（令和8年度白石市一般会計補正予算）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-7",
       "level": "normal",
-      "summary": "認定第6号「令和7年度川崎町病院事業会計決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第6号「令和7年度川崎町病院事業会計決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第63号「専決処分の承認を求めることについて（専決第11号）（令和8年度白石市介護保険特別会計補正予算）」。結果は承認（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第63号「専決処分の承認を求めることについて（専決第11号）（令和8年度白石市介護保険特別会計補正予算）」です。結果は承認（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-8",
       "level": "normal",
-      "summary": "認定第7号「令和7年度川崎町水道事業会計決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第7号「令和7年度川崎町水道事業会計決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第64号「令和7年度白石市一般会計及び特別会計歳入歳出決算の認定について」。結果は認定（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第64号「令和7年度白石市一般会計及び特別会計歳入歳出決算の認定について」です。結果は認定（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-9",
       "level": "normal",
-      "summary": "認定第8号「令和7年度川崎町公共下水道事業会計決算認定について」。結果は原案認定です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた認定第8号「令和7年度川崎町公共下水道事業会計決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第65号「令和7年度白石市水道事業会計利益の処分及び決算の認定並びに白石市下水道事業会計決算の認定について」。結果は原案可決及び認定（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第65号「令和7年度白石市水道事業会計利益の処分及び決算の認定並びに白石市下水道事業会計決算の認定について」です。結果は原案可決及び認定（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-10",
       "level": "normal",
-      "summary": "議案第39号「令和8年度川崎町一般会計補正予算（第3号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた議案第39号「令和8年度川崎町一般会計補正予算（第3号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第66号「令和7年度白石市病院事業会計決算の認定について」。結果は認定（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第66号「令和7年度白石市病院事業会計決算の認定について」です。結果は認定（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-11",
       "level": "normal",
-      "summary": "議案第40号「令和8年度川崎町国民健康保険特別会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた議案第40号「令和8年度川崎町国民健康保険特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第67号「財産の取得について」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第67号「財産の取得について」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-12",
       "level": "normal",
-      "summary": "議案第41号「令和8年度川崎町後期高齢者医療保険特別会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた議案第41号「令和8年度川崎町後期高齢者医療保険特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第68号「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第68号「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-13",
       "level": "normal",
-      "summary": "議案第42号「令和8年度川崎町介護保険特別会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた議案第42号「令和8年度川崎町介護保険特別会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第69号「白石市廃棄物の処理及び清掃に関する条例の一部を改正する条例」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第69号「白石市廃棄物の処理及び清掃に関する条例の一部を改正する条例」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-14",
       "level": "normal",
-      "summary": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて」。結果は原案同意です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた諮問第1号「人権擁護委員の推薦につき意見を求めることについて」です。結果は原案同意です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第70号「白石市景観条例の一部を改正する条例」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第70号「白石市景観条例の一部を改正する条例」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-sep-item-15",
       "level": "normal",
-      "summary": "議案第43号「令和8年度川崎町一般会計補正予算（第4号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会9月会議で扱われた議案第43号「令和8年度川崎町一般会計補正予算（第4号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9800.pdf"
+      "summary": "議案第71号「令和8年度白石市一般会計補正予算（第3号）」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第71号「令和8年度白石市一般会計補正予算（第3号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
-      "bill_id": "r8-nov-item-1",
+      "bill_id": "r8-sep-item-16",
       "level": "normal",
-      "summary": "議案第44号「財産の取得について」。結果は結果は公式サイトで未公表です。",
-      "body": "令和8年川崎町議会定例会11月会議で扱われた議案第44号「財産の取得について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "議案第72号「令和8年度白石市国民健康保険特別会計補正予算（第2号）」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第72号「令和8年度白石市国民健康保険特別会計補正予算（第2号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
-      "bill_id": "r8-nov-item-2",
+      "bill_id": "r8-sep-item-17",
       "level": "normal",
-      "summary": "議案第45号「財産の取得について」。結果は結果は公式サイトで未公表です。",
-      "body": "令和8年川崎町議会定例会11月会議で扱われた議案第45号「財産の取得について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/11478.html"
+      "summary": "議案第73号「令和8年度白石市介護保険特別会計補正予算（第2号）」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第73号「令和8年度白石市介護保険特別会計補正予算（第2号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-18",
+      "level": "normal",
+      "summary": "議案第74号「令和8年度白石市後期高齢者医療特別会計補正予算（第1号）」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第74号「令和8年度白石市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
+    },
+    {
+      "bill_id": "r8-sep-item-19",
+      "level": "normal",
+      "summary": "議案第75号「令和8年度白石市下水道事業会計補正予算（第2号）」。結果は原案可決（全会一致）です。",
+      "body": "第477回白石市議会定例会（令和8年9月）で扱われた議案第75号「令和8年度白石市下水道事業会計補正予算（第2号）」です。結果は原案可決（全会一致）です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30881.pdf"
     },
     {
       "bill_id": "r8-dec-item-1",
       "level": "normal",
-      "summary": "議案第46号「仙南地域広域行政事務組合規約の変更について」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第46号「仙南地域広域行政事務組合規約の変更について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第76号「仙南地域広域行政事務組合規約の変更について」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第76号「仙南地域広域行政事務組合規約の変更について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-2",
       "level": "normal",
-      "summary": "議案第47号「川崎町行政手続条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第47号「川崎町行政手続条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第77号「（仮称）道の駅しろいし整備事業に関する事業契約の変更について」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第77号「（仮称）道の駅しろいし整備事業に関する事業契約の変更について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-3",
       "level": "normal",
-      "summary": "議案第48号「川崎町一般職の職員の給与に関する条例及び職員の勤務時間、休暇等に関する条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第48号「川崎町一般職の職員の給与に関する条例及び職員の勤務時間、休暇等に関する条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第78号「旧白石市いきいきプラザ解体工事請負契約の変更について」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第78号「旧白石市いきいきプラザ解体工事請負契約の変更について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-4",
       "level": "normal",
-      "summary": "議案第49号「川崎町立学校条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第49号「川崎町立学校条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第79号「白石市水道給水条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第79号「白石市水道給水条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-5",
       "level": "normal",
-      "summary": "議案第50号「川崎町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第50号「川崎町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第80号「白石市下水道条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第80号「白石市下水道条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-6",
       "level": "normal",
-      "summary": "議案第51号「川崎町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第51号「川崎町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第81号「白石市農業集落排水事業条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第81号「白石市農業集落排水事業条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-7",
       "level": "normal",
-      "summary": "議案第52号「川崎町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第52号「川崎町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第82号「白石市立学校の設置に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第82号「白石市立学校の設置に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-8",
       "level": "normal",
-      "summary": "議案第53号「川崎町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第53号「川崎町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第83号「白石市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第83号「白石市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-9",
       "level": "normal",
-      "summary": "議案第54号「令和8年度川崎町一般会計補正予算（第5号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第54号「令和8年度川崎町一般会計補正予算（第5号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第84号「白石市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第84号「白石市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-10",
       "level": "normal",
-      "summary": "議案第55号「令和8年度川崎町介護保険特別会計補正予算（第2号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第55号「令和8年度川崎町介護保険特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第85号「白石市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第85号「白石市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-11",
       "level": "normal",
-      "summary": "議案第56号「令和8年度川崎町病院事業会計補正予算（第1号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第56号「令和8年度川崎町病院事業会計補正予算（第1号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第86号「白石市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第86号「白石市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-12",
       "level": "normal",
-      "summary": "議案第57号「財産の無償譲渡について」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第57号「財産の無償譲渡について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第87号「指定管理者の指定について（みやぎ蔵王白石スキー場）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第87号「指定管理者の指定について（みやぎ蔵王白石スキー場）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-13",
       "level": "normal",
-      "summary": "議案第58号「財産の無償貸付について」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第58号「財産の無償貸付について」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第88号「指定管理者の指定について（白石市南蔵王休憩所）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第88号「指定管理者の指定について（白石市南蔵王休憩所）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-14",
       "level": "normal",
-      "summary": "議案第59号「川崎町固定資産評価審査委員会委員の選任につき同意を求めることについて」。結果は原案同意です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第59号「川崎町固定資産評価審査委員会委員の選任につき同意を求めることについて」です。結果は原案同意です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第89号「令和8年度白石市一般会計補正予算（第4号）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第89号「令和8年度白石市一般会計補正予算（第4号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-15",
       "level": "normal",
-      "summary": "議案第60号「町長の給与の特例に関する条例」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第60号「町長の給与の特例に関する条例」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第90号「令和8年度白石市介護保険特別会計補正予算（第3号）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第90号「令和8年度白石市介護保険特別会計補正予算（第3号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
     },
     {
       "bill_id": "r8-dec-item-16",
       "level": "normal",
-      "summary": "議案第61号「令和8年度川崎町一般会計補正予算（第6号）」。結果は原案可決です。",
-      "body": "令和8年川崎町議会定例会12月会議で扱われた議案第61号「令和8年度川崎町一般会計補正予算（第6号）」です。結果は原案可決です。詳しい審議の経過は公式の審議結果・議会情報便で確認できます。",
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9984.pdf"
+      "summary": "議案第91号「令和8年度白石市病院事業会計補正予算（第1号）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第91号「令和8年度白石市病院事業会計補正予算（第1号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31752.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-17",
+      "level": "normal",
+      "summary": "議案第92号「白石市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第92号「白石市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-18",
+      "level": "normal",
+      "summary": "議案第93号「白石市特別職の職員の給与に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第93号「白石市特別職の職員の給与に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-19",
+      "level": "normal",
+      "summary": "議案第94号「白石市職員の給与に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第94号「白石市職員の給与に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-20",
+      "level": "normal",
+      "summary": "議案第95号「令和8年度白石市一般会計補正予算（第5号）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第95号「令和8年度白石市一般会計補正予算（第5号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-21",
+      "level": "normal",
+      "summary": "議案第96号「令和8年度白石市国民健康保険特別会計補正予算（第3号）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第96号「令和8年度白石市国民健康保険特別会計補正予算（第3号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-22",
+      "level": "normal",
+      "summary": "議案第97号「令和8年度白石市介護保険特別会計補正予算（第4号）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第97号「令和8年度白石市介護保険特別会計補正予算（第4号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-23",
+      "level": "normal",
+      "summary": "議案第98号「令和8年度白石市後期高齢者医療特別会計補正予算（第2号）」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議案第98号「令和8年度白石市後期高齢者医療特別会計補正予算（第2号）」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31832.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-24",
+      "level": "normal",
+      "summary": "議提第3号「白石市議会の個人情報の保護に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議提第3号「白石市議会の個人情報の保護に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31835.pdf"
+    },
+    {
+      "bill_id": "r8-dec-item-25",
+      "level": "normal",
+      "summary": "議提第4号「「議案第91号令和8年度白石市病院事業会計補正予算（第1号）」に対する付帯決議」。結果は結果は公式サイトで未公表です。",
+      "body": "第478回白石市議会定例会（令和8年12月）で扱われた議提第4号「「議案第91号令和8年度白石市病院事業会計補正予算（第1号）」に対する付帯決議」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の審議結果・市議会だよりで確認できます。",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31880.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-jun",
-      "member_name": "佐藤 昭光",
-      "faction": null,
+      "member_name": "大内 卓也",
+      "faction": "新風未来の会",
       "topics": [
-        "松並木の保存について",
-        "がん検診について"
+        "仙台南部工業団地について",
+        "東北楽天ゴールデンイーグルス2軍拠点の誘致について",
+        "（仮称）地球共創大学院大学の設置進捗などについて"
       ],
-      "answer_summary": null,
+      "answer_summary": "工業団地は企業立地推進室長が、これまで51社の問い合わせを受け現場視察は12社と答弁。市長は、着工から引き渡しまでの期間や物価高騰による建設コスト上昇が投資判断に影響し得るとし、特定の場所を候補地として決定している状況にはないと答えた。楽天2軍拠点は、交通アクセス、公立刈田綜合病院との連携、市内の温泉を活用したコンディショニング環境などをアピール策とした。大学院大学は工期を6か月と見込み令和8年度中に工事を完了する予定で、令和10年4月の開学に影響はないとの認識。7月から計4回のオンラインセミナーで周知を図ると答えた。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30510.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-jun",
-      "member_name": "下斗米 麻子",
-      "faction": null,
+      "member_name": "佐久間 順子",
+      "faction": "新風未来の会",
       "topics": [
-        "当町の未来を守る防災人材の育成と女性防災リーダーの支援について",
-        "健康福祉センターの老朽化対策と避難所・母子保健拠点としての改修（トイレ洋式化等）について"
+        "白石城観光資源の収益化について",
+        "障害福祉サービスにおける虐待防止策について"
       ],
-      "answer_summary": "議会情報便第243号の要旨では、防災担当者は全職員で対応する体制で、女性の視点を取り入れる重要性や防災士資格取得への支援を検討する方向が示されました。健康福祉センターのトイレ洋式化については、計画的な修繕を検討するとの答弁でした。",
+      "answer_summary": "障害福祉の虐待防止について保健福祉部長は、仙南地域障害者基幹相談支援センターが夜間・休日を含め24時間体制で専門相談員の電話相談・通報を受け付け、医療・福祉・教育・警察などと情報を共有するネットワークを構築していると答弁。市長は、虐待防止法の周知や事業所向け啓発、地域住民の目と事業所内のチェック機能の双方を高めるため「第4期白石市障害者計画」に基づき、市民向け周知活動と事業所の土壌づくりを進めると答えた。白石城観光資源の収益化はその他の質問として掲載されている。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30510.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-jun",
-      "member_name": "大本 治久",
-      "faction": null,
+      "member_name": "佐久間 儀郎",
+      "faction": "新風未来の会",
       "topics": [
-        "婚活支援事業の充実と今後のあり方について"
+        "災害時におけるペット同行避難体制について"
       ],
-      "answer_summary": "議会情報便第243号の要旨では、これまでの婚活イベントで成婚やカップル成立の実績があり、町内開催は好評だった一方、参加人数が限られるなどの課題も示されました。今後は成果につながる事業へ改善しながら、定住促進につなげる方向が示されました。",
+      "answer_summary": "危機管理課長は、環境省が飼い主がペットと共に安全な場所へ避難する「同行避難」を基本方針としていると説明し、指定避難所の居住スペースの中ではなく避難所が指定した場所で飼養を行うことなどの条件を了承いただいた場合に受け入れる方針と答弁。避難所運営委員会が中心となって運営ルールやペット飼養の具体的なルールを作成し、事例を参考に委任する。ペット用備蓄品は備蓄していない。宮城県獣医師会との協定に基づく支援や、各避難所の運営訓練にペット同行避難訓練を組み込む考えも示された。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30510.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-jun",
-      "member_name": "佐藤 清隆",
-      "faction": null,
+      "member_name": "四竈 英夫",
+      "faction": "新風未来の会",
       "topics": [
-        "中止した「道の駅基本構想」を活かした取り組みを"
+        "本市の不登校の現状と対策について"
       ],
-      "answer_summary": "議会情報便第243号の要旨では、道の駅基本構想は新型コロナウイルス感染拡大などの要因で中止を決断した経緯が説明されました。再開については、財政負担や国道286号開通のタイミングなどを総合的に判断する必要があり、現時点では慎重な姿勢が示されました。",
+      "answer_summary": "教育長は不登校児童・生徒数が令和5年度は小学校63人・中学校57人の計120人、令和6年度は小学校53人・中学校61人の計114人、令和7年度は小学校31人・中学校43人の計74人と減少傾向と答弁。教育部長は要因として学習のつまずきや友人関係のトラブル、生活リズムの乱れ、家庭内でのストレスなど複雑な要因が関係していると分析。全校にスクールカウンセラーを配置し、教育支援センター「白石きぼう学園」では38人の児童・生徒が安心できる居場所として基礎学力や社会性を身につけていると答えた。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30510.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-jun",
-      "member_name": "的場 要",
-      "faction": null,
+      "member_name": "佐藤 龍彦",
+      "faction": "日本共産党",
       "topics": [
-        "本会議等での情報端末活用について",
-        "生成AI導入について"
+        "ナフサ不足による本市事業者への影響について",
+        "エアコン購入・設置費用の助成について",
+        "本市の教育及び教育環境について"
       ],
-      "answer_summary": "議会情報便第243号の要旨では、執行部もパソコンを持ち込んで資料を確認するなどデジタル化を共に進める方向が示されました。生成AIについては、担当課での試験運用を実施し、業務効率化や職員負担軽減の効果を検証しながら導入に向けて準備を進めるとの答弁でした。",
+      "answer_summary": "商工観光課長は、ナフサ不足の影響について国の説明では全体として直ちに必要量が不足している状況ではないとの見解が示されているが、建設資材・農業用資材・医療用資材などの分野で価格の上昇や納期の長期化といった影響が出ていると答弁。国・県の相談窓口や宮城県信用保証協会の相談窓口などを案内し、市としても関係機関と連携して適切な相談先や支援制度を案内していくとした。市長は今後も原材料の供給状況や価格動向を注視し、市内事業者への各種支援制度の活用に向けた情報提供を行っていくと答えた。エアコン助成と教育環境はその他の質問として掲載されている。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30510.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-jun",
-      "member_name": "佐々木 昭雄",
-      "faction": null,
+      "member_name": "大森 貴之",
+      "faction": "公明党",
       "topics": [
-        "川崎第二小学校保護者有志意見書の取り扱いは",
-        "スキー場跡地について"
+        "異常気象に対する市の対応について"
       ],
-      "answer_summary": "議会情報便第243号の要旨では、教育長は保護者有志の意見書を真摯に受け止め、さまざまな意見を聞きながら今後の対応を進める考えを示しました。旧セントメリースキー場跡地については、所有者と意見交換を重ね、土地取得も含めた検討や契約終了時の原状復旧の扱いが示されました。",
+      "answer_summary": "建設課長は市内を流れる1級河川は白石川や斎川など計11河川、準用河川・普通河川は沢端川や錦堀川など52河川あると答弁。令和2年度から堆積土砂撤去を計画的に実施し、過去に災害が発生した河川などを中心に堆積状況を注視しつつ計画的に実施していくとした。市長は内水氾濫対策としての堤防かさ上げについて、技術的な課題や事業費などを総合的に精査しながら必要性・実現性について検討したいと答えた。危機管理課長は気象情報の伝達手段として緊急速報メールや「しろいし安心メール」などを挙げた。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30510.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-jun",
-      "member_name": "佐藤 新一郎",
-      "faction": null,
+      "member_name": "伊藤 勝美",
+      "faction": "自民市民の会",
       "topics": [
-        "地域集会施設における高齢者の利便性向上について"
+        "本市の職員について",
+        "生成AIの活用推進について",
+        "中東情勢に伴う公共工事への影響について"
       ],
-      "answer_summary": "議会情報便第243号の要旨では、集会施設の利用環境に関する要望は区長や分館長を通じて把握しており、座面の低い椅子の配備など高齢者の負担軽減のため早急に対応する方向が示されました。",
+      "answer_summary": "市長は、白石市定員適正化計画に基づく令和8年4月1日の目標職員数が356人であるのに対し4月1日現在の職員数は350人と答弁。近年の採用試験の受験者数・倍率は減少傾向にあり、若年層の退職者が増加傾向にあること、職員の年齢構成が平準化されておらず30代後半から40代後半までの職務上の経験・知識のある職員が少ない状況と認識しているとした。人材確保に向けてテレワークの試行や時差出勤勤務の試行などを実施し、待遇改善や働き方の柔軟性の確保に努めると答えた。生成AI活用と公共工事への影響はその他の質問として掲載されている。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/30510.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "高橋 義則",
-      "faction": null,
+      "session_id": "r8-sep",
+      "member_name": "大内 卓也",
+      "faction": "新風未来の会",
       "topics": [
-        "川崎小学校建て替えの時期などについて"
+        "仙台南部工業団地分譲方式見直しに伴う誘致戦略について"
       ],
-      "answer_summary": "議会情報便第243号の要旨では、教育長は令和13年度から令和15年度の建設の目安に変更はないとし、建設費は物価高騰で増大が見込まれるものの、現時点で具体的な金額を示す段階ではないとしました。川崎中学校敷地周辺をスクールゾーンとして一体的に整備する方針で、小中一貫校などへの再検討は行わない考えが示されました。",
+      "answer_summary": "大庭副市長は、県と協議を重ね、農村地域への産業導入に関する法律に基づく「農村地域産業導入基本計画」の改正を行い、市が農村地域への産業導入に関する実施計画を策定することでレディーメード方式による造成が可能となったと答弁。都市創造課長は分譲価格について、約6.2ヘクタールの造成費と防災調整池等の築造費で約30億円を見込んでおり、分譲価格は総事業費を分譲面積で単純に割った金額とはならないとした。市長は土地開発公社が借り入れによる資金調達を行い、分譲までの期間にかかる元利償還金を一般会計から繰り出すため直ちに市の財政運営に大きな支障を及ぼすものではないと答えた。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9649.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "佐久間 順子",
+      "faction": "新風未来の会",
+      "topics": [
+        "高齢者の移動手段確保とシニアカー購入支援について",
+        "地方創生を支える地域雇用マッチングについて"
+      ],
+      "answer_summary": "市長は、地域雇用マッチングは事業者の労働力確保と市民の多様な働き方の実現の両面で有効な手法の一つと認識していると答弁。商工観光課長は「短時間なら働きたい」という方は潜在的労働力として大変貴重であり、市民の働く意欲が発揮され事業者の人手不足解消にもつながる柔軟な働き方の推進に向け調査・研究を進めていくとした。市長は就労機会の拡大に加え交流関係人口の拡大、二拠点生活や本格的な移住につながる効果が期待できると答えた。高齢者の移動手段とシニアカー購入支援はその他の質問として掲載されている。",
+      "notice_only": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "佐久間 儀郎",
+      "faction": "新風未来の会",
+      "topics": [
+        "身寄りのない単身高齢者への支援について"
+      ],
+      "answer_summary": "長寿課長は、65歳以上の単身高齢者の現状について平成7年以降の国勢調査の推移では613世帯から令和2年には約2.6倍の1,596世帯で今後も増加が見込まれると答弁。令和7年度の権利擁護相談件数が増加していることに伴って多くの課題が顕在化していると感じているとした。市長は地域包括支援センター、社会福祉協議会、民生委員・児童委員、各関係課が個別の事例において随時話し合いを行い情報共有・支援等の連携をする体制を構築していると答え、終活登録制度などの仕組みの導入検討については研究調査していきたいとした。",
+      "notice_only": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "角張 大治",
+      "faction": "信志の会",
+      "topics": [
+        "第六次白石市総合計画に係る成果指標について",
+        "指標・目標値の適正性について",
+        "第六次白石市総合計画の基本計画について"
+      ],
+      "answer_summary": "未来戦略課長は、成果指標は限られた資源を最適化し総合計画の目標実現に向けて取り組む上で重要であり、指標の特徴を踏まえて適切に設定することで計画の実効性を高めることが重要との考えから、統一のゴール設定は行っていないと答弁。市長はアウトカム指標には外部要因の影響や成果が現れるまでの時間など実務上の課題があるため、アウトカム指標を活用しつつ行政が把握できるアウトプット指標も適切に組み込むとした。成果指標の見直しは計画の根幹に関わる変更ではないため議案として提案することは考えていないと答えた。",
+      "notice_only": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "佐藤 龍彦",
+      "faction": "日本共産党",
+      "topics": [
+        "本市の公共交通の現状について"
+      ],
+      "answer_summary": "まちづくり推進課長は、市民バス、ミヤコーバス、JR東北本線などの既存の公共交通ではカバーできない地域が存在しており、本市に公共交通空白地域が存在することは認識していると答弁。小原地区と白川地区の地域内交通については、令和7年度末現在で利用登録者が36人、実際の利用者が延べ76人であり、令和6年1月からの累計では延べ1,811人に利用されているとした。小・中学校周辺のバス停については基本的に通学する生徒が市民バスを利用する場合、学校側で登下校時間に配慮していると答えた。",
+      "notice_only": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "大森 貴之",
+      "faction": "公明党",
+      "topics": [
+        "人的受援計画の実効性と必要人員の事前掌握について"
+      ],
+      "answer_summary": "危機管理課長は、現在の計画では必要となる具体的な職員数は定めていないが、独立した受援計画の策定に合わせて検討していきたいと答弁。受援要請は基本的に県に行われるが、誰がいかなる基準で判断し、相互支援協定自治体を含めどこに要請をするのかについては、災害対策本部が判断をすることになるとした。国や県の支援を得ながら防災機能を有する「仮称）道の駅しろいし」を組み入れた独立した受援計画の策定に向けて準備を進めていくと答えた。",
+      "notice_only": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "四竈 英夫",
+      "faction": "新風未来の会",
+      "topics": [
+        "地球温暖化への対応について",
+        "小中学校のプール活動について"
+      ],
+      "answer_summary": "環境課長は、令和4年2月にゼロカーボンシティを宣言し、本年3月には白石市地球温暖化対策実行計画を策定して体制を整えていると答弁。公共施設の照明LED化や白石市文化体育活動センターのZEB化改修事業を進め、省エネ性能の高いエアコン、冷蔵庫・冷凍庫、テレビの購入に対する補助を行っているとした。教育長は児童・生徒の成長過程で水泳体験は必要と思うが、学校プールは施設の老朽化や暑さなどにより使用が困難になることもあるため民間プールも活用しながら指導していると答えた。",
+      "notice_only": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "村上 由紀",
+      "faction": "信志の会",
+      "topics": [
+        "白石市立小中学校のあり方に関する基本方針(案)について"
+      ],
+      "answer_summary": "教育長は、義務教育学校（施設一体型）が本市に適していると判断した理由として、従来の小・中学校と比較検討し、義務教育9年間の目標を設定して発達段階に応じた学びが可能で中1ギャップ等諸課題の解消、学校マネジメントの一貫性を確保し教育の質の向上が期待できると答弁。小規模校として存続させる判断については現時点で判断は難しく、小規模校でも複式学級とならない学校規模を想定しているとした。通学手段については保護者の送迎を前提としない通学手段を基本とし、スクールバスを含め再編準備委員会等で検討していくとした。",
+      "notice_only": false,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-sep",
-      "member_name": "佐藤 昭光",
-      "faction": null,
+      "member_name": "髙子 秀明",
+      "faction": "自民市民の会",
       "topics": [
-        "松並木の保存",
-        "がん検診"
+        "入札契約事務について"
       ],
-      "answer_summary": "議会情報便第244号の要旨では、松並木は歴史ある街道として後世に伝えていく価値があり、残る松を限り残すため県と協力して保全活動を支援する方向が示されました。がん検診については、令和8年度から検診履歴を町が一括把握することが義務化され、未受診者への受信勧奨などを通じてさらに充実を図るとの答弁でした。",
+      "answer_summary": "財政課長は、今回の入札契約制度の見直しは「官製談合」という重大な疑念を招かないよう客観性・透明性を何よりも重視し、コンプライアンスの強化を最優先に考え、まずは制度における「公平性・透明性の確保」と「地域経済の活性化」との両立を図るものと答弁。市長は入札契約制度における公平性・透明性の確保と市内経済の活性化との両立を目指す考えであり、引き続き慎重に研究・検討を重ね健全な競争環境と市内経済の活性化との両立を図っていくと答えた。市内業者との意見交換の場は設けていないとした。",
       "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9928.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "下斗米 麻子",
-      "faction": null,
-      "topics": [
-        "小学校建て替えを見据えた「地域開放型図書館等」の町民参画",
-        "民間の芽を活かした「川崎町ブランド（銘菓・お土産）」の創出"
-      ],
-      "answer_summary": "議会情報便第244号の要旨では、図書館等の準備は川崎小学校改築検討委員会の中で町民参画により進める考えが示され、公民館図書室の環境改善も進められています。川崎町ブランドについては、国道286号開通を好機と捉え、事業者を支援しながらブランド化を進める方向が示されました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9928.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "佐藤 清隆",
-      "faction": null,
-      "topics": [
-        "これからの広域連携、連携協約について"
-      ],
-      "answer_summary": "議会情報便第244号の要旨では、人口減少が進むなか単独行政で住民サービスを同水準に維持することは年々厳しくなるとの認識が示され、近隣自治体と連携し、教育・観光・公共交通などさまざまな分野で広域連携を強化していく方向が示されました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9928.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "的場 要",
-      "faction": null,
-      "topics": [
-        "人口減少時代におけるスマート・シュリンクについて"
-      ],
-      "answer_summary": "議会情報便第244号の要旨では、人口減少を前提に必要な機能を残しながら施設や行政サービスを集約・複合化し、限られた予算や人員を最適に配分する考え方が示されました。学校施設についても、将来推計を踏まえた再編の検討が視野に入れられています。",
-      "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9928.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "眞幡 善次",
-      "faction": null,
-      "topics": [
-        "ふるさと文化の再生を"
-      ],
-      "answer_summary": "議会情報便第244号の要旨では、伝統文化の後継者育成への支援を続け、支倉常長については都市同盟の動きも踏まえてまちづくりに活かす考えが示されました。銅像建立については前向きな検討の方向が示されました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9928.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "佐々木 昭雄",
-      "faction": null,
-      "topics": [
-        "新たな公共交通ネットワークの構築"
-      ],
-      "answer_summary": "議会情報便第244号の要旨では、民間バス路線の一部廃止を契機に、デマンド交通の試験運行や代替交通の確保を進め、令和9年度に公共交通計画を策定する予定が示されました。支倉地区の利便性向上に向けたバス停設置の調整は難航しているとの答弁でした。",
-      "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9928.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "高橋 義則",
-      "faction": null,
-      "topics": [
-        "学校改築基本構想",
-        "スキー場の圧雪車"
-      ],
-      "answer_summary": "議会情報便第244号の要旨では、学校改築は文部科学省のガイドラインに沿って基本構想を策定し、土地取得の手続きを進める考えが示されました。圧雪車については、蔵王町のスキー場から使用したいとの要請があり、事業者との合意のもとで1台を貸し出すことになったと説明されました。",
-      "notice_only": false,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9928.pdf",
-      "sort_order": 7
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31409.pdf",
+      "sort_order": 9
     },
     {
       "session_id": "r8-dec",
-      "member_name": "佐藤 昭光",
-      "faction": null,
+      "member_name": "佐久間 順子",
+      "faction": "新風未来の会",
       "topics": [
-        "期限迫る相続登記",
-        "クマとの棲み分けに向けて"
+        "消防団の在り方と地域防災力の維持について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-dec",
-      "member_name": "佐藤 清隆",
-      "faction": null,
+      "member_name": "村上 由紀",
+      "faction": "信志の会",
       "topics": [
-        "観光交流施設等に物価高騰対策支援を",
-        "県立高校再編計画に伴う、当町の対応について"
+        "子ども第三の居場所「しろいしきち」について",
+        "地域周産期医療体制の再構築と妊産婦支援の強化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-dec",
-      "member_name": "下斗米 麻子",
-      "faction": null,
+      "member_name": "大内 卓也",
+      "faction": "新風未来の会",
       "topics": [
-        "「あるもの探し」で地域活性化",
-        "若い世代への「プレコンセプションケア」の推進"
+        "認定こども園延期・学校再編整合性と保育園廃園について",
+        "国の補助事業を活用したテレビ受信環境の整備について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-dec",
-      "member_name": "大本 治久",
-      "faction": null,
+      "member_name": "佐藤 龍彦",
+      "faction": "日本共産党",
       "topics": [
-        "林業の担い手確保・育成について"
+        "補聴器助成について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-dec",
-      "member_name": "遠藤 雅信",
-      "faction": null,
+      "member_name": "四竈 英夫",
+      "faction": "新風未来の会",
       "topics": [
-        "メッセージで川崎町の魅力をアピール"
+        "農業振興地域整備計画の進捗状況について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-dec",
-      "member_name": "佐々木 昭雄",
-      "faction": null,
+      "member_name": "佐久間 儀郎",
+      "faction": "新風未来の会",
       "topics": [
-        "企業誘致の進捗と今後の取り組みについて"
+        "水道未普及地域の飲料水供給施設の維持管理支援について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-dec",
-      "member_name": "的場 要",
-      "faction": null,
+      "member_name": "角張 大治",
+      "faction": "信志の会",
       "topics": [
-        "鳥獣被害対策と災害協定について"
+        "指定管理施設の委託と財政状況の把握について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-dec",
-      "member_name": "高橋 義則",
-      "faction": null,
+      "member_name": "伊藤 勝美",
+      "faction": "自民市民の会",
       "topics": [
-        "川崎町の人口減少対策は",
-        "スキー場の借地の更新は"
+        "本市の資金管理・運用について",
+        "行政情報の保全について",
+        "身寄りのない高齢者について",
+        "不登校について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/uploaded/attachment/9957.pdf",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
       "sort_order": 8
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "髙子 秀明",
+      "faction": "自民市民の会",
+      "topics": [
+        "令和8年度白石市民アンケート集計結果について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "大森 貴之",
+      "faction": "公明党",
+      "topics": [
+        "雨水災害対策における調整池について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31788.pdf",
+      "sort_order": 10
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "大本 治久",
+      "name": "角張 大治",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "信志の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 2,
-      "name": "佐々木 昭雄",
+      "name": "村上 由紀",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "信志の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 3,
-      "name": "下斗米 麻子",
+      "name": "佐藤 龍彦",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 4,
-      "name": "今田 勝春",
+      "name": "髙子 秀明",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "自民市民の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 5,
-      "name": "佐藤 清隆",
+      "name": "伊藤 勝美",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "自民市民の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 6,
-      "name": "遠藤 雅信",
+      "name": "澁谷 政義",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "自民市民の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 7,
-      "name": "佐藤 昭光",
+      "name": "沼倉 啓介",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "自民市民の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 8,
-      "name": "高橋 義則",
+      "name": "大森 貴之",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "公明党",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 9,
-      "name": "的場 要",
+      "name": "佐久間 儀郎",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 10,
-      "name": "生駒 純一",
+      "name": "佐久間 順子",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 11,
-      "name": "佐藤 新一郎",
+      "name": "大内 卓也",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 12,
-      "name": "眞幡 善次",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "name": "角張 一郎",
+      "role": null,
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     },
     {
       "seat_number": 13,
-      "name": "眞壁 範幸",
+      "name": "佐藤 秀行",
+      "role": "副議長",
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "松野 久郎",
       "role": "議長",
-      "faction": null,
-      "source_url": "https://www.town.kawasaki.miyagi.jp/site/gikai/348.html"
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "四竈 英夫",
+      "role": null,
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "小川 正人",
+      "role": null,
+      "faction": "新風未来の会",
+      "source_url": "https://www.city.shiroishi.miyagi.jp/site/gikai/504.html"
     }
   ]
 }
