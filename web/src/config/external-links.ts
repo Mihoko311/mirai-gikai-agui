@@ -5,6 +5,6 @@ export const EXTERNAL_LINKS = {
   SOURCE_REPO: SOURCE_REPO_URL,
   REPORT: REPORT_ISSUES_URL,
   UPSTREAM_REPO: UPSTREAM_REPO_URL,
-  IWANUMA_COUNCIL:
-    "http://www.gikai-iwanuma.jp/meibo/kaiha_ichiranR080101-.pdf",
+  MURATA_COUNCIL:
+    "http://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html",
 } as const;

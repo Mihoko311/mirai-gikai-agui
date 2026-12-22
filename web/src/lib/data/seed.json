@@ -1,25 +1,25 @@
 {
   "sessions": [
     {
-      "id": "r8-3-jul",
-      "name": "令和8年第3回定例会（7月）",
+      "id": "r8-3-jun",
+      "name": "令和8年第3回定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-07-07",
-      "ends_on": "2026-07-16",
+      "starts_on": "2026-06-10",
+      "ends_on": "2026-06-12",
       "status": "held",
-      "summary": "6月の市長選挙・市議会議員補欠選挙を受け、通常の6月定例会に代えて7月に開かれた定例会。専決処分の承認6件、委員選任2件、令和7年度企業会計決算認定3件（継続審査）、議案5件、閉会中の継続審査の件の計17件を審議。一般質問は15人が行い、新市長の公約（市民会議の設置、市民会館駐車場の無料化、すぐやる課、人口5万人構想）と岩沼市民体育センター跡地の貸付をめぐる質問が相次いだ。答弁要旨は市議会だより令和8年9月号（No.173）に掲載されているが、ページ画像のため目視転記待ち。",
-      "source_url": "http://www.gikai-iwanuma.jp/nittei/8_3.htm",
+      "summary": "6月10日から12日までの3日間。専決処分の承認7件、条例改正2件、補正予算2件、工事請負契約2件、財産取得1件、報告4件、閉会中の所管事務調査許可1件の計19件を審議し、採決案件はすべて賛成11・反対0（議長は採決に加わらない）。一般質問は4人が行い、地域公共交通、町民体育館、エネルギー情勢と支援対策、クマ対策が問われた。答弁要旨は議会だより第151号に掲載。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "sort_order": 1
     },
     {
       "id": "r8-4-sep",
       "name": "令和8年第4回定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-24",
+      "starts_on": "2026-09-08",
+      "ends_on": "2026-09-17",
       "status": "held",
-      "summary": "令和7年度決算認定8件（7月から継続審査の企業会計3件を含む）、条例改正4件、教育長任命同意、補正予算5件、意見書案2件、委員会報告・議員派遣3件の計24件（議案第47号は修正案と原案を別行で掲載）を審議。一般会計補正予算（第2号）は修正可決、国民健康保険財政への定率国庫負担増額と非核三原則の実行を求める意見書2件は否決された。一般質問は14人。議会だより・会議録の答弁要旨は2026年12月22日時点で未公表のため、一般質問は通告段階で掲載。",
-      "source_url": "http://www.gikai-iwanuma.jp/nittei/8_4.htm",
+      "summary": "9月8日から17日までの10日間。専決処分の承認1件、令和7年度決算認定8件、条例改正・廃止4件、補正予算4件、同意1件、報告6件、決算審査特別委員会審査結果1件、閉会中の所管事務調査許可1件の計26件を審議。議員別賛否表（議会だより第152号）では採決案件はすべて賛成11・反対0で、否決・不認定はなかった。一般質問は6人が行い、成長戦略、町民体育館の耐震化、学校統合、廃校跡地、街路樹の安全対策、災害時の自治体間支援が問われた。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "sort_order": 2
     },
     {
@@ -27,2068 +27,1551 @@
       "name": "令和8年第5回定例会（12月）",
       "kind": "定例会",
       "starts_on": "2026-12-08",
-      "ends_on": "2026-12-17",
+      "ends_on": "2026-12-09",
       "status": "held",
-      "summary": "条例6件、人事同意18件（副市長・固定資産評価員・教育委員会委員・監査委員・農業委員会委員14人）、補正予算8件（追加議案2件を含む）、発議案2件、意見書案1件の計35件を審議。副市長選任同意は無記名投票で賛成8・反対6・無効1、議員報酬等条例改正は賛成12・反対3で可決、核兵器禁止条約への参加・調印・批准を求める意見書は賛成3・反対12で否決された。一般質問は14人。議会だより・会議録の答弁要旨は2026年12月22日時点で未公表のため、一般質問は通告段階で掲載。",
-      "source_url": "http://www.gikai-iwanuma.jp/nittei/8_5.htm",
+      "summary": "12月8日から9日までの2日間。会期日程予定表では議案19件、同意1件、議員発議案1件、閉会中の所管事務調査許可1件の計22件の審議と一般質問9人が予定されていた。審議結果と答弁要旨は公式サイトで未公表（2026年12月22日時点）のため、結果は未公表、一般質問は通告段階として掲載する。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
       "sort_order": 3
     },
     {
-      "id": "r9-2-feb",
-      "name": "令和9年2月定例会",
+      "id": "r9-3-mar",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
       "summary": "開催予定。日程・議案等は公式サイトで未公表（2026年12月22日時点）。",
-      "source_url": "http://www.gikai-iwanuma.jp/",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/index.html",
       "sort_order": 4
     }
   ],
   "bills": [
     {
-      "id": "iwanuma-r8-3-jul-01",
-      "session_id": "r8-3-jul",
-      "number_label": "承認第3号",
+      "id": "murata-r8-3-jun-01",
+      "session_id": "r8-3-jun",
+      "number_label": "承認第2号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（岩沼市市税条例等の一部を改正する条例）",
-      "result": "原案承認",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "専決処分事項の報告承認について〔村田町町税条例の一部を改正する条例〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "iwanuma-r8-3-jul-02",
-      "session_id": "r8-3-jul",
-      "number_label": "承認第4号",
+      "id": "murata-r8-3-jun-02",
+      "session_id": "r8-3-jun",
+      "number_label": "承認第3号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（東日本大震災に伴う国による避難指示等対象地域からの転入世帯に係る岩沼市国民健康保険税の免除に関する条例の一部を改正する条例）",
-      "result": "原案承認",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "専決処分事項の報告承認について〔村田町国民健康保険税条例の一部を改正する条例〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "iwanuma-r8-3-jul-03",
-      "session_id": "r8-3-jul",
-      "number_label": "承認第5号",
+      "id": "murata-r8-3-jun-03",
+      "session_id": "r8-3-jun",
+      "number_label": "承認第4号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（東日本大震災に伴う国による避難指示等対象地域からの転入者に係る岩沼市介護保険料の免除に関する条例の一部を改正する条例）",
-      "result": "原案承認",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "専決処分事項の報告承認について〔村田町介護保険条例の一部を改正する条例〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "iwanuma-r8-3-jul-04",
-      "session_id": "r8-3-jul",
-      "number_label": "承認第6号",
+      "id": "murata-r8-3-jun-04",
+      "session_id": "r8-3-jun",
+      "number_label": "承認第5号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和7年度岩沼市一般会計補正予算（第10号））",
-      "result": "原案承認",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "専決処分事項の報告承認について〔令和7年度村田町一般会計補正予算（第8号）〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "iwanuma-r8-3-jul-05",
-      "session_id": "r8-3-jul",
-      "number_label": "承認第7号",
+      "id": "murata-r8-3-jun-05",
+      "session_id": "r8-3-jun",
+      "number_label": "承認第6号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和7年度岩沼市国民健康保険事業特別会計補正予算（第3号））",
-      "result": "原案承認",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "専決処分事項の報告承認について〔令和7年度村田町国民健康保険事業特別会計補正予算（第3号）〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "iwanuma-r8-3-jul-06",
-      "session_id": "r8-3-jul",
-      "number_label": "承認第8号",
+      "id": "murata-r8-3-jun-06",
+      "session_id": "r8-3-jun",
+      "number_label": "承認第7号",
       "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和7年度岩沼市介護保険事業特別会計補正予算（第4号））",
-      "result": "原案承認",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "専決処分事項の報告承認について〔令和7年度村田町後期高齢者医療特別会計補正予算（第3号）〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "iwanuma-r8-3-jul-07",
-      "session_id": "r8-3-jul",
-      "number_label": "選任第3号",
-      "kind": "選任",
-      "title": "議会運営委員の選任の件",
-      "result": "議長指名",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-07",
+      "session_id": "r8-3-jun",
+      "number_label": "承認第8号",
+      "kind": "承認",
+      "title": "専決処分事項の報告承認について〔令和7年度村田町介護保険事業特別会計補正予算（第4号）〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "iwanuma-r8-3-jul-08",
-      "session_id": "r8-3-jul",
-      "number_label": "選任第4号",
-      "kind": "選任",
-      "title": "常任委員の補欠選任の件",
-      "result": "議長指名",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-08",
+      "session_id": "r8-3-jun",
+      "number_label": "議案第22号",
+      "kind": "議案",
+      "title": "村田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "iwanuma-r8-3-jul-09",
-      "session_id": "r8-3-jul",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度岩沼市水道事業会計利益の処分及び決算認定について",
-      "result": "継続審査",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-09",
+      "session_id": "r8-3-jun",
+      "number_label": "議案第23号",
+      "kind": "議案",
+      "title": "村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "iwanuma-r8-3-jul-10",
-      "session_id": "r8-3-jul",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度岩沼市下水道事業会計利益の処分及び決算認定について",
-      "result": "継続審査",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-10",
+      "session_id": "r8-3-jun",
+      "number_label": "議案第24号",
+      "kind": "議案",
+      "title": "令和8年度村田町一般会計補正予算（第1号）",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "iwanuma-r8-3-jul-11",
-      "session_id": "r8-3-jul",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度岩沼市特定公共下水道事業会計利益の処分及び決算認定について",
-      "result": "継続審査",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-11",
+      "session_id": "r8-3-jun",
+      "number_label": "議案第25号",
+      "kind": "議案",
+      "title": "令和8年度村田町国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "iwanuma-r8-3-jul-12",
-      "session_id": "r8-3-jul",
-      "number_label": "議案第37号",
+      "id": "murata-r8-3-jun-12",
+      "session_id": "r8-3-jun",
+      "number_label": "議案第26号",
       "kind": "議案",
-      "title": "岩沼市後期高齢者医療に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "工事請負契約の締結について〔令和7年度町道関場線橋梁改築工事〕",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "iwanuma-r8-3-jul-13",
-      "session_id": "r8-3-jul",
-      "number_label": "議案第38号",
+      "id": "murata-r8-3-jun-13",
+      "session_id": "r8-3-jun",
+      "number_label": "議案第27号",
       "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "工事請負契約の締結について〔令和7年度薄木地区産業用地造成工事（第2工区）〕",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "iwanuma-r8-3-jul-14",
-      "session_id": "r8-3-jul",
-      "number_label": "議案第39号",
+      "id": "murata-r8-3-jun-14",
+      "session_id": "r8-3-jun",
+      "number_label": "議案第28号",
       "kind": "議案",
       "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "iwanuma-r8-3-jul-15",
-      "session_id": "r8-3-jul",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和8年度岩沼市一般会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-15",
+      "session_id": "r8-3-jun",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "繰越明許費繰越計算書について〔令和7年度村田町一般会計〕",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "iwanuma-r8-3-jul-16",
-      "session_id": "r8-3-jul",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和8年度岩沼市国民健康保険事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-16",
+      "session_id": "r8-3-jun",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "繰越明許費繰越計算書について〔令和7年度村田町宅地造成事業特別会計〕",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "iwanuma-r8-3-jul-17",
-      "session_id": "r8-3-jul",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "閉会中の継続審査の件（決算審査特別委員会の審査事件）",
-      "result": "決定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-3-jun-17",
+      "session_id": "r8-3-jun",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度村田町上水道事業会計予算繰越計算書について〔建設改良費繰越〕",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "iwanuma-r8-4-sep-01",
+      "id": "murata-r8-3-jun-18",
+      "session_id": "r8-3-jun",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度村田町下水道事業会計予算繰越計算書について〔建設改良費繰越〕",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "murata-r8-3-jun-19",
+      "session_id": "r8-3-jun",
+      "number_label": "議決事項",
+      "kind": "その他",
+      "title": "常任委員会・議会運営委員会の閉会中の所管事務調査許可について",
+      "result": "許可",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "murata-r8-4-sep-01",
       "session_id": "r8-4-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度岩沼市水道事業会計利益の処分及び決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "number_label": "承認第9号",
+      "kind": "承認",
+      "title": "専決処分事項の報告承認について〔損害額を定め和解することについて〕",
+      "result": "承認（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "iwanuma-r8-4-sep-02",
+      "id": "murata-r8-4-sep-02",
       "session_id": "r8-4-sep",
-      "number_label": "認定第2号",
+      "number_label": "認定第1号",
       "kind": "認定",
-      "title": "令和7年度岩沼市下水道事業会計利益の処分及び決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和7年度村田町一般会計歳入歳出決算認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "iwanuma-r8-4-sep-03",
+      "id": "murata-r8-4-sep-03",
       "session_id": "r8-4-sep",
-      "number_label": "認定第3号",
+      "number_label": "認定第2号",
       "kind": "認定",
-      "title": "令和7年度岩沼市特定公共下水道事業会計利益の処分及び決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和7年度村田町国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "iwanuma-r8-4-sep-04",
+      "id": "murata-r8-4-sep-04",
+      "session_id": "r8-4-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度村田町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "murata-r8-4-sep-05",
       "session_id": "r8-4-sep",
       "number_label": "認定第4号",
       "kind": "認定",
-      "title": "令和7年度岩沼市一般会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和7年度村田町介護保険事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
-      "sort_order": 4
+      "sort_order": 5
     },
     {
-      "id": "iwanuma-r8-4-sep-05",
+      "id": "murata-r8-4-sep-06",
       "session_id": "r8-4-sep",
       "number_label": "認定第5号",
       "kind": "認定",
-      "title": "令和7年度岩沼市国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和7年度村田町宅地造成事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
-      "sort_order": 5
+      "sort_order": 6
     },
     {
-      "id": "iwanuma-r8-4-sep-06",
+      "id": "murata-r8-4-sep-07",
       "session_id": "r8-4-sep",
       "number_label": "認定第6号",
       "kind": "認定",
-      "title": "令和7年度岩沼市後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和7年度村田町上水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
-      "sort_order": 6
+      "sort_order": 7
     },
     {
-      "id": "iwanuma-r8-4-sep-07",
+      "id": "murata-r8-4-sep-08",
       "session_id": "r8-4-sep",
       "number_label": "認定第7号",
       "kind": "認定",
-      "title": "令和7年度岩沼市介護保険事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和7年度村田町下水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
-      "sort_order": 7
+      "sort_order": 8
     },
     {
-      "id": "iwanuma-r8-4-sep-08",
+      "id": "murata-r8-4-sep-09",
       "session_id": "r8-4-sep",
       "number_label": "認定第8号",
       "kind": "認定",
-      "title": "令和7年度岩沼市矢野目西地区土地区画整理事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "iwanuma-r8-4-sep-09",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "岩沼市行政手続条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和7年度村田町工業用水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "認定（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "iwanuma-r8-4-sep-10",
+      "id": "murata-r8-4-sep-10",
       "session_id": "r8-4-sep",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "岩沼市特定復興産業集積区域における固定資産税及び都市計画税の課税免除に関する条例の一部を改正する条例について",
+      "number_label": "議決事項",
+      "kind": "その他",
+      "title": "令和7年度村田町各種会計歳入歳出決算審査特別委員会審査結果について",
       "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "iwanuma-r8-4-sep-11",
+      "id": "murata-r8-4-sep-11",
       "session_id": "r8-4-sep",
-      "number_label": "議案第44号",
+      "number_label": "議案第29号",
       "kind": "議案",
-      "title": "岩沼市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "村田町印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "iwanuma-r8-4-sep-12",
+      "id": "murata-r8-4-sep-12",
       "session_id": "r8-4-sep",
-      "number_label": "議案第45号",
+      "number_label": "議案第30号",
       "kind": "議案",
-      "title": "岩沼市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "村田町町税条例の一部を改正する条例",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "iwanuma-r8-4-sep-13",
+      "id": "murata-r8-4-sep-13",
       "session_id": "r8-4-sep",
-      "number_label": "議案第46号",
+      "number_label": "議案第31号",
       "kind": "議案",
-      "title": "岩沼市教育委員会教育長の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "地域活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "iwanuma-r8-4-sep-14",
+      "id": "murata-r8-4-sep-14",
       "session_id": "r8-4-sep",
-      "number_label": "議案第47号（修正案）",
+      "number_label": "議案第32号",
       "kind": "議案",
-      "title": "議案第47号令和8年度岩沼市一般会計補正予算（第2号）に対する修正案",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm",
+      "title": "村田町ゲートボール場設置管理及び運営に関する条例を廃止する条例",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "iwanuma-r8-4-sep-15",
+      "id": "murata-r8-4-sep-15",
       "session_id": "r8-4-sep",
-      "number_label": "議案第47号",
+      "number_label": "議案第33号",
       "kind": "議案",
-      "title": "令和8年度岩沼市一般会計補正予算（第2号）について",
-      "result": "修正可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm",
+      "title": "令和8年度村田町一般会計補正予算（第2号）",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "iwanuma-r8-4-sep-16",
+      "id": "murata-r8-4-sep-16",
       "session_id": "r8-4-sep",
-      "number_label": "議案第48号",
+      "number_label": "議案第34号",
       "kind": "議案",
-      "title": "令和8年度岩沼市国民健康保険事業特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和8年度村田町国民健康保険事業特別会計補正予算（第2号）",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "iwanuma-r8-4-sep-17",
+      "id": "murata-r8-4-sep-17",
       "session_id": "r8-4-sep",
-      "number_label": "議案第49号",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "令和8年度岩沼市後期高齢者医療特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和8年度村田町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "iwanuma-r8-4-sep-18",
+      "id": "murata-r8-4-sep-18",
       "session_id": "r8-4-sep",
-      "number_label": "議案第50号",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "令和8年度岩沼市介護保険事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "title": "令和8年度村田町介護保険事業特別会計補正予算（第1号）",
+      "result": "原案可決（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "iwanuma-r8-4-sep-19",
+      "id": "murata-r8-4-sep-19",
       "session_id": "r8-4-sep",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "令和8年度岩沼市矢野目西地区土地区画整理事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "number_label": "同意第1号",
+      "kind": "同意",
+      "title": "村田町教育委員会委員の任命について",
+      "result": "同意（賛成11・反対0）",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "iwanuma-r8-4-sep-20",
+      "id": "murata-r8-4-sep-20",
       "session_id": "r8-4-sep",
-      "number_label": "意見書案第1号",
-      "kind": "意見書案",
-      "title": "国民健康保険財政への定率国庫負担増額を求める意見書",
-      "result": "否決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度一般財団法人村田町ふるさとリフレッシュセンター決算報告について",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "iwanuma-r8-4-sep-21",
+      "id": "murata-r8-4-sep-21",
       "session_id": "r8-4-sep",
-      "number_label": "意見書案第2号",
-      "kind": "意見書案",
-      "title": "非核三原則を守り、実行を求める意見書",
-      "result": "否決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度村田町財政健全化判断比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "iwanuma-r8-4-sep-22",
+      "id": "murata-r8-4-sep-22",
       "session_id": "r8-4-sep",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "委員会の閉会中の継続調査報告の件（総務産業常任委員会の特定事件）",
-      "result": "了承",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度村田町宅地造成事業特別会計資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "iwanuma-r8-4-sep-23",
+      "id": "murata-r8-4-sep-23",
       "session_id": "r8-4-sep",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "委員会の閉会中の継続調査報告の件（教育民生常任委員会の特定事件）",
-      "result": "了承",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度村田町上水道事業会計資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 23
     },
     {
-      "id": "iwanuma-r8-4-sep-24",
+      "id": "murata-r8-4-sep-24",
       "session_id": "r8-4-sep",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "議員派遣の件",
-      "result": "了承",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "令和7年度村田町下水道事業会計資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 24
     },
     {
-      "id": "iwanuma-r8-5-dec-01",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "岩沼市特定乳児等通園支援事業の運営に関する基準を定める条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "iwanuma-r8-5-dec-02",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "岩沼市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "iwanuma-r8-5-dec-03",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "岩沼市職員の給与に関する条例及び岩沼市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "iwanuma-r8-5-dec-04",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "岩沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "iwanuma-r8-5-dec-05",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "岩沼市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "iwanuma-r8-5-dec-06",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "岩沼市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "iwanuma-r8-5-dec-07",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "岩沼市副市長の選任につき同意を求めることについて",
-      "result": "同意（賛成8・反対6・無効1）",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka5.htm",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "iwanuma-r8-5-dec-08",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "岩沼市固定資産評価員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "iwanuma-r8-5-dec-09",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "岩沼市教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "iwanuma-r8-5-dec-10",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "岩沼市監査委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "iwanuma-r8-5-dec-11",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "iwanuma-r8-5-dec-12",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "iwanuma-r8-5-dec-13",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "iwanuma-r8-5-dec-14",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "iwanuma-r8-5-dec-15",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "iwanuma-r8-5-dec-16",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "iwanuma-r8-5-dec-17",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "iwanuma-r8-5-dec-18",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "iwanuma-r8-5-dec-19",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "iwanuma-r8-5-dec-20",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "iwanuma-r8-5-dec-21",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "iwanuma-r8-5-dec-22",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "iwanuma-r8-5-dec-23",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "iwanuma-r8-5-dec-24",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "岩沼市農業委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "iwanuma-r8-5-dec-25",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "令和8年度岩沼市一般会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-4-sep-25",
+      "session_id": "r8-4-sep",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和7年度村田町工業用水道事業会計資金不足比率の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 25
     },
     {
-      "id": "iwanuma-r8-5-dec-26",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "令和8年度岩沼市国民健康保険事業特別会計補正予算（第3号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
+      "id": "murata-r8-4-sep-26",
+      "session_id": "r8-4-sep",
+      "number_label": "議決事項",
+      "kind": "その他",
+      "title": "常任委員会・議会運営委員会の閉会中の所管事務調査許可について",
+      "result": "許可",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
       "source_is_pdf": false,
       "sort_order": 26
     },
     {
-      "id": "iwanuma-r8-5-dec-27",
+      "id": "murata-r8-5-dec-01",
       "session_id": "r8-5-dec",
-      "number_label": "議案第78号",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "令和8年度岩沼市介護保険事業特別会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 27
+      "title": "村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
     },
     {
-      "id": "iwanuma-r8-5-dec-28",
+      "id": "murata-r8-5-dec-02",
       "session_id": "r8-5-dec",
-      "number_label": "議案第79号",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "令和8年度岩沼市水道事業会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 28
+      "title": "村田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     },
     {
-      "id": "iwanuma-r8-5-dec-29",
+      "id": "murata-r8-5-dec-03",
       "session_id": "r8-5-dec",
-      "number_label": "議案第80号",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "令和8年度岩沼市下水道事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 29
+      "title": "村田町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
     },
     {
-      "id": "iwanuma-r8-5-dec-30",
+      "id": "murata-r8-5-dec-04",
       "session_id": "r8-5-dec",
-      "number_label": "議案第81号",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "令和8年度岩沼市特定公共下水道事業特別会計補正予算（第1号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 30
+      "title": "村田町景観条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     },
     {
-      "id": "iwanuma-r8-5-dec-31",
+      "id": "murata-r8-5-dec-05",
       "session_id": "r8-5-dec",
-      "number_label": "議案第82号",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "令和8年度岩沼市一般会計補正予算（第4号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 31
+      "title": "村田町水道事業等の設置等に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
     },
     {
-      "id": "iwanuma-r8-5-dec-32",
+      "id": "murata-r8-5-dec-06",
       "session_id": "r8-5-dec",
-      "number_label": "議案第83号",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "令和8年度岩沼市水道事業会計補正予算（第2号）について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 32
+      "title": "村田町下水道条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
     },
     {
-      "id": "iwanuma-r8-5-dec-33",
+      "id": "murata-r8-5-dec-07",
       "session_id": "r8-5-dec",
-      "number_label": "発議案第3号",
-      "kind": "発議案",
-      "title": "岩沼市議会の個人情報の保護に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm",
-      "source_is_pdf": false,
-      "sort_order": 33
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "村田町職員の給与に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
     },
     {
-      "id": "iwanuma-r8-5-dec-34",
+      "id": "murata-r8-5-dec-08",
       "session_id": "r8-5-dec",
-      "number_label": "発議案第4号",
-      "kind": "発議案",
-      "title": "議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成12・反対3）",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka5.htm",
-      "source_is_pdf": false,
-      "sort_order": 34
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度村田町一般会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
     },
     {
-      "id": "iwanuma-r8-5-dec-35",
+      "id": "murata-r8-5-dec-09",
       "session_id": "r8-5-dec",
-      "number_label": "意見書案第3号",
-      "kind": "意見書案",
-      "title": "日本政府に核兵器禁止条約の参加・調印・批准を求める意見書",
-      "result": "否決（賛成3・反対12）",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka5.htm",
-      "source_is_pdf": false,
-      "sort_order": 35
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和8年度村田町国民健康保険事業特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "murata-r8-5-dec-10",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度村田町後期高齢者医療特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "murata-r8-5-dec-11",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和8年度村田町介護保険事業特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "murata-r8-5-dec-12",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度村田町上水道事業会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "murata-r8-5-dec-13",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度村田町下水道事業会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "murata-r8-5-dec-14",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "財産の無償譲渡について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "murata-r8-5-dec-15",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "指定管理者の指定について〔姥ヶ懐民話の里ふるさとおとぎ苑〕",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "murata-r8-5-dec-16",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "指定管理者の指定について〔村田町老人憩の家〕",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "murata-r8-5-dec-17",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "指定管理者の指定について〔村田町デイサービスセンター〕",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "murata-r8-5-dec-18",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "仙南地域広域行政事務組合規約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "murata-r8-5-dec-19",
+      "session_id": "r8-5-dec",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "murata-r8-5-dec-20",
+      "session_id": "r8-5-dec",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "村田町農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "murata-r8-5-dec-21",
+      "session_id": "r8-5-dec",
+      "number_label": "議発案第1号",
+      "kind": "議員発議案",
+      "title": "村田町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "murata-r8-5-dec-22",
+      "session_id": "r8-5-dec",
+      "number_label": "議決事項",
+      "kind": "その他",
+      "title": "常任委員会・議会運営委員会の閉会中の所管事務調査許可について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "iwanuma-r8-3-jul-01",
+      "bill_id": "murata-r8-3-jun-01",
       "level": "normal",
-      "summary": "承認第3号「専決処分の承認を求めることについて（岩沼市市税条例等の一部を改正する条例）」は、原案承認となりました。",
-      "body": "承認第3号「専決処分の承認を求めることについて（岩沼市市税条例等の一部を改正する条例）」は、原案承認となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第2号「専決処分事項の報告承認について〔村田町町税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第2号「専決処分事項の報告承認について〔村田町町税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-02",
+      "bill_id": "murata-r8-3-jun-02",
       "level": "normal",
-      "summary": "承認第4号「専決処分の承認を求めることについて（東日本大震災に伴う国による避難指示等対象地域からの転入世帯に係る岩沼市国民健康保険税の免除に関する条例の一部を改正する条例）」は、原案承認となりました。",
-      "body": "承認第4号「専決処分の承認を求めることについて（東日本大震災に伴う国による避難指示等対象地域からの転入世帯に係る岩沼市国民健康保険税の免除に関する条例の一部を改正する条例）」は、原案承認となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第3号「専決処分事項の報告承認について〔村田町国民健康保険税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第3号「専決処分事項の報告承認について〔村田町国民健康保険税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-03",
+      "bill_id": "murata-r8-3-jun-03",
       "level": "normal",
-      "summary": "承認第5号「専決処分の承認を求めることについて（東日本大震災に伴う国による避難指示等対象地域からの転入者に係る岩沼市介護保険料の免除に関する条例の一部を改正する条例）」は、原案承認となりました。",
-      "body": "承認第5号「専決処分の承認を求めることについて（東日本大震災に伴う国による避難指示等対象地域からの転入者に係る岩沼市介護保険料の免除に関する条例の一部を改正する条例）」は、原案承認となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第4号「専決処分事項の報告承認について〔村田町介護保険条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第4号「専決処分事項の報告承認について〔村田町介護保険条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-04",
+      "bill_id": "murata-r8-3-jun-04",
       "level": "normal",
-      "summary": "承認第6号「専決処分の承認を求めることについて（令和7年度岩沼市一般会計補正予算（第10号））」は、原案承認となりました。",
-      "body": "承認第6号「専決処分の承認を求めることについて（令和7年度岩沼市一般会計補正予算（第10号））」は、原案承認となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第5号「専決処分事項の報告承認について〔令和7年度村田町一般会計補正予算（第8号）〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第5号「専決処分事項の報告承認について〔令和7年度村田町一般会計補正予算（第8号）〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-05",
+      "bill_id": "murata-r8-3-jun-05",
       "level": "normal",
-      "summary": "承認第7号「専決処分の承認を求めることについて（令和7年度岩沼市国民健康保険事業特別会計補正予算（第3号））」は、原案承認となりました。",
-      "body": "承認第7号「専決処分の承認を求めることについて（令和7年度岩沼市国民健康保険事業特別会計補正予算（第3号））」は、原案承認となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第6号「専決処分事項の報告承認について〔令和7年度村田町国民健康保険事業特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第6号「専決処分事項の報告承認について〔令和7年度村田町国民健康保険事業特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-06",
+      "bill_id": "murata-r8-3-jun-06",
       "level": "normal",
-      "summary": "承認第8号「専決処分の承認を求めることについて（令和7年度岩沼市介護保険事業特別会計補正予算（第4号））」は、原案承認となりました。",
-      "body": "承認第8号「専決処分の承認を求めることについて（令和7年度岩沼市介護保険事業特別会計補正予算（第4号））」は、原案承認となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第7号「専決処分事項の報告承認について〔令和7年度村田町後期高齢者医療特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第7号「専決処分事項の報告承認について〔令和7年度村田町後期高齢者医療特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-07",
+      "bill_id": "murata-r8-3-jun-07",
       "level": "normal",
-      "summary": "選任第3号「議会運営委員の選任の件」は、議長指名となりました。公式一覧の審議結果欄は空欄で、議決月日欄に「議長指名」と記載。",
-      "body": "選任第3号「議会運営委員の選任の件」は、議長指名となりました。公式一覧の審議結果欄は空欄で、議決月日欄に「議長指名」と記載。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第8号「専決処分事項の報告承認について〔令和7年度村田町介護保険事業特別会計補正予算（第4号）〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第8号「専決処分事項の報告承認について〔令和7年度村田町介護保険事業特別会計補正予算（第4号）〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-08",
+      "bill_id": "murata-r8-3-jun-08",
       "level": "normal",
-      "summary": "選任第4号「常任委員の補欠選任の件」は、議長指名となりました。公式一覧の審議結果欄は空欄で、議決月日欄に「議長指名」と記載。",
-      "body": "選任第4号「常任委員の補欠選任の件」は、議長指名となりました。公式一覧の審議結果欄は空欄で、議決月日欄に「議長指名」と記載。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第22号「村田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第22号「村田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-09",
+      "bill_id": "murata-r8-3-jun-09",
       "level": "normal",
-      "summary": "認定第1号「令和7年度岩沼市水道事業会計利益の処分及び決算認定について」は、継続審査となりました。決算審査特別委員会に付託され、9月定例会で認定された。",
-      "body": "認定第1号「令和7年度岩沼市水道事業会計利益の処分及び決算認定について」は、継続審査となりました。決算審査特別委員会に付託され、9月定例会で認定された。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第23号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第23号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-10",
+      "bill_id": "murata-r8-3-jun-10",
       "level": "normal",
-      "summary": "認定第2号「令和7年度岩沼市下水道事業会計利益の処分及び決算認定について」は、継続審査となりました。決算審査特別委員会に付託され、9月定例会で認定された。",
-      "body": "認定第2号「令和7年度岩沼市下水道事業会計利益の処分及び決算認定について」は、継続審査となりました。決算審査特別委員会に付託され、9月定例会で認定された。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第24号「令和8年度村田町一般会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第24号「令和8年度村田町一般会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-11",
+      "bill_id": "murata-r8-3-jun-11",
       "level": "normal",
-      "summary": "認定第3号「令和7年度岩沼市特定公共下水道事業会計利益の処分及び決算認定について」は、継続審査となりました。決算審査特別委員会に付託され、9月定例会で認定された。",
-      "body": "認定第3号「令和7年度岩沼市特定公共下水道事業会計利益の処分及び決算認定について」は、継続審査となりました。決算審査特別委員会に付託され、9月定例会で認定された。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第25号「令和8年度村田町国民健康保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第25号「令和8年度村田町国民健康保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-12",
+      "bill_id": "murata-r8-3-jun-12",
       "level": "normal",
-      "summary": "議案第37号「岩沼市後期高齢者医療に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第37号「岩沼市後期高齢者医療に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第26号「工事請負契約の締結について〔令和7年度町道関場線橋梁改築工事〕」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第26号「工事請負契約の締結について〔令和7年度町道関場線橋梁改築工事〕」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-13",
+      "bill_id": "murata-r8-3-jun-13",
       "level": "normal",
-      "summary": "議案第38号「工事請負契約の締結について」は、原案可決となりました。",
-      "body": "議案第38号「工事請負契約の締結について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第27号「工事請負契約の締結について〔令和7年度薄木地区産業用地造成工事（第2工区）〕」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第27号「工事請負契約の締結について〔令和7年度薄木地区産業用地造成工事（第2工区）〕」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-14",
+      "bill_id": "murata-r8-3-jun-14",
       "level": "normal",
-      "summary": "議案第39号「財産の取得について」は、原案可決となりました。",
-      "body": "議案第39号「財産の取得について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第28号「財産の取得について」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第28号「財産の取得について」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-15",
+      "bill_id": "murata-r8-3-jun-15",
       "level": "normal",
-      "summary": "議案第40号「令和8年度岩沼市一般会計補正予算（第1号）について」は、原案可決となりました。",
-      "body": "議案第40号「令和8年度岩沼市一般会計補正予算（第1号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第4号「繰越明許費繰越計算書について〔令和7年度村田町一般会計〕」は、報告となりました。",
+      "body": "報告第4号「繰越明許費繰越計算書について〔令和7年度村田町一般会計〕」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-16",
+      "bill_id": "murata-r8-3-jun-16",
       "level": "normal",
-      "summary": "議案第41号「令和8年度岩沼市国民健康保険事業特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "body": "議案第41号「令和8年度岩沼市国民健康保険事業特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第5号「繰越明許費繰越計算書について〔令和7年度村田町宅地造成事業特別会計〕」は、報告となりました。",
+      "body": "報告第5号「繰越明許費繰越計算書について〔令和7年度村田町宅地造成事業特別会計〕」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-3-jul-17",
+      "bill_id": "murata-r8-3-jun-17",
       "level": "normal",
-      "summary": "番号なし「閉会中の継続審査の件（決算審査特別委員会の審査事件）」は、決定となりました。",
-      "body": "番号なし「閉会中の継続審査の件（決算審査特別委員会の審査事件）」は、決定となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第6号「令和7年度村田町上水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
+      "body": "報告第6号「令和7年度村田町上水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-01",
+      "bill_id": "murata-r8-3-jun-18",
       "level": "normal",
-      "summary": "認定第1号「令和7年度岩沼市水道事業会計利益の処分及び決算認定について」は、認定となりました。7月定例会から継続審査されていた案件。",
-      "body": "認定第1号「令和7年度岩沼市水道事業会計利益の処分及び決算認定について」は、認定となりました。7月定例会から継続審査されていた案件。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第7号「令和7年度村田町下水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
+      "body": "報告第7号「令和7年度村田町下水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-02",
+      "bill_id": "murata-r8-3-jun-19",
       "level": "normal",
-      "summary": "認定第2号「令和7年度岩沼市下水道事業会計利益の処分及び決算認定について」は、認定となりました。7月定例会から継続審査されていた案件。",
-      "body": "認定第2号「令和7年度岩沼市下水道事業会計利益の処分及び決算認定について」は、認定となりました。7月定例会から継続審査されていた案件。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
+      "body": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-03",
+      "bill_id": "murata-r8-4-sep-01",
       "level": "normal",
-      "summary": "認定第3号「令和7年度岩沼市特定公共下水道事業会計利益の処分及び決算認定について」は、認定となりました。7月定例会から継続審査されていた案件。公式一覧では「岩沼市岩沼市」と重複表記されている。",
-      "body": "認定第3号「令和7年度岩沼市特定公共下水道事業会計利益の処分及び決算認定について」は、認定となりました。7月定例会から継続審査されていた案件。公式一覧では「岩沼市岩沼市」と重複表記されている。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "承認第9号「専決処分事項の報告承認について〔損害額を定め和解することについて〕」は、承認（賛成11・反対0）となりました。",
+      "body": "承認第9号「専決処分事項の報告承認について〔損害額を定め和解することについて〕」は、承認（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-04",
+      "bill_id": "murata-r8-4-sep-02",
       "level": "normal",
-      "summary": "認定第4号「令和7年度岩沼市一般会計歳入歳出決算認定について」は、認定となりました。",
-      "body": "認定第4号「令和7年度岩沼市一般会計歳入歳出決算認定について」は、認定となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第1号「令和7年度村田町一般会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第1号「令和7年度村田町一般会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-05",
+      "bill_id": "murata-r8-4-sep-03",
       "level": "normal",
-      "summary": "認定第5号「令和7年度岩沼市国民健康保険事業特別会計歳入歳出決算認定について」は、認定となりました。",
-      "body": "認定第5号「令和7年度岩沼市国民健康保険事業特別会計歳入歳出決算認定について」は、認定となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第2号「令和7年度村田町国民健康保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第2号「令和7年度村田町国民健康保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-06",
+      "bill_id": "murata-r8-4-sep-04",
       "level": "normal",
-      "summary": "認定第6号「令和7年度岩沼市後期高齢者医療特別会計歳入歳出決算認定について」は、認定となりました。",
-      "body": "認定第6号「令和7年度岩沼市後期高齢者医療特別会計歳入歳出決算認定について」は、認定となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第3号「令和7年度村田町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第3号「令和7年度村田町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-07",
+      "bill_id": "murata-r8-4-sep-05",
       "level": "normal",
-      "summary": "認定第7号「令和7年度岩沼市介護保険事業特別会計歳入歳出決算認定について」は、認定となりました。",
-      "body": "認定第7号「令和7年度岩沼市介護保険事業特別会計歳入歳出決算認定について」は、認定となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第4号「令和7年度村田町介護保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第4号「令和7年度村田町介護保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-08",
+      "bill_id": "murata-r8-4-sep-06",
       "level": "normal",
-      "summary": "認定第8号「令和7年度岩沼市矢野目西地区土地区画整理事業特別会計歳入歳出決算認定について」は、認定となりました。",
-      "body": "認定第8号「令和7年度岩沼市矢野目西地区土地区画整理事業特別会計歳入歳出決算認定について」は、認定となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第5号「令和7年度村田町宅地造成事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第5号「令和7年度村田町宅地造成事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-09",
+      "bill_id": "murata-r8-4-sep-07",
       "level": "normal",
-      "summary": "議案第42号「岩沼市行政手続条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第42号「岩沼市行政手続条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第6号「令和7年度村田町上水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第6号「令和7年度村田町上水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-10",
+      "bill_id": "murata-r8-4-sep-08",
       "level": "normal",
-      "summary": "議案第43号「岩沼市特定復興産業集積区域における固定資産税及び都市計画税の課税免除に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第43号「岩沼市特定復興産業集積区域における固定資産税及び都市計画税の課税免除に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第7号「令和7年度村田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第7号「令和7年度村田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-11",
+      "bill_id": "murata-r8-4-sep-09",
       "level": "normal",
-      "summary": "議案第44号「岩沼市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第44号「岩沼市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "認定第8号「令和7年度村田町工業用水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
+      "body": "認定第8号「令和7年度村田町工業用水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-12",
+      "bill_id": "murata-r8-4-sep-10",
       "level": "normal",
-      "summary": "議案第45号「岩沼市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第45号「岩沼市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議決事項「令和7年度村田町各種会計歳入歳出決算審査特別委員会審査結果について」は、原案可決となりました。",
+      "body": "議決事項「令和7年度村田町各種会計歳入歳出決算審査特別委員会審査結果について」は、原案可決となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-13",
+      "bill_id": "murata-r8-4-sep-11",
       "level": "normal",
-      "summary": "議案第46号「岩沼市教育委員会教育長の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第46号「岩沼市教育委員会教育長の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第29号「村田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第29号「村田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-14",
+      "bill_id": "murata-r8-4-sep-12",
       "level": "normal",
-      "summary": "議案第47号（修正案）「議案第47号令和8年度岩沼市一般会計補正予算（第2号）に対する修正案」は、原案可決となりました。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "body": "議案第47号（修正案）「議案第47号令和8年度岩沼市一般会計補正予算（第2号）に対する修正案」は、原案可決となりました。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm"
+      "summary": "議案第30号「村田町町税条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第30号「村田町町税条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-15",
+      "bill_id": "murata-r8-4-sep-13",
       "level": "normal",
-      "summary": "議案第47号「令和8年度岩沼市一般会計補正予算（第2号）について」は、修正可決となりました。修正案が可決され、原案は修正可決となった。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "body": "議案第47号「令和8年度岩沼市一般会計補正予算（第2号）について」は、修正可決となりました。修正案が可決され、原案は修正可決となった。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm"
+      "summary": "議案第31号「地域活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第31号「地域活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-16",
+      "bill_id": "murata-r8-4-sep-14",
       "level": "normal",
-      "summary": "議案第48号「令和8年度岩沼市国民健康保険事業特別会計補正予算（第2号）について」は、原案可決となりました。",
-      "body": "議案第48号「令和8年度岩沼市国民健康保険事業特別会計補正予算（第2号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第32号「村田町ゲートボール場設置管理及び運営に関する条例を廃止する条例」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第32号「村田町ゲートボール場設置管理及び運営に関する条例を廃止する条例」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-17",
+      "bill_id": "murata-r8-4-sep-15",
       "level": "normal",
-      "summary": "議案第49号「令和8年度岩沼市後期高齢者医療特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "body": "議案第49号「令和8年度岩沼市後期高齢者医療特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第33号「令和8年度村田町一般会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第33号「令和8年度村田町一般会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-18",
+      "bill_id": "murata-r8-4-sep-16",
       "level": "normal",
-      "summary": "議案第50号「令和8年度岩沼市介護保険事業特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "body": "議案第50号「令和8年度岩沼市介護保険事業特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第34号「令和8年度村田町国民健康保険事業特別会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第34号「令和8年度村田町国民健康保険事業特別会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-19",
+      "bill_id": "murata-r8-4-sep-17",
       "level": "normal",
-      "summary": "議案第51号「令和8年度岩沼市矢野目西地区土地区画整理事業特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "body": "議案第51号「令和8年度岩沼市矢野目西地区土地区画整理事業特別会計補正予算（第1号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第35号「令和8年度村田町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第35号「令和8年度村田町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-20",
+      "bill_id": "murata-r8-4-sep-18",
       "level": "normal",
-      "summary": "意見書案第1号「国民健康保険財政への定率国庫負担増額を求める意見書」は、否決となりました。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "body": "意見書案第1号「国民健康保険財政への定率国庫負担増額を求める意見書」は、否決となりました。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm"
+      "summary": "議案第36号「令和8年度村田町介護保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "body": "議案第36号「令和8年度村田町介護保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-21",
+      "bill_id": "murata-r8-4-sep-19",
       "level": "normal",
-      "summary": "意見書案第2号「非核三原則を守り、実行を求める意見書」は、否決となりました。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "body": "意見書案第2号「非核三原則を守り、実行を求める意見書」は、否決となりました。議員別賛否は公式表決結果ページに公表されているが画像表のため、賛成・反対数は目視転記待ち。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka4.htm"
+      "summary": "同意第1号「村田町教育委員会委員の任命について」は、同意（賛成11・反対0）となりました。",
+      "body": "同意第1号「村田町教育委員会委員の任命について」は、同意（賛成11・反対0）となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-22",
+      "bill_id": "murata-r8-4-sep-20",
       "level": "normal",
-      "summary": "番号なし「委員会の閉会中の継続調査報告の件（総務産業常任委員会の特定事件）」は、了承となりました。",
-      "body": "番号なし「委員会の閉会中の継続調査報告の件（総務産業常任委員会の特定事件）」は、了承となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第8号「令和7年度一般財団法人村田町ふるさとリフレッシュセンター決算報告について」は、報告となりました。",
+      "body": "報告第8号「令和7年度一般財団法人村田町ふるさとリフレッシュセンター決算報告について」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-23",
+      "bill_id": "murata-r8-4-sep-21",
       "level": "normal",
-      "summary": "番号なし「委員会の閉会中の継続調査報告の件（教育民生常任委員会の特定事件）」は、了承となりました。",
-      "body": "番号なし「委員会の閉会中の継続調査報告の件（教育民生常任委員会の特定事件）」は、了承となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第9号「令和7年度村田町財政健全化判断比率の報告について」は、報告となりました。",
+      "body": "報告第9号「令和7年度村田町財政健全化判断比率の報告について」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-4-sep-24",
+      "bill_id": "murata-r8-4-sep-22",
       "level": "normal",
-      "summary": "番号なし「議員派遣の件」は、了承となりました。",
-      "body": "番号なし「議員派遣の件」は、了承となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第10号「令和7年度村田町宅地造成事業特別会計資金不足比率の報告について」は、報告となりました。",
+      "body": "報告第10号「令和7年度村田町宅地造成事業特別会計資金不足比率の報告について」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-01",
+      "bill_id": "murata-r8-4-sep-23",
       "level": "normal",
-      "summary": "議案第52号「岩沼市特定乳児等通園支援事業の運営に関する基準を定める条例について」は、原案可決となりました。",
-      "body": "議案第52号「岩沼市特定乳児等通園支援事業の運営に関する基準を定める条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第11号「令和7年度村田町上水道事業会計資金不足比率の報告について」は、報告となりました。",
+      "body": "報告第11号「令和7年度村田町上水道事業会計資金不足比率の報告について」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-02",
+      "bill_id": "murata-r8-4-sep-24",
       "level": "normal",
-      "summary": "議案第53号「岩沼市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第53号「岩沼市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第12号「令和7年度村田町下水道事業会計資金不足比率の報告について」は、報告となりました。",
+      "body": "報告第12号「令和7年度村田町下水道事業会計資金不足比率の報告について」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-03",
+      "bill_id": "murata-r8-4-sep-25",
       "level": "normal",
-      "summary": "議案第54号「岩沼市職員の給与に関する条例及び岩沼市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第54号「岩沼市職員の給与に関する条例及び岩沼市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "報告第13号「令和7年度村田町工業用水道事業会計資金不足比率の報告について」は、報告となりました。",
+      "body": "報告第13号「令和7年度村田町工業用水道事業会計資金不足比率の報告について」は、報告となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-04",
+      "bill_id": "murata-r8-4-sep-26",
       "level": "normal",
-      "summary": "議案第55号「岩沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第55号「岩沼市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
+      "body": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-05",
+      "bill_id": "murata-r8-5-dec-01",
       "level": "normal",
-      "summary": "議案第56号「岩沼市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第56号「岩沼市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第37号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議案第37号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-06",
+      "bill_id": "murata-r8-5-dec-02",
       "level": "normal",
-      "summary": "議案第57号「岩沼市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "議案第57号「岩沼市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第38号「村田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議案第38号「村田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-07",
+      "bill_id": "murata-r8-5-dec-03",
       "level": "normal",
-      "summary": "議案第58号「岩沼市副市長の選任につき同意を求めることについて」は、同意（賛成8・反対6・無効1）となりました。無記名投票（議長を除く15名が投票）。",
-      "body": "議案第58号「岩沼市副市長の選任につき同意を求めることについて」は、同意（賛成8・反対6・無効1）となりました。無記名投票（議長を除く15名が投票）。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka5.htm"
+      "summary": "議案第39号「村田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議案第39号「村田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-08",
+      "bill_id": "murata-r8-5-dec-04",
       "level": "normal",
-      "summary": "議案第59号「岩沼市固定資産評価員の選任につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第59号「岩沼市固定資産評価員の選任につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第40号「村田町景観条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議案第40号「村田町景観条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-09",
+      "bill_id": "murata-r8-5-dec-05",
       "level": "normal",
-      "summary": "議案第60号「岩沼市教育委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第60号「岩沼市教育委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第41号「村田町水道事業等の設置等に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議案第41号「村田町水道事業等の設置等に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-10",
+      "bill_id": "murata-r8-5-dec-06",
       "level": "normal",
-      "summary": "議案第61号「岩沼市監査委員の選任につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第61号「岩沼市監査委員の選任につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第42号「村田町下水道条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議案第42号「村田町下水道条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-11",
+      "bill_id": "murata-r8-5-dec-07",
       "level": "normal",
-      "summary": "議案第62号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第62号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第43号「村田町職員の給与に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議案第43号「村田町職員の給与に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-12",
+      "bill_id": "murata-r8-5-dec-08",
       "level": "normal",
-      "summary": "議案第63号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第63号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第44号「令和8年度村田町一般会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
+      "body": "議案第44号「令和8年度村田町一般会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-13",
+      "bill_id": "murata-r8-5-dec-09",
       "level": "normal",
-      "summary": "議案第64号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第64号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第45号「令和8年度村田町国民健康保険事業特別会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
+      "body": "議案第45号「令和8年度村田町国民健康保険事業特別会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-14",
+      "bill_id": "murata-r8-5-dec-10",
       "level": "normal",
-      "summary": "議案第65号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第65号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第46号「令和8年度村田町後期高齢者医療特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
+      "body": "議案第46号「令和8年度村田町後期高齢者医療特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-15",
+      "bill_id": "murata-r8-5-dec-11",
       "level": "normal",
-      "summary": "議案第66号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第66号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第47号「令和8年度村田町介護保険事業特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
+      "body": "議案第47号「令和8年度村田町介護保険事業特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-16",
+      "bill_id": "murata-r8-5-dec-12",
       "level": "normal",
-      "summary": "議案第67号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第67号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第48号「令和8年度村田町上水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
+      "body": "議案第48号「令和8年度村田町上水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-17",
+      "bill_id": "murata-r8-5-dec-13",
       "level": "normal",
-      "summary": "議案第68号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第68号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第49号「令和8年度村田町下水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
+      "body": "議案第49号「令和8年度村田町下水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-18",
+      "bill_id": "murata-r8-5-dec-14",
       "level": "normal",
-      "summary": "議案第69号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第69号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第50号「財産の無償譲渡について」は、結果は公式サイトで未公表です。",
+      "body": "議案第50号「財産の無償譲渡について」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-19",
+      "bill_id": "murata-r8-5-dec-15",
       "level": "normal",
-      "summary": "議案第70号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第70号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第51号「指定管理者の指定について〔姥ヶ懐民話の里ふるさとおとぎ苑〕」は、結果は公式サイトで未公表です。",
+      "body": "議案第51号「指定管理者の指定について〔姥ヶ懐民話の里ふるさとおとぎ苑〕」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-20",
+      "bill_id": "murata-r8-5-dec-16",
       "level": "normal",
-      "summary": "議案第71号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第71号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第52号「指定管理者の指定について〔村田町老人憩の家〕」は、結果は公式サイトで未公表です。",
+      "body": "議案第52号「指定管理者の指定について〔村田町老人憩の家〕」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-21",
+      "bill_id": "murata-r8-5-dec-17",
       "level": "normal",
-      "summary": "議案第72号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第72号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第53号「指定管理者の指定について〔村田町デイサービスセンター〕」は、結果は公式サイトで未公表です。",
+      "body": "議案第53号「指定管理者の指定について〔村田町デイサービスセンター〕」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-22",
+      "bill_id": "murata-r8-5-dec-18",
       "level": "normal",
-      "summary": "議案第73号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第73号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第54号「仙南地域広域行政事務組合規約の変更について」は、結果は公式サイトで未公表です。",
+      "body": "議案第54号「仙南地域広域行政事務組合規約の変更について」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-23",
+      "bill_id": "murata-r8-5-dec-19",
       "level": "normal",
-      "summary": "議案第74号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第74号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議案第55号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表です。",
+      "body": "議案第55号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-24",
+      "bill_id": "murata-r8-5-dec-20",
       "level": "normal",
-      "summary": "議案第75号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "body": "議案第75号「岩沼市農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "同意第2号「村田町農業委員会委員の任命について」は、結果は公式サイトで未公表です。",
+      "body": "同意第2号「村田町農業委員会委員の任命について」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-25",
+      "bill_id": "murata-r8-5-dec-21",
       "level": "normal",
-      "summary": "議案第76号「令和8年度岩沼市一般会計補正予算（第3号）について」は、原案可決となりました。",
-      "body": "議案第76号「令和8年度岩沼市一般会計補正予算（第3号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
+      "summary": "議発案第1号「村田町議会の個人情報の保護に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "body": "議発案第1号「村田町議会の個人情報の保護に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     },
     {
-      "bill_id": "iwanuma-r8-5-dec-26",
+      "bill_id": "murata-r8-5-dec-22",
       "level": "normal",
-      "summary": "議案第77号「令和8年度岩沼市国民健康保険事業特別会計補正予算（第3号）について」は、原案可決となりました。",
-      "body": "議案第77号「令和8年度岩沼市国民健康保険事業特別会計補正予算（第3号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-27",
-      "level": "normal",
-      "summary": "議案第78号「令和8年度岩沼市介護保険事業特別会計補正予算（第2号）について」は、原案可決となりました。",
-      "body": "議案第78号「令和8年度岩沼市介護保険事業特別会計補正予算（第2号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-28",
-      "level": "normal",
-      "summary": "議案第79号「令和8年度岩沼市水道事業会計補正予算（第1号）について」は、原案可決となりました。",
-      "body": "議案第79号「令和8年度岩沼市水道事業会計補正予算（第1号）について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-29",
-      "level": "normal",
-      "summary": "議案第80号「令和8年度岩沼市下水道事業特別会計補正予算（第1号）について」は、原案可決となりました。市提出議案一覧では「下水道事業会計」と表記。",
-      "body": "議案第80号「令和8年度岩沼市下水道事業特別会計補正予算（第1号）について」は、原案可決となりました。市提出議案一覧では「下水道事業会計」と表記。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-30",
-      "level": "normal",
-      "summary": "議案第81号「令和8年度岩沼市特定公共下水道事業特別会計補正予算（第1号）について」は、原案可決となりました。市提出議案一覧では「特定公共下水道事業会計」と表記。",
-      "body": "議案第81号「令和8年度岩沼市特定公共下水道事業特別会計補正予算（第1号）について」は、原案可決となりました。市提出議案一覧では「特定公共下水道事業会計」と表記。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-31",
-      "level": "normal",
-      "summary": "議案第82号「令和8年度岩沼市一般会計補正予算（第4号）について」は、原案可決となりました。12月14日提出の追加議案。",
-      "body": "議案第82号「令和8年度岩沼市一般会計補正予算（第4号）について」は、原案可決となりました。12月14日提出の追加議案。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-32",
-      "level": "normal",
-      "summary": "議案第83号「令和8年度岩沼市水道事業会計補正予算（第2号）について」は、原案可決となりました。12月14日提出の追加議案。",
-      "body": "議案第83号「令和8年度岩沼市水道事業会計補正予算（第2号）について」は、原案可決となりました。12月14日提出の追加議案。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-33",
-      "level": "normal",
-      "summary": "発議案第3号「岩沼市議会の個人情報の保護に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "body": "発議案第3号「岩沼市議会の個人情報の保護に関する条例の一部を改正する条例について」は、原案可決となりました。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-34",
-      "level": "normal",
-      "summary": "発議案第4号「議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、原案可決（賛成12・反対3）となりました。起立採決。反対は大友健、西塚秀市、渡辺ふさ子の各議員（議長は表決権なし）。",
-      "body": "発議案第4号「議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」は、原案可決（賛成12・反対3）となりました。起立採決。反対は大友健、西塚秀市、渡辺ふさ子の各議員（議長は表決権なし）。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka5.htm"
-    },
-    {
-      "bill_id": "iwanuma-r8-5-dec-35",
-      "level": "normal",
-      "summary": "意見書案第3号「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書」は、否決（賛成3・反対12）となりました。起立採決。賛成は大友健、植田美枝子、渡辺ふさ子の各議員（議長は表決権なし）。",
-      "body": "意見書案第3号「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書」は、否決（賛成3・反対12）となりました。起立採決。賛成は大友健、植田美枝子、渡辺ふさ子の各議員（議長は表決権なし）。",
-      "source_url": "http://www.gikai-iwanuma.jp/gian/R8-kekka5.htm"
+      "summary": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、結果は公式サイトで未公表です。",
+      "body": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、結果は公式サイトで未公表です。",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-3-jul",
-      "member_name": "櫻井隆",
-      "faction": "岩沼政策フォーラム",
+      "session_id": "r8-3-jun",
+      "member_name": "菊地睦夫",
+      "faction": null,
       "topics": [
-        "市民会議の設置について",
-        "学校プールの今後の在り方について"
+        "地域公共交通の現状と将来を見据えた体系の構築について"
       ],
-      "answer_summary": null,
+      "answer_summary": "みやぎ県南中核病院通院等タクシー利用助成は登録者数・利用実績とも着実に推移し、大きな要望はないとして、町長は交通事業者と連携し安定的運用に努めると答弁。デマンド型乗合タクシーへのAI配車システム導入は、高齢者の電話予約が基本であることや費用対効果を踏まえ慎重に検討するとした（議会だより第151号）。",
       "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-3-jul",
-      "member_name": "高梨明美",
-      "faction": "会派に所属しない議員",
+      "session_id": "r8-3-jun",
+      "member_name": "山家大",
+      "faction": null,
       "topics": [
-        "岩沼駅西口の整備について",
-        "事前防災の推進について"
+        "町民体育館の利用環境と健康づくり"
       ],
-      "answer_summary": null,
+      "answer_summary": "教育長は町民体育館を社会体育の基幹施設・地域コミュニティの重要拠点と位置付け、指定管理者導入後は窓口申請が可能になり利用者が増加したと答弁。定期教室の拡充や、夜間の空き時間を活用した個人利用枠の設置を指定管理者と検討し、アンケートで町民ニーズを精査するとした（議会だより第151号）。",
       "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-3-jul",
-      "member_name": "渡辺ふさ子",
-      "faction": "会派に所属しない議員",
+      "session_id": "r8-3-jun",
+      "member_name": "髙橋勝",
+      "faction": null,
       "topics": [
-        "市長の政治姿勢について",
-        "公有地等・公共施設のトイレについて",
-        "補聴器購入費助成事業について"
+        "世界的なエネルギー情勢変化が町民生活に与える影響と支援対策は"
       ],
-      "answer_summary": null,
+      "answer_summary": "町長は町独自の支援策について国の動向を見定め、物価高騰や経済への影響を注視して町民負担緩和策を検討すると答弁。中小企業支援などは宮城県町村会を通じて要望しており、公共施設の太陽光発電・LED化・高効率空調など省エネと再生可能エネルギー活用拡大を進めるとした（議会だより第151号）。",
       "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-3-jul",
-      "member_name": "沼田健一",
-      "faction": "岩沼政策フォーラム",
+      "session_id": "r8-3-jun",
+      "member_name": "山家寛二",
+      "faction": null,
       "topics": [
-        "市長選挙の公約と議会報告・チラシについて"
+        "住民の安心・安全を守るためのクマ対策について"
       ],
-      "answer_summary": null,
+      "answer_summary": "町はLINEやテレビ回覧板での注意喚起、誘因木伐採、爆竹配布などを行い、指定管理鳥獣対策事業を活用した誘因木伐採を進めると答弁。住宅に居座った場合の避難行動マニュアル作成を検討し、児童生徒全員へのクマよけ鈴配布を進めているとした（議会だより第151号）。",
       "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "佐藤剛太",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "市長公約について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "布田恵美",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "誰一人取り残さない避難環境の整備について",
-        "熊出没対策のさらなる強化について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "髙橋光孝",
-      "faction": "ミライ会議岩沼",
-      "topics": [
-        "市長の公約・市政について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "植田美枝子",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "市長の公約と市政運営について",
-        "市民協働のまちづくりについて",
-        "市民バスについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "飯塚悦男",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "岩沼市民体育センター等の跡地について",
-        "敬老祝い品について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "西塚秀市",
-      "faction": "維新・市民ファースト",
-      "topics": [
-        "岩沼市民体育センター跡地の利用等について",
-        "選挙公約について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "岡田みつえ",
-      "faction": "ミライ会議岩沼",
-      "topics": [
-        "人口5万人構想の実現に向けた市政運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "佐藤一郎",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "商工業の活性化と財源の確保の両立について",
-        "8年後に5万人のまちへについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "大友健",
-      "faction": "維新・市民ファースト",
-      "topics": [
-        "市長選での「訴え」について",
-        "岩沼市民体育センター跡地の民間貸付について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "大村晃一",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "新市長の子育て支援や若者施策に対する考えについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-3-jul",
-      "member_name": "佐藤直美",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "熊出没対策について",
-        "病児保育について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "http://www.gikai-iwanuma.jp/dayori/page/08.09_173.htm",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "高梨明美",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "AEDの活用と救命環境の充実について",
-        "ひとり親家庭への支援の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "佐藤一郎",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "令和9年度予算編成について",
-        "補聴器購入の補助制度について",
-        "がん検診内視鏡検査について",
-        "マイナンバーカードの更新手続について",
-        "豪雨対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "大村晃一",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "障害者支援体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "沼田健一",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "市長の政治姿勢について",
-        "宮城県「ローコストアリーナ」の本市への誘致について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-4-sep",
-      "member_name": "岡田みつえ",
-      "faction": "ミライ会議岩沼",
+      "member_name": "大久保廣信",
+      "faction": null,
       "topics": [
-        "市民サービスの向上について",
-        "持続可能な行政運営に向けた人材確保について"
+        "村田町の成長戦略は"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
+      "answer_summary": "町長はフードテック産業誘致について地域資源や立地条件との適合性を見極め可能性を検討すると答弁。インターチェンジやジャンクションを有する地理的特性を活かした物流展開、重要鉱物リサイクルや部素材産業の誘致も検討・注視するとした（議会だより第152号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-4-sep",
+      "member_name": "太田初美",
+      "faction": null,
+      "topics": [
+        "町民体育館の耐震化・大規模改修工事について"
+      ],
+      "answer_summary": "町長は設計で示された事業費が想定を上回り、当初金額の約4倍に跳ね上がっているとして、財政シミュレーションを行い施設内容を精査して着手時期を検討すると答弁。工事期間は約2年、総額や児童館移転の供用開始年度は答弁を差し控えた（議会だより第152号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-4-sep",
+      "member_name": "村上登",
+      "faction": null,
+      "topics": [
+        "町内の交通量の変化に伴う交通安全対策や地域活性化対策について",
+        "小・中学校の統合に伴う諸問題について"
+      ],
+      "answer_summary": "都市計画道路小池石生線の供用に伴う交通安全対策では、学校下交差点への歩行者用信号機設置で安全が確保されると答弁。統合中学校は現在地での建設とし、可変性のある教室や多目的スペース、ミニ校庭・緊急時広場の確保などを検討しているとした（議会だより第152号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-4-sep",
+      "member_name": "山家寛二",
+      "faction": null,
+      "topics": [
+        "旧第三小学校跡地利用と廃校予定学校の使途は"
+      ],
+      "answer_summary": "町長は旧第三小学校跡地の利活用策は現時点で示せる状況にないとし、都市計画の将来像を見据えて検討していると答弁。廃校予定の第二小・第二中学校跡地は活用方法未定で、地域住民と意見交換しながら幅広い選択肢を検討するとした（議会だより第152号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-4-sep",
+      "member_name": "髙橋勝",
+      "faction": null,
+      "topics": [
+        "町が管理している街路樹等の安全対策は"
+      ],
+      "answer_summary": "町長は町道5路線で約300本、都市公園5カ所で中・高木約800本を管理していると答弁。巡回点検や道路パトロール、剪定を通じて樹木の状況を把握し、枯れ枝や腐食などが確認されれば剪定・伐採などの安全確保策を講じるとした（議会だより第152号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-4-sep",
-      "member_name": "植田美枝子",
-      "faction": "会派に所属しない議員",
+      "member_name": "菊地睦夫",
+      "faction": null,
       "topics": [
-        "miiinaについて",
-        "ふるさと納税について"
+        "災害時における自治体間の支援方針について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
+      "answer_summary": "町長は熊本地震の被災者支援として町内5カ所に募金箱を設置し日本赤十字社を通じて送ると答弁。兵庫県多可町との災害時相互応援協定や総務省の応急対策職員派遣制度による支援体制がある一方、応援メッセージの取りまとめは被災地自治体の負担を懸念し慎重に対応するとした（議会だより第152号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-4-sep",
-      "member_name": "櫻井隆",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "グリーンピア岩沼の今後の在り方について",
-        "学校教育における着衣水泳の取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "布田恵美",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "人口減少社会における、若い女性の視点を生かしたまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "渡辺ふさ子",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "平和事業について",
-        "市営住宅について",
-        "災害時の避難所や在宅避難対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "飯塚悦男",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "総合南東北病院と市民会館駐車場について",
-        "新駅の設置について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "佐藤剛太",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "地方創生総合戦略の検証と人口目標、市長公約及び施策・財源について",
-        "市民会館駐車場の安全確保と持続可能な施設管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "西塚秀市",
-      "faction": "維新・市民ファースト",
-      "topics": [
-        "予防接種について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "佐藤直美",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "防犯カメラの増設による安全・安心なまちづくりについて",
-        "住宅用火災警報器の設置及び維持管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "髙橋光孝",
-      "faction": "ミライ会議岩沼",
-      "topics": [
-        "市長公約の進捗について",
-        "災害対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_4.pdf",
-      "sort_order": 14
-    },
-    {
       "session_id": "r8-5-dec",
-      "member_name": "佐藤直美",
-      "faction": "岩沼政策フォーラム",
+      "member_name": "太田初美",
+      "faction": null,
       "topics": [
-        "地域公共交通の利便性向上と市民の移動手段の確保について",
-        "道路照明灯・防犯灯の整備について"
+        "2027年度の予算編成について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "岡田みつえ",
-      "faction": "ミライ会議岩沼",
+      "member_name": "村上登",
+      "faction": null,
       "topics": [
-        "旧図書館及び老朽化した公共施設の今後の在り方について",
-        "重点支援地方交付金を活用した冬季の生活支援について"
+        "第5次村田町総合計画前期の実績と後期の推進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "渡辺ふさ子",
-      "faction": "会派に所属しない議員",
+      "member_name": "髙橋勝",
+      "faction": null,
       "topics": [
-        "福祉の充実について",
-        "地域防災対策について",
-        "窓口受付時間の見直しについて",
-        "岩沼市民体育センター跡地の利活用について"
+        "本町の介護提供と対策は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "大村晃一",
-      "faction": "岩沼政策フォーラム",
+      "member_name": "加藤喜太郎",
+      "faction": null,
       "topics": [
-        "子育て・教育環境の充実と行政運営の透明性について"
+        "街路灯の修繕計画とLED化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "佐藤一郎",
-      "faction": "岩沼政策フォーラム",
+      "member_name": "鈴木正信",
+      "faction": null,
       "topics": [
-        "岩沼市都市計画マスタープラン改定（案）について",
-        "矢野目西土地開発の企業誘致について",
-        "脳梗塞予防について"
+        "スマート農業への支援",
+        "自治体DXの取り組みと推進状況"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "沼田健一",
-      "faction": "岩沼政策フォーラム",
+      "member_name": "山家大",
+      "faction": null,
       "topics": [
-        "令和9年度予算編成の基本方針と市長選挙における公約の整合性について",
-        "新雷土用水路の今後の対応について"
+        "巻橋の現状と今後のあり方について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "植田美枝子",
-      "faction": "会派に所属しない議員",
+      "member_name": "菊地睦夫",
+      "faction": null,
       "topics": [
-        "市長就任6か月の総括について",
-        "駅周辺の再開発について",
-        "住宅の確保について",
-        "ふるさと納税について"
+        "道の駅村田の施設の老朽化対策について",
+        "魅力ある農産物の生産・販売促進に向けた農家への支援の考えは"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "髙橋光孝",
-      "faction": "ミライ会議岩沼",
+      "member_name": "鈴木宏",
+      "faction": null,
       "topics": [
-        "原遺跡の保存と総合的な活用について",
-        "仙台空港周辺地域活性化施設（仮称・空の駅）をはじめとする大型事業の将来性と財政負担について"
+        "「安心して豊かに暮らせるまち むらた」の実現に向けた諸課題への対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-5-dec",
-      "member_name": "櫻井隆",
-      "faction": "岩沼政策フォーラム",
+      "member_name": "山家寛二",
+      "faction": null,
       "topics": [
-        "小中学校における短縮授業と授業時間の確保について"
+        "持続可能な消防団組織と地域の消防力について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
       "sort_order": 9
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "西塚秀市",
-      "faction": "維新・市民ファースト",
-      "topics": [
-        "岩沼市における危機管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "布田恵美",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "災害に強い避難所環境の整備と防災機能の強化について",
-        "生理用品の備蓄品の有効活用と学校・公共施設への設置、官民連携について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "高梨明美",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "高次脳機能障害者への支援について",
-        "事前防災の備えについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "飯塚悦男",
-      "faction": "会派に所属しない議員",
-      "topics": [
-        "市街化調整区域農村集落の現状と課題について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "佐藤剛太",
-      "faction": "岩沼政策フォーラム",
-      "topics": [
-        "教育で選ばれるまち岩沼の実現に向けて",
-        "新市政における組織体制と今後の市政運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "http://www.gikai-iwanuma.jp/shitumon/R8_5.pdf",
-      "sort_order": 14
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "岡田みつえ",
+      "name": "加藤喜太郎",
       "role": null,
-      "faction": "ミライ会議岩沼",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 2,
-      "name": "西塚秀市",
+      "name": "山家寛二",
       "role": null,
-      "faction": "維新・市民ファースト",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 3,
-      "name": "大村晃一",
+      "name": "大久保廣信",
       "role": null,
-      "faction": "岩沼政策フォーラム",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 4,
-      "name": "高梨明美",
+      "name": "山家大",
       "role": null,
-      "faction": "会派に所属しない議員",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 5,
-      "name": "植田美枝子",
+      "name": "鈴木宏",
       "role": null,
-      "faction": "会派に所属しない議員",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 6,
-      "name": "佐藤剛太",
+      "name": "鈴木正信",
       "role": null,
-      "faction": "岩沼政策フォーラム",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 7,
-      "name": "佐藤直美",
+      "name": "菊地睦夫",
       "role": null,
-      "faction": "岩沼政策フォーラム",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 8,
-      "name": "大友健",
+      "name": "大沼吉隆",
       "role": null,
-      "faction": "維新・市民ファースト",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 9,
-      "name": "布田恵美",
+      "name": "髙橋勝",
       "role": null,
-      "faction": "会派に所属しない議員",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 10,
-      "name": "渡辺ふさ子",
+      "name": "村上登",
       "role": null,
-      "faction": "会派に所属しない議員",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 11,
-      "name": "佐藤一郎",
-      "role": null,
-      "faction": "岩沼政策フォーラム",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "name": "太田初美",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     },
     {
       "seat_number": 12,
-      "name": "櫻井隆",
-      "role": null,
-      "faction": "岩沼政策フォーラム",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
-    },
-    {
-      "seat_number": 13,
-      "name": "飯塚悦男",
-      "role": null,
-      "faction": "会派に所属しない議員",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
-    },
-    {
-      "seat_number": 14,
-      "name": "沼田健一",
-      "role": null,
-      "faction": "岩沼政策フォーラム",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
-    },
-    {
-      "seat_number": 15,
-      "name": "髙橋光孝",
-      "role": "副議長",
-      "faction": "ミライ会議岩沼",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
-    },
-    {
-      "seat_number": 16,
-      "name": "酒井信幸",
+      "name": "遠藤実",
       "role": "議長",
-      "faction": "岩沼政策フォーラム",
-      "source_url": "http://www.gikai-iwanuma.jp/meibo/meibo_gisekibangou.htm"
+      "faction": null,
+      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
     }
   ]
 }

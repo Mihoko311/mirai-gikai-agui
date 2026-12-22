@@ -13,7 +13,7 @@ export default async function HomePage() {
   const data = await getSiteData();
   return (
     <main>
-      <h1>みらい議会＠岩沼市</h1>
+      <h1>みらい議会＠村田町</h1>
       <figure>
         <Image
           className="hero"
@@ -29,9 +29,9 @@ export default async function HomePage() {
             : "トップ画像は準備中です（仮置きの抽象画像）"}
         </figcaption>
       </figure>
-      <h2>岩沼市議会の議案と質問（令和8年度）</h2>
+      <h2>村田町議会の議案と質問（令和8年度）</h2>
       <p>
-        岩沼市議会公式サイトの資料をもとに、令和8年度（2026年4月〜2027年3月）の全会期について、議案・審議結果と一般質問を会期ごとにまとめています。未開催の会期は開催予定としてのみ触れ、資料は入れていません。
+        村田町議会公式サイトの資料をもとに、令和8年度（2026年4月〜2027年3月）の全会期について、議案・審議結果と一般質問を会期ごとにまとめています。未開催の会期は開催予定としてのみ触れ、資料は入れていません。
       </p>
       <p>
         公式サイトに載っていない賛否や問答は推測で書いていません。議員ごと・会派ごとの賛否が公表されていない会期では賛否表を作らず、討論・質疑や否決・不認定などの結果から意見の分かれを追える形にします。議員や質問への評価・点数付けはしていません。
@@ -52,15 +52,15 @@ export default async function HomePage() {
           ))}
         </ul>
         <p>
-          <a href="http://www.gikai-iwanuma.jp/meibo/kaiha_ichiranR080101-.pdf">
-            岩沼市議会公式サイトの会派別名簿（PDF・外部リンク）
+          <a href="http://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html">
+            村田町公式サイトの議員名簿・委員会名簿ページ（外部リンク）
           </a>
         </p>
       </section>
       <section aria-labelledby="about-heading">
         <h2 id="about-heading">このサイトについて</h2>
         <p>
-          「みらい議会＠岩沼市」は、岩沼市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。政党チームみらいの公式サイトではありません。AIインタビュー等のAI機能は提供していません。
+          「みらい議会＠村田町」は、村田町議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。政党チームみらいの公式サイトではありません。AIインタビュー等のAI機能は提供していません。
         </p>
       </section>
     </main>
