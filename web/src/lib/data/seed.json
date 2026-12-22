@@ -1,1232 +1,3659 @@
 {
-  "sessions": [
-    {
-      "id": "r8-jun",
-      "name": "令和8年第2回大衡村議会定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-02",
-      "ends_on": "2026-06-04",
-      "status": "held",
-      "summary": "令和8年度最初の定例会です。同意12件（農業委員会委員の任命）、承認1件、議案6件、報告6件の計25件を掲載しています。同意はすべて同意、承認は承認、議案6件はすべて原案可決で、否決はありませんでした。一般質問は7人・14項目で、タブレット導入、防災、農業機械バンク、樹木粉砕機の貸出し、クマ・防犯対策、太陽光発電施設、学校教育、小・中一貫校、無線放送、人材育成基金、キャンプ場、地区計画などが取り上げられました。答弁要旨は会議録からまとめています。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "sort_order": 1
-    },
-    {
-      "id": "r8-sep",
-      "name": "令和8年第3回大衡村議会定例会（9月）",
-      "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-11",
-      "status": "held",
-      "summary": "同意1件（教育委員の任命）、議案10件、報告5件、令和7年度決算認定6件の計22件を掲載しています。議案10件はすべて原案可決、決算6件はすべて認定で、否決・不認定はありませんでした。一般質問は7人・13項目で、王城寺原補償工事事務所の移転、太陽光発電設備の設置条例、クマ被害対策、高校生への生活支援、体育館の暑さ対策、保育料、指定管理、ふるさと納税、災害への備え、部活動・大衡塾への交通手段、地域おこし協力隊、出張動物園などが取り上げられました。答弁要旨は会議録からまとめています。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "sort_order": 2
-    },
-    {
-      "id": "r8-dec",
-      "name": "令和8年第4回大衡村議会定例会（12月）",
-      "kind": "定例会",
-      "starts_on": "2026-12-01",
-      "ends_on": "2026-12-03",
-      "status": "held",
-      "summary": "12月1日から3日まで開かれました。公式日程表では、条例の一部改正2件、指定管理者の指定4件、村道路線の変更1件、令和8年度補正予算3会計などが審議内容として示されていますが、議案の番号・件名・審議結果は公式サイトで未公表のため、議案は掲載していません（推定の議案は入れていません）。一般質問は5人・10項目で、通告書が公表されています。会議録と議会だよりが未公表のため、答弁要旨は未掲載です。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/nittei202612.pdf",
-      "sort_order": 3
-    },
-    {
-      "id": "r9-mar",
-      "name": "令和9年3月定例会（開催予定）",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "summary": "次回定例会は開催予定としてのみ掲載しています。日程・議案等は公式サイトで未公表です。",
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/194.html",
-      "sort_order": 4
-    }
-  ],
-  "bills": [
-    {
-      "id": "r8-jun-item-1",
-      "session_id": "r8-jun",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（石川良昭氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-jun-item-2",
-      "session_id": "r8-jun",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（渡邊順一氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-jun-item-3",
-      "session_id": "r8-jun",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（佐野清美氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-jun-item-4",
-      "session_id": "r8-jun",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（石川儀郎氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-jun-item-5",
-      "session_id": "r8-jun",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（中川篤志氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-jun-item-6",
-      "session_id": "r8-jun",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（跡部 勉氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-jun-item-7",
-      "session_id": "r8-jun",
-      "number_label": "同意第8号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（吉田和也氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-jun-item-8",
-      "session_id": "r8-jun",
-      "number_label": "同意第9号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（大石明宏氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-jun-item-9",
-      "session_id": "r8-jun",
-      "number_label": "同意第10号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（千葉悦子氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-jun-item-10",
-      "session_id": "r8-jun",
-      "number_label": "同意第11号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（菱沼達也氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-jun-item-11",
-      "session_id": "r8-jun",
-      "number_label": "同意第12号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（関内秀樹氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-jun-item-12",
-      "session_id": "r8-jun",
-      "number_label": "同意第13号",
-      "kind": "同意",
-      "title": "大衡村農業委員会委員の任命について（細川美奈子氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-jun-item-13",
-      "session_id": "r8-jun",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて〔令和7年度大衡村一般会計予算の補正について〕",
-      "result": "承認",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-jun-item-14",
-      "session_id": "r8-jun",
-      "number_label": "議案第21号",
-      "kind": "議案",
-      "title": "大衡村長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-jun-item-15",
-      "session_id": "r8-jun",
-      "number_label": "議案第22号",
-      "kind": "議案",
-      "title": "大衡村児童館の設置及び管理に関する条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-jun-item-16",
-      "session_id": "r8-jun",
-      "number_label": "議案第23号",
-      "kind": "議案",
-      "title": "大衡村子ども・子育て会議条例の一部を改正する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "r8-jun-item-17",
-      "session_id": "r8-jun",
-      "number_label": "議案第24号",
-      "kind": "議案",
-      "title": "令和8年度大衡村一般会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "r8-jun-item-18",
-      "session_id": "r8-jun",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "令和8年度大衡村国民健康保険事業勘定特別会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "r8-jun-item-19",
-      "session_id": "r8-jun",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "令和8年度大衡村下水道事業会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "r8-jun-item-20",
-      "session_id": "r8-jun",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "専決処分の報告について〔大衡村税条例の一部を改正する条例について〕",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "r8-jun-item-21",
-      "session_id": "r8-jun",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "専決処分の報告について〔大衡村国民健康保険税条例の一部を改正する条例について〕",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "r8-jun-item-22",
-      "session_id": "r8-jun",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "専決処分の報告について〔令和7年度大衡村国民健康保険事業勘定特別会計予算の補正について〕",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "r8-jun-item-23",
-      "session_id": "r8-jun",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "専決処分の報告について〔令和7年度大衡村介護保険事業勘定特別会計予算の補正について〕",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "r8-jun-item-24",
-      "session_id": "r8-jun",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "専決処分の報告について〔損害賠償の額を定め和解することについて〕",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "r8-jun-item-25",
-      "session_id": "r8-jun",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度大衡村一般会計繰越明許費繰越計算書について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "r8-sep-item-1",
-      "session_id": "r8-sep",
-      "number_label": "同意第14号",
-      "kind": "同意",
-      "title": "大衡村教育委員会教育委員の任命について（渡邊 勇氏）",
-      "result": "同意",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "r8-sep-item-2",
-      "session_id": "r8-sep",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "大衡村災害復旧資金貸付基金条例を廃止する条例について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "r8-sep-item-3",
-      "session_id": "r8-sep",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "r8-sep-item-4",
-      "session_id": "r8-sep",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "色麻町外一市一ヶ村花川ダム管理組合規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "r8-sep-item-5",
-      "session_id": "r8-sep",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "村道路線の認定について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "r8-sep-item-6",
-      "session_id": "r8-sep",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "令和8年度村営五反田北住宅1号棟解体工事の請負契約について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "r8-sep-item-7",
-      "session_id": "r8-sep",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "令和8年度大衡村一般会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "r8-sep-item-8",
-      "session_id": "r8-sep",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "令和8年度大衡村国民健康保険事業勘定特別会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "r8-sep-item-9",
-      "session_id": "r8-sep",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "令和8年度大衡村介護保険事業勘定特別会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "r8-sep-item-10",
-      "session_id": "r8-sep",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "令和8年度大衡村後期高齢者医療特別会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "r8-sep-item-11",
-      "session_id": "r8-sep",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "令和8年度大衡村水道事業会計予算の補正について",
-      "result": "原案可決",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "r8-sep-item-12",
-      "session_id": "r8-sep",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "専決処分の報告について〔損害賠償の額を定め和解することについて〕",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "r8-sep-item-13",
-      "session_id": "r8-sep",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "r8-sep-item-14",
-      "session_id": "r8-sep",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "r8-sep-item-15",
-      "session_id": "r8-sep",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "r8-sep-item-16",
-      "session_id": "r8-sep",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "健全化判断比率並びに資金不足比率の状況について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "r8-sep-item-17",
-      "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度大衡村一般会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "r8-sep-item-18",
-      "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度大衡村国民健康保険事業勘定特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "r8-sep-item-19",
-      "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度大衡村介護保険事業勘定特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "r8-sep-item-20",
-      "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度大衡村後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "r8-sep-item-21",
-      "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度大衡村水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "r8-sep-item-22",
-      "session_id": "r8-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度大衡村下水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "r8-jun-item-1",
-      "level": "normal",
-      "summary": "同意第2号「大衡村農業委員会委員の任命について（石川良昭氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第2号「大衡村農業委員会委員の任命について（石川良昭氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、衡上地区の石川良昭氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-2",
-      "level": "normal",
-      "summary": "同意第3号「大衡村農業委員会委員の任命について（渡邊順一氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第3号「大衡村農業委員会委員の任命について（渡邊順一氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、衡中地区の渡邊順一氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-3",
-      "level": "normal",
-      "summary": "同意第4号「大衡村農業委員会委員の任命について（佐野清美氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第4号「大衡村農業委員会委員の任命について（佐野清美氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、衡下地区の佐野清美氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-4",
-      "level": "normal",
-      "summary": "同意第5号「大衡村農業委員会委員の任命について（石川儀郎氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第5号「大衡村農業委員会委員の任命について（石川儀郎氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、大瓜上地区の石川儀郎氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-5",
-      "level": "normal",
-      "summary": "同意第6号「大衡村農業委員会委員の任命について（中川篤志氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第6号「大衡村農業委員会委員の任命について（中川篤志氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、大瓜下地区の中川篤志氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-6",
-      "level": "normal",
-      "summary": "同意第7号「大衡村農業委員会委員の任命について（跡部 勉氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第7号「大衡村農業委員会委員の任命について（跡部 勉氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、駒場地区の跡部 勉氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-7",
-      "level": "normal",
-      "summary": "同意第8号「大衡村農業委員会委員の任命について（吉田和也氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第8号「大衡村農業委員会委員の任命について（吉田和也氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、大森地区の吉田和也氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-8",
-      "level": "normal",
-      "summary": "同意第9号「大衡村農業委員会委員の任命について（大石明宏氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第9号「大衡村農業委員会委員の任命について（大石明宏氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、奥田地区の大石明宏氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-9",
-      "level": "normal",
-      "summary": "同意第10号「大衡村農業委員会委員の任命について（千葉悦子氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第10号「大衡村農業委員会委員の任命について（千葉悦子氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、蕨崎地区の千葉悦子氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-10",
-      "level": "normal",
-      "summary": "同意第11号「大衡村農業委員会委員の任命について（菱沼達也氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第11号「大衡村農業委員会委員の任命について（菱沼達也氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、松原地区の菱沼達也氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-11",
-      "level": "normal",
-      "summary": "同意第12号「大衡村農業委員会委員の任命について（関内秀樹氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第12号「大衡村農業委員会委員の任命について（関内秀樹氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、衡東地区の関内秀樹氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-12",
-      "level": "normal",
-      "summary": "同意第13号「大衡村農業委員会委員の任命について（細川美奈子氏）」。結果は同意です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた同意第13号「大衡村農業委員会委員の任命について（細川美奈子氏）」です。結果は同意です。任期満了に伴う農業委員会委員12名の任命同意の一つで、衡上地区の細川美奈子氏です。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-13",
-      "level": "normal",
-      "summary": "承認第2号「専決処分の承認を求めることについて〔令和7年度大衡村一般会計予算の補正について〕」。結果は承認です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた承認第2号「専決処分の承認を求めることについて〔令和7年度大衡村一般会計予算の補正について〕」です。結果は承認です。令和8年3月30日付の専決処分で、令和7年度一般会計予算に466万3,000円を追加し、総額を49億6,027万3,000円とするものです。企業版ふるさと寄附金の増額や企業立地促進奨励金の減額などが含まれます。質疑では、令和7年度の企業版ふるさと納税が10件・1,410万円、個人分が105件・210万3,000円であったことが示されました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-14",
-      "level": "normal",
-      "summary": "議案第21号「大衡村長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」。結果は原案可決です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた議案第21号「大衡村長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」です。結果は原案可決です。地方自治法の一部改正に伴う条項の整理です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-15",
-      "level": "normal",
-      "summary": "議案第22号「大衡村児童館の設置及び管理に関する条例の一部を改正する条例について」。結果は原案可決です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた議案第22号「大衡村児童館の設置及び管理に関する条例の一部を改正する条例について」です。結果は原案可決です。運営協議会の規定など所要の改正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-16",
-      "level": "normal",
-      "summary": "議案第23号「大衡村子ども・子育て会議条例の一部を改正する条例について」。結果は原案可決です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた議案第23号「大衡村子ども・子育て会議条例の一部を改正する条例について」です。結果は原案可決です。庶務の処理規定を健康福祉課からこども未来応援室へ改めるものです。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-17",
-      "level": "normal",
-      "summary": "議案第24号「令和8年度大衡村一般会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた議案第24号「令和8年度大衡村一般会計予算の補正について」です。結果は原案可決です。一般会計予算に903万円を追加する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-18",
-      "level": "normal",
-      "summary": "議案第25号「令和8年度大衡村国民健康保険事業勘定特別会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた議案第25号「令和8年度大衡村国民健康保険事業勘定特別会計予算の補正について」です。結果は原案可決です。国民健康保険事業勘定特別会計予算から88万5,000円を減額する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-19",
-      "level": "normal",
-      "summary": "議案第26号「令和8年度大衡村下水道事業会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた議案第26号「令和8年度大衡村下水道事業会計予算の補正について」です。結果は原案可決です。下水道事業会計予算の収益的収入及び支出に161万2,000円を追加する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-20",
-      "level": "normal",
-      "summary": "報告第1号「専決処分の報告について〔大衡村税条例の一部を改正する条例について〕」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた報告第1号「専決処分の報告について〔大衡村税条例の一部を改正する条例について〕」です。結果は報告のみ（議決なし）です。地方税法等の一部を改正する法律の施行に伴う税条例等の改正の専決処分の報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-21",
-      "level": "normal",
-      "summary": "報告第2号「専決処分の報告について〔大衡村国民健康保険税条例の一部を改正する条例について〕」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた報告第2号「専決処分の報告について〔大衡村国民健康保険税条例の一部を改正する条例について〕」です。結果は報告のみ（議決なし）です。地方税法施行令等の一部を改正する政令の施行に伴う国民健康保険税条例の改正の専決処分の報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-22",
-      "level": "normal",
-      "summary": "報告第3号「専決処分の報告について〔令和7年度大衡村国民健康保険事業勘定特別会計予算の補正について〕」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた報告第3号「専決処分の報告について〔令和7年度大衡村国民健康保険事業勘定特別会計予算の補正について〕」です。結果は報告のみ（議決なし）です。令和7年度国民健康保険事業勘定特別会計予算から421万7,000円を減額した専決処分の報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-23",
-      "level": "normal",
-      "summary": "報告第4号「専決処分の報告について〔令和7年度大衡村介護保険事業勘定特別会計予算の補正について〕」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた報告第4号「専決処分の報告について〔令和7年度大衡村介護保険事業勘定特別会計予算の補正について〕」です。結果は報告のみ（議決なし）です。令和7年度介護保険事業勘定特別会計予算から21万6,000円を減額した専決処分の報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-24",
-      "level": "normal",
-      "summary": "報告第5号「専決処分の報告について〔損害賠償の額を定め和解することについて〕」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた報告第5号「専決処分の報告について〔損害賠償の額を定め和解することについて〕」です。結果は報告のみ（議決なし）です。損害賠償の額を定め和解することについての専決処分の報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-jun-item-25",
-      "level": "normal",
-      "summary": "報告第6号「令和7年度大衡村一般会計繰越明許費繰越計算書について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第2回大衡村議会定例会（6月）で扱われた報告第6号「令和7年度大衡村一般会計繰越明許費繰越計算書について」です。結果は報告のみ（議決なし）です。一般会計の繰越明許費繰越計算書で、5事業を繰り越したものです。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080604.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-1",
-      "level": "normal",
-      "summary": "同意第14号「大衡村教育委員会教育委員の任命について（渡邊 勇氏）」。結果は同意です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた同意第14号「大衡村教育委員会教育委員の任命について（渡邊 勇氏）」です。結果は同意です。任期満了となる渡邊 勇氏を引き続き教育委員に任命するものです。人事案件のため質疑・討論を行わず、起立採決で同意することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-2",
-      "level": "normal",
-      "summary": "議案第29号「大衡村災害復旧資金貸付基金条例を廃止する条例について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第29号「大衡村災害復旧資金貸付基金条例を廃止する条例について」です。結果は原案可決です。東日本大震災の被災者への貸付けのため平成23年に制定された基金条例で、令和8年3月31日付の債権放棄により基金残高がゼロ円となったため廃止するものです。質疑では、債権放棄の報告（報告第8号）より先に廃止条例が提案される順序について確認があり、執行部は慣例に基づく提案順序であると答えました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-3",
-      "level": "normal",
-      "summary": "議案第30号「財産の取得について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第30号「財産の取得について」です。結果は原案可決です。上北沢排水処理施設に係るパッシブトリートメント導入等事業用地として、大衡字楳田243番地1ほか22筆（田、合計25,094平方メートル）を2,509万4,000円で取得するものです。質疑では、処理方式の最終決定や住民説明の順序、用地の全体構想図の提示が求められ、村長は用地取得は決定を前提としたものと答え、青写真は追って資料提供するとされました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-4",
-      "level": "normal",
-      "summary": "議案第31号「色麻町外一市一ヶ村花川ダム管理組合規約の変更について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第31号「色麻町外一市一ヶ村花川ダム管理組合規約の変更について」です。結果は原案可決です。花川ダムを利水ダムから貯砂ダムへ用途変更し、管理を防衛省へ移管する手続のため、組合の共同処理事務に用途変更及び財産処分に関する事務を追加するものです。管理移管は令和10年度が目標と説明されました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-5",
-      "level": "normal",
-      "summary": "議案第32号「村道路線の認定について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第32号「村道路線の認定について」です。結果は原案可決です。国道4号大衡道路の4車線開通に伴い側道部分を村道として認定するもので、路線番号192・萱刈場上横前線（延長1,429メートル）です。質疑では信号機設置の要望状況や、沿道住宅のプライバシーへの配慮が取り上げられました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-6",
-      "level": "normal",
-      "summary": "議案第33号「令和8年度村営五反田北住宅1号棟解体工事の請負契約について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第33号「令和8年度村営五反田北住宅1号棟解体工事の請負契約について」です。結果は原案可決です。村営五反田北住宅1号棟の解体工事の請負契約の締結です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-7",
-      "level": "normal",
-      "summary": "議案第34号「令和8年度大衡村一般会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第34号「令和8年度大衡村一般会計予算の補正について」です。結果は原案可決です。一般会計予算に7,101万3,000円を追加する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-8",
-      "level": "normal",
-      "summary": "議案第35号「令和8年度大衡村国民健康保険事業勘定特別会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第35号「令和8年度大衡村国民健康保険事業勘定特別会計予算の補正について」です。結果は原案可決です。国民健康保険事業勘定特別会計予算に356万8,000円を追加する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-9",
-      "level": "normal",
-      "summary": "議案第36号「令和8年度大衡村介護保険事業勘定特別会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第36号「令和8年度大衡村介護保険事業勘定特別会計予算の補正について」です。結果は原案可決です。介護保険事業勘定特別会計予算に2,968万5,000円を追加する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-10",
-      "level": "normal",
-      "summary": "議案第37号「令和8年度大衡村後期高齢者医療特別会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第37号「令和8年度大衡村後期高齢者医療特別会計予算の補正について」です。結果は原案可決です。後期高齢者医療特別会計予算に225万9,000円を追加する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-11",
-      "level": "normal",
-      "summary": "議案第38号「令和8年度大衡村水道事業会計予算の補正について」。結果は原案可決です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた議案第38号「令和8年度大衡村水道事業会計予算の補正について」です。結果は原案可決です。水道事業会計予算の収益的収入について、営業外収益を620万円増額し営業収益を620万円減額する補正です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-12",
-      "level": "normal",
-      "summary": "報告第7号「専決処分の報告について〔損害賠償の額を定め和解することについて〕」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた報告第7号「専決処分の報告について〔損害賠償の額を定め和解することについて〕」です。結果は報告のみ（議決なし）です。平林会館東側駐車場で発生した物損事故について、損害賠償の額を定め和解する専決処分の報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-13",
-      "level": "normal",
-      "summary": "報告第8号「放棄した債権の報告について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた報告第8号「放棄した債権の報告について」です。結果は報告のみ（議決なし）です。災害復旧資金貸付基金の債権放棄についての報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-14",
-      "level": "normal",
-      "summary": "報告第9号「放棄した債権の報告について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた報告第9号「放棄した債権の報告について」です。結果は報告のみ（議決なし）です。大衡村機構集積協力金返還金の債権放棄についての報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-15",
-      "level": "normal",
-      "summary": "報告第10号「放棄した債権の報告について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた報告第10号「放棄した債権の報告について」です。結果は報告のみ（議決なし）です。水道料金の債権放棄についての報告です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-16",
-      "level": "normal",
-      "summary": "報告第11号「健全化判断比率並びに資金不足比率の状況について」。結果は報告のみ（議決なし）です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた報告第11号「健全化判断比率並びに資金不足比率の状況について」です。結果は報告のみ（議決なし）です。財政健全化法に基づく健全化判断比率並びに資金不足比率の公表です。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0903.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-17",
-      "level": "normal",
-      "summary": "認定第1号「令和7年度大衡村一般会計歳入歳出決算認定について」。結果は認定です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた認定第1号「令和7年度大衡村一般会計歳入歳出決算認定について」です。結果は認定です。決算審査特別委員会（9月4日・7日・8日・9日に審査）で認定すべきものと決定され、本会議でも認定することに決定しました。特別委員会からは、事業の検証と評価を次年度予算に反映すること、システム標準化に伴う保守・改修経費で業者の言いなりにならないこと、委託業務の諸経費が住民に理解される契約とすることなどの意見が出されました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-18",
-      "level": "normal",
-      "summary": "認定第2号「令和7年度大衡村国民健康保険事業勘定特別会計歳入歳出決算認定について」。結果は認定です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた認定第2号「令和7年度大衡村国民健康保険事業勘定特別会計歳入歳出決算認定について」です。結果は認定です。決算審査特別委員会で認定すべきものと決定され、本会議でも認定することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-19",
-      "level": "normal",
-      "summary": "認定第3号「令和7年度大衡村介護保険事業勘定特別会計歳入歳出決算認定について」。結果は認定です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた認定第3号「令和7年度大衡村介護保険事業勘定特別会計歳入歳出決算認定について」です。結果は認定です。決算審査特別委員会で認定すべきものと決定され、本会議でも認定することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-20",
-      "level": "normal",
-      "summary": "認定第4号「令和7年度大衡村後期高齢者医療特別会計歳入歳出決算認定について」。結果は認定です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた認定第4号「令和7年度大衡村後期高齢者医療特別会計歳入歳出決算認定について」です。結果は認定です。決算審査特別委員会で認定すべきものと決定され、本会議でも認定することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-21",
-      "level": "normal",
-      "summary": "認定第5号「令和7年度大衡村水道事業会計決算認定について」。結果は認定です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた認定第5号「令和7年度大衡村水道事業会計決算認定について」です。結果は認定です。決算審査特別委員会で認定すべきものと決定され、本会議でも認定することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf"
-    },
-    {
-      "bill_id": "r8-sep-item-22",
-      "level": "normal",
-      "summary": "認定第6号「令和7年度大衡村下水道事業会計決算認定について」。結果は認定です。",
-      "body": "令和8年第3回大衡村議会定例会（9月）で扱われた認定第6号「令和7年度大衡村下水道事業会計決算認定について」です。結果は認定です。決算審査特別委員会で認定すべきものと決定され、本会議でも認定することに決定しました。詳しい審議の経過は公式の会議録で確認できます。",
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/8-9-11.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-jun",
-      "member_name": "鈴木 和信",
-      "faction": null,
-      "topics": [
-        "毎戸にタブレット導入の検討を",
-        "防災・減災に強いむらづくりを",
-        "農業機械バンクの創設を"
-      ],
-      "answer_summary": "ウェブサイトの閲覧は令和7年度で約23万9,000件、SNS登録者はX 364人・LINE 1,294人・Instagram 194人・YouTube 38人。村独自の防災アプリはなく、みやぎ防災アプリを県との協定で運用し、防災無線との連携を開発中。タブレットの毎戸配付は耐用年数・通信遮断・維持費の面から現時点では考えておらず、住民の端末への発信が現実的と答えた。防災指導員は令和7年度までに98名が認定を受け、ハザードマップは今年度更新し行政区ごとの大型版も計画。平成24年配付の非常用持ち出し袋の更新は各世帯にお願いする考え。農業機械バンクは、認定農業者52経営体・農業法人6経営体、機械保有台数（2015年）トラクター343台・田植機234台・コンバイン163台を示したうえで、需要の声が届いておらず創設は考えていないと答え、意向調査を求める質問者と意見が分かれた。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080602.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "小川 克也",
-      "faction": null,
-      "topics": [
-        "樹木粉砕機等の貸出拡充を",
-        "クマ・防犯対策に防犯カメラ設置等の強化を"
-      ],
-      "answer_summary": "樹木粉砕機の貸出しは令和5年度27回・6年度24回・7年度21回で、1回平均約10日間、年間約200日貸し出されており、円滑に回っているとは言えない状況。保有は1台で購入から8年が経過し、2台体制も含め予算査定の中で慎重に考えると答えた。リモコン式自走草刈り機は年2〜7回と利用が少なく、必要性が薄れているとの認識。クマの通報は令和7年度104件、令和8年度は5月27日現在9件で前年同期比6件増。周知は無線放送・LINE・メールで行うが、休日は守衛対応で時間差が生じる場合があり、AIカメラや出没アラートは他自治体の動向を見て検討するとした。空き巣等は令和7年2件、令和8年は3月末現在ゼロ件。家庭用防犯カメラ設置補助は先進事例を参考に今後考えると答えた。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080602.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "早坂 美華",
-      "faction": null,
-      "topics": [
-        "太陽光発電施設設置にともなう村への影響と対策は",
-        "学校周辺に防犯カメラの増設を"
-      ],
-      "answer_summary": "村が把握する事業用太陽光発電施設は、県条例に基づく出力50キロワット以上が26件、開発指導要綱1件、農地法第5条11件の計38件で、今後の新規計画は把握していない。届出義務のない小規模施設は全体を把握できていない。県条例の設置規制区域や排水・土砂流出防止対策に準じて対応し、村独自の条例は制定せず関係法令の手続で環境保全・安全性を図る考えで、条例制定を求める質問者と意見が分かれた。過去には大雨で県道へ土砂が流出した事例があり、事業者に改善を求めた。学校の防犯カメラは小学校1台・中学校2台、国道4号小学校前交差点地下道に8台。増設はプライバシーへの懸念もあり課題整理と慎重な対応が必要と答えた。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080602.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "石川 敏",
-      "faction": null,
-      "topics": [
-        "学校教育の課題へどう取り組んでいくのか"
-      ],
-      "answer_summary": "教育長が答弁。不登校児童生徒数は令和7年度に小学校11名・中学校22名で前年度より減少したが、出現率は中学校で12.36％と全国・県より高い水準にあり、学校起因の不登校をゼロにしたいとした。心のケアハウスききょうルームは令和7年度、来所支援138日で小学生2名・中学生4名を支援し、計3名が学校へ復帰。公営大衡塾は令和7年度夏期講習に155名（対象の41.7％）が参加し、学習意欲が高まったとの回答が7〜8割。全国学力調査の平均正答率は全国・県平均との乖離が年々小さくなっている。学校再編は色麻学園や女川小中学校を視察し、義務教育学校と小中一貫校のどちらがよいか情報収集を続けている。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080602.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "文屋 裕男",
-      "faction": null,
-      "topics": [
-        "小・中一貫校の実現はあるか",
-        "村道大原・下原線の改修を望む"
-      ],
-      "answer_summary": "教育長は、令和8年5月1日現在の児童生徒数が小学校337人・中学校178人で、小学校入学見込みは令和9年度44人から令和14年度19人まで減少すると示した。小中一貫校の利点は9年間の教育の一貫性や不登校減少、欠点は人間関係の固定化など。なるべく早く移行したいが新築・改修には6〜7年必要で、離れた立地のままなら2〜3年後の移行も考えられるとした。村道大原・下原線（延長500メートルの未供用路線）は、国庫補助採択が極めて困難で辺地計画も未策定のため、優先順位を検討し適時適切に対応すると村長が答え、早期改修を求める地元の要望と隔たりが残った。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080603.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "赤間 しづ江",
-      "faction": null,
-      "topics": [
-        "無線放送の内容のあり方を検討",
-        "人材育成基金の活用策は"
-      ],
-      "answer_summary": "無線放送の定時放送時刻・放送内容とも現時点で変更は考えておらず、ガイドラインは特に定めていないが防災行政無線の定義にのっとって運用していると答えた。ご不幸のお知らせの放送については賛否両論あり、住民の声を聞きながら考えるとした。人材育成基金は過去3か年、中学校修学旅行に合わせた演劇鑑賞などに活用され、令和8年度は舞台鑑賞とブリティッシュヒルズでの語学研修（中学生15名、事業費75万1,700円予定）を計画。運営委員会は9名で構成。部活動助成や震災学習、友好交流都市との交流など意見が出ており、効果的な活用策を検討すると答えた。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080603.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "佐野 英俊",
-      "faction": null,
-      "topics": [
-        "キャンプ場の利用状況を問う",
-        "地区計画の進捗状況を問う"
-      ],
-      "answer_summary": "万葉クリエートパークキャンプ場の整備費は総額6,532万200円。令和7年度の利用者は目標3,600人に対し実績352人（約10％）で、指定管理料は5年間総額固定が原則。ティラノサウルスレースやペット同伴可能な施設としての働きかけなどで利用促進を図ると答えた。質問者は当初の計画事業費3,950万円・年間利用者5,000人との隔たりを指摘し、事業検証を求めた。五反田・亀岡地区の宅地開発は用地問題が解消し、令和9年1月着工を目指しているとのこと。座府・河原地区の地区計画は半導体企業進出の白紙撤回で軌道修正を迫られ、県と条件整備を改めて行っており、段階的策定も視野に入れると答えた。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/080603.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "佐々木 金彌",
-      "faction": null,
-      "topics": [
-        "王城寺原補償工事事務所の移転について"
-      ],
-      "answer_summary": "県が王城寺原補償工事事務所を令和9年3月に廃止し仙台地方振興事務所の工事班とする検討について、村長は将来の補償工事の見通しが示されていない現時点では受け入れ難く、大変憂慮すべき事態と答えた。演習場の荒廃や異常気象による災害リスクが増す中、仙台へ集約されれば迅速な対応が困難になること、専門スタッフ削減で事業推進に支障が出ることを懸念した。花川ダムは令和10年度をめどに貯砂ダムとして防衛省へ管理移管予定で、管理組合はため池を管理する組合へ機能変更すると説明した。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-01-0901.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "鈴木 和信",
-      "faction": null,
-      "topics": [
-        "太陽光発電設備の設置条例について",
-        "クマ被害対策の強化を"
-      ],
-      "answer_summary": "出力50キロワット以上の太陽光発電施設は村把握で30件、50キロワット未満は農地法第5条に基づく8件。環境アセスメント対象事案は令和2年度以降ない。村独自の景観保全地区・抑制地区は定めておらず、独自条例も制定せず関係法令で対応する考えだが、再質問で11月か12月の座談会で住民意見を聞き条例の可否を決めたいと述べた。10〜50キロワットへの規制を求める質問者と意見が分かれた。クマの目撃通報は令和7年度104件で松原地区が26件と最多。スクールバス乗降所への電気柵は子供が触れる危険があり難しいとした。鳥獣駆除実施隊は年間延べ1,000日以上活動しており巡視の追加は負担が大きい。箱わなはクマ用6基・イノシシ用9基で今年度3基購入予定。実施隊員は24名で年度末に目標25名を超える見込み。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-01-0901.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "小川 克也",
-      "faction": null,
-      "topics": [
-        "高校生への生活支援の充実を",
-        "体育館にスポットクーラー等の設置を"
-      ],
-      "answer_summary": "高校生世帯の負担やニーズは村外の複数校へ通学するため十分に把握できておらず、次期こども計画に向け調査したいと答えた（アンケートは令和10年度実施の見通しで、早期実施を求める質問者と隔たりがあった）。子育て支援は乳幼児期を特に充実させ、高校生には昨年度から入学祝い金を支給。給食費無償化で生じる財源の余力は特定事業に固定せず予算編成で判断する。体育館の熱中症は小学生7名・中学生5名が保健室で救護を受け回復。避難所利用時は大型扇風機や冷却ステーション、冷房のある代替施設への移動、レンタル業者との協定によるスポットクーラー優先借用で対応する。体育館空調は断熱性能や受電容量などを加味して検討中で、冷水器よりスポットクーラー等の設置をまず考えると答えた。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-01-0901.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "細川 運一",
-      "faction": null,
-      "topics": [
-        "保育料を子育て支援策の中心に",
-        "指定管理者選定と協定内容について"
-      ],
-      "answer_summary": "紙おむつサブスク無償化と在宅子育て支援金は子育て世帯の経済的負担軽減が理由。0〜2歳児の保育料無償化には約1,270万円、第二子以降の無償化には約620万円が必要。給食費負担軽減補助金は1,944万8,000円が交付される。第二子以降の保育料無償化を求める質問に対し、第一子から平等に無償化することが適当で、村単独実施には多額の一般財源が恒常的に必要とし、財源確保を慎重に検討すると答えた。指定管理者は公募とし、9月下旬から10月下旬に募集、11月に審査・候補決定、12月定例会に提案予定。人件費単価は行政職給料表や県の労務単価を準用。賃金・物価変動時は基本協定の条項で管理料変更を申し出ることができ、協議に誠実に応じるとした。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0902.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "石川 敏",
-      "faction": null,
-      "topics": [
-        "ふるさと納税の取り組みを問う",
-        "指定管理施設にかかる今後の方針は"
-      ],
-      "answer_summary": "個人向けはふるさと納税サイト、企業版は金融機関等を通じたアプローチと村長のトップセールスで啓発。返礼品は米、すかいらーく製品、煎餅「村じまん」、ゴルフ場プレーなど。個人分は令和7年度約200万円で県内最下位であることが質疑で指摘され、村長は返礼品の少なさなど厳しい状況を認め、企業版ふるさと納税の拡大に力を入れると答えた。指定管理6施設のうち4施設は継続、ふるさと美術館は令和9年度以降村直営への移行を検討、排水処理施設は本格導入までの2年間管理委託の考え。利用実績はパークゴルフ場が4年間で見込み22万人に対し20万8,367人、キャンプ場は見込み9,600人に対し611人であった。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0902.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "赤間 しづ江",
-      "faction": null,
-      "topics": [
-        "災害への備えを万全に"
-      ],
-      "answer_summary": "ハザードマップは今年度、最新の情報に更新して作成し、家庭でできる安全対策も充実させる。非常用持ち出し袋の更新は各世帯の主体的な管理が効果的とし、防災訓練の機会に点検・更新を呼びかける。備蓄食品は最大避難者数の3日分をめどに保管し、賞味期限は2027〜2032年に分散、期限が近いものは防災訓練等で提供する。防災訓練は村全体と各地区で隔年実施し、一般参加者の少なさが課題。防災教室は小学5年生と中学2年生を対象に実施。災害時協定は市町村相互応援5件・民間団体25件の計30件。デジタル技術ではみやぎ防災アプリを使った避難所運営訓練や、防災行政無線更新に合わせた連携協議、KDDIの情報可視化サービス活用を進めている。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0902.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "早坂 美華",
-      "faction": null,
-      "topics": [
-        "部活動・大衡塾等への交通手段確保へ",
-        "地域おこし協力隊の活動状況は",
-        "出張動物園の開催を"
-      ],
-      "answer_summary": "教育長は、部活動加入率76.4％（136人、8部）、中学生のスクールバス利用は1日平均58.8人、大衡塾夏期講習の参加率は小学生41.1％・中学生47.8％と示した。デマンド型交通のらいんは15歳以上（中学生を除く）が対象のため小中学生の送迎活用は現時点で考えておらず、スクールバス活用も費用対効果と予算化の面で難しいとした。村長はニーズ調査の必要性に触れた。地域おこし協力隊は牛野ダムカレーやひら麻呂クッキーの商品開発、羊肉販売、情報発信に取り組み、任期後半は定住を視野に入れた将来設計を期待すると答えた。出張動物園は集客や世代間交流に有効な手段として、今後の地域交流事業の参考とすると答えた。",
-      "notice_only": false,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/r08-03t-02-0902.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "佐野 英俊",
-      "faction": null,
-      "topics": [
-        "来春の村長選挙について",
-        "不納欠損処理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/situmon202612.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "鈴木 和信",
-      "faction": null,
-      "topics": [
-        "本村における水道事業の有収率の向上に向けた取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/situmon202612.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "細川 運一",
-      "faction": null,
-      "topics": [
-        "五反田北住宅跡地の利用方針は",
-        "農産物販売所「万葉・おおひら館」の運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/situmon202612.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "小川 克也",
-      "faction": null,
-      "topics": [
-        "高齢者の補聴器購入支援を",
-        "花き栽培の振興について",
-        "屋外にバスケットゴールの設置を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/situmon202612.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "石川 敏",
-      "faction": null,
-      "topics": [
-        "機能別消防団員の役割をどう考えているか",
-        "交通安全指導員の任務活動状況を問う"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.village.ohira.miyagi.jp/material/files/group/16/situmon202612.pdf",
-      "sort_order": 5
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "山本 信悟",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "早坂 美華",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "鈴木 和信",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "小川 克也",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "佐野 英俊",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "赤間 しづ江",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "文屋 裕男",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "細川 運一",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "遠藤 昌一",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "佐々木 金彌",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 11,
-      "name": "石川 敏",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "髙橋 浩之",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.village.ohira.miyagi.jp/9/5/301.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-rin1",
+   "name": "令和8年第1回大崎市議会臨時会（5月）",
+   "kind": "臨時会",
+   "starts_on": "2026-05-18",
+   "ends_on": "2026-05-19",
+   "status": "held",
+   "summary": "令和8年度最初の会期で、4月の市議会議員選挙後に開かれた臨時会です。報告2件、議案15件の計17件を掲載しています。専決処分の承認11件はすべて原案承認、監査委員の選任は原案同意、工事請負契約の変更2件と工事施行協定1件は原案可決で、否決はありませんでした。正副議長は5月18日に就任しました。一般質問は行われていません。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "sort_order": 1
+  },
+  {
+   "id": "r8-tei2",
+   "name": "令和8年第2回大崎市議会定例会（6月）",
+   "kind": "定例会",
+   "starts_on": "2026-06-18",
+   "ends_on": "2026-07-01",
+   "status": "held",
+   "summary": "報告7件、議案45件の計52件を掲載しています。教育委員会委員・農業委員会委員など人事案件27件は原案同意、補正予算・条例・財産処分などは原案可決で、否決はありませんでした。古川カントリーエレベーターの条例廃止と古川農業協同組合への売却、生活扶助基準改定の最高裁判決を受けた生活保護費の追加給付、熊対策の放任果樹伐採などが含まれます。一般質問は26人・66項目で、障がい者支援、大崎未来塾、鳥獣被害、宿泊税、介護、農業、子育てなどが取り上げられました。答弁要旨は議会だよりの目視転記待ちです。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "sort_order": 2
+  },
+  {
+   "id": "r8-tei3",
+   "name": "令和8年第3回大崎市議会定例会（9月）",
+   "kind": "定例会",
+   "starts_on": "2026-09-08",
+   "ends_on": "2026-10-02",
+   "status": "held",
+   "summary": "報告6件、諮問5件、議案23件、請願1件の計35件を掲載しています。令和7年度決算認定4件はすべて原案認定でしたが、一般会計及び特別会計決算認定は賛成22・反対3と意見が分かれました。議員提出の核兵器禁止条約への参加・調印・批准を求める意見書は賛成5・反対21で否決、公共交通体系の改善を求める請願第1号は賛成3・反対23で不採択でした。議員別賛否は公式サイトで公表されています。一般質問は23人・55項目で、鳥獣被害、防災、介護・国民健康保険、米価、ジビエなどが取り上げられました。答弁要旨は議会だよりの目視転記待ちです。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "sort_order": 3
+  },
+  {
+   "id": "r8-rin2",
+   "name": "令和8年第2回大崎市議会臨時会（11月）",
+   "kind": "臨時会",
+   "starts_on": "2026-11-26",
+   "ends_on": "2026-11-26",
+   "status": "held",
+   "summary": "報告2件、議案8件の計10件を掲載しています。国の給与法改正と人事異動に伴う人件費調整の補正予算7件と給与条例等の改正はすべて原案可決で、否決はありませんでした。一般質問は行われていません。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "sort_order": 4
+  },
+  {
+   "id": "r8-tei4",
+   "name": "令和8年第4回大崎市議会定例会（12月）",
+   "kind": "定例会",
+   "starts_on": "2026-12-09",
+   "ends_on": "2026-12-23",
+   "status": "held",
+   "summary": "報告1件、議案20件の計21件を掲載しています。12月15日までに議決された補正予算・条例・定住自立圏協定の変更など16件は原案可決でした。第3次大崎市総合計画基本構想及び基本計画、第3次大崎市産業振興計画、追加提出の補正予算と議会個人情報保護条例の改正は、公式サイトで議決結果が未公表のため結果未公表と明記しています。一般質問は22人・53項目で通告書が公表されており、答弁要旨は未掲載です。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "sort_order": 5
+  },
+  {
+   "id": "r9-tei1",
+   "name": "令和9年第1回大崎市議会定例会（2月・開催予定）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "summary": "定例会は年4回（2月・6月・9月・12月）開かれます。令和9年2月の第1回定例会は開催予定としてのみ掲載しています。日程・議案等は公式サイトで未公表です。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21369.html",
+   "sort_order": 6
+  }
+ ],
+ "bills": [
+  {
+   "id": "r8-rin1-item-1",
+   "session_id": "r8-rin1",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "専決処分の報告について（交通事故に係る和解及び損害賠償の額を定めることについて）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-rin1-item-2",
+   "session_id": "r8-rin1",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "専決処分の報告について（工事請負契約の変更契約の締結について）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-rin1-item-3",
+   "session_id": "r8-rin1",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市病院事業会計補正予算（第5号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-rin1-item-4",
+   "session_id": "r8-rin1",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市一般会計補正予算（第12号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-rin1-item-5",
+   "session_id": "r8-rin1",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市市有林事業特別会計補正予算（第1号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-rin1-item-6",
+   "session_id": "r8-rin1",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市奨学資金貸与事業特別会計補正予算（第2号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-rin1-item-7",
+   "session_id": "r8-rin1",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市後期高齢者医療特別会計補正予算（第3号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-rin1-item-8",
+   "session_id": "r8-rin1",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市介護保険特別会計補正予算（第5号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-rin1-item-9",
+   "session_id": "r8-rin1",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市水道事業会計補正予算（第4号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-rin1-item-10",
+   "session_id": "r8-rin1",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和7年度大崎市下水道事業会計補正予算（第3号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-rin1-item-11",
+   "session_id": "r8-rin1",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第2号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-rin1-item-12",
+   "session_id": "r8-rin1",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（大崎市市税条例等の一部を改正する条例）",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-rin1-item-13",
+   "session_id": "r8-rin1",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（大崎市都市計画税条例の一部を改正する条例）",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-rin1-item-14",
+   "session_id": "r8-rin1",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "監査委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-rin1-item-15",
+   "session_id": "r8-rin1",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "工事請負契約の変更契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-rin1-item-16",
+   "session_id": "r8-rin1",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "工事請負契約の変更契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-rin1-item-17",
+   "session_id": "r8-rin1",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "工事施行協定の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-tei2-item-1",
+   "session_id": "r8-tei2",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "令和7年度大崎市一般会計繰越明許費繰越計算書",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-tei2-item-2",
+   "session_id": "r8-tei2",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "令和7年度大崎市一般会計事故繰越し繰越計算書",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-tei2-item-3",
+   "session_id": "r8-tei2",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和7年度大崎市水道事業会計予算繰越計算書",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-tei2-item-4",
+   "session_id": "r8-tei2",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "令和7年度大崎市水道事業会計継続費繰越計算書",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-tei2-item-5",
+   "session_id": "r8-tei2",
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "令和7年度大崎市下水道事業会計予算繰越計算書",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-tei2-item-6",
+   "session_id": "r8-tei2",
+   "number_label": "報告第10号",
+   "kind": "報告",
+   "title": "令和7年度大崎市病院事業会計予算繰越計算書",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-tei2-item-7",
+   "session_id": "r8-tei2",
+   "number_label": "報告第11号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-tei2-item-8",
+   "session_id": "r8-tei2",
+   "number_label": "議案第67号",
+   "kind": "議案",
+   "title": "教育委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-tei2-item-9",
+   "session_id": "r8-tei2",
+   "number_label": "議案第68号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-tei2-item-10",
+   "session_id": "r8-tei2",
+   "number_label": "議案第69号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-tei2-item-11",
+   "session_id": "r8-tei2",
+   "number_label": "議案第70号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-tei2-item-12",
+   "session_id": "r8-tei2",
+   "number_label": "議案第71号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-tei2-item-13",
+   "session_id": "r8-tei2",
+   "number_label": "議案第72号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-tei2-item-14",
+   "session_id": "r8-tei2",
+   "number_label": "議案第73号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-tei2-item-15",
+   "session_id": "r8-tei2",
+   "number_label": "議案第74号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-tei2-item-16",
+   "session_id": "r8-tei2",
+   "number_label": "議案第75号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-tei2-item-17",
+   "session_id": "r8-tei2",
+   "number_label": "議案第76号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-tei2-item-18",
+   "session_id": "r8-tei2",
+   "number_label": "議案第77号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-tei2-item-19",
+   "session_id": "r8-tei2",
+   "number_label": "議案第78号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-tei2-item-20",
+   "session_id": "r8-tei2",
+   "number_label": "議案第79号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-tei2-item-21",
+   "session_id": "r8-tei2",
+   "number_label": "議案第80号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  },
+  {
+   "id": "r8-tei2-item-22",
+   "session_id": "r8-tei2",
+   "number_label": "議案第81号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 22
+  },
+  {
+   "id": "r8-tei2-item-23",
+   "session_id": "r8-tei2",
+   "number_label": "議案第82号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 23
+  },
+  {
+   "id": "r8-tei2-item-24",
+   "session_id": "r8-tei2",
+   "number_label": "議案第83号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 24
+  },
+  {
+   "id": "r8-tei2-item-25",
+   "session_id": "r8-tei2",
+   "number_label": "議案第84号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 25
+  },
+  {
+   "id": "r8-tei2-item-26",
+   "session_id": "r8-tei2",
+   "number_label": "議案第85号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 26
+  },
+  {
+   "id": "r8-tei2-item-27",
+   "session_id": "r8-tei2",
+   "number_label": "議案第86号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 27
+  },
+  {
+   "id": "r8-tei2-item-28",
+   "session_id": "r8-tei2",
+   "number_label": "議案第87号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 28
+  },
+  {
+   "id": "r8-tei2-item-29",
+   "session_id": "r8-tei2",
+   "number_label": "議案第88号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 29
+  },
+  {
+   "id": "r8-tei2-item-30",
+   "session_id": "r8-tei2",
+   "number_label": "議案第89号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 30
+  },
+  {
+   "id": "r8-tei2-item-31",
+   "session_id": "r8-tei2",
+   "number_label": "議案第90号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 31
+  },
+  {
+   "id": "r8-tei2-item-32",
+   "session_id": "r8-tei2",
+   "number_label": "議案第91号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 32
+  },
+  {
+   "id": "r8-tei2-item-33",
+   "session_id": "r8-tei2",
+   "number_label": "議案第92号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 33
+  },
+  {
+   "id": "r8-tei2-item-34",
+   "session_id": "r8-tei2",
+   "number_label": "議案第93号",
+   "kind": "議案",
+   "title": "大崎市農業委員会委員の任命について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 34
+  },
+  {
+   "id": "r8-tei2-item-35",
+   "session_id": "r8-tei2",
+   "number_label": "議案第94号",
+   "kind": "議案",
+   "title": "令和8年度大崎市一般会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 35
+  },
+  {
+   "id": "r8-tei2-item-36",
+   "session_id": "r8-tei2",
+   "number_label": "議案第95号",
+   "kind": "議案",
+   "title": "令和8年度大崎市国民健康保険特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 36
+  },
+  {
+   "id": "r8-tei2-item-37",
+   "session_id": "r8-tei2",
+   "number_label": "議案第96号",
+   "kind": "議案",
+   "title": "令和8年度大崎市介護保険特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 37
+  },
+  {
+   "id": "r8-tei2-item-38",
+   "session_id": "r8-tei2",
+   "number_label": "議案第97号",
+   "kind": "議案",
+   "title": "大崎市行政手続条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 38
+  },
+  {
+   "id": "r8-tei2-item-39",
+   "session_id": "r8-tei2",
+   "number_label": "議案第98号",
+   "kind": "議案",
+   "title": "大崎市国民健康保険税条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 39
+  },
+  {
+   "id": "r8-tei2-item-40",
+   "session_id": "r8-tei2",
+   "number_label": "議案第99号",
+   "kind": "議案",
+   "title": "大崎市介護保険条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 40
+  },
+  {
+   "id": "r8-tei2-item-41",
+   "session_id": "r8-tei2",
+   "number_label": "議案第100号",
+   "kind": "議案",
+   "title": "大崎市古川カントリーエレベーター条例を廃止する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 41
+  },
+  {
+   "id": "r8-tei2-item-42",
+   "session_id": "r8-tei2",
+   "number_label": "議案第101号",
+   "kind": "議案",
+   "title": "財産の処分について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 42
+  },
+  {
+   "id": "r8-tei2-item-43",
+   "session_id": "r8-tei2",
+   "number_label": "議案第102号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 43
+  },
+  {
+   "id": "r8-tei2-item-44",
+   "session_id": "r8-tei2",
+   "number_label": "議案第103号",
+   "kind": "議案",
+   "title": "和解について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 44
+  },
+  {
+   "id": "r8-tei2-item-45",
+   "session_id": "r8-tei2",
+   "number_label": "議案第104号",
+   "kind": "議案",
+   "title": "指定管理者の指定期間の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 45
+  },
+  {
+   "id": "r8-tei2-item-46",
+   "session_id": "r8-tei2",
+   "number_label": "議案第105号",
+   "kind": "議案",
+   "title": "副市長の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 46
+  },
+  {
+   "id": "r8-tei2-item-47",
+   "session_id": "r8-tei2",
+   "number_label": "議案第106号",
+   "kind": "議案",
+   "title": "監査委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 47
+  },
+  {
+   "id": "r8-tei2-item-48",
+   "session_id": "r8-tei2",
+   "number_label": "議案第107号",
+   "kind": "議案",
+   "title": "監査委員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 48
+  },
+  {
+   "id": "r8-tei2-item-49",
+   "session_id": "r8-tei2",
+   "number_label": "議案第108号",
+   "kind": "議案",
+   "title": "固定資産評価員の選任について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 49
+  },
+  {
+   "id": "r8-tei2-item-50",
+   "session_id": "r8-tei2",
+   "number_label": "議案第109号",
+   "kind": "議案",
+   "title": "令和8年度大崎市一般会計補正予算(第4号)について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 50
+  },
+  {
+   "id": "r8-tei2-item-51",
+   "session_id": "r8-tei2",
+   "number_label": "議案第110号",
+   "kind": "議案",
+   "title": "大崎市議会会議規則の一部を改正する規則",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 51
+  },
+  {
+   "id": "r8-tei2-item-52",
+   "session_id": "r8-tei2",
+   "number_label": "議案第111号",
+   "kind": "議案",
+   "title": "持続可能な介護保険制度の構築を求める意見書",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html",
+   "source_is_pdf": false,
+   "sort_order": 52
+  },
+  {
+   "id": "r8-tei3-item-1",
+   "session_id": "r8-tei3",
+   "number_label": "報告第12号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-tei3-item-2",
+   "session_id": "r8-tei3",
+   "number_label": "報告第13号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-tei3-item-3",
+   "session_id": "r8-tei3",
+   "number_label": "報告第14号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-tei3-item-4",
+   "session_id": "r8-tei3",
+   "number_label": "報告第15号",
+   "kind": "報告",
+   "title": "令和7年度大崎市健全化判断比率",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-tei3-item-5",
+   "session_id": "r8-tei3",
+   "number_label": "報告第16号",
+   "kind": "報告",
+   "title": "令和7年度大崎市公営企業の資金不足比率",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-tei3-item-6",
+   "session_id": "r8-tei3",
+   "number_label": "諮問第3号",
+   "kind": "諮問",
+   "title": "人権擁護委員の候補者の推薦について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-tei3-item-7",
+   "session_id": "r8-tei3",
+   "number_label": "諮問第4号",
+   "kind": "諮問",
+   "title": "人権擁護委員の候補者の推薦について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-tei3-item-8",
+   "session_id": "r8-tei3",
+   "number_label": "諮問第5号",
+   "kind": "諮問",
+   "title": "人権擁護委員の候補者の推薦について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-tei3-item-9",
+   "session_id": "r8-tei3",
+   "number_label": "諮問第6号",
+   "kind": "諮問",
+   "title": "人権擁護委員の候補者の推薦について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-tei3-item-10",
+   "session_id": "r8-tei3",
+   "number_label": "諮問第7号",
+   "kind": "諮問",
+   "title": "人権擁護委員の候補者の推薦について",
+   "result": "原案同意",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-tei3-item-11",
+   "session_id": "r8-tei3",
+   "number_label": "議案第112号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和8年度大崎市病院事業会計補正予算（第1号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-tei3-item-12",
+   "session_id": "r8-tei3",
+   "number_label": "議案第113号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第5号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-tei3-item-13",
+   "session_id": "r8-tei3",
+   "number_label": "議案第114号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第6号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-tei3-item-14",
+   "session_id": "r8-tei3",
+   "number_label": "議案第115号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第7号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-tei3-item-15",
+   "session_id": "r8-tei3",
+   "number_label": "議案第116号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和8年度大崎市市有林事業特別会計補正予算（第1号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-tei3-item-16",
+   "session_id": "r8-tei3",
+   "number_label": "議案第117号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第8号））",
+   "result": "原案承認",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-tei3-item-17",
+   "session_id": "r8-tei3",
+   "number_label": "議案第118号",
+   "kind": "議案",
+   "title": "令和8年度大崎市一般会計補正予算（第9号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-tei3-item-18",
+   "session_id": "r8-tei3",
+   "number_label": "議案第119号",
+   "kind": "議案",
+   "title": "令和8年度大崎市日本語学校事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-tei3-item-19",
+   "session_id": "r8-tei3",
+   "number_label": "議案第120号",
+   "kind": "議案",
+   "title": "令和8年度大崎市国民健康保険特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-tei3-item-20",
+   "session_id": "r8-tei3",
+   "number_label": "議案第121号",
+   "kind": "議案",
+   "title": "令和8年度大崎市後期高齢者医療特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-tei3-item-21",
+   "session_id": "r8-tei3",
+   "number_label": "議案第122号",
+   "kind": "議案",
+   "title": "令和8年度大崎市介護保険特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  },
+  {
+   "id": "r8-tei3-item-22",
+   "session_id": "r8-tei3",
+   "number_label": "議案第123号",
+   "kind": "議案",
+   "title": "令和8年度大崎市水道事業会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 22
+  },
+  {
+   "id": "r8-tei3-item-23",
+   "session_id": "r8-tei3",
+   "number_label": "議案第124号",
+   "kind": "議案",
+   "title": "大崎市印鑑の登録及び証明に関する条例の一部を改正する等の条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 23
+  },
+  {
+   "id": "r8-tei3-item-24",
+   "session_id": "r8-tei3",
+   "number_label": "議案第125号",
+   "kind": "議案",
+   "title": "大崎市認可地縁団体印鑑条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 24
+  },
+  {
+   "id": "r8-tei3-item-25",
+   "session_id": "r8-tei3",
+   "number_label": "議案第126号",
+   "kind": "議案",
+   "title": "大崎市市税条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 25
+  },
+  {
+   "id": "r8-tei3-item-26",
+   "session_id": "r8-tei3",
+   "number_label": "議案第127号",
+   "kind": "議案",
+   "title": "大崎市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 26
+  },
+  {
+   "id": "r8-tei3-item-27",
+   "session_id": "r8-tei3",
+   "number_label": "議案第128号",
+   "kind": "議案",
+   "title": "色麻町外一市一ヶ村花川ダム管理組合規約の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 27
+  },
+  {
+   "id": "r8-tei3-item-28",
+   "session_id": "r8-tei3",
+   "number_label": "議案第129号",
+   "kind": "議案",
+   "title": "令和7年度大崎市一般会計及び特別会計歳入歳出決算認定について",
+   "result": "原案認定（賛成22：反対3）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 28
+  },
+  {
+   "id": "r8-tei3-item-29",
+   "session_id": "r8-tei3",
+   "number_label": "議案第130号",
+   "kind": "議案",
+   "title": "令和7年度大崎市水道事業会計決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 29
+  },
+  {
+   "id": "r8-tei3-item-30",
+   "session_id": "r8-tei3",
+   "number_label": "議案第131号",
+   "kind": "議案",
+   "title": "令和7年度大崎市下水道事業会計決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 30
+  },
+  {
+   "id": "r8-tei3-item-31",
+   "session_id": "r8-tei3",
+   "number_label": "議案第132号",
+   "kind": "議案",
+   "title": "令和7年度大崎市病院事業会計決算認定について",
+   "result": "原案認定",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 31
+  },
+  {
+   "id": "r8-tei3-item-32",
+   "session_id": "r8-tei3",
+   "number_label": "報告第17号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 32
+  },
+  {
+   "id": "r8-tei3-item-33",
+   "session_id": "r8-tei3",
+   "number_label": "議案第133号",
+   "kind": "議案",
+   "title": "危険鳥獣及び有害鳥獣被害防止対策の抜本的強化に関する意見書",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 33
+  },
+  {
+   "id": "r8-tei3-item-34",
+   "session_id": "r8-tei3",
+   "number_label": "議案第134号",
+   "kind": "議案",
+   "title": "日本政府に核兵器禁止条約の参加・調印・批准を求める意見書",
+   "result": "否決（賛成5：反対21）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html",
+   "source_is_pdf": false,
+   "sort_order": 34
+  },
+  {
+   "id": "r8-tei3-item-35",
+   "session_id": "r8-tei3",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "都市計画道路稲葉小泉線工事及びJR塚目駅周辺整備事業による道路環境の変化等に合わせた公共交通体系の改善・構築を求める請願書",
+   "result": "不採択（賛成3：反対23）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21586.html",
+   "source_is_pdf": false,
+   "sort_order": 35
+  },
+  {
+   "id": "r8-rin2-item-1",
+   "session_id": "r8-rin2",
+   "number_label": "報告第18号",
+   "kind": "報告",
+   "title": "専決処分の報告について（工事請負契約の変更契約の締結について）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-rin2-item-2",
+   "session_id": "r8-rin2",
+   "number_label": "報告第19号",
+   "kind": "報告",
+   "title": "専決処分の報告について（工事請負契約の変更契約の締結について）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-rin2-item-3",
+   "session_id": "r8-rin2",
+   "number_label": "議案第135号",
+   "kind": "議案",
+   "title": "令和8年度大崎市一般会計補正予算（第10号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-rin2-item-4",
+   "session_id": "r8-rin2",
+   "number_label": "議案第136号",
+   "kind": "議案",
+   "title": "令和8年度大崎市夜間急患センター事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-rin2-item-5",
+   "session_id": "r8-rin2",
+   "number_label": "議案第137号",
+   "kind": "議案",
+   "title": "令和8年度大崎市日本語学校事業特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-rin2-item-6",
+   "session_id": "r8-rin2",
+   "number_label": "議案第138号",
+   "kind": "議案",
+   "title": "令和8年度大崎市国民健康保険特別会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-rin2-item-7",
+   "session_id": "r8-rin2",
+   "number_label": "議案第139号",
+   "kind": "議案",
+   "title": "令和8年度大崎市介護保険特別会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-rin2-item-8",
+   "session_id": "r8-rin2",
+   "number_label": "議案第140号",
+   "kind": "議案",
+   "title": "令和8年度大崎市水道事業会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-rin2-item-9",
+   "session_id": "r8-rin2",
+   "number_label": "議案第141号",
+   "kind": "議案",
+   "title": "令和8年度大崎市病院事業会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-rin2-item-10",
+   "session_id": "r8-rin2",
+   "number_label": "議案第142号",
+   "kind": "議案",
+   "title": "大崎市一般職の職員の給与に関する条例等の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-tei4-item-1",
+   "session_id": "r8-tei4",
+   "number_label": "報告第20号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "r8-tei4-item-2",
+   "session_id": "r8-tei4",
+   "number_label": "議案第143号",
+   "kind": "議案",
+   "title": "令和8年度大崎市一般会計補正予算（第11号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "r8-tei4-item-3",
+   "session_id": "r8-tei4",
+   "number_label": "議案第144号",
+   "kind": "議案",
+   "title": "令和8年度大崎市国民健康保険特別会計補正予算（第4号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "r8-tei4-item-4",
+   "session_id": "r8-tei4",
+   "number_label": "議案第145号",
+   "kind": "議案",
+   "title": "令和8年度大崎市後期高齢者医療特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "r8-tei4-item-5",
+   "session_id": "r8-tei4",
+   "number_label": "議案第146号",
+   "kind": "議案",
+   "title": "令和8年度大崎市介護保険特別会計補正予算（第4号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "r8-tei4-item-6",
+   "session_id": "r8-tei4",
+   "number_label": "議案第147号",
+   "kind": "議案",
+   "title": "令和8年度大崎市病院事業会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "r8-tei4-item-7",
+   "session_id": "r8-tei4",
+   "number_label": "議案第148号",
+   "kind": "議案",
+   "title": "大崎市宿泊税交付金基金条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "r8-tei4-item-8",
+   "session_id": "r8-tei4",
+   "number_label": "議案第149号",
+   "kind": "議案",
+   "title": "大崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "r8-tei4-item-9",
+   "session_id": "r8-tei4",
+   "number_label": "議案第150号",
+   "kind": "議案",
+   "title": "大崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "r8-tei4-item-10",
+   "session_id": "r8-tei4",
+   "number_label": "議案第151号",
+   "kind": "議案",
+   "title": "大崎市景観条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "r8-tei4-item-11",
+   "session_id": "r8-tei4",
+   "number_label": "議案第152号",
+   "kind": "議案",
+   "title": "大崎市企業立地促進条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "r8-tei4-item-12",
+   "session_id": "r8-tei4",
+   "number_label": "議案第153号",
+   "kind": "議案",
+   "title": "第3次大崎市総合計画基本構想及び基本計画について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "r8-tei4-item-13",
+   "session_id": "r8-tei4",
+   "number_label": "議案第154号",
+   "kind": "議案",
+   "title": "第3次大崎市産業振興計画について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "r8-tei4-item-14",
+   "session_id": "r8-tei4",
+   "number_label": "議案第155号",
+   "kind": "議案",
+   "title": "色麻町との定住自立圏の形成に関する協定の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "r8-tei4-item-15",
+   "session_id": "r8-tei4",
+   "number_label": "議案第156号",
+   "kind": "議案",
+   "title": "加美町との定住自立圏の形成に関する協定の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "r8-tei4-item-16",
+   "session_id": "r8-tei4",
+   "number_label": "議案第157号",
+   "kind": "議案",
+   "title": "涌谷町との定住自立圏の形成に関する協定の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "r8-tei4-item-17",
+   "session_id": "r8-tei4",
+   "number_label": "議案第158号",
+   "kind": "議案",
+   "title": "美里町との定住自立圏の形成に関する協定の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "r8-tei4-item-18",
+   "session_id": "r8-tei4",
+   "number_label": "議案第159号",
+   "kind": "議案",
+   "title": "字の区域を新たに画することについて",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "r8-tei4-item-19",
+   "session_id": "r8-tei4",
+   "number_label": "議案第160号",
+   "kind": "議案",
+   "title": "市道の路線の廃止及び認定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "r8-tei4-item-20",
+   "session_id": "r8-tei4",
+   "number_label": "議案第161号",
+   "kind": "議案",
+   "title": "令和8年度大崎市一般会計補正予算（第12号）",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "r8-tei4-item-21",
+   "session_id": "r8-tei4",
+   "number_label": "議案第162号",
+   "kind": "議案",
+   "title": "大崎市議会の個人情報の保護に関する条例の一部を改正する条例",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "r8-rin1-item-1",
+   "level": "normal",
+   "summary": "報告第3号「専決処分の報告について（交通事故に係る和解及び損害賠償の額を定めることについて）」。結果は議決なし（報告）です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた報告第3号「専決処分の報告について（交通事故に係る和解及び損害賠償の額を定めることについて）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-2",
+   "level": "normal",
+   "summary": "報告第4号「専決処分の報告について（工事請負契約の変更契約の締結について）」。結果は議決なし（報告）です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた報告第4号「専決処分の報告について（工事請負契約の変更契約の締結について）」です。結果は議決なし（報告）です。古川第四小学校校舎大規模改造工事（建築）の変更契約で、総額5億2,934万8,600円とするものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-3",
+   "level": "normal",
+   "summary": "議案第52号「専決処分の承認を求めることについて（令和7年度大崎市病院事業会計補正予算（第5号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第52号「専決処分の承認を求めることについて（令和7年度大崎市病院事業会計補正予算（第5号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-4",
+   "level": "normal",
+   "summary": "議案第53号「専決処分の承認を求めることについて（令和7年度大崎市一般会計補正予算（第12号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第53号「専決処分の承認を求めることについて（令和7年度大崎市一般会計補正予算（第12号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-5",
+   "level": "normal",
+   "summary": "議案第54号「専決処分の承認を求めることについて（令和7年度大崎市市有林事業特別会計補正予算（第1号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第54号「専決処分の承認を求めることについて（令和7年度大崎市市有林事業特別会計補正予算（第1号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-6",
+   "level": "normal",
+   "summary": "議案第55号「専決処分の承認を求めることについて（令和7年度大崎市奨学資金貸与事業特別会計補正予算（第2号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第55号「専決処分の承認を求めることについて（令和7年度大崎市奨学資金貸与事業特別会計補正予算（第2号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-7",
+   "level": "normal",
+   "summary": "議案第56号「専決処分の承認を求めることについて（令和7年度大崎市後期高齢者医療特別会計補正予算（第3号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第56号「専決処分の承認を求めることについて（令和7年度大崎市後期高齢者医療特別会計補正予算（第3号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-8",
+   "level": "normal",
+   "summary": "議案第57号「専決処分の承認を求めることについて（令和7年度大崎市介護保険特別会計補正予算（第5号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第57号「専決処分の承認を求めることについて（令和7年度大崎市介護保険特別会計補正予算（第5号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-9",
+   "level": "normal",
+   "summary": "議案第58号「専決処分の承認を求めることについて（令和7年度大崎市水道事業会計補正予算（第4号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第58号「専決処分の承認を求めることについて（令和7年度大崎市水道事業会計補正予算（第4号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-10",
+   "level": "normal",
+   "summary": "議案第59号「専決処分の承認を求めることについて（令和7年度大崎市下水道事業会計補正予算（第3号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第59号「専決処分の承認を求めることについて（令和7年度大崎市下水道事業会計補正予算（第3号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-11",
+   "level": "normal",
+   "summary": "議案第60号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第2号））」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第60号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第2号））」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-12",
+   "level": "normal",
+   "summary": "議案第61号「専決処分の承認を求めることについて（大崎市市税条例等の一部を改正する条例）」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第61号「専決処分の承認を求めることについて（大崎市市税条例等の一部を改正する条例）」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-13",
+   "level": "normal",
+   "summary": "議案第62号「専決処分の承認を求めることについて（大崎市都市計画税条例の一部を改正する条例）」。結果は原案承認です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第62号「専決処分の承認を求めることについて（大崎市都市計画税条例の一部を改正する条例）」です。結果は原案承認です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-14",
+   "level": "normal",
+   "summary": "議案第63号「監査委員の選任について」。結果は原案同意です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第63号「監査委員の選任について」です。結果は原案同意です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-15",
+   "level": "normal",
+   "summary": "議案第64号「工事請負契約の変更契約の締結について」。結果は原案可決です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第64号「工事請負契約の変更契約の締結について」です。結果は原案可決です。大崎市市民プール大規模改修工事（建築）で、屋根鉄骨部材の腐食改修などにより1,395万5,700円を追加し総額3億917万2,600円とするものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-16",
+   "level": "normal",
+   "summary": "議案第65号「工事請負契約の変更契約の締結について」。結果は原案可決です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第65号「工事請負契約の変更契約の締結について」です。結果は原案可決です。大崎市市民プール大規模改修工事（機械）で、幼児プール用ろ過設備の更新などにより1,614万300円を追加し総額2億7,519万300円とするものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-rin1-item-17",
+   "level": "normal",
+   "summary": "議案第66号「工事施行協定の締結について」。結果は原案可決です。",
+   "body": "令和8年第1回大崎市議会臨時会（5月）で扱われた議案第66号「工事施行協定の締結について」です。結果は原案可決です。東北本線田尻・瀬峰間貝ノ堀こ線橋耐震補強補修工事の令和8年度分の協定を東日本旅客鉄道株式会社と締結するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22367.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-1",
+   "level": "normal",
+   "summary": "報告第5号「令和7年度大崎市一般会計繰越明許費繰越計算書」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた報告第5号「令和7年度大崎市一般会計繰越明許費繰越計算書」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-2",
+   "level": "normal",
+   "summary": "報告第6号「令和7年度大崎市一般会計事故繰越し繰越計算書」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた報告第6号「令和7年度大崎市一般会計事故繰越し繰越計算書」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-3",
+   "level": "normal",
+   "summary": "報告第7号「令和7年度大崎市水道事業会計予算繰越計算書」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた報告第7号「令和7年度大崎市水道事業会計予算繰越計算書」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-4",
+   "level": "normal",
+   "summary": "報告第8号「令和7年度大崎市水道事業会計継続費繰越計算書」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた報告第8号「令和7年度大崎市水道事業会計継続費繰越計算書」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-5",
+   "level": "normal",
+   "summary": "報告第9号「令和7年度大崎市下水道事業会計予算繰越計算書」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた報告第9号「令和7年度大崎市下水道事業会計予算繰越計算書」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-6",
+   "level": "normal",
+   "summary": "報告第10号「令和7年度大崎市病院事業会計予算繰越計算書」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた報告第10号「令和7年度大崎市病院事業会計予算繰越計算書」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-7",
+   "level": "normal",
+   "summary": "報告第11号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた報告第11号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-8",
+   "level": "normal",
+   "summary": "議案第67号「教育委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第67号「教育委員会委員の任命について」です。結果は原案同意です。一條美奈氏を任命するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-9",
+   "level": "normal",
+   "summary": "議案第68号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第68号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-10",
+   "level": "normal",
+   "summary": "議案第69号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第69号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-11",
+   "level": "normal",
+   "summary": "議案第70号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第70号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-12",
+   "level": "normal",
+   "summary": "議案第71号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第71号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-13",
+   "level": "normal",
+   "summary": "議案第72号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第72号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-14",
+   "level": "normal",
+   "summary": "議案第73号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第73号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-15",
+   "level": "normal",
+   "summary": "議案第74号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第74号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-16",
+   "level": "normal",
+   "summary": "議案第75号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第75号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-17",
+   "level": "normal",
+   "summary": "議案第76号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第76号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-18",
+   "level": "normal",
+   "summary": "議案第77号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第77号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-19",
+   "level": "normal",
+   "summary": "議案第78号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第78号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-20",
+   "level": "normal",
+   "summary": "議案第79号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第79号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-21",
+   "level": "normal",
+   "summary": "議案第80号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第80号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-22",
+   "level": "normal",
+   "summary": "議案第81号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第81号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-23",
+   "level": "normal",
+   "summary": "議案第82号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第82号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-24",
+   "level": "normal",
+   "summary": "議案第83号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第83号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-25",
+   "level": "normal",
+   "summary": "議案第84号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第84号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-26",
+   "level": "normal",
+   "summary": "議案第85号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第85号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-27",
+   "level": "normal",
+   "summary": "議案第86号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第86号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-28",
+   "level": "normal",
+   "summary": "議案第87号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第87号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-29",
+   "level": "normal",
+   "summary": "議案第88号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第88号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-30",
+   "level": "normal",
+   "summary": "議案第89号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第89号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-31",
+   "level": "normal",
+   "summary": "議案第90号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第90号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-32",
+   "level": "normal",
+   "summary": "議案第91号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第91号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-33",
+   "level": "normal",
+   "summary": "議案第92号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第92号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-34",
+   "level": "normal",
+   "summary": "議案第93号「大崎市農業委員会委員の任命について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第93号「大崎市農業委員会委員の任命について」です。結果は原案同意です。任期満了に伴う農業委員会委員の任命同意の一つです。被任命者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-35",
+   "level": "normal",
+   "summary": "議案第94号「令和8年度大崎市一般会計補正予算（第3号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第94号「令和8年度大崎市一般会計補正予算（第3号）」です。結果は原案可決です。生活扶助基準改定に関する最高裁判決を踏まえた生活保護費の追加給付、熊対策の放任果樹伐採、志田地区公民館移転に伴う改修などを計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-36",
+   "level": "normal",
+   "summary": "議案第95号「令和8年度大崎市国民健康保険特別会計補正予算（第1号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第95号「令和8年度大崎市国民健康保険特別会計補正予算（第1号）」です。結果は原案可決です。子ども・子育て支援金制度創設に伴い宮城県へ納付する事業費納付金を計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-37",
+   "level": "normal",
+   "summary": "議案第96号「令和8年度大崎市介護保険特別会計補正予算（第1号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第96号「令和8年度大崎市介護保険特別会計補正予算（第1号）」です。結果は原案可決です。年金額改定に伴う介護保険料等システム改修費を計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-38",
+   "level": "normal",
+   "summary": "議案第97号「大崎市行政手続条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第97号「大崎市行政手続条例の一部を改正する条例」です。結果は原案可決です。行政手続法改正に伴い、所在不明者への公示通知の規定などを設けるものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-39",
+   "level": "normal",
+   "summary": "議案第98号「大崎市国民健康保険税条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第98号「大崎市国民健康保険税条例の一部を改正する条例」です。結果は原案可決です。子ども・子育て支援納付金課税額の新設、課税限度額の引き上げなどを行うものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-40",
+   "level": "normal",
+   "summary": "議案第99号「大崎市介護保険条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第99号「大崎市介護保険条例の一部を改正する条例」です。結果は原案可決です。いわゆる「みなし課税者」がいる世帯の保険料減免措置を新たに規定するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-41",
+   "level": "normal",
+   "summary": "議案第100号「大崎市古川カントリーエレベーター条例を廃止する条例」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第100号「大崎市古川カントリーエレベーター条例を廃止する条例」です。結果は原案可決です。古川カントリーエレベーターを公の施設として廃止するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-42",
+   "level": "normal",
+   "summary": "議案第101号「財産の処分について」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第101号「財産の処分について」です。結果は原案可決です。古川カントリーエレベーターを古川農業協同組合へ売却するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-43",
+   "level": "normal",
+   "summary": "議案第102号「財産の取得について」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第102号「財産の取得について」です。結果は原案可決です。小中学校等情報端末機器一式を「みやぎGIGAスクール共同事業体」から購入するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-44",
+   "level": "normal",
+   "summary": "議案第103号「和解について」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第103号「和解について」です。結果は原案可決です。福島第一原子力発電所事故の被害対策経費1,429万6,797円について、原子力損害賠償紛争解決センターの和解案に基づき和解するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-45",
+   "level": "normal",
+   "summary": "議案第104号「指定管理者の指定期間の変更について」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第104号「指定管理者の指定期間の変更について」です。結果は原案可決です。古川カントリーエレベーターの財産処分に伴い指定期間の終期を繰り上げるものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-46",
+   "level": "normal",
+   "summary": "議案第105号「副市長の選任について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第105号「副市長の選任について」です。結果は原案同意です。赤間幸人氏を選任するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-47",
+   "level": "normal",
+   "summary": "議案第106号「監査委員の選任について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第106号「監査委員の選任について」です。結果は原案同意です。門脇喜典氏を引き続き選任するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-48",
+   "level": "normal",
+   "summary": "議案第107号「監査委員の選任について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第107号「監査委員の選任について」です。結果は原案同意です。千葉裕子氏を選任するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-49",
+   "level": "normal",
+   "summary": "議案第108号「固定資産評価員の選任について」。結果は原案同意です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第108号「固定資産評価員の選任について」です。結果は原案同意です。赤間幸人氏を選任するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-50",
+   "level": "normal",
+   "summary": "議案第109号「令和8年度大崎市一般会計補正予算(第4号)について」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第109号「令和8年度大崎市一般会計補正予算(第4号)について」です。結果は原案可決です。物価高騰対応重点支援地方創生臨時交付金の追加交付を活用した物価高対策経費を計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-51",
+   "level": "normal",
+   "summary": "議案第110号「大崎市議会会議規則の一部を改正する規則」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第110号「大崎市議会会議規則の一部を改正する規則」です。結果は原案可決です。合併20周年記念誌編さん委員会を設置するための改正です。委員会提出です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei2-item-52",
+   "level": "normal",
+   "summary": "議案第111号「持続可能な介護保険制度の構築を求める意見書」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会定例会（6月）で扱われた議案第111号「持続可能な介護保険制度の構築を求める意見書」です。結果は原案可決です。介護報酬の更なる一律引き下げを行わないことなど7事項を国に要望する意見書です。委員会提出です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22492.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-1",
+   "level": "normal",
+   "summary": "報告第12号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」。結果は議決なし（報告）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた報告第12号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-2",
+   "level": "normal",
+   "summary": "報告第13号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」。結果は議決なし（報告）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた報告第13号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-3",
+   "level": "normal",
+   "summary": "報告第14号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」。結果は議決なし（報告）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた報告第14号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-4",
+   "level": "normal",
+   "summary": "報告第15号「令和7年度大崎市健全化判断比率」。結果は議決なし（報告）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた報告第15号「令和7年度大崎市健全化判断比率」です。結果は議決なし（報告）です。実質公債費比率8.1％、将来負担比率85.8％で、実質赤字比率・連結実質赤字比率は算定対象の赤字がなかったと報告するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-5",
+   "level": "normal",
+   "summary": "報告第16号「令和7年度大崎市公営企業の資金不足比率」。結果は議決なし（報告）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた報告第16号「令和7年度大崎市公営企業の資金不足比率」です。結果は議決なし（報告）です。すべての公営企業会計で資金不足が生じていないと報告するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-6",
+   "level": "normal",
+   "summary": "諮問第3号「人権擁護委員の候補者の推薦について」。結果は原案同意です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた諮問第3号「人権擁護委員の候補者の推薦について」です。結果は原案同意です。候補者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-7",
+   "level": "normal",
+   "summary": "諮問第4号「人権擁護委員の候補者の推薦について」。結果は原案同意です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた諮問第4号「人権擁護委員の候補者の推薦について」です。結果は原案同意です。候補者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-8",
+   "level": "normal",
+   "summary": "諮問第5号「人権擁護委員の候補者の推薦について」。結果は原案同意です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた諮問第5号「人権擁護委員の候補者の推薦について」です。結果は原案同意です。候補者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-9",
+   "level": "normal",
+   "summary": "諮問第6号「人権擁護委員の候補者の推薦について」。結果は原案同意です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた諮問第6号「人権擁護委員の候補者の推薦について」です。結果は原案同意です。候補者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-10",
+   "level": "normal",
+   "summary": "諮問第7号「人権擁護委員の候補者の推薦について」。結果は原案同意です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた諮問第7号「人権擁護委員の候補者の推薦について」です。結果は原案同意です。候補者の氏名は公式議案一覧に掲載されていないため、ここでは示していません。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-11",
+   "level": "normal",
+   "summary": "議案第112号「専決処分の承認を求めることについて（令和8年度大崎市病院事業会計補正予算（第1号））」。結果は原案承認です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第112号「専決処分の承認を求めることについて（令和8年度大崎市病院事業会計補正予算（第1号））」です。結果は原案承認です。損害賠償請求訴訟の弁護士費用の債務負担行為を計上したものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-12",
+   "level": "normal",
+   "summary": "議案第113号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第5号））」。結果は原案承認です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第113号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第5号））」です。結果は原案承認です。令和8年7月12日・26日の大雨の災害対応経費を計上したものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-13",
+   "level": "normal",
+   "summary": "議案第114号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第6号））」。結果は原案承認です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第114号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第6号））」です。結果は原案承認です。令和8年8月1日から2日の大雨の災害対応経費を計上したものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-14",
+   "level": "normal",
+   "summary": "議案第115号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第7号））」。結果は原案承認です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第115号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第7号））」です。結果は原案承認です。市有林事業の消費税の修正申告・納付に係る経費を計上したものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-15",
+   "level": "normal",
+   "summary": "議案第116号「専決処分の承認を求めることについて（令和8年度大崎市市有林事業特別会計補正予算（第1号））」。結果は原案承認です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第116号「専決処分の承認を求めることについて（令和8年度大崎市市有林事業特別会計補正予算（第1号））」です。結果は原案承認です。市有林事業の消費税の修正申告・納付に係る経費を計上したものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-16",
+   "level": "normal",
+   "summary": "議案第117号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第8号））」。結果は原案承認です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第117号「専決処分の承認を求めることについて（令和8年度大崎市一般会計補正予算（第8号））」です。結果は原案承認です。宮城県市町村振興総合補助金の返還金等を計上したものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-17",
+   "level": "normal",
+   "summary": "議案第118号「令和8年度大崎市一般会計補正予算（第9号）」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第118号「令和8年度大崎市一般会計補正予算（第9号）」です。結果は原案可決です。大崎未来塾、障害者移動支援、地域農業構造転換支援、観光施設整備、道路橋りょう維持補修などを計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-18",
+   "level": "normal",
+   "summary": "議案第119号「令和8年度大崎市日本語学校事業特別会計補正予算（第1号）」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第119号「令和8年度大崎市日本語学校事業特別会計補正予算（第1号）」です。結果は原案可決です。学生数に応じた授業料・入学金等の歳入補正と施設管理用備品購入費を計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-19",
+   "level": "normal",
+   "summary": "議案第120号「令和8年度大崎市国民健康保険特別会計補正予算（第2号）」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第120号「令和8年度大崎市国民健康保険特別会計補正予算（第2号）」です。結果は原案可決です。前年度事業の財源確定に伴う精算金などを計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-20",
+   "level": "normal",
+   "summary": "議案第121号「令和8年度大崎市後期高齢者医療特別会計補正予算（第1号）」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第121号「令和8年度大崎市後期高齢者医療特別会計補正予算（第1号）」です。結果は原案可決です。前年度事業の財源確定に伴う精算金などを計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-21",
+   "level": "normal",
+   "summary": "議案第122号「令和8年度大崎市介護保険特別会計補正予算（第2号）」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第122号「令和8年度大崎市介護保険特別会計補正予算（第2号）」です。結果は原案可決です。前年度事業の財源確定に伴う精算金などを計上するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-22",
+   "level": "normal",
+   "summary": "議案第123号「令和8年度大崎市水道事業会計補正予算（第1号）」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第123号「令和8年度大崎市水道事業会計補正予算（第1号）」です。結果は原案可決です。資本的収入及び支出を減額補正し、継続費の年度と年割額を改めるものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-23",
+   "level": "normal",
+   "summary": "議案第124号「大崎市印鑑の登録及び証明に関する条例の一部を改正する等の条例」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第124号「大崎市印鑑の登録及び証明に関する条例の一部を改正する等の条例」です。結果は原案可決です。住民基本台帳カードの有効期間満了に伴う条例改正と廃止を行うものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-24",
+   "level": "normal",
+   "summary": "議案第125号「大崎市認可地縁団体印鑑条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第125号「大崎市認可地縁団体印鑑条例の一部を改正する条例」です。結果は原案可決です。地方自治法施行規則改正に伴う引用条項のずれに対応するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-25",
+   "level": "normal",
+   "summary": "議案第126号「大崎市市税条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第126号「大崎市市税条例の一部を改正する条例」です。結果は原案可決です。控除特例の対象期間延長、固定資産税免税点の変更、特定暗号資産に係る市民税課税の特例新設などを行うものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-26",
+   "level": "normal",
+   "summary": "議案第127号「大崎市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第127号「大崎市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」です。結果は原案可決です。不均一課税の対象期間を延長し対象償却資産を明確化するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-27",
+   "level": "normal",
+   "summary": "議案第128号「色麻町外一市一ヶ村花川ダム管理組合規約の変更について」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第128号「色麻町外一市一ヶ村花川ダム管理組合規約の変更について」です。結果は原案可決です。花川ダムの用途を貯砂ダムに変更するため組合規約を変更するものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-28",
+   "level": "normal",
+   "summary": "議案第129号「令和7年度大崎市一般会計及び特別会計歳入歳出決算認定について」。結果は原案認定（賛成22：反対3）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第129号「令和7年度大崎市一般会計及び特別会計歳入歳出決算認定について」です。結果は原案認定（賛成22：反対3）です。議員別賛否が公式サイトで公表されており、反対は鎌内克美・遊佐辰雄・木内知子の3人でした。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-29",
+   "level": "normal",
+   "summary": "議案第130号「令和7年度大崎市水道事業会計決算認定について」。結果は原案認定です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第130号「令和7年度大崎市水道事業会計決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-30",
+   "level": "normal",
+   "summary": "議案第131号「令和7年度大崎市下水道事業会計決算認定について」。結果は原案認定です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第131号「令和7年度大崎市下水道事業会計決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-31",
+   "level": "normal",
+   "summary": "議案第132号「令和7年度大崎市病院事業会計決算認定について」。結果は原案認定です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第132号「令和7年度大崎市病院事業会計決算認定について」です。結果は原案認定です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-32",
+   "level": "normal",
+   "summary": "報告第17号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」。結果は議決なし（報告）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた報告第17号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-33",
+   "level": "normal",
+   "summary": "議案第133号「危険鳥獣及び有害鳥獣被害防止対策の抜本的強化に関する意見書」。結果は原案可決です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第133号「危険鳥獣及び有害鳥獣被害防止対策の抜本的強化に関する意見書」です。結果は原案可決です。クマをはじめとする危険鳥獣・有害鳥獣被害への国の抜本的対策を要望する意見書です。委員会提出です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-34",
+   "level": "normal",
+   "summary": "議案第134号「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書」。結果は否決（賛成5：反対21）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた議案第134号「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書」です。結果は否決（賛成5：反対21）です。議員提出の意見書で、賛成は菅原智宏・鎌内克美・小玉仁志・遊佐辰雄・木内知子の5人でした。議員別賛否が公式サイトで公表されています。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/22927.html"
+  },
+  {
+   "bill_id": "r8-tei3-item-35",
+   "level": "normal",
+   "summary": "請願第1号「都市計画道路稲葉小泉線工事及びJR塚目駅周辺整備事業による道路環境の変化等に合わせた公共交通体系の改善・構築を求める請願書」。結果は不採択（賛成3：反対23）です。",
+   "body": "令和8年第3回大崎市議会定例会（9月）で扱われた請願第1号「都市計画道路稲葉小泉線工事及びJR塚目駅周辺整備事業による道路環境の変化等に合わせた公共交通体系の改善・構築を求める請願書」です。結果は不採択（賛成3：反対23）です。令和8年6月18日に総務常任委員会へ付託され、9月8日に不採択と決まりました。賛成は山口壽・遊佐辰雄・木内知子の3人で、議員別賛否が公式サイトで公表されています。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21586.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-1",
+   "level": "normal",
+   "summary": "報告第18号「専決処分の報告について（工事請負契約の変更契約の締結について）」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた報告第18号「専決処分の報告について（工事請負契約の変更契約の締結について）」です。結果は議決なし（報告）です。市民プール大規模改修工事（建築）の変更契約で、総額3億1,241万7,600円とするものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-2",
+   "level": "normal",
+   "summary": "報告第19号「専決処分の報告について（工事請負契約の変更契約の締結について）」。結果は議決なし（報告）です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた報告第19号「専決処分の報告について（工事請負契約の変更契約の締結について）」です。結果は議決なし（報告）です。市民プール大規模改修工事（機械）の変更契約で、総額2億7,973万4,400円とするものです。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-3",
+   "level": "normal",
+   "summary": "議案第135号「令和8年度大崎市一般会計補正予算（第10号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第135号「令和8年度大崎市一般会計補正予算（第10号）」です。結果は原案可決です。国の給与法改正や人事異動等による人件費調整の補正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-4",
+   "level": "normal",
+   "summary": "議案第136号「令和8年度大崎市夜間急患センター事業特別会計補正予算（第1号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第136号「令和8年度大崎市夜間急患センター事業特別会計補正予算（第1号）」です。結果は原案可決です。国の給与法改正や人事異動等による人件費調整の補正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-5",
+   "level": "normal",
+   "summary": "議案第137号「令和8年度大崎市日本語学校事業特別会計補正予算（第2号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第137号「令和8年度大崎市日本語学校事業特別会計補正予算（第2号）」です。結果は原案可決です。国の給与法改正や人事異動等による人件費調整の補正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-6",
+   "level": "normal",
+   "summary": "議案第138号「令和8年度大崎市国民健康保険特別会計補正予算（第3号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第138号「令和8年度大崎市国民健康保険特別会計補正予算（第3号）」です。結果は原案可決です。国の給与法改正や人事異動等による人件費調整の補正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-7",
+   "level": "normal",
+   "summary": "議案第139号「令和8年度大崎市介護保険特別会計補正予算（第3号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第139号「令和8年度大崎市介護保険特別会計補正予算（第3号）」です。結果は原案可決です。国の給与法改正や人事異動等による人件費調整の補正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-8",
+   "level": "normal",
+   "summary": "議案第140号「令和8年度大崎市水道事業会計補正予算（第2号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第140号「令和8年度大崎市水道事業会計補正予算（第2号）」です。結果は原案可決です。国の給与法改正や人事異動等による人件費調整の補正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-9",
+   "level": "normal",
+   "summary": "議案第141号「令和8年度大崎市病院事業会計補正予算（第2号）」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第141号「令和8年度大崎市病院事業会計補正予算（第2号）」です。結果は原案可決です。国の給与法改正や人事異動等による人件費調整の補正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-rin2-item-10",
+   "level": "normal",
+   "summary": "議案第142号「大崎市一般職の職員の給与に関する条例等の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第2回大崎市議会臨時会（11月）で扱われた議案第142号「大崎市一般職の職員の給与に関する条例等の一部を改正する条例」です。結果は原案可決です。令和8年人事院勧告に伴う関係条例の改正です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23219.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-1",
+   "level": "normal",
+   "summary": "報告第20号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」。結果は議決なし（報告）です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた報告第20号「専決処分の報告について（公の営造物の管理の瑕疵に係る和解及び損害賠償の額を定めることについて）」です。結果は議決なし（報告）です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-2",
+   "level": "normal",
+   "summary": "議案第143号「令和8年度大崎市一般会計補正予算（第11号）」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第143号「令和8年度大崎市一般会計補正予算（第11号）」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-3",
+   "level": "normal",
+   "summary": "議案第144号「令和8年度大崎市国民健康保険特別会計補正予算（第4号）」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第144号「令和8年度大崎市国民健康保険特別会計補正予算（第4号）」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-4",
+   "level": "normal",
+   "summary": "議案第145号「令和8年度大崎市後期高齢者医療特別会計補正予算（第2号）」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第145号「令和8年度大崎市後期高齢者医療特別会計補正予算（第2号）」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-5",
+   "level": "normal",
+   "summary": "議案第146号「令和8年度大崎市介護保険特別会計補正予算（第4号）」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第146号「令和8年度大崎市介護保険特別会計補正予算（第4号）」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-6",
+   "level": "normal",
+   "summary": "議案第147号「令和8年度大崎市病院事業会計補正予算（第3号）」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第147号「令和8年度大崎市病院事業会計補正予算（第3号）」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-7",
+   "level": "normal",
+   "summary": "議案第148号「大崎市宿泊税交付金基金条例」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第148号「大崎市宿泊税交付金基金条例」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-8",
+   "level": "normal",
+   "summary": "議案第149号「大崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第149号「大崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-9",
+   "level": "normal",
+   "summary": "議案第150号「大崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第150号「大崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-10",
+   "level": "normal",
+   "summary": "議案第151号「大崎市景観条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第151号「大崎市景観条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-11",
+   "level": "normal",
+   "summary": "議案第152号「大崎市企業立地促進条例の一部を改正する条例」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第152号「大崎市企業立地促進条例の一部を改正する条例」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-12",
+   "level": "normal",
+   "summary": "議案第153号「第3次大崎市総合計画基本構想及び基本計画について」。結果は結果は公式サイトで未公表です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第153号「第3次大崎市総合計画基本構想及び基本計画について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-13",
+   "level": "normal",
+   "summary": "議案第154号「第3次大崎市産業振興計画について」。結果は結果は公式サイトで未公表です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第154号「第3次大崎市産業振興計画について」です。結果は結果は公式サイトで未公表です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-14",
+   "level": "normal",
+   "summary": "議案第155号「色麻町との定住自立圏の形成に関する協定の変更について」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第155号「色麻町との定住自立圏の形成に関する協定の変更について」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-15",
+   "level": "normal",
+   "summary": "議案第156号「加美町との定住自立圏の形成に関する協定の変更について」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第156号「加美町との定住自立圏の形成に関する協定の変更について」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-16",
+   "level": "normal",
+   "summary": "議案第157号「涌谷町との定住自立圏の形成に関する協定の変更について」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第157号「涌谷町との定住自立圏の形成に関する協定の変更について」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-17",
+   "level": "normal",
+   "summary": "議案第158号「美里町との定住自立圏の形成に関する協定の変更について」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第158号「美里町との定住自立圏の形成に関する協定の変更について」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-18",
+   "level": "normal",
+   "summary": "議案第159号「字の区域を新たに画することについて」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第159号「字の区域を新たに画することについて」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-19",
+   "level": "normal",
+   "summary": "議案第160号「市道の路線の廃止及び認定について」。結果は原案可決です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第160号「市道の路線の廃止及び認定について」です。結果は原案可決です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-20",
+   "level": "normal",
+   "summary": "議案第161号「令和8年度大崎市一般会計補正予算（第12号）」。結果は結果は公式サイトで未公表です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第161号「令和8年度大崎市一般会計補正予算（第12号）」です。結果は結果は公式サイトで未公表です。12月23日提出の追加議案です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  },
+  {
+   "bill_id": "r8-tei4-item-21",
+   "level": "normal",
+   "summary": "議案第162号「大崎市議会の個人情報の保護に関する条例の一部を改正する条例」。結果は結果は公式サイトで未公表です。",
+   "body": "令和8年第4回大崎市議会定例会（12月）で扱われた議案第162号「大崎市議会の個人情報の保護に関する条例の一部を改正する条例」です。結果は結果は公式サイトで未公表です。委員会提出で、12月23日提出です。詳しい審議の経過は公式の会議録で確認できます。",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/7/reiwa6shingi_2/23255.html"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-tei2",
+   "member_name": "荒井 純",
+   "faction": "志創会",
+   "topics": [
+    "障がい児・者とその家族を支える施策について",
+    "農業経営の安定化について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "富田 堅治",
+   "faction": "創清会",
+   "topics": [
+    "ふるさと納税推進事業について",
+    "就職促進奨学金返還支援事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "佐藤 仁一郎",
+   "faction": "創清会",
+   "topics": [
+    "施政方針で掲げられた「人を育てる」取組における「大崎未来塾」の開設について",
+    "施政方針で掲げられた「産業を育てる」取組における企業立地の推進について",
+    "施政方針で掲げられた「安心を育てる」取組における地域を守る流域治水の推進策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "法華 栄喜",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "人口減少対策と若者・子育て支援について",
+    "地域自治組織運営の持続可能性について",
+    "伝統芸能の継承と文化交流の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "遠藤 彰",
+   "faction": "公明党",
+   "topics": [
+    "酷暑から高齢者を守る包括的な熱中症対策について",
+    "介護提供体制の確保について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "石田 政博",
+   "faction": "創清会",
+   "topics": [
+    "施政方針の所信について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "平野 洋子",
+   "faction": "希望の会",
+   "topics": [
+    "合併20年を迎えた市民意識と地域の個性を生かしたまちづくりについて",
+    "方言や食文化を始めとする地域文化の継承について",
+    "「大崎」という地域名の価値向上と魅力発信について",
+    "移住者・定住者の視点を生かした地域づくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "伊勢 健一",
+   "faction": "大地",
+   "topics": [
+    "鳥獣被害対策について",
+    "大崎市産食材の輸出の現状と今後の展開について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "小嶋 匡晴",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "宮城県宿泊税について",
+    "施政方針について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "五島 啓太",
+   "faction": "志創会",
+   "topics": [
+    "子どもたちの遊び場確保と公共施設の有効活用について",
+    "動物愛護の推進と市民協働について",
+    "ジビエ事業の市民周知と発信強化について",
+    "公式LINEを活用した防災体制の強化と登録者数の拡大について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "遊佐 辰雄",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "介護保険法改定案の影響について",
+    "鳴子温泉の観光振興について",
+    "鳥獣被害対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "木内 知子",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "中学校の給食費無償化実現に向けて",
+    "補聴器購入助成制度を含む「聴こえくっきり事業」の推進について",
+    "松山公民館のエレベーター設置について",
+    "鹿島台公民館の建て替えについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "山田 匡身",
+   "faction": "公明党",
+   "topics": [
+    "「未来につなげる大崎を」の実現に向けた取組について",
+    "関係人口の創出・拡大について",
+    "地域医療提供体制の持続的な展開について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "加川 康子",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "人口減少社会における持続可能な市政運営について",
+    "住み続けたい、帰ってきたいと思える大崎について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "結城 豊",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "今後の公共交通見直しについて",
+    "鉱害対策事業でつくられた、揚水施設の一部破損への大崎市の対応について",
+    "三本木県有地の利活用について",
+    "大雨時の車の避難場所確保について",
+    "道路から落下事故のあった危険な側溝への手当てについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "後藤 錦信",
+   "faction": "大地",
+   "topics": [
+    "選挙公約と施政方針について",
+    "第3次大崎市総合計画の策定について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "木村 和彦",
+   "faction": "希望の会",
+   "topics": [
+    "少子化対策と子育て支援の方向性について",
+    "敬老事業について",
+    "公共施設の使用料金について",
+    "高齢者世帯の冷房設備助成について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 17
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "山口 壽",
+   "faction": "希望の会",
+   "topics": [
+    "大崎市合併20年これからの農業振興について",
+    "大崎市合併20年これからの道路整備について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 18
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "八木 吉夫",
+   "faction": "改新クラブ",
+   "topics": [
+    "施政方針について",
+    "人口減少と少子高齢化対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 19
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "小玉 仁志",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "新たな大崎市産業政策の方向性について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 20
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "早坂 憂",
+   "faction": "志創会",
+   "topics": [
+    "世界農業遺産「大崎耕土」の活用について",
+    "不登校対策と人材育成について",
+    "診療報酬・介護報酬同時改定について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 21
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "鎌内 克美",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "さくら保育園の建て替えについて",
+    "子どものインフルエンザワクチン予防接種無料化について",
+    "身元保証制度の実現に向けて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 22
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "菅原 智宏",
+   "faction": "改新クラブ",
+   "topics": [
+    "未来ある農産業への取組について",
+    "動物愛護と地域犬猫活動の推進について",
+    "高校生の通学支援の充実について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 23
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "山口 文博",
+   "faction": "改新クラブ",
+   "topics": [
+    "大崎市が抱える農業の現状と課題について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 24
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "高橋 雅博",
+   "faction": "大地",
+   "topics": [
+    "「未来につなげる大崎をみんなで育てていく」中島市長の掲げる施政方針について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 25
+  },
+  {
+   "session_id": "r8-tei2",
+   "member_name": "川合 明弘",
+   "faction": "大地",
+   "topics": [
+    "部活動地域展開推進事業について",
+    "北朝鮮による日本人拉致問題に対する本市の対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8-2ippan.pdf",
+   "sort_order": 26
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "佐藤 仁一郎",
+   "faction": "創清会",
+   "topics": [
+    "鳥獣被害対策のさらなる推進策について",
+    "多面的機能支払交付金事業への取組支援について",
+    "総合支所職員人数の基本的配置状況について",
+    "本市の人口減少対策及び企業の人材確保支援策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "八木 吉夫",
+   "faction": "改新クラブ",
+   "topics": [
+    "不登校問題について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "荒井 純",
+   "faction": "志創会",
+   "topics": [
+    "誰一人取り残さない防災について",
+    "障がいのある人の雇用促進と地域共生について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "小玉 仁志",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "持続可能な地域コミュニティの形成について",
+    "「活力あふれる産業のまちづくり」について～地域経済の「稼ぐ力」を高めるための戦略と評価～"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "早坂 憂",
+   "faction": "志創会",
+   "topics": [
+    "シティプロモーションと友好都市協定締結について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "菅原 智宏",
+   "faction": "改新クラブ",
+   "topics": [
+    "佐賀川の水門とこれからの水害対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "木内 知子",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "行財政運営の改善に向けた取組について",
+    "鉱害対策事業でつくられた揚水施設の一部破損への対応について",
+    "近年の気候変動による災害リスクへの対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "山口 壽",
+   "faction": "希望の会",
+   "topics": [
+    "大崎市における企業誘致の現状について",
+    "大崎市のバイオマス事業と森林環境譲与税の活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "遊佐 辰雄",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "第10期高齢者福祉計画・介護保険計画に向けた取組について",
+    "国民健康保険税の今後の見通しについて",
+    "国道108号鬼首の迂回路の整備について",
+    "今年の米価の見通しと支援策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "吉越 美穂",
+   "faction": "希望の会",
+   "topics": [
+    "子どもと子育て世代が安心して過ごせる遊び場・居場所づくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "木村 和彦",
+   "faction": "希望の会",
+   "topics": [
+    "国道4号拡幅計画の進捗状況について",
+    "不登校の対策について",
+    "敬老事業の見直しについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "鎌内 克美",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "さくら保育園の建て替えについて",
+    "安全・安心のまちづくりについて",
+    "身元保証制度の実現に向けて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "遠藤 彰",
+   "faction": "公明党",
+   "topics": [
+    "自然災害から市民の命と暮らしを守る防災・避難体制の強化について",
+    "居宅介護支援事業所におけるケアマネジャー（介護支援専門員）の働きやすい環境づくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "法華 栄喜",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "大崎ジビエの販路拡大と地域資源化について",
+    "大崎市の災害対応と避難所環境の強化について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "五島 啓太",
+   "faction": "志創会",
+   "topics": [
+    "大崎市の防災体制について",
+    "「食と美酒」を核とした夜のにぎわい創出と地域経済の活性化について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "川合 明弘",
+   "faction": "大地",
+   "topics": [
+    "病院事業について",
+    "障がい児・者歯科診療について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "山田 匡身",
+   "faction": "公明党",
+   "topics": [
+    "大規模災害時における本市の応援・受援体制について",
+    "コミュニティ・スクールの推進について",
+    "流域治水の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 17
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "加川 康子",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "行財政改革につなげるDXの推進について",
+    "乳幼児期からの子どもの身体と気持ちの尊重について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 18
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "山口 文博",
+   "faction": "改新クラブ",
+   "topics": [
+    "大崎市の農業生産向上と営農の持続を図るための農業水利施設・農道等の補修・改修や更新について",
+    "吉田川・新たな「水害に強いまちづくりプロジェクト」と鹿島台地域の水害対策の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 19
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "平野 洋子",
+   "faction": "希望の会",
+   "topics": [
+    "オーガニックビレッジの現状と今後の展望について",
+    "デジタル化の推進と誰もが利用できる環境づくりについて",
+    "大崎市流地域自治組織の現状と今後の取組について",
+    "地域包括ケアシステムの深化と多職種連携について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 20
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "富田 堅治",
+   "faction": "創清会",
+   "topics": [
+    "夜間急患センターや地域医療連携拠点施設の整備について",
+    "大崎市におけるジビエ事業（大崎ジビエ）の現状と今後の課題・展望について",
+    "田尻地域大沢・百々地区の水害被害について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 21
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "高橋 雅博",
+   "faction": "大地",
+   "topics": [
+    "現段階での2026年産米の概算金水準を踏まえた本市の受けとめについて",
+    "指定管理者制度について",
+    "北方領土問題の解決促進へ向けた本市の取組について",
+    "若い世代からの健康づくりとプレコンセプションケアについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 22
+  },
+  {
+   "session_id": "r8-tei3",
+   "member_name": "後藤 錦信",
+   "faction": "大地",
+   "topics": [
+    "国道108号における土砂崩れと通行止めへの対応について",
+    "鳴子温泉郷のこれからについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R83Tippan.pdf",
+   "sort_order": 23
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "五島 啓太",
+   "faction": "志創会",
+   "topics": [
+    "おおさき日本語学校の成果検証と持続可能な運営について",
+    "防災庁の発足を踏まえた災害備蓄品の管理体制について",
+    "産業常任委員会の行政視察を踏まえた観光振興について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "吉越 美穂",
+   "faction": "希望の会",
+   "topics": [
+    "学校給食の環境について",
+    "学校施設の維持管理・整備について",
+    "デジタル技術を活用した文化財の保存と教育への活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "富田 堅治",
+   "faction": "創清会",
+   "topics": [
+    "放課後児童クラブの環境整備と受皿の確保について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "早坂 憂",
+   "faction": "志創会",
+   "topics": [
+    "10年後の大崎市を見据えた、地域運営の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "石田 政博",
+   "faction": "創清会",
+   "topics": [
+    "地域自治組織の方向性について",
+    "プレイパークの取組について",
+    "来年度4月の介護保険法改正に係る対応について",
+    "おおさき日本語学校の現状と今後の見込みや課題について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "鎌内 克美",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "化女沼公園等の整備について",
+    "耕作放棄地の対応について",
+    "空き家対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "小嶋 匡晴",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "大崎市の切れ目のない支援体制の構築について",
+    "大崎市有鳴子源泉の維持管理と温泉資源の安定供給について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "木村 和彦",
+   "faction": "希望の会",
+   "topics": [
+    "大崎市誕生20周年記念事業について",
+    "地域づくり委員会の在り方について",
+    "地域イベントの対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "山口 壽",
+   "faction": "希望の会",
+   "topics": [
+    "大崎の農業をこれからどのように守り推進していくかについて",
+    "大崎市の宝である遺跡、史跡を伝承する考えについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "菅原 智宏",
+   "faction": "改新クラブ",
+   "topics": [
+    "少子化・人口減少を踏まえた交通指導隊の在り方について",
+    "大崎市における買い物困難者対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "山田 匡身",
+   "faction": "公明党",
+   "topics": [
+    "未来を見据えた大崎市農業の担い手確保と後継者・次世代人材の育成について",
+    "空き家対策について",
+    "地域課題について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "荒井 純",
+   "faction": "志創会",
+   "topics": [
+    "障がい児・者及び介護を必要とする方の社会参加と余暇活動の充実について",
+    "江合川かわまちづくり事業の推進について",
+    "古川小泉地区における企業誘致について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "木内 知子",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "令和9年度予算編成方針について",
+    "認知症予防・医療及び包括ケア体制の強化について",
+    "市営住宅政策について",
+    "部活動地域展開推進事業について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "山口 文博",
+   "faction": "改新クラブ",
+   "topics": [
+    "大崎市内にある城址の利活用について",
+    "大崎市の水道管路劣化診断について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "川合 明弘",
+   "faction": "大地",
+   "topics": [
+    "部活動地域展開推進事業について",
+    "体育施設の改修について",
+    "企業誘致について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "遠藤 彰",
+   "faction": "公明党",
+   "topics": [
+    "視覚障がい者の外出を支える同行援護・移動支援の確保について",
+    "原発事故由来農林業系汚染廃棄物の保管農家への協力金について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "遊佐 辰雄",
+   "faction": "日本共産党大崎市議会議員団",
+   "topics": [
+    "第10期大崎市高齢者福祉計画・介護保険事業計画の策定状況について",
+    "米価への支援策について",
+    "子どもへの予防接種の無料化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 17
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "小玉 仁志",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "観光経済の活性化と都市玄関口の機能再構築について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 18
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "高橋 雅博",
+   "faction": "大地",
+   "topics": [
+    "大崎市公共施設等総合管理計画について",
+    "農業政策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 19
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "平野 洋子",
+   "faction": "希望の会",
+   "topics": [
+    "地域資源を生かした持続可能な地域づくりについて",
+    "地域資源を生かした観光振興と関係人口の創出に向けた取組、受入体制の充実について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 20
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "加川 康子",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "子どもたちの学びを支える教育環境の充実に向けた取組の成果と今後の方向性について",
+    "こどもの居場所の充実に向けた取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 21
+  },
+  {
+   "session_id": "r8-tei4",
+   "member_name": "法華 栄喜",
+   "faction": "O-axis（オアシス）",
+   "topics": [
+    "鳴子温泉郷の観光まちづくりについて",
+    "松山B&G海洋センター体育館への空調設備の整備について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.osaki.miyagi.jp/material/files/group/62/R8_4Tippan.pdf",
+   "sort_order": 22
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "吉越 美穂",
+   "role": null,
+   "faction": "希望の会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "五島 啓太",
+   "role": null,
+   "faction": "志創会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "平野 洋子",
+   "role": null,
+   "faction": "希望の会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "川合 明弘",
+   "role": null,
+   "faction": "大地",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "遠藤 彰",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "富田 堅治",
+   "role": null,
+   "faction": "創清会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "高橋 雅博",
+   "role": null,
+   "faction": "大地",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "荒井 純",
+   "role": null,
+   "faction": "志創会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "菅原 智宏",
+   "role": null,
+   "faction": "改新クラブ",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "結城 豊",
+   "role": null,
+   "faction": "日本共産党大崎市議会議員団",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "鎌内 克美",
+   "role": null,
+   "faction": "日本共産党大崎市議会議員団",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "小嶋 匡晴",
+   "role": null,
+   "faction": "O-axis（オアシス）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "小玉 仁志",
+   "role": null,
+   "faction": "O-axis（オアシス）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "山田 匡身",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "加川 康子",
+   "role": null,
+   "faction": "O-axis（オアシス）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 16,
+   "name": "法華 栄喜",
+   "role": null,
+   "faction": "O-axis（オアシス）",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 17,
+   "name": "山口 文博",
+   "role": null,
+   "faction": "改新クラブ",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 18,
+   "name": "石田 政博",
+   "role": null,
+   "faction": "創清会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 19,
+   "name": "山口 壽",
+   "role": null,
+   "faction": "希望の会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 20,
+   "name": "早坂 憂",
+   "role": null,
+   "faction": "志創会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 21,
+   "name": "佐藤 仁一郎",
+   "role": null,
+   "faction": "創清会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 22,
+   "name": "八木 吉夫",
+   "role": null,
+   "faction": "改新クラブ",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 23,
+   "name": "木村 和彦",
+   "role": null,
+   "faction": "希望の会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 24,
+   "name": "遊佐 辰雄",
+   "role": null,
+   "faction": "日本共産党大崎市議会議員団",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 25,
+   "name": "後藤 錦信",
+   "role": null,
+   "faction": "大地",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 26,
+   "name": "木内 知子",
+   "role": null,
+   "faction": "日本共産党大崎市議会議員団",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 27,
+   "name": "伊勢 健一",
+   "role": "副議長",
+   "faction": "大地",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  },
+  {
+   "seat_number": 28,
+   "name": "佐藤 弘樹",
+   "role": "議長",
+   "faction": "志創会",
+   "source_url": "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/21506.html"
+  }
+ ]
 }
