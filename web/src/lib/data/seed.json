@@ -1,1747 +1,903 @@
 {
- "sessions": [
-  {
-   "id": "r8-jun",
-   "name": "令和8年定例会6月会議",
-   "kind": "定例会",
-   "starts_on": "2026-06-09",
-   "ends_on": "2026-06-10",
-   "status": "held",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "sort_order": 1,
-   "summary": "通年開催の定例会6月会議。6月9日から10日まで。報告3件、農業委員会委員の任命12件を含む議案第48〜67号、議員提出の議発第3号（議会ハラスメント防止等に関する条例）・第4号（農業所得補償を求める意見書）、議員の派遣を審議した。議会だより第97号によれば提出25件は全て原案のとおり可決され、議発2件はいずれも全会一致だった。一般質問は3人・3件。"
-  },
-  {
-   "id": "r8-jul",
-   "name": "令和8年定例会7月会議",
-   "kind": "定例会",
-   "starts_on": "2026-07-21",
-   "ends_on": "2026-07-21",
-   "status": "held",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf",
-   "sort_order": 2,
-   "summary": "通年開催の定例会7月会議。7月21日。小型動力ポンプ付積載車の購入、一般会計・水道事業会計の補正予算、議会活性化特別委員会設置の決議（議発第5号）の4件を審議し、いずれも原案可決。一般質問の通告一覧は公式サイトに公表がない。"
-  },
-  {
-   "id": "r8-sep",
-   "name": "令和8年定例会9月会議",
-   "kind": "定例会",
-   "starts_on": "2026-09-04",
-   "ends_on": "2026-09-11",
-   "status": "held",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "sort_order": 3,
-   "summary": "通年開催の定例会9月会議。9月4日から11日まで。報告2件、議案第71〜81号、令和7年度各種会計決算の認定第1〜9号、議員の派遣を審議した。決算は決算認定審査全員特別委員会で審査され、原案のとおり認定すべきものと決した（議会だより第98号）。賛否人数・議員別賛否は公式資料に掲載がない。一般質問は5人・7件。"
-  },
-  {
-   "id": "r8-nov",
-   "name": "令和8年定例会11月会議",
-   "kind": "定例会",
-   "starts_on": "2026-11-02",
-   "ends_on": "2026-11-02",
-   "status": "held",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giankaketuR0811.pdf",
-   "sort_order": 4,
-   "summary": "通年開催の定例会11月会議。11月2日。令和8年度一般会計補正予算（第6号）1件を審議し、原案可決。一般質問の通告一覧は公式サイトに公表がない。"
-  },
-  {
-   "id": "r8-nov2",
-   "name": "令和8年定例会11月第2回会議",
-   "kind": "定例会",
-   "starts_on": "2026-11-27",
-   "ends_on": "2026-11-27",
-   "status": "held",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "sort_order": 5,
-   "summary": "通年開催の定例会11月第2回会議。11月27日。職員・会計年度任用職員・常勤特別職・議員の給与等に関する条例改正4件と各会計補正予算7件の計11件を審議し、いずれも原案可決。一般質問の通告一覧は公式サイトに公表がない。"
-  },
-  {
-   "id": "r8-dec",
-   "name": "令和8年定例会12月会議",
-   "kind": "定例会",
-   "starts_on": "2026-12-08",
-   "ends_on": "2026-12-10",
-   "status": "held",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "sort_order": 6,
-   "summary": "通年開催の定例会12月会議。12月8日から10日まで。固定資産評価審査委員会委員の選任3件、議案第97〜103号、議員提出の意見書2件（議発第6号・第7号）の計12件を審議し、選任は同意、その他は原案可決。一般質問は8人・11件で、答弁要旨は議会だより次号待ちのため通告段階。"
-  },
-  {
-   "id": "r9-mar",
-   "name": "令和9年定例会3月会議",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1514.html",
-   "sort_order": 7,
-   "summary": "開催予定。日程・議案は公式サイトで未公表。令和9年1〜2月会議の開催の有無も未公表。"
-  }
- ],
- "bills": [
-  {
-   "id": "shikama-r8-jun-01",
-   "session_id": "r8-jun",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度色麻町繰越明許費繰越計算書について（令和7年度色麻町一般会計繰越明許費）",
-   "result": "議決なし",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "shikama-r8-jun-02",
-   "session_id": "r8-jun",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "専決処分の報告について（色麻町税条例の一部改正）",
-   "result": "議決なし",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "shikama-r8-jun-03",
-   "session_id": "r8-jun",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "専決処分の報告について（色麻町国民健康保険税条例の一部改正）",
-   "result": "議決なし",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "shikama-r8-jun-04",
-   "session_id": "r8-jun",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "shikama-r8-jun-05",
-   "session_id": "r8-jun",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "shikama-r8-jun-06",
-   "session_id": "r8-jun",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "shikama-r8-jun-07",
-   "session_id": "r8-jun",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "shikama-r8-jun-08",
-   "session_id": "r8-jun",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "shikama-r8-jun-09",
-   "session_id": "r8-jun",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "shikama-r8-jun-10",
-   "session_id": "r8-jun",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "shikama-r8-jun-11",
-   "session_id": "r8-jun",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "shikama-r8-jun-12",
-   "session_id": "r8-jun",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "shikama-r8-jun-13",
-   "session_id": "r8-jun",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "shikama-r8-jun-14",
-   "session_id": "r8-jun",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "shikama-r8-jun-15",
-   "session_id": "r8-jun",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "色麻町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "shikama-r8-jun-16",
-   "session_id": "r8-jun",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "色麻町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "shikama-r8-jun-17",
-   "session_id": "r8-jun",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "令和8年度色麻町一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "shikama-r8-jun-18",
-   "session_id": "r8-jun",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "令和8年度色麻町国民健康保険事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "shikama-r8-jun-19",
-   "session_id": "r8-jun",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "令和8年度色麻町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "shikama-r8-jun-20",
-   "session_id": "r8-jun",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "令和8年度色麻町介護保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "shikama-r8-jun-21",
-   "session_id": "r8-jun",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "令和8年度色麻町下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "shikama-r8-jun-22",
-   "session_id": "r8-jun",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "令和8年度色麻町水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "shikama-r8-jun-23",
-   "session_id": "r8-jun",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "和解及び損害賠償の額を定めることについて",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "shikama-r8-jun-24",
-   "session_id": "r8-jun",
-   "number_label": "議発第3号",
-   "kind": "議員提出議案",
-   "title": "色麻町議会ハラスメント防止等に関する条例の制定について",
-   "result": "原案可決（全会一致）",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "shikama-r8-jun-25",
-   "session_id": "r8-jun",
-   "number_label": "議発第4号",
-   "kind": "議員提出議案",
-   "title": "安定した農業経営と食料安全保障の確立に向けた所得補償の実現を求める意見書（案）",
-   "result": "原案可決（全会一致）",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "shikama-r8-jun-26",
-   "session_id": "r8-jun",
-   "number_label": "議員の派遣",
-   "kind": "その他",
-   "title": "議員の派遣について",
-   "result": "承認",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "shikama-r8-jul-01",
-   "session_id": "r8-jul",
-   "number_label": "議案第68号",
-   "kind": "議案",
-   "title": "小型動力ポンプ付積載車の購入について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "shikama-r8-jul-02",
-   "session_id": "r8-jul",
-   "number_label": "議案第69号",
-   "kind": "議案",
-   "title": "令和8年度色麻町一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "shikama-r8-jul-03",
-   "session_id": "r8-jul",
-   "number_label": "議案第70号",
-   "kind": "議案",
-   "title": "令和8年度色麻町水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "shikama-r8-jul-04",
-   "session_id": "r8-jul",
-   "number_label": "議発第5号",
-   "kind": "議員提出議案",
-   "title": "議会活性化特別委員会設置に関する決議（案）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "shikama-r8-sep-01",
-   "session_id": "r8-sep",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "放棄した債権の報告について",
-   "result": "議決なし",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "shikama-r8-sep-02",
-   "session_id": "r8-sep",
-   "number_label": "議案第71号",
-   "kind": "議案",
-   "title": "色麻町教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "shikama-r8-sep-03",
-   "session_id": "r8-sep",
-   "number_label": "議案第72号",
-   "kind": "議案",
-   "title": "色麻町長期継続契約を締結することができる契約を定める条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "shikama-r8-sep-04",
-   "session_id": "r8-sep",
-   "number_label": "議案第73号",
-   "kind": "議案",
-   "title": "色麻町外一市一ヶ村花川ダム管理組合規約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "shikama-r8-sep-05",
-   "session_id": "r8-sep",
-   "number_label": "議案第74号",
-   "kind": "議案",
-   "title": "令和8年度色麻町一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "shikama-r8-sep-06",
-   "session_id": "r8-sep",
-   "number_label": "議案第75号",
-   "kind": "議案",
-   "title": "令和8年度色麻町奨学資金貸付基金特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "shikama-r8-sep-07",
-   "session_id": "r8-sep",
-   "number_label": "議案第76号",
-   "kind": "議案",
-   "title": "令和8年度色麻町工業団地整備事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "shikama-r8-sep-08",
-   "session_id": "r8-sep",
-   "number_label": "議案第77号",
-   "kind": "議案",
-   "title": "令和8年度色麻町国民健康保険事業特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "shikama-r8-sep-09",
-   "session_id": "r8-sep",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "令和8年度色麻町後期高齢者医療特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "shikama-r8-sep-10",
-   "session_id": "r8-sep",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "令和8年度色麻町介護保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "shikama-r8-sep-11",
-   "session_id": "r8-sep",
-   "number_label": "議案第80号",
-   "kind": "議案",
-   "title": "令和8年度色麻町介護サービス事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "shikama-r8-sep-12",
-   "session_id": "r8-sep",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度色麻町一般会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "shikama-r8-sep-13",
-   "session_id": "r8-sep",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度色麻町奨学資金貸付基金特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "shikama-r8-sep-14",
-   "session_id": "r8-sep",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度色麻町工業団地整備事業特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "shikama-r8-sep-15",
-   "session_id": "r8-sep",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度色麻町国民健康保険事業特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "shikama-r8-sep-16",
-   "session_id": "r8-sep",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度色麻町後期高齢者医療特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "shikama-r8-sep-17",
-   "session_id": "r8-sep",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度色麻町介護保険特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "shikama-r8-sep-18",
-   "session_id": "r8-sep",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度色麻町介護サービス事業特別会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "shikama-r8-sep-19",
-   "session_id": "r8-sep",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "令和7年度色麻町下水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "shikama-r8-sep-20",
-   "session_id": "r8-sep",
-   "number_label": "認定第9号",
-   "kind": "認定",
-   "title": "令和7年度色麻町水道事業会計決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "shikama-r8-sep-21",
-   "session_id": "r8-sep",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "令和7年度色麻町各種会計決算に基づく財政の健全性に関する比率について",
-   "result": "議決なし",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "shikama-r8-sep-22",
-   "session_id": "r8-sep",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "令和8年度色麻町一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "shikama-r8-sep-23",
-   "session_id": "r8-sep",
-   "number_label": "議員の派遣",
-   "kind": "その他",
-   "title": "議員の派遣について",
-   "result": "承認",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "shikama-r8-nov-01",
-   "session_id": "r8-nov",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "令和8年度色麻町一般会計補正予算（第6号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giankaketuR0811.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "shikama-r8-nov2-01",
-   "session_id": "r8-nov2",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "色麻町職員の給与に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "shikama-r8-nov2-02",
-   "session_id": "r8-nov2",
-   "number_label": "議案第84号",
-   "kind": "議案",
-   "title": "色麻町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "shikama-r8-nov2-03",
-   "session_id": "r8-nov2",
-   "number_label": "議案第85号",
-   "kind": "議案",
-   "title": "色麻町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "shikama-r8-nov2-04",
-   "session_id": "r8-nov2",
-   "number_label": "議案第86号",
-   "kind": "議案",
-   "title": "色麻町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "shikama-r8-nov2-05",
-   "session_id": "r8-nov2",
-   "number_label": "議案第87号",
-   "kind": "議案",
-   "title": "令和8年度色麻町一般会計補正予算（第7号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "shikama-r8-nov2-06",
-   "session_id": "r8-nov2",
-   "number_label": "議案第88号",
-   "kind": "議案",
-   "title": "令和8年度色麻町国民健康保険事業特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "shikama-r8-nov2-07",
-   "session_id": "r8-nov2",
-   "number_label": "議案第89号",
-   "kind": "議案",
-   "title": "令和8年度色麻町後期高齢者医療特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "shikama-r8-nov2-08",
-   "session_id": "r8-nov2",
-   "number_label": "議案第90号",
-   "kind": "議案",
-   "title": "令和8年度色麻町介護保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "shikama-r8-nov2-09",
-   "session_id": "r8-nov2",
-   "number_label": "議案第91号",
-   "kind": "議案",
-   "title": "令和8年度色麻町介護サービス事業特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "shikama-r8-nov2-10",
-   "session_id": "r8-nov2",
-   "number_label": "議案第92号",
-   "kind": "議案",
-   "title": "令和8年度色麻町下水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "shikama-r8-nov2-11",
-   "session_id": "r8-nov2",
-   "number_label": "議案第93号",
-   "kind": "議案",
-   "title": "令和8年度色麻町水道事業会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "shikama-r8-dec-01",
-   "session_id": "r8-dec",
-   "number_label": "議案第94号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "shikama-r8-dec-02",
-   "session_id": "r8-dec",
-   "number_label": "議案第95号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "shikama-r8-dec-03",
-   "session_id": "r8-dec",
-   "number_label": "議案第96号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "shikama-r8-dec-04",
-   "session_id": "r8-dec",
-   "number_label": "議案第97号",
-   "kind": "議案",
-   "title": "大崎市との定住自立圏の形成に関する協定の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "shikama-r8-dec-05",
-   "session_id": "r8-dec",
-   "number_label": "議案第98号",
-   "kind": "議案",
-   "title": "公の施設の指定管理者の指定について（色麻町地域活動支援センター）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "shikama-r8-dec-06",
-   "session_id": "r8-dec",
-   "number_label": "議案第99号",
-   "kind": "議案",
-   "title": "令和8年度色麻町一般会計補正予算（第8号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "shikama-r8-dec-07",
-   "session_id": "r8-dec",
-   "number_label": "議案第100号",
-   "kind": "議案",
-   "title": "令和8年度色麻町国民健康保険事業特別会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "shikama-r8-dec-08",
-   "session_id": "r8-dec",
-   "number_label": "議案第101号",
-   "kind": "議案",
-   "title": "令和8年度色麻町介護保険特別会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "shikama-r8-dec-09",
-   "session_id": "r8-dec",
-   "number_label": "議案第102号",
-   "kind": "議案",
-   "title": "令和8年度色麻町下水道事業会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "shikama-r8-dec-10",
-   "session_id": "r8-dec",
-   "number_label": "議案第103号",
-   "kind": "議案",
-   "title": "令和8年度色麻町水道事業会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "shikama-r8-dec-11",
-   "session_id": "r8-dec",
-   "number_label": "議発第6号",
-   "kind": "議員提出議案",
-   "title": "全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書（案）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "shikama-r8-dec-12",
-   "session_id": "r8-dec",
-   "number_label": "議発第7号",
-   "kind": "議員提出議案",
-   "title": "宮城県加美農業高等学校の存続を求める意見書（案）",
-   "result": "原案可決",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "shikama-r8-jun-01",
-   "level": "normal",
-   "summary": "報告第2号「令和7年度色麻町繰越明許費繰越計算書について（令和7年度色麻町一般会計繰越明許費）」は、議決なしとなりました。",
-   "body": "報告第2号「令和7年度色麻町繰越明許費繰越計算書について（令和7年度色麻町一般会計繰越明許費）」は、議決なしとなりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-02",
-   "level": "normal",
-   "summary": "報告第3号「専決処分の報告について（色麻町税条例の一部改正）」は、議決なしとなりました。",
-   "body": "報告第3号「専決処分の報告について（色麻町税条例の一部改正）」は、議決なしとなりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-03",
-   "level": "normal",
-   "summary": "報告第4号「専決処分の報告について（色麻町国民健康保険税条例の一部改正）」は、議決なしとなりました。",
-   "body": "報告第4号「専決処分の報告について（色麻町国民健康保険税条例の一部改正）」は、議決なしとなりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-04",
-   "level": "normal",
-   "summary": "議案第48号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第48号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-05",
-   "level": "normal",
-   "summary": "議案第49号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第49号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-06",
-   "level": "normal",
-   "summary": "議案第50号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第50号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-07",
-   "level": "normal",
-   "summary": "議案第51号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第51号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-08",
-   "level": "normal",
-   "summary": "議案第52号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第52号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-09",
-   "level": "normal",
-   "summary": "議案第53号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第53号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-10",
-   "level": "normal",
-   "summary": "議案第54号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第54号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-11",
-   "level": "normal",
-   "summary": "議案第55号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第55号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-12",
-   "level": "normal",
-   "summary": "議案第56号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第56号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-13",
-   "level": "normal",
-   "summary": "議案第57号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第57号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-14",
-   "level": "normal",
-   "summary": "議案第58号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第58号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-15",
-   "level": "normal",
-   "summary": "議案第59号「色麻町農業委員会委員の任命について」は、同意となりました。",
-   "body": "議案第59号「色麻町農業委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-16",
-   "level": "normal",
-   "summary": "議案第60号「色麻町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について」は、原案可決となりました。",
-   "body": "議案第60号「色麻町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。鳥獣被害対策実施隊が緊急銃猟に従事した場合の費用弁償を日額3,000円とする改正。質疑では金額の妥当性が問われ、国・県交付金と合わせて最大3万1千円になること、緊急銃猟を実施できる隊員は13人であることが説明された（議会だより第97号）。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-17",
-   "level": "normal",
-   "summary": "議案第61号「令和8年度色麻町一般会計補正予算（第2号）」は、原案可決となりました。",
-   "body": "議案第61号「令和8年度色麻町一般会計補正予算（第2号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。一般会計を1,874万7,000円増額し、予算総額47億6,128万円とした（議会だより第97号）。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-18",
-   "level": "normal",
-   "summary": "議案第62号「令和8年度色麻町国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第62号「令和8年度色麻町国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-19",
-   "level": "normal",
-   "summary": "議案第63号「令和8年度色麻町後期高齢者医療特別会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第63号「令和8年度色麻町後期高齢者医療特別会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-20",
-   "level": "normal",
-   "summary": "議案第64号「令和8年度色麻町介護保険特別会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第64号「令和8年度色麻町介護保険特別会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-21",
-   "level": "normal",
-   "summary": "議案第65号「令和8年度色麻町下水道事業会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第65号「令和8年度色麻町下水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-22",
-   "level": "normal",
-   "summary": "議案第66号「令和8年度色麻町水道事業会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第66号「令和8年度色麻町水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-23",
-   "level": "normal",
-   "summary": "議案第67号「和解及び損害賠償の額を定めることについて」は、原案可決となりました。",
-   "body": "議案第67号「和解及び損害賠償の額を定めることについて」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-24",
-   "level": "normal",
-   "summary": "議発第3号「色麻町議会ハラスメント防止等に関する条例の制定について」は、原案可決（全会一致）となりました。",
-   "body": "議発第3号「色麻町議会ハラスメント防止等に関する条例の制定について」は、原案可決（全会一致）となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。前議長による職員へのパワーハラスメント事案と議会の混乱を受け、議員の地位を利用したハラスメントの防止を目的に制定された。議会だより第97号には中山哲議長の謝罪と決意表明も掲載されている。全会一致で可決（議会だより第97号）。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-25",
-   "level": "normal",
-   "summary": "議発第4号「安定した農業経営と食料安全保障の確立に向けた所得補償の実現を求める意見書（案）」は、原案可決（全会一致）となりました。",
-   "body": "議発第4号「安定した農業経営と食料安全保障の確立に向けた所得補償の実現を求める意見書（案）」は、原案可決（全会一致）となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。生産コストと販売価格の差額補填を基本とする所得補償制度の法制化などを国に求める意見書。全会一致で可決（議会だより第97号）。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jun-26",
-   "level": "normal",
-   "summary": "議員の派遣「議員の派遣について」は、承認となりました。",
-   "body": "議員の派遣「議員の派遣について」は、承認となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/kaigijikenR806-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jul-01",
-   "level": "normal",
-   "summary": "議案第68号「小型動力ポンプ付積載車の購入について」は、原案可決となりました。",
-   "body": "議案第68号「小型動力ポンプ付積載車の購入について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jul-02",
-   "level": "normal",
-   "summary": "議案第69号「令和8年度色麻町一般会計補正予算（第3号）」は、原案可決となりました。",
-   "body": "議案第69号「令和8年度色麻町一般会計補正予算（第3号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。一般会計に1,161万5千円を追加し、47億7,289万5千円とした。新生児特別定額給付金250万円増など（議会だより第98号）。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jul-03",
-   "level": "normal",
-   "summary": "議案第70号「令和8年度色麻町水道事業会計補正予算（第2号）」は、原案可決となりました。",
-   "body": "議案第70号「令和8年度色麻町水道事業会計補正予算（第2号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-jul-04",
-   "level": "normal",
-   "summary": "議発第5号「議会活性化特別委員会設置に関する決議（案）」は、原案可決となりました。",
-   "body": "議発第5号「議会活性化特別委員会設置に関する決議（案）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/gianjixtuseki7-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-01",
-   "level": "normal",
-   "summary": "報告第5号「放棄した債権の報告について」は、議決なしとなりました。",
-   "body": "報告第5号「放棄した債権の報告について」は、議決なしとなりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-02",
-   "level": "normal",
-   "summary": "議案第71号「色麻町教育委員会委員の任命について」は、同意となりました。",
-   "body": "議案第71号「色麻町教育委員会委員の任命について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-03",
-   "level": "normal",
-   "summary": "議案第72号「色麻町長期継続契約を締結することができる契約を定める条例の制定について」は、原案可決となりました。",
-   "body": "議案第72号「色麻町長期継続契約を締結することができる契約を定める条例の制定について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-04",
-   "level": "normal",
-   "summary": "議案第73号「色麻町外一市一ヶ村花川ダム管理組合規約の変更について」は、原案可決となりました。",
-   "body": "議案第73号「色麻町外一市一ヶ村花川ダム管理組合規約の変更について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-05",
-   "level": "normal",
-   "summary": "議案第74号「令和8年度色麻町一般会計補正予算（第4号）」は、原案可決となりました。",
-   "body": "議案第74号「令和8年度色麻町一般会計補正予算（第4号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。一般会計に3億832万5千円を追加し、50億8,122万円とした（議会だより第98号）。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-06",
-   "level": "normal",
-   "summary": "議案第75号「令和8年度色麻町奨学資金貸付基金特別会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第75号「令和8年度色麻町奨学資金貸付基金特別会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-07",
-   "level": "normal",
-   "summary": "議案第76号「令和8年度色麻町工業団地整備事業特別会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第76号「令和8年度色麻町工業団地整備事業特別会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-08",
-   "level": "normal",
-   "summary": "議案第77号「令和8年度色麻町国民健康保険事業特別会計補正予算（第2号）」は、原案可決となりました。",
-   "body": "議案第77号「令和8年度色麻町国民健康保険事業特別会計補正予算（第2号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-09",
-   "level": "normal",
-   "summary": "議案第78号「令和8年度色麻町後期高齢者医療特別会計補正予算（第2号）」は、原案可決となりました。",
-   "body": "議案第78号「令和8年度色麻町後期高齢者医療特別会計補正予算（第2号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-10",
-   "level": "normal",
-   "summary": "議案第79号「令和8年度色麻町介護保険特別会計補正予算（第2号）」は、原案可決となりました。",
-   "body": "議案第79号「令和8年度色麻町介護保険特別会計補正予算（第2号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-11",
-   "level": "normal",
-   "summary": "議案第80号「令和8年度色麻町介護サービス事業特別会計補正予算（第1号）」は、原案可決となりました。",
-   "body": "議案第80号「令和8年度色麻町介護サービス事業特別会計補正予算（第1号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-12",
-   "level": "normal",
-   "summary": "認定第1号「令和7年度色麻町一般会計決算認定について」は、認定となりました。",
-   "body": "認定第1号「令和7年度色麻町一般会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。令和7年度一般会計歳入52億6,798万7千円、歳出51億6,751万2千円。決算認定審査全員特別委員会（委員長・相原和洋）で審査され、原案のとおり認定すべきものと決した。賛否人数・議員別賛否は公式資料に掲載がない（議会だより第98号）。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-13",
-   "level": "normal",
-   "summary": "認定第2号「令和7年度色麻町奨学資金貸付基金特別会計決算認定について」は、認定となりました。",
-   "body": "認定第2号「令和7年度色麻町奨学資金貸付基金特別会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-14",
-   "level": "normal",
-   "summary": "認定第3号「令和7年度色麻町工業団地整備事業特別会計決算認定について」は、認定となりました。",
-   "body": "認定第3号「令和7年度色麻町工業団地整備事業特別会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-15",
-   "level": "normal",
-   "summary": "認定第4号「令和7年度色麻町国民健康保険事業特別会計決算認定について」は、認定となりました。",
-   "body": "認定第4号「令和7年度色麻町国民健康保険事業特別会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-16",
-   "level": "normal",
-   "summary": "認定第5号「令和7年度色麻町後期高齢者医療特別会計決算認定について」は、認定となりました。",
-   "body": "認定第5号「令和7年度色麻町後期高齢者医療特別会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-17",
-   "level": "normal",
-   "summary": "認定第6号「令和7年度色麻町介護保険特別会計決算認定について」は、認定となりました。",
-   "body": "認定第6号「令和7年度色麻町介護保険特別会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-18",
-   "level": "normal",
-   "summary": "認定第7号「令和7年度色麻町介護サービス事業特別会計決算認定について」は、認定となりました。",
-   "body": "認定第7号「令和7年度色麻町介護サービス事業特別会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-19",
-   "level": "normal",
-   "summary": "認定第8号「令和7年度色麻町下水道事業会計決算認定について」は、認定となりました。",
-   "body": "認定第8号「令和7年度色麻町下水道事業会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-20",
-   "level": "normal",
-   "summary": "認定第9号「令和7年度色麻町水道事業会計決算認定について」は、認定となりました。",
-   "body": "認定第9号「令和7年度色麻町水道事業会計決算認定について」は、認定となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-21",
-   "level": "normal",
-   "summary": "報告第6号「令和7年度色麻町各種会計決算に基づく財政の健全性に関する比率について」は、議決なしとなりました。",
-   "body": "報告第6号「令和7年度色麻町各種会計決算に基づく財政の健全性に関する比率について」は、議決なしとなりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-22",
-   "level": "normal",
-   "summary": "議案第81号「令和8年度色麻町一般会計補正予算（第5号）」は、原案可決となりました。",
-   "body": "議案第81号「令和8年度色麻町一般会計補正予算（第5号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-sep-23",
-   "level": "normal",
-   "summary": "議員の派遣「議員の派遣について」は、承認となりました。",
-   "body": "議員の派遣「議員の派遣について」は、承認となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR809-2.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov-01",
-   "level": "normal",
-   "summary": "議案第82号「令和8年度色麻町一般会計補正予算（第6号）」は、原案可決となりました。",
-   "body": "議案第82号「令和8年度色麻町一般会計補正予算（第6号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giankaketuR0811.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-01",
-   "level": "normal",
-   "summary": "議案第83号「色麻町職員の給与に関する条例の一部改正について」は、原案可決となりました。",
-   "body": "議案第83号「色麻町職員の給与に関する条例の一部改正について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-02",
-   "level": "normal",
-   "summary": "議案第84号「色麻町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、原案可決となりました。",
-   "body": "議案第84号「色麻町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-03",
-   "level": "normal",
-   "summary": "議案第85号「色麻町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、原案可決となりました。",
-   "body": "議案第85号「色麻町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-04",
-   "level": "normal",
-   "summary": "議案第86号「色麻町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、原案可決となりました。",
-   "body": "議案第86号「色麻町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-05",
-   "level": "normal",
-   "summary": "議案第87号「令和8年度色麻町一般会計補正予算（第7号）」は、原案可決となりました。",
-   "body": "議案第87号「令和8年度色麻町一般会計補正予算（第7号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-06",
-   "level": "normal",
-   "summary": "議案第88号「令和8年度色麻町国民健康保険事業特別会計補正予算（第3号）」は、原案可決となりました。",
-   "body": "議案第88号「令和8年度色麻町国民健康保険事業特別会計補正予算（第3号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-07",
-   "level": "normal",
-   "summary": "議案第89号「令和8年度色麻町後期高齢者医療特別会計補正予算（第3号）」は、原案可決となりました。",
-   "body": "議案第89号「令和8年度色麻町後期高齢者医療特別会計補正予算（第3号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-08",
-   "level": "normal",
-   "summary": "議案第90号「令和8年度色麻町介護保険特別会計補正予算（第3号）」は、原案可決となりました。",
-   "body": "議案第90号「令和8年度色麻町介護保険特別会計補正予算（第3号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-09",
-   "level": "normal",
-   "summary": "議案第91号「令和8年度色麻町介護サービス事業特別会計補正予算（第2号）」は、原案可決となりました。",
-   "body": "議案第91号「令和8年度色麻町介護サービス事業特別会計補正予算（第2号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-10",
-   "level": "normal",
-   "summary": "議案第92号「令和8年度色麻町下水道事業会計補正予算（第2号）」は、原案可決となりました。",
-   "body": "議案第92号「令和8年度色麻町下水道事業会計補正予算（第2号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-nov2-11",
-   "level": "normal",
-   "summary": "議案第93号「令和8年度色麻町水道事業会計補正予算（第3号）」は、原案可決となりました。",
-   "body": "議案第93号「令和8年度色麻町水道事業会計補正予算（第3号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR8112.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-01",
-   "level": "normal",
-   "summary": "議案第94号「固定資産評価審査委員会委員の選任について」は、同意となりました。",
-   "body": "議案第94号「固定資産評価審査委員会委員の選任について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-02",
-   "level": "normal",
-   "summary": "議案第95号「固定資産評価審査委員会委員の選任について」は、同意となりました。",
-   "body": "議案第95号「固定資産評価審査委員会委員の選任について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-03",
-   "level": "normal",
-   "summary": "議案第96号「固定資産評価審査委員会委員の選任について」は、同意となりました。",
-   "body": "議案第96号「固定資産評価審査委員会委員の選任について」は、同意となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-04",
-   "level": "normal",
-   "summary": "議案第97号「大崎市との定住自立圏の形成に関する協定の変更について」は、原案可決となりました。",
-   "body": "議案第97号「大崎市との定住自立圏の形成に関する協定の変更について」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-05",
-   "level": "normal",
-   "summary": "議案第98号「公の施設の指定管理者の指定について（色麻町地域活動支援センター）」は、原案可決となりました。",
-   "body": "議案第98号「公の施設の指定管理者の指定について（色麻町地域活動支援センター）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-06",
-   "level": "normal",
-   "summary": "議案第99号「令和8年度色麻町一般会計補正予算（第8号）」は、原案可決となりました。",
-   "body": "議案第99号「令和8年度色麻町一般会計補正予算（第8号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-07",
-   "level": "normal",
-   "summary": "議案第100号「令和8年度色麻町国民健康保険事業特別会計補正予算（第4号）」は、原案可決となりました。",
-   "body": "議案第100号「令和8年度色麻町国民健康保険事業特別会計補正予算（第4号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-08",
-   "level": "normal",
-   "summary": "議案第101号「令和8年度色麻町介護保険特別会計補正予算（第4号）」は、原案可決となりました。",
-   "body": "議案第101号「令和8年度色麻町介護保険特別会計補正予算（第4号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-09",
-   "level": "normal",
-   "summary": "議案第102号「令和8年度色麻町下水道事業会計補正予算（第3号）」は、原案可決となりました。",
-   "body": "議案第102号「令和8年度色麻町下水道事業会計補正予算（第3号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-10",
-   "level": "normal",
-   "summary": "議案第103号「令和8年度色麻町水道事業会計補正予算（第4号）」は、原案可決となりました。",
-   "body": "議案第103号「令和8年度色麻町水道事業会計補正予算（第4号）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-11",
-   "level": "normal",
-   "summary": "議発第6号「全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書（案）」は、原案可決となりました。",
-   "body": "議発第6号「全国一律最低賃金の創設と中小企業支援の拡充を求める政府に対する意見書（案）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  },
-  {
-   "bill_id": "shikama-r8-dec-12",
-   "level": "normal",
-   "summary": "議発第7号「宮城県加美農業高等学校の存続を求める意見書（案）」は、原案可決となりました。",
-   "body": "議発第7号「宮城県加美農業高等学校の存続を求める意見書（案）」は、原案可決となりました。公式資料（色麻町公式サイトの議決結果）に基づきます。",
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/giketuR812.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-jun",
-   "member_name": "河野諭",
-   "faction": null,
-   "topics": [
-    "色麻学園のマラソン大会について"
-   ],
-   "answer_summary": "新型コロナをきっかけに無くなった色麻学園のマラソン大会の復活を求め、学校運営協議会での協議内容をただした。町長は、協議会では「走ることが苦手な子もおりニーズが無くなってきている」「形を変えてやれば良い」などの意見があり、校内検討でも実施しない方向で、再開の結論にはならなかったと答えた。千葉教育長は、持久走の大切さを示したい考えは同じであり、5分間走などの形で実現できるか検討しているとした。デメリットを問われ、教育総務課長は順位が明確になることで運動が苦手な子どもに劣等感を与えスポーツ嫌いを助長するという考えもあると答えた（議会だより第97号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR806.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "工藤昭憲",
-   "faction": null,
-   "topics": [
-    "報償費について"
-   ],
-   "answer_summary": "予算書で78項目・2,900万円以上に上る報償費について、最少の経費で最大の効果が上がっているか、金額の基準や要綱の整備をただした。町長は、計画して予算に上げている以上、効果は上がっていると思うと答えた。総務課長は、事業ごとに専門性や拘束時間が異なるため全庁的な統一基準は定めておらず、近隣自治体の事例を参考に社会通念上妥当な範囲で決定しているとし、一律の基準を設けることが必ずしも適当でない面もあると答えた（議会だより第97号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR806.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "相原和洋",
-   "faction": null,
-   "topics": [
-    "色麻町における負担金のあり方について"
-   ],
-   "answer_summary": "負担金の全体額と、公立加美病院を運営する加美郡保健医療福祉行政事務組合への負担金の限度をただした。町長は、令和8年度当初予算の負担金総額は11億1,400万2千円で一般会計の23.5％、組合への負担金は4億9,273万4千円で負担金全体の4割程度と答えた。病院維持の負担上限は現時点では定めておらず、人口動態や交付税、基金残高などを勘案して判断するとした。経営形態については第三者委員会から根本的な見直しが不可欠との意見が出され、特定の形態に固執せず多角的に検討する状況だと答えた（議会だより第97号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR806.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "髙森すみえ",
-   "faction": null,
-   "topics": [
-    "子育て世帯の経済的負担軽減について",
-    "地域を支える人材の負担軽減について"
-   ],
-   "answer_summary": "通学用カバンの統一・無償配布やジャージ・制服のリサイクルを求めた。町長は統一について「考えていません」としつつ、布製カバンや無償配布は保護者の意見と財政状況を見ながら検討すると答えた。リサイクルは令和7年度から回収を始め、引き渡しの取り組みは令和8年度以降行っていきたいとした。各種委員会の委員の重複については、町長は特定の町民が複数の委員に選任されている状況を認識しているとし、会議の同日開催などで負担軽減に努めていること、将来は検討する時期が来ると答えた（議会だより第98号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupanshitumonR809.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "河野諭",
-   "faction": null,
-   "topics": [
-    "指定避難所と教育施設のエアコン整備について"
-   ],
-   "answer_summary": "指定避難所と体育館等のエアコン整備を求めた。町長は、指定避難所20施設のうち17施設に空調があり、未整備の3体育館等ではスポットクーラーや扇風機で熱中症対策を講じると答えた。学校体育館全体を冷やすエアコンはまだ想定しておらず、整備費は小講堂で約8,550万円、中講堂で約1億5,300万円、武道館で約4,800万円の見込み。移動式エアコンについては前向きに検討すると答えた（議会だより第98号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupanshitumonR809.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "佐藤忍",
-   "faction": null,
-   "topics": [
-    "少子化対策について",
-    "住みたくなる町ベスト１になる為の移住定住策について"
-   ],
-   "answer_summary": "少子化対策の効果と移住定住策をただした。町長は、令和7年度の出生数は20人、死亡者数は97人、平成30年から令和4年の合計特殊出生率は1.33と答え、令和8年度は出生数が増加する見込みが示された。移住定住地については、景観の良い高台への造成は財政面の検討が必要だが、宅地分譲地を準備する意識はあるとし、拠点分散の考え方も生活交通や公共施設のあり方の中で検討していきたいと答えた（議会だより第98号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupanshitumonR809.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "工藤昭憲",
-   "faction": null,
-   "topics": [
-    "熊等の緊急銃猟について"
-   ],
-   "answer_summary": "緊急銃猟の体制と条件、麻酔銃、補償をただした。町長は、実施隊21名のうち第一種銃猟免許取得者は13人で人員は整っているが、熊へ発砲したことのない隊員もおり射撃技術の向上が課題と答えた。農林課長は、緊急銃猟は4つの条件がすべてそろった場合に町長の判断と責任で実施でき、8月3日に関係機関と実地訓練を行ったこと、麻酔銃による体制は有資格者が県内に数人しかおらず考慮していないこと、被害補償は公務災害・国家賠償法・町村会総合賠償保険で対応すると答えた（議会だより第98号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupanshitumonR809.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "白井幸吉",
-   "faction": null,
-   "topics": [
-    "農業の現状に対する対応策について"
-   ],
-   "answer_summary": "農家の収益向上、ミニライスセンターの維持、省力化、価格・所得補償を求めた。農林課長は有機資材の施用や高収益作物への転換、産地交付金の活用が有効とし、乾田直播の普及やドローン研修会など効果的な支援を模索すると答えた。町長は、ミニライスセンターへの具体的な予算措置は考えていないが将来は町内にライスセンターが必要とし、価格・所得の安定が前提にならなければ農業の存続はあり得ないとして要望を行っていくと述べた（議会だより第98号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupanshitumonR809.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "河野諭",
-   "faction": null,
-   "topics": [
-    "高齢者等タクシー利用助成について",
-    "ふるさと納税について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "相原和洋",
-   "faction": null,
-   "topics": [
-    "公約と町民満足度について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "今野公勇",
-   "faction": null,
-   "topics": [
-    "町政施行５０周年について",
-    "農業について",
-    "県立高校再編計画について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "佐藤忍",
-   "faction": null,
-   "topics": [
-    "町長の長野県宮田村視察について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "白井幸吉",
-   "faction": null,
-   "topics": [
-    "新たな水田政策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "髙森すみえ",
-   "faction": null,
-   "topics": [
-    "町の教育行政について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "工藤昭憲",
-   "faction": null,
-   "topics": [
-    "町長の公約と第５次長期総合計画及び来年の町長選について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "小川一男",
-   "faction": null,
-   "topics": [
-    "職員の労務管理について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.shikama.miyagi.jp/material/files/group/15/ixtupansitumonR812.pdf"
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "工藤昭憲",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "高森すみえ",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "佐藤忍",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "小松栄喜",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "相原和洋",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "河野諭",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "西村義隆",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "小川一男",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "今野公勇",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "天野秀実",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "山田康雄",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "白井幸吉",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "中山哲",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.shikama.miyagi.jp/chosei/gikai/1609.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-4r",
+      "name": "令和8年第4回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-01",
+      "ends_on": "2026-05-01",
+      "status": "held",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "sort_order": 1,
+      "summary": "5月1日に開催。報告1件、承認1件、議案第41〜43号の計5件を審議し、全て原案のとおり承認・可決された。新庁舎建設工事の工事請負契約（議案第42号）では、入札時点で当初の予定から1か月遅れていることへの対策や、物価上昇に伴う請負金額の増額見込みについて質疑があった（議会だより第94号）。一般質問の通告一覧は公式サイトで公表が確認できない。"
+    },
+    {
+      "id": "r8-2t",
+      "name": "令和8年第2回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-10",
+      "ends_on": "2026-06-12",
+      "status": "held",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "sort_order": 2,
+      "summary": "6月10日から12日まで（11日は休会）。報告6件、承認2件、議案第44〜54号、議員派遣・閉会中の継続調査の計21件を審議し、全て原案のとおり承認・可決・同意された。教育委員・農業委員の任命同意は無記名投票でいずれも賛成14・反対0。一般質問は7人。答弁要旨は議会だより第94号（2026年8月1日発行）から転記した。"
+    },
+    {
+      "id": "r8-5r",
+      "name": "令和8年第5回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-07-24",
+      "ends_on": "2026-07-24",
+      "status": "held",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf",
+      "sort_order": 3,
+      "summary": "7月24日に開催。議案第55号（やくらい地ビール半自動アルミ缶充填巻締機の物品購入契約）と議案第56号（一般会計補正予算第4号）の2件を審議し、いずれも原案のとおり可決された。一般質問の通告一覧は公式サイトで公表が確認できない。"
+    },
+    {
+      "id": "r8-3t",
+      "name": "令和8年第3回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-08",
+      "ends_on": "2026-09-18",
+      "status": "held",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf",
+      "sort_order": 4,
+      "summary": "9月8日から18日まで11日間。議会だより第95号によれば、専決処分5件、条例制定・改正3件、契約締結3件、補正予算5件、決算認定10件、その他6件の計32件を審議し、全て原案のとおり可決された。令和7年度各種会計決算10件は全会一致で認定された。ただし議案番号・全件名・審議結果の一覧は、議決結果ページ（2026年7月24日更新）にも議会だより第95号にも掲載がないため、このサイトでは個別議案を掲載していない。一般質問は10人で、答弁要旨は議会だより第95号から転記した。"
+    },
+    {
+      "id": "r8-6r",
+      "name": "令和8年第6回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-10-08",
+      "ends_on": "2026-10-08",
+      "status": "held",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf",
+      "sort_order": 5,
+      "summary": "10月8日に開催。議会だより第95号によれば、嘉義市交流事業への補助460万円増の補正予算と、町長専決事件（旧母子寮の屋根による事故）の報告があった。議案番号・件名・審議結果の一覧は公式サイトで未公表のため、このサイトでは個別議案を掲載していない。一般質問の通告一覧も公表が確認できない。"
+    },
+    {
+      "id": "r8-4t",
+      "name": "令和8年第4回定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/gijiroku/5468.html",
+      "sort_order": 6,
+      "summary": "議事録ページに第4回定例会の欄があるが、2026年12月22日時点で会期日程・議案一覧・審議結果・一般質問・議会だよりはいずれも公式サイトで未公表のため、内容は掲載していない。"
+    },
+    {
+      "id": "r9-1t",
+      "name": "令和9年第1回定例会",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/gijiroku/5468.html",
+      "sort_order": 7,
+      "summary": "開催予定。日程・議案は公式サイトで未公表。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "kami-r8-4r-01",
+      "session_id": "r8-4r",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分した事件の報告について（和解及び損害賠償の額の決定について）",
+      "result": "報告",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kami-r8-4r-02",
+      "session_id": "r8-4r",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分した事件の承認について（令和8年度加美町一般会計補正予算（第1号））",
+      "result": "原案承認",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kami-r8-4r-03",
+      "session_id": "r8-4r",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kami-r8-4r-04",
+      "session_id": "r8-4r",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8年度加美町新庁舎建設工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kami-r8-4r-05",
+      "session_id": "r8-4r",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和8年度加美町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kami-r8-2t-01",
+      "session_id": "r8-2t",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度株式会社加美町振興公社決算について",
+      "result": "報告",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kami-r8-2t-02",
+      "session_id": "r8-2t",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度一般社団法人加美町畜産公社決算について",
+      "result": "報告",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "kami-r8-2t-03",
+      "session_id": "r8-2t",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度株式会社かみでん里山公社決算について",
+      "result": "報告",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kami-r8-2t-04",
+      "session_id": "r8-2t",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度加美町一般会計繰越明許費繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kami-r8-2t-05",
+      "session_id": "r8-2t",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度加美町下水道事業会計繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kami-r8-2t-06",
+      "session_id": "r8-2t",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度加美町水道事業会計繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kami-r8-2t-07",
+      "session_id": "r8-2t",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分した事件の承認について（加美町税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kami-r8-2t-08",
+      "session_id": "r8-2t",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分した事件の承認について（加美町国民健康保険税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kami-r8-2t-09",
+      "session_id": "r8-2t",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "工事請負変更契約の締結について（令和7年度日照橋ほか3橋橋梁修繕工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kami-r8-2t-10",
+      "session_id": "r8-2t",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について（令和8年度小型動力消防ポンプ付積載車購入）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kami-r8-2t-11",
+      "session_id": "r8-2t",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について（令和8年度加美町公用車（ダンプトラック）購入）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "kami-r8-2t-12",
+      "session_id": "r8-2t",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について（令和8年度宮崎支所除雪機械（0.5㎥クラス車輪式ドーザ）購入）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "kami-r8-2t-13",
+      "session_id": "r8-2t",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について（令和8年度雪寒機械（11t級車輪式ドーザ）購入）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "kami-r8-2t-14",
+      "session_id": "r8-2t",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度加美町一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "kami-r8-2t-15",
+      "session_id": "r8-2t",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度加美町国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "kami-r8-2t-16",
+      "session_id": "r8-2t",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度加美町下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "kami-r8-2t-17",
+      "session_id": "r8-2t",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度加美町水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "kami-r8-2t-18",
+      "session_id": "r8-2t",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "加美町教育委員会委員の任命につき同意を求めることについて",
+      "result": "任命同意（賛成14・反対0）",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "kami-r8-2t-19",
+      "session_id": "r8-2t",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "加美町農業委員会委員の任命につき同意を求めることについて",
+      "result": "任命同意（賛成14・反対0）",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "kami-r8-2t-20",
+      "session_id": "r8-2t",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "議員派遣の件について",
+      "result": "承認",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "kami-r8-2t-21",
+      "session_id": "r8-2t",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "閉会中の継続調査について",
+      "result": "承認",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "kami-r8-5r-01",
+      "session_id": "r8-5r",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について（令和8年度やくらい地ビール半自動アルミ缶充填巻締機購入）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "kami-r8-5r-02",
+      "session_id": "r8-5r",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度加美町一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "kami-r8-4r-01",
+      "level": "normal",
+      "summary": "報告第3号「専決処分した事件の報告について（和解及び損害賠償の額の決定について）」は、報告となりました。",
+      "body": "報告第3号「専決処分した事件の報告について（和解及び損害賠償の額の決定について）」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+    },
+    {
+      "bill_id": "kami-r8-4r-02",
+      "level": "normal",
+      "summary": "承認第2号「専決処分した事件の承認について（令和8年度加美町一般会計補正予算（第1号））」は、原案承認となりました。",
+      "body": "承認第2号「専決処分した事件の承認について（令和8年度加美町一般会計補正予算（第1号））」は、原案承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+    },
+    {
+      "bill_id": "kami-r8-4r-03",
+      "level": "normal",
+      "summary": "議案第41号「外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例の制定について」は、原案可決となりました。",
+      "body": "議案第41号「外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例の制定について」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+    },
+    {
+      "bill_id": "kami-r8-4r-04",
+      "level": "normal",
+      "summary": "議案第42号「工事請負契約の締結について（令和8年度加美町新庁舎建設工事）」は、原案可決となりました。",
+      "body": "議案第42号「工事請負契約の締結について（令和8年度加美町新庁舎建設工事）」は、原案可決となりました。議会だより第94号によれば、入札時点で当初の予定から1か月遅れていることへの対策や、物価上昇に伴う請負金額の増額変更の最大見込みについて質疑があった。答弁では、工事を早く進めるよう促すことは事故につながる恐れがあるためできず、進捗を見て工期延長が必要かどうか事業者と協議しながら進めること、物価変動が生じた場合は契約書に基づき請負金額を変更し、その都度事業費を精査して変更をかけていくことが示された。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+    },
+    {
+      "bill_id": "kami-r8-4r-05",
+      "level": "normal",
+      "summary": "議案第43号「令和8年度加美町一般会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第43号「令和8年度加美町一般会計補正予算（第2号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-01",
+      "level": "normal",
+      "summary": "報告第4号「令和7年度株式会社加美町振興公社決算について」は、報告となりました。",
+      "body": "報告第4号「令和7年度株式会社加美町振興公社決算について」は、報告となりました。議会だより第94号によれば、振興公社の純利益は2,322万円で、町は過去最大の指定管理料2億9,482万円（税込）を拠出した。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-02",
+      "level": "normal",
+      "summary": "報告第5号「令和7年度一般社団法人加美町畜産公社決算について」は、報告となりました。",
+      "body": "報告第5号「令和7年度一般社団法人加美町畜産公社決算について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-03",
+      "level": "normal",
+      "summary": "報告第6号「令和7年度株式会社かみでん里山公社決算について」は、報告となりました。",
+      "body": "報告第6号「令和7年度株式会社かみでん里山公社決算について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-04",
+      "level": "normal",
+      "summary": "報告第7号「令和7年度加美町一般会計繰越明許費繰越計算書について」は、報告となりました。",
+      "body": "報告第7号「令和7年度加美町一般会計繰越明許費繰越計算書について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-05",
+      "level": "normal",
+      "summary": "報告第8号「令和7年度加美町下水道事業会計繰越計算書について」は、報告となりました。",
+      "body": "報告第8号「令和7年度加美町下水道事業会計繰越計算書について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-06",
+      "level": "normal",
+      "summary": "報告第9号「令和7年度加美町水道事業会計繰越計算書について」は、報告となりました。",
+      "body": "報告第9号「令和7年度加美町水道事業会計繰越計算書について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-07",
+      "level": "normal",
+      "summary": "承認第3号「専決処分した事件の承認について（加美町税条例の一部を改正する条例）」は、原案承認となりました。",
+      "body": "承認第3号「専決処分した事件の承認について（加美町税条例の一部を改正する条例）」は、原案承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-08",
+      "level": "normal",
+      "summary": "承認第4号「専決処分した事件の承認について（加美町国民健康保険税条例の一部を改正する条例）」は、原案承認となりました。",
+      "body": "承認第4号「専決処分した事件の承認について（加美町国民健康保険税条例の一部を改正する条例）」は、原案承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-09",
+      "level": "normal",
+      "summary": "議案第44号「工事請負変更契約の締結について（令和7年度日照橋ほか3橋橋梁修繕工事）」は、原案可決となりました。",
+      "body": "議案第44号「工事請負変更契約の締結について（令和7年度日照橋ほか3橋橋梁修繕工事）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-10",
+      "level": "normal",
+      "summary": "議案第45号「物品購入契約の締結について（令和8年度小型動力消防ポンプ付積載車購入）」は、原案可決となりました。",
+      "body": "議案第45号「物品購入契約の締結について（令和8年度小型動力消防ポンプ付積載車購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-11",
+      "level": "normal",
+      "summary": "議案第46号「物品購入契約の締結について（令和8年度加美町公用車（ダンプトラック）購入）」は、原案可決となりました。",
+      "body": "議案第46号「物品購入契約の締結について（令和8年度加美町公用車（ダンプトラック）購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-12",
+      "level": "normal",
+      "summary": "議案第47号「物品購入契約の締結について（令和8年度宮崎支所除雪機械（0.5㎥クラス車輪式ドーザ）購入）」は、原案可決となりました。",
+      "body": "議案第47号「物品購入契約の締結について（令和8年度宮崎支所除雪機械（0.5㎥クラス車輪式ドーザ）購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-13",
+      "level": "normal",
+      "summary": "議案第48号「物品購入契約の締結について（令和8年度雪寒機械（11t級車輪式ドーザ）購入）」は、原案可決となりました。",
+      "body": "議案第48号「物品購入契約の締結について（令和8年度雪寒機械（11t級車輪式ドーザ）購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-14",
+      "level": "normal",
+      "summary": "議案第49号「令和8年度加美町一般会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第49号「令和8年度加美町一般会計補正予算（第3号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-15",
+      "level": "normal",
+      "summary": "議案第50号「令和8年度加美町国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第50号「令和8年度加美町国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-16",
+      "level": "normal",
+      "summary": "議案第51号「令和8年度加美町下水道事業会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第51号「令和8年度加美町下水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-17",
+      "level": "normal",
+      "summary": "議案第52号「令和8年度加美町水道事業会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第52号「令和8年度加美町水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-18",
+      "level": "normal",
+      "summary": "議案第53号「加美町教育委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。",
+      "body": "議案第53号「加美町教育委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。議会だより第94号によれば、教育委員に天野大真さん（任期 令和8年6月29日〜令和12年6月28日）の任命に同意した。無記名投票で賛成14・反対0。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-19",
+      "level": "normal",
+      "summary": "議案第54号「加美町農業委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。",
+      "body": "議案第54号「加美町農業委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。議会だより第94号によれば、農業委員に米川功さん（任期 令和8年6月25日〜令和10年3月31日）の任命に同意した。無記名投票で賛成14・反対0。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-20",
+      "level": "normal",
+      "summary": "「議員派遣の件について」は、承認となりました。",
+      "body": "「議員派遣の件について」は、承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-2t-21",
+      "level": "normal",
+      "summary": "「閉会中の継続調査について」は、承認となりました。",
+      "body": "「閉会中の継続調査について」は、承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+    },
+    {
+      "bill_id": "kami-r8-5r-01",
+      "level": "normal",
+      "summary": "議案第55号「物品購入契約の締結について（令和8年度やくらい地ビール半自動アルミ缶充填巻締機購入）」は、原案可決となりました。",
+      "body": "議案第55号「物品購入契約の締結について（令和8年度やくらい地ビール半自動アルミ缶充填巻締機購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf"
+    },
+    {
+      "bill_id": "kami-r8-5r-02",
+      "level": "normal",
+      "summary": "議案第56号「令和8年度加美町一般会計補正予算（第4号）」は、原案可決となりました。",
+      "body": "議案第56号「令和8年度加美町一般会計補正予算（第4号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-2t",
+      "member_name": "伊藤由子",
+      "faction": null,
+      "topics": [
+        "庁舎建設について（合併特例債の返済額は44億円）",
+        "漆沢集落の生活・文化の保護、保全"
+      ],
+      "answer_summary": "新庁舎の維持管理費について、行政経営推進課長は想定では3,000万円くらいはかかると試算し、令和9年度当初予算には見込みを提示できると答えた。合併特例債35億1,000万円に利子9億6,000万円を合わせた44億7,000万円の返済について、町長は償還は15年間で計画しており、借入金利が上昇傾向にある中で償還金額の抑制につながる償還方法を検討中だと答えた。人口が2万人を割ったことの地方交付税への影響については、企画財政課長が大幅に減ることはないと答えた（議会だより第94号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+    },
+    {
+      "session_id": "r8-2t",
+      "member_name": "高橋聡輔",
+      "faction": null,
+      "topics": [
+        "観光振興について（各種イベントで経済効果を）",
+        "教育環境について"
+      ],
+      "answer_summary": "若い世代誘客のための「ヘルス＆キッズ」について町長は、概念的なものが共有されている状況で、今後青写真を描いていく段階にあると答えた。台湾・嘉義市との連携については農林課長が、パイナップルジュースを仕入れてジェラートの試作などを行っており、友好協定などのストーリーと共に販売すべく加工品なども検討していくと答えた。イベント費用に見合う経済的メリットが見られないとの指摘に対し、町長は課題と認識しているとし、統一的なパッケージのお土産の企画や、イベント会場と商店街をつなぐ誘導策も検討していくと述べた（議会だより第94号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+    },
+    {
+      "session_id": "r8-2t",
+      "member_name": "早坂忠幸",
+      "faction": null,
+      "topics": [
+        "旧鹿原・西小野田小学校の利活用について",
+        "鳴瀬川の管理に係る要望について",
+        "イノシシの被害について"
+      ],
+      "answer_summary": "統合により教育財産から普通財産となる場合の地方交付税への影響について、企画財政課長は令和10年度までは減少せず、令和11年度から段階的に減少し、令和14年度に2,500万円の減少となると答えた。両地域のコミュニティ推進協議会と利活用を話し合うよう求めたのに対し、町長は地域の考え方・要望を聞き、話し合いを始めると答えた。公民館・防雪センター・体育館と一体的な利活用の提案には、現時点での利活用方針は未定だが、地域の意見や民間事業者を募る手法なども視野に入れて進めると答えた（議会だより第94号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+    },
+    {
+      "session_id": "r8-2t",
+      "member_name": "田中草太",
+      "faction": null,
+      "topics": [
+        "通学バスについて（子どものため、柔軟な運用を）",
+        "AIの活用について"
+      ],
+      "answer_summary": "バス利用者の割合について教育長は、小野田小50％、宮崎小8％、賀美石小26％、広原小5％、鳴峰中69％で、徒歩で通学している児童生徒は全体の約20％だと答えた。通学バス利用基準は教育総務課長が、中新田地区は小学校で4km以上・中学校で6km以上、豪雪地帯の小野田・宮崎地区は小学校で2km以上・中学校で3km以上が対象だと説明した。酷暑やクマなど画一的なルールでは対応できない事態への柔軟な運用については、教育長が制度上は可能であり、教育委員会や学校運営協議会などで協議・検討していきたいと答えた（議会だより第94号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+    },
+    {
+      "session_id": "r8-2t",
+      "member_name": "早坂潔",
+      "faction": null,
+      "topics": [
+        "災害対応について（災害に備える行動の変容を）",
+        "ワクチン接種の支援について"
+      ],
+      "answer_summary": "総合防災訓練で住民に期待する行動変容について町長は、災害リスクに対する正確な知識の習得、自助の行動力の向上、共助の絆を深めコミュニティの連携強化に努めてもらいたいと答えた。各行政区の防災組織や職員への期待については危機対策課長が、危険と思われる地域で早めの避難行動ができるよう心がけてもらい、職員には初動対応について改めて訓練を行うと述べた。感震ブレーカーなど防災用品の購入・設置支援の検討については、町長が安価だからこそ効率性を考えて検討したいと述べた（議会だより第94号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+    },
+    {
+      "session_id": "r8-2t",
+      "member_name": "今野清人",
+      "faction": null,
+      "topics": [
+        "旧宮崎中学校の利活用について",
+        "庁舎建設に係る支所機能の見直しについて"
+      ],
+      "answer_summary": "施設の現状について教育長は、校庭は年2回の草刈りと除草剤の散布を行い、校舎は破損箇所がなく閉校時の状態が維持され、電気・水道はいつでも利用可能で、貸出しは学校開放に関する規則に準じて可能だと答えた。これまでの検討経緯については総務課長が、民間業者の視察やダム建設工事の事務所・宿舎への利用、スポーツ合宿への活用などの意見、サウンディング型市場調査の実施を説明した。具体的な活用方針については町長が、現時点で決まっているものはなく、最善策は恒常的に利用する事業者を見つけることだと述べた（議会だより第94号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+    },
+    {
+      "session_id": "r8-2t",
+      "member_name": "木村哲夫",
+      "faction": null,
+      "topics": [
+        "防災力向上について（危機管理監を講師に研修会を）"
+      ],
+      "answer_summary": "防災アプリ「ハザードン」の登録者数について町長は、6月1日現在2,665人で今年度は5,000人を目指したいとし、災害情報のほかクマの出没などの情報発信に活用していると答えた。危機管理監を講師に自主防災組織の研修会を開催する提案については、危機対策課長が要請があれば各行政区へ出向きたいと考えていると答え、副町長はぜひ進めていきたいと述べた。ため池管理については農林課長が、大雨予報時には事前に放流して低水位管理をしてもらうよう土地改良区と話をしており、来年度以降に監視カメラの設置も考えていると答えた（議会だより第94号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "早坂伊佐雄",
+      "faction": null,
+      "topics": [
+        "農地保全について（多面的機能支払交付金の補助金返還への町の対応策は）",
+        "公共施設の修繕について",
+        "小中学校の授業でのウォーターパーク利用状況について"
+      ],
+      "answer_summary": "多面的機能支払交付金について、会計検査院の指摘により返還金が生じる状況を問うと、町長は事業継続のため当該年度返還金の町負担相当分（25％）を事業継続支援費として交付し活用してもらいたいと答えた。対象地確認の連携については農林課長が、農業再生協議会や農業委員会のデータを活用し現地確認の負担を減らしていきたいとし、高齢化・後継者不足対策として親元就農支援を問うと、国の新規就農者支援対策を活用して新規就農者の確保に努めたいと答えた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "沼田雄哉",
+      "faction": null,
+      "topics": [
+        "中新田小学校の校舎整備について（改善・整備を）",
+        "ネーミングライツの推進状況について"
+      ],
+      "answer_summary": "中新田小学校の校舎・体育館の雨漏りや外壁の亀裂への早急な対応を求めると、教育長は校舎は建築から50年以上が経過し老朽化への対応は避けて通れない最優先課題で、広範囲で修繕が必要な状況だと答えた。雨漏りの状況を知った時期については、今年5月中旬の学校訪問の際に校長から説明を受け深刻な状態であることを知ったが、これまで学校から改修の要望は出ていなかったとされた。新校舎建設については教育長が待ったなしで着手する必要があると答え、町長は庁内で建て替えを前提に議論を始めるよう指示しており位置については慎重に考えていくと答えた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "伊藤由子",
+      "faction": null,
+      "topics": [
+        "支所機能について（防災の観点から職員数は維持すべき）",
+        "グリーンツーリズムの現状と今後の方向性について"
+      ],
+      "answer_summary": "窓口・住民生活・産業建設・福祉センター・公民館機能など6つの検討部会に共通する地域課題を問うと、町長は人口減少・少子高齢化の中で限られた職員数による運営や公共施設をどう残し地域機能をどう維持していくかが課題だとし、行政経営推進課長は支所は初動対応や相談業務を行うため通常業務職員・その他の職員は減らさず現体制を維持していくと答えた。地域コミュニティについては、地区公民館が最後の砦として機能している現状にあり、支所の相談・対応機能を強化していけないか検討中とされた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "高橋聡輔",
+      "faction": null,
+      "topics": [
+        "中新田小学校の校舎建設について（統廃合を含めた政治的判断は）",
+        "加美町と学生の連携について"
+      ],
+      "answer_summary": "中新田小学校は耐用年数も迫り大規模修繕に踏み切れない状況だとして現状を問うと、教育長は令和12年で耐用年数の60年を迎え機能的な耐用年数は限界に近づいていると答えた。建て替えの場合については、令和14年4月の児童数は300人を割り込むことが予測され、地域コミュニティとの複合化を検討しつつ、場所は地域住民や保護者の意見を聞きながら基本構想・基本計画の策定に向けて検討するとされた。統廃合も含めた政治的判断を問うと町長は、統廃合ありきで物事を進めたいとは思っておらず、特色のある質の高い教育を第一義的に検討していくと答えた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "早坂潔",
+      "faction": null,
+      "topics": [
+        "観光振興について（町ゆかりの作品で観光誘致を）",
+        "関係人口の創出について",
+        "今秋のクマ対策について"
+      ],
+      "answer_summary": "「ぼのぼの館」開設からの利用状況や取り組みの成果を問うと、町長はアンケート調査から仙台圏などを中心に全国からファンが訪れ商店街との周遊に一定の成果を見出していると答えた。スタンプラリー企画を問うと商工観光課長は、山形県との連携イベントを企画しており内容がスタンプラリーなので検討したいと答えた。聖地巡礼の戦略の研究・検討を求めると町長は、「ぼのぼの」に「かみ〜ご」が登場した単行本が刊行されるタイミングが一つのチャンスで、映画の撮影などで加美町が舞台になっていることを看板設置などでPRを行いたいと答えた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "伊藤淳",
+      "faction": null,
+      "topics": [
+        "環境美化について（無くならない不法投棄の根絶を）",
+        "インクルーシブ事業について"
+      ],
+      "answer_summary": "最近発生した不法投棄の具体例を問うと、町長は昨年末にヤギの頭部および内臓などの投棄があったが警察の捜査により原因者が特定され適正な措置が講じられたと答えた。今後の対策については、通報を受けた際の迅速な初動対応と警察をはじめとする関係機関との緊密な連携により抑止に努めていきたいとされた。自然環境保全監視員については町民課長が、小野田地区5人、宮崎地区1人、中新田と宮崎地区を兼ねる方が1人で、監視内容が多岐にわたるため増員について検討していると答えた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "田中草太",
+      "faction": null,
+      "topics": [
+        "振興公社について（政策目標重視の指定管理を）",
+        "町内小学生へのプール利用助成事業について"
+      ],
+      "answer_summary": "プールやパークゴルフは町民の健康のために指定管理で支える必要がある一方、ぶな林は指定管理料を受けても赤字が続くとして対応を問うと、町長は商工観光課から必要な指示を出し経営改善に取り組んでもらっていると答え、ぶな林の改善の期限についてはうまくいけば今年度中にめどが立つ可能性があるとされた。レストラン部分の民間業務委託を問うと総務課長は、その方法はあるが公社の意向確認が必要だと答えた。町は公社の株主でもあり経営を見直せないかと問うと町長は、健康増進施設と宿泊・飲食事業は分けて考えるべきで、公社と協議し町の財政負担を減らす方向に進めたいと答えた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "佐藤圭介",
+      "faction": null,
+      "topics": [
+        "外国人増加について（増える行政課題にどう備えるか）"
+      ],
+      "answer_summary": "外国人住民数の推移と技能実習・特定技能の人数、受入事業者数を問うと、町長は令和4年度162人から令和8年度270人に増加し、技能実習92人・特定技能46人、調査で雇用事業者19社を把握していると答えた。長期定住や家族帯同で行政需要の増加が見込まれる中での考えを問うと、ダムの本体工事による増加も見据え孤立を防ぐ意味でもコミュニティを含む受入れ体制の構築が重要だとされた。日本語指導が必要な外国人児童生徒への対応については、現段階では県の教員配置事業に頼っており、町で確実に対応できるかは県と協議していく必要があるとされた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "木村哲夫",
+      "faction": null,
+      "topics": [
+        "学校連絡ツールについて（要望のある学校専用アプリの導入は）",
+        "中小企業振興基本計画について"
+      ],
+      "answer_summary": "学校から保護者への連絡ツールは現在メール配信システムを使用しているが、保護者から専用アプリを導入してほしいとの要望があるとして問うと、教育長は昨年度はクマの目撃情報が頻繁に配信され重要なメールが紛れてしまうことがあり、改善を求める意見も踏まえアプリ導入を検討していたところだと答えた。町内企業のバナー広告掲載で財政負担を軽減する考えを問うと、町と事業者の双方にメリットがあると考え、導入している自治体などを参考にしながら検討していきたいとされた。検討している要件については教育総務課長が、カテゴリーごとに分けられる機能や欠席連絡、校務支援システムとの連携が可能であることなどを挙げた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    },
+    {
+      "session_id": "r8-3t",
+      "member_name": "今野清人",
+      "faction": null,
+      "topics": [
+        "証明書交付について（住民満足度向上の取り組みを）",
+        "加美町西部（宮崎・小野田）の農業振興について"
+      ],
+      "answer_summary": "年間どのくらい証明書が交付されているか問うと、町長は令和7年度は住民票・印鑑証明・戸籍関係・税証明など合計25,682件を交付していると答えた。コンビニ交付導入のメリットと費用については町民課長が、住民の利便性向上が一番大きく、費用は6,000〜7,000万円を見込んでおり国から補助率2分の1の交付金を受けられると答えた。導入されていない理由を問うと町長は、基幹システムの標準化に合わせて導入することで初期費用を抑える方向で検討していたが標準化が令和10年度にずれ込む予定となり影響していると答え、システム標準化を待たずに令和9年度中の導入を目指しているとされた（議会だより第95号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "田中草太",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "早坂潔",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "今野清人",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "佐藤圭介",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "早坂伊佐雄",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "早坂忠幸",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "三浦又英",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "伊藤由子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "木村哲夫",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "三浦英典",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "沼田雄哉",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "伊藤淳",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "米木正二",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "高橋聡輔",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "味上庄一郎",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+    }
+  ]
 }
