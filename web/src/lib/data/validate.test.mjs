@@ -7,7 +7,7 @@ const seed = JSON.parse(
 );
 
 // 件数は自治体・年度で変わるため固定値では検証しない。
-// seed差し替え担当が大河原町データ投入時に件数をここへ明記してもよい。
+// seed差し替え担当が岩沼市データ投入時に件数をここへ明記してもよい。
 test("seed has sessions, bills, general questions and councilors", () => {
   assert.ok(seed.sessions.length >= 1);
   assert.ok(seed.bills.length >= 1);
@@ -22,13 +22,13 @@ test("seed has sessions, bills, general questions and councilors", () => {
 
 test("every record has an official source URL and worded result", () => {
   for (const b of seed.bills) {
-    // 大河原町公式サイト（www.town.ogawara.miyagi.jp）の資料のみを根拠にする。
-    assert.match(b.source_url, /^https:\/\//);
+    // 岩沼市公式サイト（www.gikai-iwanuma.jp）の資料のみを根拠にする。
+    assert.match(b.source_url, /^https?:\/\//);
     assert.ok(b.result && b.result !== "ー" && b.result !== "-");
     assert.ok(b.id && b.title && b.number_label);
   }
   for (const q of seed.general_questions) {
-    assert.match(q.source_url, /^https:\/\//);
+    assert.match(q.source_url, /^https?:\/\//);
     assert.ok(q.topics.length >= 1);
   }
   assert.equal(new Set(seed.bills.map((b) => b.id)).size, seed.bills.length);
