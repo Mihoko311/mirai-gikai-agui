@@ -1,2009 +1,1491 @@
 {
-  "sessions": [
-    {
-      "id": "r8-4-apr",
-      "name": "令和8年度4月会議",
-      "kind": "定例会議",
-      "starts_on": "2026-04-01",
-      "ends_on": "2026-04-01",
-      "status": "held",
-      "summary": "通年議会の開会日。会期は令和8年4月1日から令和9年3月31日までと決定。森裕樹議員の辞職を許可し、議案第1号（一般会計補正予算）を起立総員で可決、仙南地域広域行政事務組合議会議員の選挙で吉田清議員が当選した。一般質問はなし。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
-      "sort_order": 1
-    },
-    {
-      "id": "r8-6-jun",
-      "name": "令和8年度6月会議",
-      "kind": "定例会議",
-      "starts_on": "2026-06-05",
-      "ends_on": "2026-06-11",
-      "status": "held",
-      "summary": "6月5日から11日まで。報告11件、議案第2〜8号、選挙管理委員の選挙、意見書案第1号などを審議。町税条例改正は賛成14・反対2、選択的夫婦別姓制度の法制化を求める意見書は賛成12・反対3で可決。一般質問は14人が行い、6期24年で退任する滝口町長の総括を問う質問が相次いだ。最終日に石森靖明議長が議員辞職し、議長選挙で平間奈緒美議員が当選した。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "sort_order": 2
-    },
-    {
-      "id": "r8-8-aug",
-      "name": "令和8年度8月会議",
-      "kind": "臨時会議",
-      "starts_on": "2026-08-03",
-      "ends_on": "2026-08-03",
-      "status": "held",
-      "summary": "町長選挙・町議会議員補欠選挙後、8月3日に1日開催。補欠選挙で当選した平間俊博・山本由香里両議員の議席指定と常任委員会委員の補充選任を行った。議案・一般質問はなし。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-08r-01-0803-cleaned.pdf",
-      "sort_order": 3
-    },
-    {
-      "id": "r8-9-sep",
-      "name": "令和8年度9月会議",
-      "kind": "定例会議",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-09-17",
-      "status": "held",
-      "summary": "9月1日から17日まで（本会議実質7日間）。報告5件、諮問2件、議案第9〜20号、令和7年度決算認定6件を審議し、表決案件はすべて賛成17・反対0。一般質問は11人・18問で、新町長の町政運営、学校給食費無償化、紙おむつサブスクなどが問われた。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "sort_order": 4
-    },
-    {
-      "id": "r8-12-dec",
-      "name": "令和8年度12月会議",
-      "kind": "定例会議",
-      "starts_on": "2026-12-07",
-      "ends_on": "2026-12-11",
-      "status": "held",
-      "summary": "12月7日から11日までの日程で開催が公表され、報告2件と議案第21〜32号が上程された。一般質問は13人が通告。審議結果と会議録は2026年12月22日時点で公式サイトに未公表のため、結果は未公表として掲載し、一般質問は通告段階としている。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "sort_order": 5
-    },
-    {
-      "id": "r9-3-mar",
-      "name": "令和9年3月会議",
-      "kind": "定例会議",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "summary": "開催予定。日程・議案等は公式サイトで未公表（2026年12月22日時点）。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,0,169,330,html",
-      "sort_order": 6
-    }
-  ],
-  "bills": [
-    {
-      "id": "shibata-r8-4-apr-01",
-      "session_id": "r8-4-apr",
-      "number_label": "議員辞職",
-      "kind": "その他",
-      "title": "森裕樹議員の辞職について",
-      "result": "辞職を許可",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shibata-r8-4-apr-02",
-      "session_id": "r8-4-apr",
-      "number_label": "議案第1号",
-      "kind": "議案",
-      "title": "令和8年度柴田町一般会計補正予算",
-      "result": "原案可決（起立総員）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "shibata-r8-4-apr-03",
-      "session_id": "r8-4-apr",
-      "number_label": "議員派遣",
-      "kind": "その他",
-      "title": "議員派遣の件",
-      "result": "承認",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "shibata-r8-4-apr-04",
-      "session_id": "r8-4-apr",
-      "number_label": "選挙第1号",
-      "kind": "選挙",
-      "title": "仙南地域広域行政事務組合議会の議員の選挙",
-      "result": "吉田清議員が当選（投票総数17票、有効16票）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "shibata-r8-6-jun-01",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "専決処分の報告について（柴田町町税条例の一部を改正する条例）",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shibata-r8-6-jun-02",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "専決処分の報告について（柴田町国民健康保険税条例の一部を改正する条例の一部を改正する条例）",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "shibata-r8-6-jun-03",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和7年度柴田町一般会計補正予算）",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "shibata-r8-6-jun-04",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和7年度柴田町国民健康保険事業特別会計補正予算）",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "shibata-r8-6-jun-05",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和7年度柴田町介護保険特別会計補正予算）",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "shibata-r8-6-jun-06",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和7年度柴田町後期高齢者医療特別会計補正予算）",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "shibata-r8-6-jun-07",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和8年度柴田町一般会計補正予算）",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "shibata-r8-6-jun-08",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度柴田町一般会計繰越明許費繰越計算書について",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "shibata-r8-6-jun-09",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "令和7年度柴田町水道事業会計予算繰越計算書について",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "shibata-r8-6-jun-10",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "令和7年度柴田町下水道事業会計予算繰越計算書について",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "shibata-r8-6-jun-11",
-      "session_id": "r8-6-jun",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "令和7年度柴田町一般会計事故繰越し繰越計算書について",
-      "result": "報告を終結（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "shibata-r8-6-jun-12",
-      "session_id": "r8-6-jun",
-      "number_label": "民生委員推薦",
-      "kind": "その他",
-      "title": "民生委員推薦会委員の推薦について",
-      "result": "吉田謙治議員を推薦",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "shibata-r8-6-jun-13",
-      "session_id": "r8-6-jun",
-      "number_label": "選挙第2号",
-      "kind": "選挙",
-      "title": "柴田町選挙管理委員及び補充員の選挙について",
-      "result": "原案可決（賛成16・反対0、指名推選）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "shibata-r8-6-jun-14",
-      "session_id": "r8-6-jun",
-      "number_label": "議案第2号",
-      "kind": "議案",
-      "title": "柴田町町税条例の一部を改正する条例",
-      "result": "原案可決（賛成14・反対2）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "shibata-r8-6-jun-15",
-      "session_id": "r8-6-jun",
-      "number_label": "議案第3号",
-      "kind": "議案",
-      "title": "柴田町母子・父子家庭医療費の助成に関する条例等の一部を改正する条例",
-      "result": "原案可決（賛成16・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "shibata-r8-6-jun-16",
-      "session_id": "r8-6-jun",
-      "number_label": "議案第4号",
-      "kind": "議案",
-      "title": "柴田町印鑑の登録及び証明に関する条例の一部を改正する条例",
-      "result": "原案可決（賛成16・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "shibata-r8-6-jun-17",
-      "session_id": "r8-6-jun",
-      "number_label": "議案第5号",
-      "kind": "議案",
-      "title": "財産の取得について（小型消防ポンプ付軽積載車）",
-      "result": "原案可決（賛成16・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "shibata-r8-6-jun-18",
-      "session_id": "r8-6-jun",
-      "number_label": "議案第6号",
-      "kind": "議案",
-      "title": "和解及び損害賠償の額を定めることについて",
-      "result": "原案可決（賛成16・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "shibata-r8-6-jun-19",
-      "session_id": "r8-6-jun",
-      "number_label": "議案第7号",
-      "kind": "議案",
-      "title": "令和8年度柴田町一般会計補正予算",
-      "result": "原案可決（賛成16・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "shibata-r8-6-jun-20",
-      "session_id": "r8-6-jun",
-      "number_label": "議案第8号",
-      "kind": "議案",
-      "title": "令和8年度柴田町介護保険特別会計補正予算",
-      "result": "原案可決（賛成16・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "shibata-r8-6-jun-21",
-      "session_id": "r8-6-jun",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "選択的夫婦別姓制度の法制化を求める意見書提出の請願書",
-      "result": "意見書案として提出・可決済みのため報告のみ",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "shibata-r8-6-jun-22",
-      "session_id": "r8-6-jun",
-      "number_label": "陳情第1号",
-      "kind": "陳情",
-      "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出について（陳情）",
-      "result": "配付のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "shibata-r8-6-jun-23",
-      "session_id": "r8-6-jun",
-      "number_label": "陳情第2号",
-      "kind": "陳情",
-      "title": "mRNAワクチン（レプリコンワチンを含む）接種事業中止の意見書提出を求める陳情書",
-      "result": "配付のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "shibata-r8-6-jun-24",
-      "session_id": "r8-6-jun",
-      "number_label": "陳情第3号",
-      "kind": "陳情",
-      "title": "国民健康保険財政への定率国庫負担の増額を求める陳情書",
-      "result": "配付のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "shibata-r8-6-jun-25",
-      "session_id": "r8-6-jun",
-      "number_label": "陳情第4号",
-      "kind": "陳情",
-      "title": "消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書",
-      "result": "配付のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "shibata-r8-6-jun-26",
-      "session_id": "r8-6-jun",
-      "number_label": "意見書案第1号",
-      "kind": "意見書",
-      "title": "選択的夫婦別姓制度の法制化を求める意見書",
-      "result": "原案可決（賛成12・反対3）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "shibata-r8-6-jun-27",
-      "session_id": "r8-6-jun",
-      "number_label": "議員辞職",
-      "kind": "その他",
-      "title": "石森靖明議長の議員辞職について",
-      "result": "辞職を許可",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "shibata-r8-6-jun-28",
-      "session_id": "r8-6-jun",
-      "number_label": "選挙第3号",
-      "kind": "選挙",
-      "title": "議長の選挙",
-      "result": "平間奈緒美議員が当選（11票、大橋武彦議員5票）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "shibata-r8-8-aug-01",
-      "session_id": "r8-8-aug",
-      "number_label": "委員会選任",
-      "kind": "その他",
-      "title": "常任委員会委員の補充選任について",
-      "result": "山本由香里議員を総務常任委員会委員、平間俊博議員を文教厚生常任委員会委員に選任",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-08r-01-0803-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shibata-r8-9-sep-01",
-      "session_id": "r8-9-sep",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "専決処分の報告について（令和7年度（仮称）地域防災センター整備工事請負変更契約について）",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-01-0901-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shibata-r8-9-sep-02",
-      "session_id": "r8-9-sep",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（伊藤佐和子氏の再推薦）",
-      "result": "同意（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "shibata-r8-9-sep-03",
-      "session_id": "r8-9-sep",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（伊藤良昭氏を新たに推薦）",
-      "result": "同意（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "shibata-r8-9-sep-04",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第9号",
-      "kind": "議案",
-      "title": "教育委員会委員の任命について（中里寛氏の再任）",
-      "result": "同意（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "shibata-r8-9-sep-05",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第10号",
-      "kind": "議案",
-      "title": "令和8年度旧槻木事務所解体工事請負契約について",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "shibata-r8-9-sep-06",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第11号",
-      "kind": "議案",
-      "title": "和解及び損害賠償の額を定めることについて",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "shibata-r8-9-sep-07",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第12号",
-      "kind": "議案",
-      "title": "町道路線の認定について",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "shibata-r8-9-sep-08",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第13号",
-      "kind": "議案",
-      "title": "町道路線の変更について",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "shibata-r8-9-sep-09",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第14号",
-      "kind": "議案",
-      "title": "令和8年度柴田町一般会計補正予算",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "shibata-r8-9-sep-10",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第15号",
-      "kind": "議案",
-      "title": "令和8年度柴田町国民健康保険事業特別会計補正予算",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "shibata-r8-9-sep-11",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第16号",
-      "kind": "議案",
-      "title": "令和8年度柴田町介護保険特別会計補正予算",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "shibata-r8-9-sep-12",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第17号",
-      "kind": "議案",
-      "title": "令和8年度柴田町後期高齢者医療特別会計補正予算",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "shibata-r8-9-sep-13",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第18号",
-      "kind": "議案",
-      "title": "令和8年度柴田町水道事業会計補正予算",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "shibata-r8-9-sep-14",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第19号",
-      "kind": "議案",
-      "title": "令和8年度柴田町下水道事業会計補正予算",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "shibata-r8-9-sep-15",
-      "session_id": "r8-9-sep",
-      "number_label": "報告第13号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく柴田町の健全化判断比率について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "shibata-r8-9-sep-16",
-      "session_id": "r8-9-sep",
-      "number_label": "報告第14号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく柴田町水道事業の資金不足比率について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "shibata-r8-9-sep-17",
-      "session_id": "r8-9-sep",
-      "number_label": "報告第15号",
-      "kind": "報告",
-      "title": "令和7年度決算に基づく柴田町下水道事業の資金不足比率について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "shibata-r8-9-sep-18",
-      "session_id": "r8-9-sep",
-      "number_label": "報告第16号",
-      "kind": "報告",
-      "title": "放棄した債権の報告について",
-      "result": "報告のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "shibata-r8-9-sep-19",
-      "session_id": "r8-9-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度柴田町一般会計歳入歳出決算の認定について",
-      "result": "認定（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "shibata-r8-9-sep-20",
-      "session_id": "r8-9-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度柴田町国民健康保険事業特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "shibata-r8-9-sep-21",
-      "session_id": "r8-9-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度柴田町介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "shibata-r8-9-sep-22",
-      "session_id": "r8-9-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度柴田町後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "shibata-r8-9-sep-23",
-      "session_id": "r8-9-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度柴田町水道事業会計未処分利益剰余金の処分及び決算の認定について",
-      "result": "可決・認定（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "shibata-r8-9-sep-24",
-      "session_id": "r8-9-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度柴田町下水道事業会計未処分利益剰余金の処分及び決算の認定について",
-      "result": "可決・認定（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "shibata-r8-9-sep-25",
-      "session_id": "r8-9-sep",
-      "number_label": "議案第20号",
-      "kind": "議案",
-      "title": "令和8年度柴田町一般会計補正予算（追加議案、大雨対応・災害復旧費）",
-      "result": "原案可決（賛成17・反対0）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "shibata-r8-9-sep-26",
-      "session_id": "r8-9-sep",
-      "number_label": "陳情第5号",
-      "kind": "陳情",
-      "title": "地域社会に貢献するシルバー人材センターの新たな決意と支援の要望（陳情）",
-      "result": "配付のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "shibata-r8-9-sep-27",
-      "session_id": "r8-9-sep",
-      "number_label": "陳情第6号",
-      "kind": "陳情",
-      "title": "令和9年度理科教育設備整備費等補助金予算計上についてのお願い（陳情）",
-      "result": "配付のみ（議決なし）",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "shibata-r8-12-dec-01",
-      "session_id": "r8-12-dec",
-      "number_label": "報告第17号",
-      "kind": "報告",
-      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shibata-r8-12-dec-02",
-      "session_id": "r8-12-dec",
-      "number_label": "報告第18号",
-      "kind": "報告",
-      "title": "専決処分の報告について（柴田町景観条例の一部を改正する条例）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "shibata-r8-12-dec-03",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第21号",
-      "kind": "議案",
-      "title": "仙南地域広域行政事務組合規約の変更",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "shibata-r8-12-dec-04",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第22号",
-      "kind": "議案",
-      "title": "みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "shibata-r8-12-dec-05",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第23号",
-      "kind": "議案",
-      "title": "特別職の非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "shibata-r8-12-dec-06",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第24号",
-      "kind": "議案",
-      "title": "柴田町国民健康保険税条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "shibata-r8-12-dec-07",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "柴田町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "shibata-r8-12-dec-08",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "柴田町家庭的保育事業等の設備及び運営に関する基準を定める条例及び柴田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "shibata-r8-12-dec-09",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "令和8年度柴田町一般会計補正予算",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "shibata-r8-12-dec-10",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "令和8年度柴田町国民健康保険事業特別会計補正予算",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "shibata-r8-12-dec-11",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "令和8年度柴田町介護保険特別会計補正予算",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "shibata-r8-12-dec-12",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "令和8年度柴田町後期高齢者医療特別会計補正予算",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "shibata-r8-12-dec-13",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "令和8年度柴田町水道事業会計補正予算",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "shibata-r8-12-dec-14",
-      "session_id": "r8-12-dec",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "令和8年度柴田町下水道事業会計補正予算",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "shibata-r8-4-apr-01",
-      "level": "normal",
-      "summary": "議員辞職「森裕樹議員の辞職について」は、辞職を許可となりました。",
-      "body": "議員辞職「森裕樹議員の辞職について」は、辞職を許可となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-4-apr-02",
-      "level": "normal",
-      "summary": "議案第1号「令和8年度柴田町一般会計補正予算」は、原案可決（起立総員）となりました。",
-      "body": "議案第1号「令和8年度柴田町一般会計補正予算」は、原案可決（起立総員）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-4-apr-03",
-      "level": "normal",
-      "summary": "議員派遣「議員派遣の件」は、承認となりました。",
-      "body": "議員派遣「議員派遣の件」は、承認となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-4-apr-04",
-      "level": "normal",
-      "summary": "選挙第1号「仙南地域広域行政事務組合議会の議員の選挙」は、吉田清議員が当選（投票総数17票、有効16票）となりました。",
-      "body": "選挙第1号「仙南地域広域行政事務組合議会の議員の選挙」は、吉田清議員が当選（投票総数17票、有効16票）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-01",
-      "level": "normal",
-      "summary": "報告第1号「専決処分の報告について（柴田町町税条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
-      "body": "報告第1号「専決処分の報告について（柴田町町税条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-02",
-      "level": "normal",
-      "summary": "報告第2号「専決処分の報告について（柴田町国民健康保険税条例の一部を改正する条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
-      "body": "報告第2号「専決処分の報告について（柴田町国民健康保険税条例の一部を改正する条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-03",
-      "level": "normal",
-      "summary": "報告第3号「専決処分の報告について（令和7年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "body": "報告第3号「専決処分の報告について（令和7年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-04",
-      "level": "normal",
-      "summary": "報告第4号「専決処分の報告について（令和7年度柴田町国民健康保険事業特別会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "body": "報告第4号「専決処分の報告について（令和7年度柴田町国民健康保険事業特別会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-05",
-      "level": "normal",
-      "summary": "報告第5号「専決処分の報告について（令和7年度柴田町介護保険特別会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "body": "報告第5号「専決処分の報告について（令和7年度柴田町介護保険特別会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-06",
-      "level": "normal",
-      "summary": "報告第6号「専決処分の報告について（令和7年度柴田町後期高齢者医療特別会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "body": "報告第6号「専決処分の報告について（令和7年度柴田町後期高齢者医療特別会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-07",
-      "level": "normal",
-      "summary": "報告第7号「専決処分の報告について（令和8年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "body": "報告第7号「専決処分の報告について（令和8年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-08",
-      "level": "normal",
-      "summary": "報告第8号「令和7年度柴田町一般会計繰越明許費繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "body": "報告第8号「令和7年度柴田町一般会計繰越明許費繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-09",
-      "level": "normal",
-      "summary": "報告第9号「令和7年度柴田町水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "body": "報告第9号「令和7年度柴田町水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-10",
-      "level": "normal",
-      "summary": "報告第10号「令和7年度柴田町下水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "body": "報告第10号「令和7年度柴田町下水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-11",
-      "level": "normal",
-      "summary": "報告第11号「令和7年度柴田町一般会計事故繰越し繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "body": "報告第11号「令和7年度柴田町一般会計事故繰越し繰越計算書について」は、報告を終結（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-12",
-      "level": "normal",
-      "summary": "民生委員推薦「民生委員推薦会委員の推薦について」は、吉田謙治議員を推薦となりました。",
-      "body": "民生委員推薦「民生委員推薦会委員の推薦について」は、吉田謙治議員を推薦となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-13",
-      "level": "normal",
-      "summary": "選挙第2号「柴田町選挙管理委員及び補充員の選挙について」は、原案可決（賛成16・反対0、指名推選）となりました。",
-      "body": "選挙第2号「柴田町選挙管理委員及び補充員の選挙について」は、原案可決（賛成16・反対0、指名推選）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-14",
-      "level": "normal",
-      "summary": "議案第2号「柴田町町税条例の一部を改正する条例」は、原案可決（賛成14・反対2）となりました。",
-      "body": "議案第2号「柴田町町税条例の一部を改正する条例」は、原案可決（賛成14・反対2）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-15",
-      "level": "normal",
-      "summary": "議案第3号「柴田町母子・父子家庭医療費の助成に関する条例等の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
-      "body": "議案第3号「柴田町母子・父子家庭医療費の助成に関する条例等の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-16",
-      "level": "normal",
-      "summary": "議案第4号「柴田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
-      "body": "議案第4号「柴田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-17",
-      "level": "normal",
-      "summary": "議案第5号「財産の取得について（小型消防ポンプ付軽積載車）」は、原案可決（賛成16・反対0）となりました。",
-      "body": "議案第5号「財産の取得について（小型消防ポンプ付軽積載車）」は、原案可決（賛成16・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-18",
-      "level": "normal",
-      "summary": "議案第6号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成16・反対0）となりました。",
-      "body": "議案第6号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成16・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-19",
-      "level": "normal",
-      "summary": "議案第7号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成16・反対0）となりました。",
-      "body": "議案第7号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成16・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-20",
-      "level": "normal",
-      "summary": "議案第8号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成16・反対0）となりました。",
-      "body": "議案第8号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成16・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-21",
-      "level": "normal",
-      "summary": "請願第1号「選択的夫婦別姓制度の法制化を求める意見書提出の請願書」は、意見書案として提出・可決済みのため報告のみとなりました。",
-      "body": "請願第1号「選択的夫婦別姓制度の法制化を求める意見書提出の請願書」は、意見書案として提出・可決済みのため報告のみとなりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-22",
-      "level": "normal",
-      "summary": "陳情第1号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について（陳情）」は、配付のみ（議決なし）となりました。",
-      "body": "陳情第1号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について（陳情）」は、配付のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-23",
-      "level": "normal",
-      "summary": "陳情第2号「mRNAワクチン（レプリコンワチンを含む）接種事業中止の意見書提出を求める陳情書」は、配付のみ（議決なし）となりました。",
-      "body": "陳情第2号「mRNAワクチン（レプリコンワチンを含む）接種事業中止の意見書提出を求める陳情書」は、配付のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-24",
-      "level": "normal",
-      "summary": "陳情第3号「国民健康保険財政への定率国庫負担の増額を求める陳情書」は、配付のみ（議決なし）となりました。",
-      "body": "陳情第3号「国民健康保険財政への定率国庫負担の増額を求める陳情書」は、配付のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-25",
-      "level": "normal",
-      "summary": "陳情第4号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」は、配付のみ（議決なし）となりました。",
-      "body": "陳情第4号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」は、配付のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-26",
-      "level": "normal",
-      "summary": "意見書案第1号「選択的夫婦別姓制度の法制化を求める意見書」は、原案可決（賛成12・反対3）となりました。",
-      "body": "意見書案第1号「選択的夫婦別姓制度の法制化を求める意見書」は、原案可決（賛成12・反対3）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-27",
-      "level": "normal",
-      "summary": "議員辞職「石森靖明議長の議員辞職について」は、辞職を許可となりました。",
-      "body": "議員辞職「石森靖明議長の議員辞職について」は、辞職を許可となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-6-jun-28",
-      "level": "normal",
-      "summary": "選挙第3号「議長の選挙」は、平間奈緒美議員が当選（11票、大橋武彦議員5票）となりました。",
-      "body": "選挙第3号「議長の選挙」は、平間奈緒美議員が当選（11票、大橋武彦議員5票）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-8-aug-01",
-      "level": "normal",
-      "summary": "委員会選任「常任委員会委員の補充選任について」は、山本由香里議員を総務常任委員会委員、平間俊博議員を文教厚生常任委員会委員に選任となりました。",
-      "body": "委員会選任「常任委員会委員の補充選任について」は、山本由香里議員を総務常任委員会委員、平間俊博議員を文教厚生常任委員会委員に選任となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-08r-01-0803-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-01",
-      "level": "normal",
-      "summary": "報告第12号「専決処分の報告について（令和7年度（仮称）地域防災センター整備工事請負変更契約について）」は、報告のみ（議決なし）となりました。",
-      "body": "報告第12号「専決処分の報告について（令和7年度（仮称）地域防災センター整備工事請負変更契約について）」は、報告のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-01-0901-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-02",
-      "level": "normal",
-      "summary": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて（伊藤佐和子氏の再推薦）」は、同意（賛成17・反対0）となりました。",
-      "body": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて（伊藤佐和子氏の再推薦）」は、同意（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-03",
-      "level": "normal",
-      "summary": "諮問第2号「人権擁護委員の推薦につき意見を求めることについて（伊藤良昭氏を新たに推薦）」は、同意（賛成17・反対0）となりました。",
-      "body": "諮問第2号「人権擁護委員の推薦につき意見を求めることについて（伊藤良昭氏を新たに推薦）」は、同意（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-04",
-      "level": "normal",
-      "summary": "議案第9号「教育委員会委員の任命について（中里寛氏の再任）」は、同意（賛成17・反対0）となりました。",
-      "body": "議案第9号「教育委員会委員の任命について（中里寛氏の再任）」は、同意（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-05",
-      "level": "normal",
-      "summary": "議案第10号「令和8年度旧槻木事務所解体工事請負契約について」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第10号「令和8年度旧槻木事務所解体工事請負契約について」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-06",
-      "level": "normal",
-      "summary": "議案第11号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第11号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-07",
-      "level": "normal",
-      "summary": "議案第12号「町道路線の認定について」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第12号「町道路線の認定について」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-08",
-      "level": "normal",
-      "summary": "議案第13号「町道路線の変更について」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第13号「町道路線の変更について」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-09",
-      "level": "normal",
-      "summary": "議案第14号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第14号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-10",
-      "level": "normal",
-      "summary": "議案第15号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第15号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-11",
-      "level": "normal",
-      "summary": "議案第16号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第16号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-12",
-      "level": "normal",
-      "summary": "議案第17号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第17号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-13",
-      "level": "normal",
-      "summary": "議案第18号「令和8年度柴田町水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第18号「令和8年度柴田町水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-14",
-      "level": "normal",
-      "summary": "議案第19号「令和8年度柴田町下水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第19号「令和8年度柴田町下水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-15",
-      "level": "normal",
-      "summary": "報告第13号「令和7年度決算に基づく柴田町の健全化判断比率について」は、報告のみ（議決なし）となりました。",
-      "body": "報告第13号「令和7年度決算に基づく柴田町の健全化判断比率について」は、報告のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-16",
-      "level": "normal",
-      "summary": "報告第14号「令和7年度決算に基づく柴田町水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
-      "body": "報告第14号「令和7年度決算に基づく柴田町水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-17",
-      "level": "normal",
-      "summary": "報告第15号「令和7年度決算に基づく柴田町下水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
-      "body": "報告第15号「令和7年度決算に基づく柴田町下水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-18",
-      "level": "normal",
-      "summary": "報告第16号「放棄した債権の報告について」は、報告のみ（議決なし）となりました。",
-      "body": "報告第16号「放棄した債権の報告について」は、報告のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-19",
-      "level": "normal",
-      "summary": "認定第1号「令和7年度柴田町一般会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "body": "認定第1号「令和7年度柴田町一般会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-20",
-      "level": "normal",
-      "summary": "認定第2号「令和7年度柴田町国民健康保険事業特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "body": "認定第2号「令和7年度柴田町国民健康保険事業特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-21",
-      "level": "normal",
-      "summary": "認定第3号「令和7年度柴田町介護保険特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "body": "認定第3号「令和7年度柴田町介護保険特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-22",
-      "level": "normal",
-      "summary": "認定第4号「令和7年度柴田町後期高齢者医療特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "body": "認定第4号「令和7年度柴田町後期高齢者医療特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-23",
-      "level": "normal",
-      "summary": "認定第5号「令和7年度柴田町水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
-      "body": "認定第5号「令和7年度柴田町水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-24",
-      "level": "normal",
-      "summary": "認定第6号「令和7年度柴田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
-      "body": "認定第6号「令和7年度柴田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-25",
-      "level": "normal",
-      "summary": "議案第20号「令和8年度柴田町一般会計補正予算（追加議案、大雨対応・災害復旧費）」は、原案可決（賛成17・反対0）となりました。",
-      "body": "議案第20号「令和8年度柴田町一般会計補正予算（追加議案、大雨対応・災害復旧費）」は、原案可決（賛成17・反対0）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-26",
-      "level": "normal",
-      "summary": "陳情第5号「地域社会に貢献するシルバー人材センターの新たな決意と支援の要望（陳情）」は、配付のみ（議決なし）となりました。",
-      "body": "陳情第5号「地域社会に貢献するシルバー人材センターの新たな決意と支援の要望（陳情）」は、配付のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-9-sep-27",
-      "level": "normal",
-      "summary": "陳情第6号「令和9年度理科教育設備整備費等補助金予算計上についてのお願い（陳情）」は、配付のみ（議決なし）となりました。",
-      "body": "陳情第6号「令和9年度理科教育設備整備費等補助金予算計上についてのお願い（陳情）」は、配付のみ（議決なし）となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-01",
-      "level": "normal",
-      "summary": "報告第17号「専決処分の報告について（和解及び損害賠償の額を定めることについて）」は、結果は公式サイトで未公表となりました。",
-      "body": "報告第17号「専決処分の報告について（和解及び損害賠償の額を定めることについて）」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-02",
-      "level": "normal",
-      "summary": "報告第18号「専決処分の報告について（柴田町景観条例の一部を改正する条例）」は、結果は公式サイトで未公表となりました。",
-      "body": "報告第18号「専決処分の報告について（柴田町景観条例の一部を改正する条例）」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-03",
-      "level": "normal",
-      "summary": "議案第21号「仙南地域広域行政事務組合規約の変更」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第21号「仙南地域広域行政事務組合規約の変更」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-04",
-      "level": "normal",
-      "summary": "議案第22号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第22号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-05",
-      "level": "normal",
-      "summary": "議案第23号「特別職の非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第23号「特別職の非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-06",
-      "level": "normal",
-      "summary": "議案第24号「柴田町国民健康保険税条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第24号「柴田町国民健康保険税条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-07",
-      "level": "normal",
-      "summary": "議案第25号「柴田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第25号「柴田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-08",
-      "level": "normal",
-      "summary": "議案第26号「柴田町家庭的保育事業等の設備及び運営に関する基準を定める条例及び柴田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第26号「柴田町家庭的保育事業等の設備及び運営に関する基準を定める条例及び柴田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-09",
-      "level": "normal",
-      "summary": "議案第27号「令和8年度柴田町一般会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第27号「令和8年度柴田町一般会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-10",
-      "level": "normal",
-      "summary": "議案第28号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第28号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-11",
-      "level": "normal",
-      "summary": "議案第29号「令和8年度柴田町介護保険特別会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第29号「令和8年度柴田町介護保険特別会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-12",
-      "level": "normal",
-      "summary": "議案第30号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第30号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-13",
-      "level": "normal",
-      "summary": "議案第31号「令和8年度柴田町水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第31号「令和8年度柴田町水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    },
-    {
-      "bill_id": "shibata-r8-12-dec-14",
-      "level": "normal",
-      "summary": "議案第32号「令和8年度柴田町下水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "body": "議案第32号「令和8年度柴田町下水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "大橋武彦",
-      "faction": null,
-      "topics": [
-        "6期24年の滝口町政の総括と、次代へつなぐ説明責任と教育投資を問う"
-      ],
-      "answer_summary": "町長は三町合併問題、住民自治基本条例と行財政改革、学校施設整備、防災・コロナ対応などに力を入れてきたと述べ、最大の課題は人口減少と職員・財源不足で、住民や企業をまちづくりの担い手として巻き込む仕組みが必要だと答弁。教育投資は施設・ICT・人的支援で「生きる力」を育むものとした（会議録第1号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "吉田清",
-      "faction": "公明党柴田支部",
-      "topics": [
-        "滝口町政24年の総括と、次代へつなぐ政治信念を問う",
-        "選挙事務に従事する職員の負担軽減と労働環境確保を問う"
-      ],
-      "answer_summary": "町長は「いばらず、おごらず、親しみやすく」と国の資金等を活用する政策手法を信念として挙げた。選挙事務は配慮が必要な職員を従事から外す調整、投票所のバリアフリー化と職員増による介助などを述べた（会議録第1号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "吉田謙治",
-      "faction": null,
-      "topics": [
-        "町の歴史資源を生かす取組を問う"
-      ],
-      "answer_summary": "「お山の方」ブランドは不明な部分が多いためまず調査・研究を進め活用を検討すると答弁。伊達政宗公没後400年の大河ドラマ誘致は署名活動への協力などできる取組を検討するとした（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "笠松均",
-      "faction": null,
-      "topics": [
-        "災害対策の抜本的強化を"
-      ],
-      "answer_summary": "自助・共助・公助の連携を前提にハザードマップ全戸配布、避難所備蓄、耐震診断・改修助成、排水ポンプ車、防災行政無線デジタル化などを挙げ、今後は参加型防災訓練や計画的な雨水対策工事を進めると答弁（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "佐々木裕子",
-      "faction": null,
-      "topics": [
-        "滝口町政24年の総括と今後の柴田町の方向性を問う"
-      ],
-      "answer_summary": "まちづくりに完成形はなく、人材・財源確保の難しさを引き継ぐべき課題として挙げた。今後30年は人口減少を前提としたコンパクト化、施設統廃合・複合化、外国人労働者との共生、デジタル化、防災力強化が必要だと答弁（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "小田部峰之",
-      "faction": null,
-      "topics": [
-        "休止中の船岡城址公園スロープカーの活用進捗と新車両導入に向けた観光展開は"
-      ],
-      "answer_summary": "部品販売と旧車両本体の保存は困難、クラウドファンディングやネーミングライツの予定はなく、新車両は外装を大きく変えず内装を一新して空調・静穏走行を備えると答弁。「さくらの里」は営業時間延長などを指定管理者と協議するとした（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "吉田和夫",
-      "faction": "公明党柴田支部",
-      "topics": [
-        "高齢者に補聴器購入の助成を"
-      ],
-      "answer_summary": "町内75歳以上の約4,730人が軽度以上の難聴と推計。加齢性難聴への購入費助成は他自治体の実績・財源・介護予防効果を踏まえて前向きに検討し、来年度へ制度づくりを申し伝えたいと答弁（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "平間奈緒美",
-      "faction": "幸政会",
-      "topics": [
-        "2026しばた桜まつりの検証は"
-      ],
-      "answer_summary": "観光客の満足度は高かったと推察する一方、一目千本桜を大河原町と勘違いする人がおり認知度向上が課題と答弁。駐車場混雑のリアルタイム発信は渋滞緩和につながり、次年度は出店動線と案内表示、デジタルマップなど情報発信を強化するとした（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "白内恵美子",
-      "faction": null,
-      "topics": [
-        "ワンコイン浸水センサ実証実験参加への現状は",
-        "林野火災時の避難について早急に検討を"
-      ],
-      "answer_summary": "浸水センサは38か所設置計画だが国の予算が確保できず未導入。林野火災はメールや公式LINE等によるリアルタイム周知体制を整え、地域防災計画の次回修正時に避難を明記すると答弁（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "平間康弘",
-      "faction": "幸政会",
-      "topics": [
-        "本町の都市計画マスタープラン・立地適正化計画について問う",
-        "滝口町長の「町政だより」について問う"
-      ],
-      "answer_summary": "居住誘導区域の人口密度目標に向けて拠点施設整備や用途地域・都市計画道路の見直しを進めるが、町独自の居住誘導支援は現時点では考えていないと答弁。企業誘致用地確保は政策転換ではなく政策の発展だと説明した（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "髙橋たい子",
-      "faction": null,
-      "topics": [
-        "柴田町の環境美化促進は"
-      ],
-      "answer_summary": "環境美化推進協議会は2008年に解散し現在は学校・企業・地域団体が自主的に活動。町は18人の環境指導員と連携して清掃・啓発・不法投棄監視を行い、環境美化条例の改正・廃止を含めて今後検討すると答弁（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "広沢真",
-      "faction": null,
-      "topics": [
-        "桜の害虫対策を"
-      ],
-      "answer_summary": "クビアカツヤカミキリは宮城県内で未発見で町では対策を行っていないが、ホームページで注意喚起を行うと答弁。職員が白石川の桜を点検し特徴的なフラスは確認されなかったとした（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "平間幸弘",
-      "faction": "幸政会",
-      "topics": [
-        "町道四日市場1号線ほか2路線道路改良工事の計画は",
-        "今年度の桜まつりの車両の規制とその対応は",
-        "滝口町政24年の総括を"
-      ],
-      "answer_summary": "四日市場1号線ほか2路線は用地買収・軟弱地盤対策・橋梁工事等に約8年を要し2033年度内の供用開始を想定。桜まつりの車両規制では障害者手帳の有無だけにとらわれず柔軟に対応すべきだったとして謝罪し、関係者を指導すると答弁（会議録第4号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-04-0610-cleaned.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-6-jun",
-      "member_name": "大坂三男",
-      "faction": null,
-      "topics": [
-        "滝口町長の7選不出馬についてを問う"
-      ],
-      "answer_summary": "町長は24年前の公約6件のうち三町合併と女性の審議会登用率50％は達成できなかったがおおむね実現できたと答弁。企業誘致ではなく「花のまち柴田」を重視した理由として、財政破綻が迫る中で地域資源と観光による内発的振興へ比重を移す必要があったと説明した（会議録第4号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-04-0610-cleaned.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "小田部峰之",
-      "faction": null,
-      "topics": [
-        "柴田町長選挙・柴田町議会議員補欠選挙の投票率と投票環境は",
-        "船岡城址公園・旧スロープカー車両の活用の進捗状況は",
-        "ふるさと納税制度改正に伴う町の対応は"
-      ],
-      "answer_summary": "投票率は43.29％で、投票所統合による大きな影響・苦情はなかったと答弁。旧スロープカー車両の保存・モニュメント化・部品売却は課題が多く困難で方針不変。ふるさと納税は募集経費率47.64％の削減を目指すとした（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "吉田謙治",
-      "faction": null,
-      "topics": [
-        "大地震に備えた町の対応を問う"
-      ],
-      "answer_summary": "震度計は令和7年度に更新され精度・観測システムに問題はなく、町面積から1か所で十分と答弁。地震ハザードマップ更新は地域防災計画改定に合わせ調査・研究するとした（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "吉田清",
-      "faction": "公明党柴田支部",
-      "topics": [
-        "「はなみちゃんGO」の利便性向上と高齢者の交通支援は"
-      ],
-      "answer_summary": "75歳到達時の利用券配付は予約集中と運転手確保難、費用から導入に至っていないと答弁。午前便への小型タクシー増便で利用分散を図り、総合南東北病院への広域運行は合意や費用負担から困難とした（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "笠松均",
-      "faction": null,
-      "topics": [
-        "手ぶら登園サブスク導入を"
-      ],
-      "answer_summary": "紙おむつサブスクは一部のみの利用では管理が煩雑になり、公費全額負担は公平性・財源の面で現状極めて困難と答弁。保護者任意申込みの形は他自治体や現場の声を参考に調査研究を続けるとした（会議録第2号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "大橋武彦",
-      "faction": null,
-      "topics": [
-        "新町長の町政運営の基本姿勢と、子ども・若者の声を生かすまちづくりについて問う"
-      ],
-      "answer_summary": "新町長は持続可能な行財政運営を引き継ぎ、中学校給食費無償化と0〜2歳児保育料負担軽減を財政状況を見極めながら恒久的施策として実施すると答弁。全行政区でタウンミーティングを開くとした（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "吉田和夫",
-      "faction": "公明党柴田支部",
-      "topics": [
-        "災害時に役立つ井戸の活用を"
-      ],
-      "answer_summary": "防災井戸への助成制度新設は水道網整備で必要性が低下しており難しいと答弁。井戸は公助ではなく地域の共助として自主防災組織等で所在把握と利用調整を図るのが望ましいとした（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "山本由香里",
-      "faction": null,
-      "topics": [
-        "町立保育所の紙おむつサブスクリプションサービスの検討を",
-        "現学校給食センターの安全性と給食提供の継続について問う"
-      ],
-      "answer_summary": "紙おむつサブスクは具体的な導入検討に至っておらず調査研究すると答弁。給食センターは耐震基準を満たし、調理困難時はおかずのみ弁当持参の協力を求める可能性があるとした（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "白内恵美子",
-      "faction": null,
-      "topics": [
-        "全国視覚障害者福祉大会決議の尊重を",
-        "災害時の優先避難所の増設を",
-        "住民との協働により、水害対策を一歩前へ",
-        "「市民の図書館」から「市民と図書館の未来プロジェクト」へ"
-      ],
-      "answer_summary": "はなみちゃんGOは町外在住の同行支援者も利用登録すれば同乗可能とすると答弁。優先避難所は臨時3か所を含め計10か所体制で、仙台大学は優先避難所指定を前向きに協議。新図書館は令和10年1月開館へ向けサービス充実に努めるとした（会議録第3号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "安藤義憲",
-      "faction": null,
-      "topics": [
-        "新町長の町政運営を問う"
-      ],
-      "answer_summary": "基本姿勢として「町民の皆様とともに創るまち」などを提示。新学校給食センターは槻木地区を優先調査中だが候補地は未決定で、令和12年度から建設着手を目指すと答弁。中学校給食費無償化には約5,000万円の恒久的財源が必要とした（会議録第4号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-04-0904-cleaned.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "平間俊博",
-      "faction": null,
-      "topics": [
-        "町道の現在の維持管理方法は"
-      ],
-      "answer_summary": "町道総延長約345キロメートルで、点検は日常確認や橋梁・トンネルの5年一巡点検等を組み合わせると答弁。令和7年度の道路維持要望は419件で、町独自のスマホ通報システムは構築せず電話・メール等で運用するとした（会議録第4号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-04-0904-cleaned.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-9-sep",
-      "member_name": "平間康弘",
-      "faction": "幸政会",
-      "topics": [
-        "企業誘致の現状と政策を問う",
-        "白幡橋槻木側に横断歩道と区画線の設置を"
-      ],
-      "answer_summary": "相談中の企業は具体的に答えられないが、企業誘致はこれまでよりフェーズを上げて取り組むべき政策とし県連携やトップセールスを進めると答弁。白幡橋槻木側の横断歩道は関係機関との一体整備と協議が必要で直ちに設置することは非常に困難とした（会議録第4号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-04-0904-cleaned.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "平間俊博",
-      "faction": null,
-      "topics": [
-        "学校周辺における交通安全対策は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "小田部峰之",
-      "faction": null,
-      "topics": [
-        "町全体の魅力向上と居心地の良い環境づくりを"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "吉田謙治",
-      "faction": null,
-      "topics": [
-        "町外医療機関へのより良いアクセスを"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "吉田和夫",
-      "faction": "公明党柴田支部",
-      "topics": [
-        "防災の備えを社会全体で進めよ"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "吉田清",
-      "faction": "公明党柴田支部",
-      "topics": [
-        "一般廃棄物処理行政の根幹をなす「家庭ごみ収集運搬の委託業務」について問う",
-        "新スロープカー運行開始に伴う船岡城址公園の整備並びに売店「さくらの里」の魅力向上と受入体制について問う"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "笠松均",
-      "faction": null,
-      "topics": [
-        "コスメ産業を核とした地域振興を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "平間康弘",
-      "faction": "幸政会",
-      "topics": [
-        "行政手続きのオンライン化と郵便コストの削減に向けた取組は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "白内恵美子",
-      "faction": null,
-      "topics": [
-        "防災ワクチンの活用を",
-        "地域防災の先進地から学び新たな防災の実践を",
-        "充実した図書館サービスを"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "平間幸弘",
-      "faction": "幸政会",
-      "topics": [
-        "槻木地区における行政サービスの再構築を",
-        "デジタル化推進に伴う情報格差対策を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "髙橋たい子",
-      "faction": null,
-      "topics": [
-        "柴田町の環境美化について問う"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "山本由香里",
-      "faction": null,
-      "topics": [
-        "公園などの維持管理と美化支援は",
-        "小中学校の通級指導について問う"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "佐々木裕子",
-      "faction": null,
-      "topics": [
-        "若年女性の定住促進施策と働きやすい環境について問う"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-12-dec",
-      "member_name": "広沢真",
-      "faction": null,
-      "topics": [
-        "桜の害虫クビアカツヤカミキリの対策を早急に"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
-      "sort_order": 13
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "平間俊博",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 2,
-      "name": "山本由香里",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 3,
-      "name": "吉田謙治",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 4,
-      "name": "大橋武彦",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 5,
-      "name": "平間康弘",
-      "role": null,
-      "faction": "幸政会",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 6,
-      "name": "笠松均",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 7,
-      "name": "吉田清",
-      "role": null,
-      "faction": "公明党柴田支部",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 8,
-      "name": "小田部峰之",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 9,
-      "name": "安藤義憲",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 10,
-      "name": "平間幸弘",
-      "role": null,
-      "faction": "幸政会",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 11,
-      "name": "桜場政行",
-      "role": null,
-      "faction": "幸政会",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 12,
-      "name": "大坂三男",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 13,
-      "name": "佐々木裕子",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 14,
-      "name": "髙橋たい子",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 15,
-      "name": "広沢真",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 16,
-      "name": "白内恵美子",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 17,
-      "name": "吉田和夫",
-      "role": "副議長",
-      "faction": "公明党柴田支部",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    },
-    {
-      "seat_number": 18,
-      "name": "平間奈緒美",
-      "role": "議長",
-      "faction": "幸政会",
-      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-2-jun",
+   "name": "令和8年第2回定例会（6月）",
+   "kind": "定例会",
+   "starts_on": "2026-06-02",
+   "ends_on": "2026-06-05",
+   "status": "held",
+   "summary": "6月2日から5日まで。請願4件を委員会へ付託し（閉会中継続審査、審査期限は9月定例会）、報告2件、議案第29〜46号、諮問第2〜6号を審議。議案第32〜38号は起立全員で原案可決。一般質問は9人・20件。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "sort_order": 1
+  },
+  {
+   "id": "r8-3-sep",
+   "name": "令和8年第3回定例会（9月）",
+   "kind": "定例会",
+   "starts_on": "2026-09-01",
+   "ends_on": "2026-09-15",
+   "status": "held",
+   "summary": "9月1日から15日まで。議案第47〜63号（令和7年度決算認定8件含む）と議員提案の意見書2件は賛成13・反対0。6月に付託された請願は、第2号が採択（賛成13・反対0）、第1号が不採択（賛成1・反対12）、第3号が不採択（賛成2・反対11）と意見が分かれた。諮問第7〜10号は適任と答申。一般質問は9人。報告・陳情・請願第4号の結果は公式資料で確認できていない。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 2
+  },
+  {
+   "id": "r8-4-dec",
+   "name": "令和8年第4回定例会（12月）",
+   "kind": "定例会",
+   "starts_on": "2026-12-01",
+   "ends_on": null,
+   "status": "held",
+   "summary": "一般質問は12月1日から4日まで9人・21件が通告された。議案一覧・審議結果・会議録・議会だよりの12月分は2026年12月22日時点で公式資料を確認できていないため、議案は未掲載、一般質問は通告段階として掲載している。一般会計補正予算への修正動議は報道のみで公式記録未確認のため掲載していない。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 3
+  },
+  {
+   "id": "r9-1-mar",
+   "name": "令和9年第1回定例会（3月）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "summary": "開催予定。日程・議案等は公式サイトで未公表（2026年12月22日時点）。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 4
+  }
+ ],
+ "bills": [
+  {
+   "id": "matsushima-r8-2-jun-01",
+   "session_id": "r8-2-jun",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
+   "result": "教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "matsushima-r8-2-jun-02",
+   "session_id": "r8-2-jun",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "国民健康保険財政への定率国庫負担の増額を求める請願",
+   "result": "教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "matsushima-r8-2-jun-03",
+   "session_id": "r8-2-jun",
+   "number_label": "請願第3号",
+   "kind": "請願",
+   "title": "子ども・子育て支援金制度の創設に伴う支援納金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願",
+   "result": "教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "matsushima-r8-2-jun-04",
+   "session_id": "r8-2-jun",
+   "number_label": "請願第4号",
+   "kind": "請願",
+   "title": "松島町議会議員定数削減に関する請願について",
+   "result": "議会運営委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "matsushima-r8-2-jun-05",
+   "session_id": "r8-2-jun",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "令和7年度松島町一般会計繰越明許費繰越計算書",
+   "result": "報告",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "matsushima-r8-2-jun-06",
+   "session_id": "r8-2-jun",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "令和7年度松島町一般会計事故繰越し繰越計算書",
+   "result": "報告",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "matsushima-r8-2-jun-07",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第29号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（松島町町税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "matsushima-r8-2-jun-08",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（松島町都市計画税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "matsushima-r8-2-jun-09",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（松島町国民健康保険税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "matsushima-r8-2-jun-10",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "和解及び損害賠償の額の決定について",
+   "result": "原案可決（起立全員）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "matsushima-r8-2-jun-11",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "和解及び損害賠償の額の決定について",
+   "result": "原案可決（起立全員）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "matsushima-r8-2-jun-12",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "令和8年度松島町一般会計補正予算（第1号）",
+   "result": "原案可決（起立全員）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "matsushima-r8-2-jun-13",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "令和8年度松島町国民健康保険特別会計補正予算（第1号）",
+   "result": "原案可決（起立全員）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "matsushima-r8-2-jun-14",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "令和8年度松島町介護保険特別会計補正予算（第1号）",
+   "result": "原案可決（起立全員）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "matsushima-r8-2-jun-15",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "令和8年度松島町水道事業会計補正予算（第1号）",
+   "result": "原案可決（起立全員）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "matsushima-r8-2-jun-16",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "令和8年度松島町下水道事業会計補正予算（第1号）",
+   "result": "原案可決（起立全員）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "matsushima-r8-2-jun-17",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "matsushima-r8-2-jun-18",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "matsushima-r8-2-jun-19",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "matsushima-r8-2-jun-20",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "matsushima-r8-2-jun-21",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "matsushima-r8-2-jun-22",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "matsushima-r8-2-jun-23",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "matsushima-r8-2-jun-24",
+   "session_id": "r8-2-jun",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
+   "result": "同意",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "matsushima-r8-2-jun-25",
+   "session_id": "r8-2-jun",
+   "number_label": "諮問第2号",
+   "kind": "諮問",
+   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "matsushima-r8-2-jun-26",
+   "session_id": "r8-2-jun",
+   "number_label": "諮問第3号",
+   "kind": "諮問",
+   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "matsushima-r8-2-jun-27",
+   "session_id": "r8-2-jun",
+   "number_label": "諮問第4号",
+   "kind": "諮問",
+   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "matsushima-r8-2-jun-28",
+   "session_id": "r8-2-jun",
+   "number_label": "諮問第5号",
+   "kind": "諮問",
+   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "matsushima-r8-2-jun-29",
+   "session_id": "r8-2-jun",
+   "number_label": "諮問第6号",
+   "kind": "諮問",
+   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "matsushima-r8-3-sep-01",
+   "session_id": "r8-3-sep",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
+   "result": "不採択（賛成1・反対12）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "matsushima-r8-3-sep-02",
+   "session_id": "r8-3-sep",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "国民健康保険財政への定率国庫負担の増額を求める請願",
+   "result": "採択（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "matsushima-r8-3-sep-03",
+   "session_id": "r8-3-sep",
+   "number_label": "請願第3号",
+   "kind": "請願",
+   "title": "子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願",
+   "result": "不採択（賛成2・反対11）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "matsushima-r8-3-sep-04",
+   "session_id": "r8-3-sep",
+   "number_label": "諮問第7号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "matsushima-r8-3-sep-05",
+   "session_id": "r8-3-sep",
+   "number_label": "諮問第8号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "matsushima-r8-3-sep-06",
+   "session_id": "r8-3-sep",
+   "number_label": "諮問第9号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "matsushima-r8-3-sep-07",
+   "session_id": "r8-3-sep",
+   "number_label": "諮問第10号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+   "result": "適任と答申",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "matsushima-r8-3-sep-08",
+   "session_id": "r8-3-sep",
+   "number_label": "議員提案第1号",
+   "kind": "議員提案",
+   "title": "交通事故等による被害を受けた胎児に係る法整備についての意見書について",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "matsushima-r8-3-sep-09",
+   "session_id": "r8-3-sep",
+   "number_label": "議員提案第2号",
+   "kind": "議員提案",
+   "title": "国民健康保険制度の財政に対する定率国庫負担の増額を求める意見書について",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "matsushima-r8-3-sep-10",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "松島町町税条例の一部改正について",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "matsushima-r8-3-sep-11",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "松島町印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "matsushima-r8-3-sep-12",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "和解及び損害賠償の額の決定について",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "matsushima-r8-3-sep-13",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "町道の路線認定について",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "matsushima-r8-3-sep-14",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "令和8年度松島町一般会計補正予算（第2号）",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "matsushima-r8-3-sep-15",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "令和8年度松島町国民健康保険特別会計補正予算（第2号）",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "matsushima-r8-3-sep-16",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "令和8年度松島町後期高齢者医療特別会計補正予算（第1号）",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "matsushima-r8-3-sep-17",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "令和8年度松島町介護保険特別会計補正予算（第2号）",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "matsushima-r8-3-sep-18",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "令和8年度松島町観瀾亭等特別会計補正予算（第1号）",
+   "result": "原案可決（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "matsushima-r8-3-sep-19",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "令和7年度松島町一般会計歳入歳出決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "matsushima-r8-3-sep-20",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "令和7年度松島町国民健康保険特別会計歳入歳出決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "matsushima-r8-3-sep-21",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "令和7年度松島町後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "matsushima-r8-3-sep-22",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "令和7年度松島町介護保険特別会計歳入歳出決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "matsushima-r8-3-sep-23",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "令和7年度松島町介護サービス事業特別会計歳入歳出決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "matsushima-r8-3-sep-24",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "令和7年度松島町観瀾亭等特別会計歳入歳出決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "matsushima-r8-3-sep-25",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "令和7年度松島町水道事業会計剰余金の処分及び決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "matsushima-r8-3-sep-26",
+   "session_id": "r8-3-sep",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "令和7年度松島町下水道事業会計剰余金の処分及び決算認定について",
+   "result": "認定（賛成13・反対0）",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "matsushima-r8-2-jun-01",
+   "level": "normal",
+   "summary": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
+   "body": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-02",
+   "level": "normal",
+   "summary": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
+   "body": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-03",
+   "level": "normal",
+   "summary": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
+   "body": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-04",
+   "level": "normal",
+   "summary": "請願第4号「松島町議会議員定数削減に関する請願について」は、議会運営委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
+   "body": "請願第4号「松島町議会議員定数削減に関する請願について」は、議会運営委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-05",
+   "level": "normal",
+   "summary": "報告第1号「令和7年度松島町一般会計繰越明許費繰越計算書」は、報告となりました。",
+   "body": "報告第1号「令和7年度松島町一般会計繰越明許費繰越計算書」は、報告となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-06",
+   "level": "normal",
+   "summary": "報告第2号「令和7年度松島町一般会計事故繰越し繰越計算書」は、報告となりました。",
+   "body": "報告第2号「令和7年度松島町一般会計事故繰越し繰越計算書」は、報告となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-07",
+   "level": "normal",
+   "summary": "議案第29号「専決処分の承認を求めることについて（松島町町税条例の一部を改正する条例）」は、承認となりました。",
+   "body": "議案第29号「専決処分の承認を求めることについて（松島町町税条例の一部を改正する条例）」は、承認となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-08",
+   "level": "normal",
+   "summary": "議案第30号「専決処分の承認を求めることについて（松島町都市計画税条例の一部を改正する条例）」は、承認となりました。",
+   "body": "議案第30号「専決処分の承認を求めることについて（松島町都市計画税条例の一部を改正する条例）」は、承認となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-09",
+   "level": "normal",
+   "summary": "議案第31号「専決処分の承認を求めることについて（松島町国民健康保険税条例の一部を改正する条例）」は、承認となりました。",
+   "body": "議案第31号「専決処分の承認を求めることについて（松島町国民健康保険税条例の一部を改正する条例）」は、承認となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-10",
+   "level": "normal",
+   "summary": "議案第32号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。",
+   "body": "議案第32号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-11",
+   "level": "normal",
+   "summary": "議案第33号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。",
+   "body": "議案第33号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-12",
+   "level": "normal",
+   "summary": "議案第34号「令和8年度松島町一般会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
+   "body": "議案第34号「令和8年度松島町一般会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-13",
+   "level": "normal",
+   "summary": "議案第35号「令和8年度松島町国民健康保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
+   "body": "議案第35号「令和8年度松島町国民健康保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-14",
+   "level": "normal",
+   "summary": "議案第36号「令和8年度松島町介護保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
+   "body": "議案第36号「令和8年度松島町介護保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-15",
+   "level": "normal",
+   "summary": "議案第37号「令和8年度松島町水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
+   "body": "議案第37号「令和8年度松島町水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-16",
+   "level": "normal",
+   "summary": "議案第38号「令和8年度松島町下水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
+   "body": "議案第38号「令和8年度松島町下水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-17",
+   "level": "normal",
+   "summary": "議案第39号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第39号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-18",
+   "level": "normal",
+   "summary": "議案第40号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第40号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-19",
+   "level": "normal",
+   "summary": "議案第41号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第41号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-20",
+   "level": "normal",
+   "summary": "議案第42号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第42号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-21",
+   "level": "normal",
+   "summary": "議案第43号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第43号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-22",
+   "level": "normal",
+   "summary": "議案第44号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第44号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-23",
+   "level": "normal",
+   "summary": "議案第45号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第45号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-24",
+   "level": "normal",
+   "summary": "議案第46号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
+   "body": "議案第46号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-25",
+   "level": "normal",
+   "summary": "諮問第2号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第2号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-26",
+   "level": "normal",
+   "summary": "諮問第3号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第3号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-27",
+   "level": "normal",
+   "summary": "諮問第4号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第4号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-28",
+   "level": "normal",
+   "summary": "諮問第5号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第5号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-2-jun-29",
+   "level": "normal",
+   "summary": "諮問第6号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第6号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-01",
+   "level": "normal",
+   "summary": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、不採択（賛成1・反対12）となりました。",
+   "body": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、不採択（賛成1・反対12）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-02",
+   "level": "normal",
+   "summary": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、採択（賛成13・反対0）となりました。",
+   "body": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、採択（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-03",
+   "level": "normal",
+   "summary": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」は、不採択（賛成2・反対11）となりました。",
+   "body": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」は、不採択（賛成2・反対11）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-04",
+   "level": "normal",
+   "summary": "諮問第7号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第7号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-05",
+   "level": "normal",
+   "summary": "諮問第8号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第8号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-06",
+   "level": "normal",
+   "summary": "諮問第9号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第9号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-07",
+   "level": "normal",
+   "summary": "諮問第10号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
+   "body": "諮問第10号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-08",
+   "level": "normal",
+   "summary": "議員提案第1号「交通事故等による被害を受けた胎児に係る法整備についての意見書について」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議員提案第1号「交通事故等による被害を受けた胎児に係る法整備についての意見書について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-09",
+   "level": "normal",
+   "summary": "議員提案第2号「国民健康保険制度の財政に対する定率国庫負担の増額を求める意見書について」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議員提案第2号「国民健康保険制度の財政に対する定率国庫負担の増額を求める意見書について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-10",
+   "level": "normal",
+   "summary": "議案第47号「松島町町税条例の一部改正について」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第47号「松島町町税条例の一部改正について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-11",
+   "level": "normal",
+   "summary": "議案第48号「松島町印鑑の登録及び証明に関する条例の一部改正について」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第48号「松島町印鑑の登録及び証明に関する条例の一部改正について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-12",
+   "level": "normal",
+   "summary": "議案第49号「和解及び損害賠償の額の決定について」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第49号「和解及び損害賠償の額の決定について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-13",
+   "level": "normal",
+   "summary": "議案第50号「町道の路線認定について」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第50号「町道の路線認定について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-14",
+   "level": "normal",
+   "summary": "議案第51号「令和8年度松島町一般会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第51号「令和8年度松島町一般会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-15",
+   "level": "normal",
+   "summary": "議案第52号「令和8年度松島町国民健康保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第52号「令和8年度松島町国民健康保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-16",
+   "level": "normal",
+   "summary": "議案第53号「令和8年度松島町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第53号「令和8年度松島町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-17",
+   "level": "normal",
+   "summary": "議案第54号「令和8年度松島町介護保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第54号「令和8年度松島町介護保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-18",
+   "level": "normal",
+   "summary": "議案第55号「令和8年度松島町観瀾亭等特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。",
+   "body": "議案第55号「令和8年度松島町観瀾亭等特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-19",
+   "level": "normal",
+   "summary": "議案第56号「令和7年度松島町一般会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第56号「令和7年度松島町一般会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-20",
+   "level": "normal",
+   "summary": "議案第57号「令和7年度松島町国民健康保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第57号「令和7年度松島町国民健康保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-21",
+   "level": "normal",
+   "summary": "議案第58号「令和7年度松島町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第58号「令和7年度松島町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-22",
+   "level": "normal",
+   "summary": "議案第59号「令和7年度松島町介護保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第59号「令和7年度松島町介護保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-23",
+   "level": "normal",
+   "summary": "議案第60号「令和7年度松島町介護サービス事業特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第60号「令和7年度松島町介護サービス事業特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-24",
+   "level": "normal",
+   "summary": "議案第61号「令和7年度松島町観瀾亭等特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第61号「令和7年度松島町観瀾亭等特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-25",
+   "level": "normal",
+   "summary": "議案第62号「令和7年度松島町水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第62号「令和7年度松島町水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  },
+  {
+   "bill_id": "matsushima-r8-3-sep-26",
+   "level": "normal",
+   "summary": "議案第63号「令和7年度松島町下水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。",
+   "body": "議案第63号「令和7年度松島町下水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "菅野隆二",
+   "faction": null,
+   "topics": [
+    "公共施設利用申請手続きのオンライン化について",
+    "町民への情報発信の充実について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "米川修司",
+   "faction": null,
+   "topics": [
+    "長期総合計画における新たな重点戦略「産業」について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "井上浩",
+   "faction": null,
+   "topics": [
+    "通学バスと町民バスの利用状況と今後の地域公共交通について",
+    "総務省が推進する「ふるさと住民登録制度」について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "中西傳",
+   "faction": null,
+   "topics": [
+    "石田沢防災センターの利活用について",
+    "磯崎白萩地区の擁壁について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "櫻井靖",
+   "faction": null,
+   "topics": [
+    "台湾視察を踏まえた小規模校の可能性について",
+    "自転車利用環境の変化を踏まえた交通安全対策について"
+   ],
+   "answer_summary": "教育長は小規模校について「統合ありきではない」とし、地域資源を生かした特色ある教育と台湾・双冬国民小学との交流充実を図ると答弁。自転車の青切符適用を踏まえ交通安全教室・啓発を進め、ヘルメット購入補助は他自治体の効果を見極めて検討するとした（会議録第2日目）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "安部孝",
+   "faction": null,
+   "topics": [
+    "松島湾ダーランド構想実現に向けての取り組みについて",
+    "みちのく潮風トレイルと宮城オルレ事業の参入について",
+    "蓮池の美観保持と観光ルート創出について",
+    "福浦橋の整備と福浦島の魅力向上の取り組みについて",
+    "ゼロカーボンシティ宣言に伴う環境政策について",
+    "小中学校の再編統合と幼保一元化の取り組みについて"
+   ],
+   "answer_summary": "松島湾ダーランド構想は県主導の広域連携を尊重して受入環境整備を継続し、トレイル・オルレは歩道未整備で安全確保できず歩道整備を国へ要望し続けると答弁。福浦橋の大人300円への改定は年間約2,300万円の増収見込みを維持管理と基金積立に充て、公共施設LED化率は約4割で役場庁舎は令和9年度予定、小中再編・幼保一元化は検討業務委託の段階とした（会議録第2日目）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "色川晴夫",
+   "faction": null,
+   "topics": [
+    "町制施行100周年事業及び「宮城のかき祭り」の開催について"
+   ],
+   "answer_summary": "100周年ロゴマークには269点の応募があり、令和9年度記念事業は未決定で今年度早い段階の決定を目指し、町史編さんは通史編が校正中で今年度刊行予定と答弁。かき祭りは衛生面等の課題が多く関係者と詰めて考えるとし、開催決定の答弁ではなかった（会議録第2日目）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "熊谷拓郎",
+   "faction": null,
+   "topics": [
+    "松島中学校におけるトイレ環境改善について",
+    "未満児保育料無償化の可能性について"
+   ],
+   "answer_summary": "中学校トイレは和式22基・洋式14基で、洋式化の必要性を認めつつ和式も一定数残し、学校再編検討と並行して改善に取り組むと答弁。未満児保育料無償化は0〜2歳で年間約3,168万円の継続財源が必要で、在宅子育て世帯との公平性も含め状況判断するとした（会議録第2日目）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-2-jun",
+   "member_name": "本田翔也",
+   "faction": null,
+   "topics": [
+    "令和10年1月1日 松島町町制施行100周年記念イベントについて",
+    "給食費、保育料の滞納者と町の奨学金の滞納者への対応について"
+   ],
+   "answer_summary": "100周年記念事業は確定したものがなく検討中で、花火大会復活は安全基準厳格化で従来規模は難しいと答弁。滞納対応は児童手当からの申出徴収を実施して一定の成果があり、支払い督促は納付相談の状況を踏まえて検討するとした（会議録第2日目）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "菅野隆二",
+   "faction": null,
+   "topics": [
+    "将来の上下水道事業をどう維持するか"
+   ],
+   "answer_summary": "上下水道料金は毎年度検証し、5年を目安に料金見直しを検討すると答弁（議会だより第168号。本文詳細は目視転記待ち）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "櫻井靖",
+   "faction": null,
+   "topics": [
+    "町制施行100周年を契機とした公共施設の整備と活用は"
+   ],
+   "answer_summary": "公共施設の設備不具合が事業運営に影響しないよう進めていくと答弁。文化観光交流館の舞台設備等の更新が論点となった（議会だより第168号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "井上浩",
+   "faction": null,
+   "topics": [
+    "木造住宅の耐震改修補助の拡大は"
+   ],
+   "answer_summary": "耐震改修補助拡大は松島町耐震改修促進計画を踏まえて検討すると答弁。非喫食児童への支援や勤労青少年ホーム修繕も取り上げられた（議会だより第168号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "米川修司",
+   "faction": null,
+   "topics": [
+    "保健・医療・福祉分野に関する今後の取り組みは"
+   ],
+   "answer_summary": "松島三師会と意見を交換しながら支援していくと答弁。在宅医療やリハビリ特化型デイサービスの不足が論点となった（議会だより第168号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "安部孝",
+   "faction": null,
+   "topics": [
+    "松島イノベーションヒルズ（IH）とまちづくりは"
+   ],
+   "answer_summary": "イノベーションヒルズは重要施策であり産業全体の基盤強化を目指すと答弁。観瀾亭の収支改善や高齢者福祉も問われた（議会だより第168号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "櫻井貞子",
+   "faction": null,
+   "topics": [
+    "子ども見守り事業の拡大を"
+   ],
+   "answer_summary": "朝の子どもの居場所は有意義だが当面制度化の予定はないと答弁。脱炭素・再生可能エネルギーや緑化についても質疑があった（議会だより第168号。氏名表記は議会だよりでは「桜井ていこ」）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "色川晴夫",
+   "faction": null,
+   "topics": [
+    "宿泊税をどう観光振興策に反映させるのか"
+   ],
+   "answer_summary": "宿泊税は貴重な財源と捉え、関係団体と検討して本町の魅力を高めるよう知恵を絞っていくと答弁（議会だより第168号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "中西傳",
+   "faction": null,
+   "topics": [
+    "磯崎白萩地区擁壁の維持管理と住民への支援についての考えは"
+   ],
+   "answer_summary": "擁壁への助成については考えていないと答弁。イノベーションヒルズへの企業誘致やアクセス道路整備も問われた（議会だより第168号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-3-sep",
+   "member_name": "赤間幸夫",
+   "faction": null,
+   "topics": [
+    "行政区の持続可能性を高めるために"
+   ],
+   "answer_summary": "あらゆる手段と機会を捉え行政区に寄り添うと答弁。行政区長の負担軽減や地域農業・地域計画も論点となった（議会だより第168号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "菅野隆二",
+   "faction": null,
+   "topics": [
+    "物価高騰対策と省エネ家電買換促進事業の検証について",
+    "生成ＡＩの活用による行政事務の効率化と町民サービスの向上について",
+    "職員の意欲と能力を引き出す人事評価・報奨制度について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "米川修司",
+   "faction": null,
+   "topics": [
+    "長期総合計画における重点戦略「交流」と「持続可能な観光地域づくり」について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "井上浩",
+   "faction": null,
+   "topics": [
+    "予防接種における町民の自己負担軽減について",
+    "防災情報配信サービスの不正アクセスに伴う個人情報管理と町民への説明責任について",
+    "若い世代の結婚と新生活を応援する支援制度の拡充について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "色川晴夫",
+   "faction": null,
+   "topics": [
+    "町制100周年記念事業に向けて町民参加の実行委員会設置について",
+    "国道45号道珍浜地区 歩道拡幅整備の進捗について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "櫻井靖",
+   "faction": null,
+   "topics": [
+    "町が考える高齢者の見守りとは",
+    "町が所有する備品や文化財の整理と有効活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "本田翔也",
+   "faction": null,
+   "topics": [
+    "令和8年9月29日に発生した学校給食における異物混入（ネジ）事故の検証と再発防止について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "熊谷拓郎",
+   "faction": null,
+   "topics": [
+    "児童生徒の学力向上と健全な学習・生活環境の確保について",
+    "幼保再編を契機とした子育て支援の充実について",
+    "誰もが安心して暮らし続けられる地域公共交通のあり方について",
+    "松島町シルバー人材センターの持続的運営に向けた支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "中西傳",
+   "faction": null,
+   "topics": [
+    "仙石線アンダーパスの大雨時冠水対策と安全確保について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-4-dec",
+   "member_name": "安部孝",
+   "faction": null,
+   "topics": [
+    "町営住宅愛宕団地の用途廃止、建て替え方針と若者定住に向けた総合型住宅団地の整備について",
+    "老朽化した町営住宅上初原団地の抜本的見直しと、松島イノベーションヒルズ完成を見据えた住宅政策の転換について",
+    "旧松島第二小学校跡地の利用方針の見直しと若者定住住宅の整備について",
+    "松島町学校給食センターの今後のあり方と旧松島第二小学校跡地等を含めた一体的な土地利用、若者定住促進策等について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
+   "sort_order": 9
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "熊谷拓郎",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 2,
+   "name": "本田翔也",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 3,
+   "name": "櫻井貞子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 4,
+   "name": "中西傳",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 5,
+   "name": "菅野隆二",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 6,
+   "name": "米川修司",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 7,
+   "name": "井上浩",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "櫻井靖",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 9,
+   "name": "安部孝",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 10,
+   "name": "赤間幸夫",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 11,
+   "name": "色川晴夫",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 12,
+   "name": "片山正弘",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 13,
+   "name": "髙橋幸彦",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  },
+  {
+   "seat_number": 14,
+   "name": "髙橋利典",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
+  }
+ ]
 }
