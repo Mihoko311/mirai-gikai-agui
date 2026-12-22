@@ -1,1577 +1,2009 @@
 {
   "sessions": [
     {
-      "id": "r8-3-jun",
-      "name": "令和8年第3回定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-10",
-      "ends_on": "2026-06-12",
+      "id": "r8-4-apr",
+      "name": "令和8年度4月会議",
+      "kind": "定例会議",
+      "starts_on": "2026-04-01",
+      "ends_on": "2026-04-01",
       "status": "held",
-      "summary": "6月10日から12日までの3日間。専決処分の承認7件、条例改正2件、補正予算2件、工事請負契約2件、財産取得1件、報告4件、閉会中の所管事務調査許可1件の計19件を審議し、採決案件はすべて賛成11・反対0（議長は採決に加わらない）。一般質問は4人が行い、地域公共交通、町民体育館、エネルギー情勢と支援対策、クマ対策が問われた。答弁要旨は議会だより第151号に掲載。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
+      "summary": "通年議会の開会日。会期は令和8年4月1日から令和9年3月31日までと決定。森裕樹議員の辞職を許可し、議案第1号（一般会計補正予算）を起立総員で可決、仙南地域広域行政事務組合議会議員の選挙で吉田清議員が当選した。一般質問はなし。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
       "sort_order": 1
     },
     {
-      "id": "r8-4-sep",
-      "name": "令和8年第4回定例会（9月）",
-      "kind": "定例会",
-      "starts_on": "2026-09-08",
-      "ends_on": "2026-09-17",
+      "id": "r8-6-jun",
+      "name": "令和8年度6月会議",
+      "kind": "定例会議",
+      "starts_on": "2026-06-05",
+      "ends_on": "2026-06-11",
       "status": "held",
-      "summary": "9月8日から17日までの10日間。専決処分の承認1件、令和7年度決算認定8件、条例改正・廃止4件、補正予算4件、同意1件、報告6件、決算審査特別委員会審査結果1件、閉会中の所管事務調査許可1件の計26件を審議。議員別賛否表（議会だより第152号）では採決案件はすべて賛成11・反対0で、否決・不認定はなかった。一般質問は6人が行い、成長戦略、町民体育館の耐震化、学校統合、廃校跡地、街路樹の安全対策、災害時の自治体間支援が問われた。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
+      "summary": "6月5日から11日まで。報告11件、議案第2〜8号、選挙管理委員の選挙、意見書案第1号などを審議。町税条例改正は賛成14・反対2、選択的夫婦別姓制度の法制化を求める意見書は賛成12・反対3で可決。一般質問は14人が行い、6期24年で退任する滝口町長の総括を問う質問が相次いだ。最終日に石森靖明議長が議員辞職し、議長選挙で平間奈緒美議員が当選した。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
       "sort_order": 2
     },
     {
-      "id": "r8-5-dec",
-      "name": "令和8年第5回定例会（12月）",
-      "kind": "定例会",
-      "starts_on": "2026-12-08",
-      "ends_on": "2026-12-09",
+      "id": "r8-8-aug",
+      "name": "令和8年度8月会議",
+      "kind": "臨時会議",
+      "starts_on": "2026-08-03",
+      "ends_on": "2026-08-03",
       "status": "held",
-      "summary": "12月8日から9日までの2日間。会期日程予定表では議案19件、同意1件、議員発議案1件、閉会中の所管事務調査許可1件の計22件の審議と一般質問9人が予定されていた。審議結果と答弁要旨は公式サイトで未公表（2026年12月22日時点）のため、結果は未公表、一般質問は通告段階として掲載する。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "summary": "町長選挙・町議会議員補欠選挙後、8月3日に1日開催。補欠選挙で当選した平間俊博・山本由香里両議員の議席指定と常任委員会委員の補充選任を行った。議案・一般質問はなし。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-08r-01-0803-cleaned.pdf",
       "sort_order": 3
     },
     {
+      "id": "r8-9-sep",
+      "name": "令和8年度9月会議",
+      "kind": "定例会議",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-17",
+      "status": "held",
+      "summary": "9月1日から17日まで（本会議実質7日間）。報告5件、諮問2件、議案第9〜20号、令和7年度決算認定6件を審議し、表決案件はすべて賛成17・反対0。一般質問は11人・18問で、新町長の町政運営、学校給食費無償化、紙おむつサブスクなどが問われた。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
+      "sort_order": 4
+    },
+    {
+      "id": "r8-12-dec",
+      "name": "令和8年度12月会議",
+      "kind": "定例会議",
+      "starts_on": "2026-12-07",
+      "ends_on": "2026-12-11",
+      "status": "held",
+      "summary": "12月7日から11日までの日程で開催が公表され、報告2件と議案第21〜32号が上程された。一般質問は13人が通告。審議結果と会議録は2026年12月22日時点で公式サイトに未公表のため、結果は未公表として掲載し、一般質問は通告段階としている。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "sort_order": 5
+    },
+    {
       "id": "r9-3-mar",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
+      "name": "令和9年3月会議",
+      "kind": "定例会議",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
       "summary": "開催予定。日程・議案等は公式サイトで未公表（2026年12月22日時点）。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/index.html",
-      "sort_order": 4
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,0,169,330,html",
+      "sort_order": 6
     }
   ],
   "bills": [
     {
-      "id": "murata-r8-3-jun-01",
-      "session_id": "r8-3-jun",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔村田町町税条例の一部を改正する条例〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-4-apr-01",
+      "session_id": "r8-4-apr",
+      "number_label": "議員辞職",
+      "kind": "その他",
+      "title": "森裕樹議員の辞職について",
+      "result": "辞職を許可",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "murata-r8-3-jun-02",
-      "session_id": "r8-3-jun",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔村田町国民健康保険税条例の一部を改正する条例〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-4-apr-02",
+      "session_id": "r8-4-apr",
+      "number_label": "議案第1号",
+      "kind": "議案",
+      "title": "令和8年度柴田町一般会計補正予算",
+      "result": "原案可決（起立総員）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "murata-r8-3-jun-03",
-      "session_id": "r8-3-jun",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔村田町介護保険条例の一部を改正する条例〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-4-apr-03",
+      "session_id": "r8-4-apr",
+      "number_label": "議員派遣",
+      "kind": "その他",
+      "title": "議員派遣の件",
+      "result": "承認",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "murata-r8-3-jun-04",
-      "session_id": "r8-3-jun",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔令和7年度村田町一般会計補正予算（第8号）〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-4-apr-04",
+      "session_id": "r8-4-apr",
+      "number_label": "選挙第1号",
+      "kind": "選挙",
+      "title": "仙南地域広域行政事務組合議会の議員の選挙",
+      "result": "吉田清議員が当選（投票総数17票、有効16票）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "murata-r8-3-jun-05",
-      "session_id": "r8-3-jun",
-      "number_label": "承認第6号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔令和7年度村田町国民健康保険事業特別会計補正予算（第3号）〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 5
+      "id": "shibata-r8-6-jun-01",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "専決処分の報告について（柴田町町税条例の一部を改正する条例）",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
     },
     {
-      "id": "murata-r8-3-jun-06",
-      "session_id": "r8-3-jun",
-      "number_label": "承認第7号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔令和7年度村田町後期高齢者医療特別会計補正予算（第3号）〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 6
+      "id": "shibata-r8-6-jun-02",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "専決処分の報告について（柴田町国民健康保険税条例の一部を改正する条例の一部を改正する条例）",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     },
     {
-      "id": "murata-r8-3-jun-07",
-      "session_id": "r8-3-jun",
-      "number_label": "承認第8号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔令和7年度村田町介護保険事業特別会計補正予算（第4号）〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 7
+      "id": "shibata-r8-6-jun-03",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度柴田町一般会計補正予算）",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
     },
     {
-      "id": "murata-r8-3-jun-08",
-      "session_id": "r8-3-jun",
-      "number_label": "議案第22号",
-      "kind": "議案",
-      "title": "村田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "murata-r8-3-jun-09",
-      "session_id": "r8-3-jun",
-      "number_label": "議案第23号",
-      "kind": "議案",
-      "title": "村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "murata-r8-3-jun-10",
-      "session_id": "r8-3-jun",
-      "number_label": "議案第24号",
-      "kind": "議案",
-      "title": "令和8年度村田町一般会計補正予算（第1号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "murata-r8-3-jun-11",
-      "session_id": "r8-3-jun",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "令和8年度村田町国民健康保険事業特別会計補正予算（第1号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "murata-r8-3-jun-12",
-      "session_id": "r8-3-jun",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について〔令和7年度町道関場線橋梁改築工事〕",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "murata-r8-3-jun-13",
-      "session_id": "r8-3-jun",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について〔令和7年度薄木地区産業用地造成工事（第2工区）〕",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "murata-r8-3-jun-14",
-      "session_id": "r8-3-jun",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "財産の取得について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "murata-r8-3-jun-15",
-      "session_id": "r8-3-jun",
+      "id": "shibata-r8-6-jun-04",
+      "session_id": "r8-6-jun",
       "number_label": "報告第4号",
       "kind": "報告",
-      "title": "繰越明許費繰越計算書について〔令和7年度村田町一般会計〕",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "murata-r8-3-jun-16",
-      "session_id": "r8-3-jun",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "繰越明許費繰越計算書について〔令和7年度村田町宅地造成事業特別会計〕",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "murata-r8-3-jun-17",
-      "session_id": "r8-3-jun",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度村田町上水道事業会計予算繰越計算書について〔建設改良費繰越〕",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "murata-r8-3-jun-18",
-      "session_id": "r8-3-jun",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度村田町下水道事業会計予算繰越計算書について〔建設改良費繰越〕",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "murata-r8-3-jun-19",
-      "session_id": "r8-3-jun",
-      "number_label": "議決事項",
-      "kind": "その他",
-      "title": "常任委員会・議会運営委員会の閉会中の所管事務調査許可について",
-      "result": "許可",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "murata-r8-4-sep-01",
-      "session_id": "r8-4-sep",
-      "number_label": "承認第9号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について〔損害額を定め和解することについて〕",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "murata-r8-4-sep-02",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度村田町一般会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "murata-r8-4-sep-03",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度村田町国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "murata-r8-4-sep-04",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度村田町後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "title": "専決処分の報告について（令和7年度柴田町国民健康保険事業特別会計補正予算）",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "murata-r8-4-sep-05",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度村田町介護保険事業特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-05",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度柴田町介護保険特別会計補正予算）",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "murata-r8-4-sep-06",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度村田町宅地造成事業特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-06",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度柴田町後期高齢者医療特別会計補正予算）",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "murata-r8-4-sep-07",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度村田町上水道事業会計未処分利益剰余金の処分及び決算の認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-07",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和8年度柴田町一般会計補正予算）",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "murata-r8-4-sep-08",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度村田町下水道事業会計未処分利益剰余金の処分及び決算の認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-08",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度柴田町一般会計繰越明許費繰越計算書について",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "murata-r8-4-sep-09",
-      "session_id": "r8-4-sep",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度村田町工業用水道事業会計未処分利益剰余金の処分及び決算の認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-09",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度柴田町水道事業会計予算繰越計算書について",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "murata-r8-4-sep-10",
-      "session_id": "r8-4-sep",
-      "number_label": "議決事項",
-      "kind": "その他",
-      "title": "令和7年度村田町各種会計歳入歳出決算審査特別委員会審査結果について",
-      "result": "原案可決",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-10",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度柴田町下水道事業会計予算繰越計算書について",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "murata-r8-4-sep-11",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "村田町印鑑の登録及び証明に関する条例の一部を改正する条例",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-11",
+      "session_id": "r8-6-jun",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度柴田町一般会計事故繰越し繰越計算書について",
+      "result": "報告を終結（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "murata-r8-4-sep-12",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "村田町町税条例の一部を改正する条例",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-12",
+      "session_id": "r8-6-jun",
+      "number_label": "民生委員推薦",
+      "kind": "その他",
+      "title": "民生委員推薦会委員の推薦について",
+      "result": "吉田謙治議員を推薦",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "murata-r8-4-sep-13",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "地域活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-13",
+      "session_id": "r8-6-jun",
+      "number_label": "選挙第2号",
+      "kind": "選挙",
+      "title": "柴田町選挙管理委員及び補充員の選挙について",
+      "result": "原案可決（賛成16・反対0、指名推選）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "murata-r8-4-sep-14",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第32号",
+      "id": "shibata-r8-6-jun-14",
+      "session_id": "r8-6-jun",
+      "number_label": "議案第2号",
       "kind": "議案",
-      "title": "村田町ゲートボール場設置管理及び運営に関する条例を廃止する条例",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "title": "柴田町町税条例の一部を改正する条例",
+      "result": "原案可決（賛成14・反対2）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "murata-r8-4-sep-15",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第33号",
+      "id": "shibata-r8-6-jun-15",
+      "session_id": "r8-6-jun",
+      "number_label": "議案第3号",
       "kind": "議案",
-      "title": "令和8年度村田町一般会計補正予算（第2号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "title": "柴田町母子・父子家庭医療費の助成に関する条例等の一部を改正する条例",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "murata-r8-4-sep-16",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第34号",
+      "id": "shibata-r8-6-jun-16",
+      "session_id": "r8-6-jun",
+      "number_label": "議案第4号",
       "kind": "議案",
-      "title": "令和8年度村田町国民健康保険事業特別会計補正予算（第2号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "title": "柴田町印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "murata-r8-4-sep-17",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第35号",
+      "id": "shibata-r8-6-jun-17",
+      "session_id": "r8-6-jun",
+      "number_label": "議案第5号",
       "kind": "議案",
-      "title": "令和8年度村田町後期高齢者医療特別会計補正予算（第1号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "title": "財産の取得について（小型消防ポンプ付軽積載車）",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "murata-r8-4-sep-18",
-      "session_id": "r8-4-sep",
-      "number_label": "議案第36号",
+      "id": "shibata-r8-6-jun-18",
+      "session_id": "r8-6-jun",
+      "number_label": "議案第6号",
       "kind": "議案",
-      "title": "令和8年度村田町介護保険事業特別会計補正予算（第1号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "title": "和解及び損害賠償の額を定めることについて",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "murata-r8-4-sep-19",
-      "session_id": "r8-4-sep",
-      "number_label": "同意第1号",
-      "kind": "同意",
-      "title": "村田町教育委員会委員の任命について",
-      "result": "同意（賛成11・反対0）",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-19",
+      "session_id": "r8-6-jun",
+      "number_label": "議案第7号",
+      "kind": "議案",
+      "title": "令和8年度柴田町一般会計補正予算",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "murata-r8-4-sep-20",
-      "session_id": "r8-4-sep",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度一般財団法人村田町ふるさとリフレッシュセンター決算報告について",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-20",
+      "session_id": "r8-6-jun",
+      "number_label": "議案第8号",
+      "kind": "議案",
+      "title": "令和8年度柴田町介護保険特別会計補正予算",
+      "result": "原案可決（賛成16・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "murata-r8-4-sep-21",
-      "session_id": "r8-4-sep",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "令和7年度村田町財政健全化判断比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-21",
+      "session_id": "r8-6-jun",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "選択的夫婦別姓制度の法制化を求める意見書提出の請願書",
+      "result": "意見書案として提出・可決済みのため報告のみ",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "murata-r8-4-sep-22",
-      "session_id": "r8-4-sep",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "令和7年度村田町宅地造成事業特別会計資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-22",
+      "session_id": "r8-6-jun",
+      "number_label": "陳情第1号",
+      "kind": "陳情",
+      "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出について（陳情）",
+      "result": "配付のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "murata-r8-4-sep-23",
-      "session_id": "r8-4-sep",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "令和7年度村田町上水道事業会計資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-23",
+      "session_id": "r8-6-jun",
+      "number_label": "陳情第2号",
+      "kind": "陳情",
+      "title": "mRNAワクチン（レプリコンワチンを含む）接種事業中止の意見書提出を求める陳情書",
+      "result": "配付のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "murata-r8-4-sep-24",
-      "session_id": "r8-4-sep",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "令和7年度村田町下水道事業会計資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-24",
+      "session_id": "r8-6-jun",
+      "number_label": "陳情第3号",
+      "kind": "陳情",
+      "title": "国民健康保険財政への定率国庫負担の増額を求める陳情書",
+      "result": "配付のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "murata-r8-4-sep-25",
-      "session_id": "r8-4-sep",
-      "number_label": "報告第13号",
-      "kind": "報告",
-      "title": "令和7年度村田町工業用水道事業会計資金不足比率の報告について",
-      "result": "報告",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-25",
+      "session_id": "r8-6-jun",
+      "number_label": "陳情第4号",
+      "kind": "陳情",
+      "title": "消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書",
+      "result": "配付のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
+      "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "murata-r8-4-sep-26",
-      "session_id": "r8-4-sep",
-      "number_label": "議決事項",
-      "kind": "その他",
-      "title": "常任委員会・議会運営委員会の閉会中の所管事務調査許可について",
-      "result": "許可",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html",
-      "source_is_pdf": false,
+      "id": "shibata-r8-6-jun-26",
+      "session_id": "r8-6-jun",
+      "number_label": "意見書案第1号",
+      "kind": "意見書",
+      "title": "選択的夫婦別姓制度の法制化を求める意見書",
+      "result": "原案可決（賛成12・反対3）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "murata-r8-5-dec-01",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-6-jun-27",
+      "session_id": "r8-6-jun",
+      "number_label": "議員辞職",
+      "kind": "その他",
+      "title": "石森靖明議長の議員辞職について",
+      "result": "辞職を許可",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "shibata-r8-6-jun-28",
+      "session_id": "r8-6-jun",
+      "number_label": "選挙第3号",
+      "kind": "選挙",
+      "title": "議長の選挙",
+      "result": "平間奈緒美議員が当選（11票、大橋武彦議員5票）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "shibata-r8-8-aug-01",
+      "session_id": "r8-8-aug",
+      "number_label": "委員会選任",
+      "kind": "その他",
+      "title": "常任委員会委員の補充選任について",
+      "result": "山本由香里議員を総務常任委員会委員、平間俊博議員を文教厚生常任委員会委員に選任",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-08r-01-0803-cleaned.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "murata-r8-5-dec-02",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "村田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-01",
+      "session_id": "r8-9-sep",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度（仮称）地域防災センター整備工事請負変更契約について）",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-01-0901-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shibata-r8-9-sep-02",
+      "session_id": "r8-9-sep",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて（伊藤佐和子氏の再推薦）",
+      "result": "同意（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "murata-r8-5-dec-03",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "村田町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-03",
+      "session_id": "r8-9-sep",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて（伊藤良昭氏を新たに推薦）",
+      "result": "同意（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "murata-r8-5-dec-04",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第40号",
+      "id": "shibata-r8-9-sep-04",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第9号",
       "kind": "議案",
-      "title": "村田町景観条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "教育委員会委員の任命について（中里寛氏の再任）",
+      "result": "同意（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "murata-r8-5-dec-05",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第41号",
+      "id": "shibata-r8-9-sep-05",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第10号",
       "kind": "議案",
-      "title": "村田町水道事業等の設置等に関する条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "令和8年度旧槻木事務所解体工事請負契約について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "murata-r8-5-dec-06",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第42号",
+      "id": "shibata-r8-9-sep-06",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第11号",
       "kind": "議案",
-      "title": "村田町下水道条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "和解及び損害賠償の額を定めることについて",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "murata-r8-5-dec-07",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第43号",
+      "id": "shibata-r8-9-sep-07",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第12号",
       "kind": "議案",
-      "title": "村田町職員の給与に関する条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "町道路線の認定について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "murata-r8-5-dec-08",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第44号",
+      "id": "shibata-r8-9-sep-08",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第13号",
       "kind": "議案",
-      "title": "令和8年度村田町一般会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "町道路線の変更について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "murata-r8-5-dec-09",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第45号",
+      "id": "shibata-r8-9-sep-09",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第14号",
       "kind": "議案",
-      "title": "令和8年度村田町国民健康保険事業特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "令和8年度柴田町一般会計補正予算",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "murata-r8-5-dec-10",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第46号",
+      "id": "shibata-r8-9-sep-10",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第15号",
       "kind": "議案",
-      "title": "令和8年度村田町後期高齢者医療特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "令和8年度柴田町国民健康保険事業特別会計補正予算",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "murata-r8-5-dec-11",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第47号",
+      "id": "shibata-r8-9-sep-11",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第16号",
       "kind": "議案",
-      "title": "令和8年度村田町介護保険事業特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "令和8年度柴田町介護保険特別会計補正予算",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "murata-r8-5-dec-12",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第48号",
+      "id": "shibata-r8-9-sep-12",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第17号",
       "kind": "議案",
-      "title": "令和8年度村田町上水道事業会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "令和8年度柴田町後期高齢者医療特別会計補正予算",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "murata-r8-5-dec-13",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第49号",
+      "id": "shibata-r8-9-sep-13",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第18号",
       "kind": "議案",
-      "title": "令和8年度村田町下水道事業会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "令和8年度柴田町水道事業会計補正予算",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "murata-r8-5-dec-14",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第50号",
+      "id": "shibata-r8-9-sep-14",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第19号",
       "kind": "議案",
-      "title": "財産の無償譲渡について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "title": "令和8年度柴田町下水道事業会計補正予算",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "murata-r8-5-dec-15",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "指定管理者の指定について〔姥ヶ懐民話の里ふるさとおとぎ苑〕",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-15",
+      "session_id": "r8-9-sep",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく柴田町の健全化判断比率について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "murata-r8-5-dec-16",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "指定管理者の指定について〔村田町老人憩の家〕",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-16",
+      "session_id": "r8-9-sep",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく柴田町水道事業の資金不足比率について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "murata-r8-5-dec-17",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "指定管理者の指定について〔村田町デイサービスセンター〕",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-17",
+      "session_id": "r8-9-sep",
+      "number_label": "報告第15号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく柴田町下水道事業の資金不足比率について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "murata-r8-5-dec-18",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "仙南地域広域行政事務組合規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-18",
+      "session_id": "r8-9-sep",
+      "number_label": "報告第16号",
+      "kind": "報告",
+      "title": "放棄した債権の報告について",
+      "result": "報告のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "murata-r8-5-dec-19",
-      "session_id": "r8-5-dec",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-19",
+      "session_id": "r8-9-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度柴田町一般会計歳入歳出決算の認定について",
+      "result": "認定（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "murata-r8-5-dec-20",
-      "session_id": "r8-5-dec",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "村田町農業委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-20",
+      "session_id": "r8-9-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度柴田町国民健康保険事業特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "murata-r8-5-dec-21",
-      "session_id": "r8-5-dec",
-      "number_label": "議発案第1号",
-      "kind": "議員発議案",
-      "title": "村田町議会の個人情報の保護に関する条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-21",
+      "session_id": "r8-9-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度柴田町介護保険特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "murata-r8-5-dec-22",
-      "session_id": "r8-5-dec",
-      "number_label": "議決事項",
-      "kind": "その他",
-      "title": "常任委員会・議会運営委員会の閉会中の所管事務調査許可について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf",
+      "id": "shibata-r8-9-sep-22",
+      "session_id": "r8-9-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度柴田町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 22
+    },
+    {
+      "id": "shibata-r8-9-sep-23",
+      "session_id": "r8-9-sep",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度柴田町水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "可決・認定（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "shibata-r8-9-sep-24",
+      "session_id": "r8-9-sep",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度柴田町下水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "可決・認定（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "shibata-r8-9-sep-25",
+      "session_id": "r8-9-sep",
+      "number_label": "議案第20号",
+      "kind": "議案",
+      "title": "令和8年度柴田町一般会計補正予算（追加議案、大雨対応・災害復旧費）",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "shibata-r8-9-sep-26",
+      "session_id": "r8-9-sep",
+      "number_label": "陳情第5号",
+      "kind": "陳情",
+      "title": "地域社会に貢献するシルバー人材センターの新たな決意と支援の要望（陳情）",
+      "result": "配付のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "shibata-r8-9-sep-27",
+      "session_id": "r8-9-sep",
+      "number_label": "陳情第6号",
+      "kind": "陳情",
+      "title": "令和9年度理科教育設備整備費等補助金予算計上についてのお願い（陳情）",
+      "result": "配付のみ（議決なし）",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "shibata-r8-12-dec-01",
+      "session_id": "r8-12-dec",
+      "number_label": "報告第17号",
+      "kind": "報告",
+      "title": "専決処分の報告について（和解及び損害賠償の額を定めることについて）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shibata-r8-12-dec-02",
+      "session_id": "r8-12-dec",
+      "number_label": "報告第18号",
+      "kind": "報告",
+      "title": "専決処分の報告について（柴田町景観条例の一部を改正する条例）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shibata-r8-12-dec-03",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第21号",
+      "kind": "議案",
+      "title": "仙南地域広域行政事務組合規約の変更",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shibata-r8-12-dec-04",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第22号",
+      "kind": "議案",
+      "title": "みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shibata-r8-12-dec-05",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第23号",
+      "kind": "議案",
+      "title": "特別職の非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shibata-r8-12-dec-06",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第24号",
+      "kind": "議案",
+      "title": "柴田町国民健康保険税条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shibata-r8-12-dec-07",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第25号",
+      "kind": "議案",
+      "title": "柴田町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shibata-r8-12-dec-08",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第26号",
+      "kind": "議案",
+      "title": "柴田町家庭的保育事業等の設備及び運営に関する基準を定める条例及び柴田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shibata-r8-12-dec-09",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "令和8年度柴田町一般会計補正予算",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shibata-r8-12-dec-10",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "令和8年度柴田町国民健康保険事業特別会計補正予算",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shibata-r8-12-dec-11",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "令和8年度柴田町介護保険特別会計補正予算",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shibata-r8-12-dec-12",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "令和8年度柴田町後期高齢者医療特別会計補正予算",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shibata-r8-12-dec-13",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "令和8年度柴田町水道事業会計補正予算",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shibata-r8-12-dec-14",
+      "session_id": "r8-12-dec",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "令和8年度柴田町下水道事業会計補正予算",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "murata-r8-3-jun-01",
+      "bill_id": "shibata-r8-4-apr-01",
       "level": "normal",
-      "summary": "承認第2号「専決処分事項の報告承認について〔村田町町税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第2号「専決処分事項の報告承認について〔村田町町税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議員辞職「森裕樹議員の辞職について」は、辞職を許可となりました。",
+      "body": "議員辞職「森裕樹議員の辞職について」は、辞職を許可となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-02",
+      "bill_id": "shibata-r8-4-apr-02",
       "level": "normal",
-      "summary": "承認第3号「専決処分事項の報告承認について〔村田町国民健康保険税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第3号「専決処分事項の報告承認について〔村田町国民健康保険税条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第1号「令和8年度柴田町一般会計補正予算」は、原案可決（起立総員）となりました。",
+      "body": "議案第1号「令和8年度柴田町一般会計補正予算」は、原案可決（起立総員）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-03",
+      "bill_id": "shibata-r8-4-apr-03",
       "level": "normal",
-      "summary": "承認第4号「専決処分事項の報告承認について〔村田町介護保険条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第4号「専決処分事項の報告承認について〔村田町介護保険条例の一部を改正する条例〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議員派遣「議員派遣の件」は、承認となりました。",
+      "body": "議員派遣「議員派遣の件」は、承認となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-04",
+      "bill_id": "shibata-r8-4-apr-04",
       "level": "normal",
-      "summary": "承認第5号「専決処分事項の報告承認について〔令和7年度村田町一般会計補正予算（第8号）〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第5号「専決処分事項の報告承認について〔令和7年度村田町一般会計補正予算（第8号）〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "選挙第1号「仙南地域広域行政事務組合議会の議員の選挙」は、吉田清議員が当選（投票総数17票、有効16票）となりました。",
+      "body": "選挙第1号「仙南地域広域行政事務組合議会の議員の選挙」は、吉田清議員が当選（投票総数17票、有効16票）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-04t-01-0401-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-05",
+      "bill_id": "shibata-r8-6-jun-01",
       "level": "normal",
-      "summary": "承認第6号「専決処分事項の報告承認について〔令和7年度村田町国民健康保険事業特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第6号「専決処分事項の報告承認について〔令和7年度村田町国民健康保険事業特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第1号「専決処分の報告について（柴田町町税条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
+      "body": "報告第1号「専決処分の報告について（柴田町町税条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-06",
+      "bill_id": "shibata-r8-6-jun-02",
       "level": "normal",
-      "summary": "承認第7号「専決処分事項の報告承認について〔令和7年度村田町後期高齢者医療特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第7号「専決処分事項の報告承認について〔令和7年度村田町後期高齢者医療特別会計補正予算（第3号）〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第2号「専決処分の報告について（柴田町国民健康保険税条例の一部を改正する条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
+      "body": "報告第2号「専決処分の報告について（柴田町国民健康保険税条例の一部を改正する条例の一部を改正する条例）」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-07",
+      "bill_id": "shibata-r8-6-jun-03",
       "level": "normal",
-      "summary": "承認第8号「専決処分事項の報告承認について〔令和7年度村田町介護保険事業特別会計補正予算（第4号）〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第8号「専決処分事項の報告承認について〔令和7年度村田町介護保険事業特別会計補正予算（第4号）〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第3号「専決処分の報告について（令和7年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "body": "報告第3号「専決処分の報告について（令和7年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-08",
+      "bill_id": "shibata-r8-6-jun-04",
       "level": "normal",
-      "summary": "議案第22号「村田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第22号「村田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第4号「専決処分の報告について（令和7年度柴田町国民健康保険事業特別会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "body": "報告第4号「専決処分の報告について（令和7年度柴田町国民健康保険事業特別会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-09",
+      "bill_id": "shibata-r8-6-jun-05",
       "level": "normal",
-      "summary": "議案第23号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第23号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第5号「専決処分の報告について（令和7年度柴田町介護保険特別会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "body": "報告第5号「専決処分の報告について（令和7年度柴田町介護保険特別会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-10",
+      "bill_id": "shibata-r8-6-jun-06",
       "level": "normal",
-      "summary": "議案第24号「令和8年度村田町一般会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第24号「令和8年度村田町一般会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第6号「専決処分の報告について（令和7年度柴田町後期高齢者医療特別会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "body": "報告第6号「専決処分の報告について（令和7年度柴田町後期高齢者医療特別会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-11",
+      "bill_id": "shibata-r8-6-jun-07",
       "level": "normal",
-      "summary": "議案第25号「令和8年度村田町国民健康保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第25号「令和8年度村田町国民健康保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第7号「専決処分の報告について（令和8年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "body": "報告第7号「専決処分の報告について（令和8年度柴田町一般会計補正予算）」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-12",
+      "bill_id": "shibata-r8-6-jun-08",
       "level": "normal",
-      "summary": "議案第26号「工事請負契約の締結について〔令和7年度町道関場線橋梁改築工事〕」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第26号「工事請負契約の締結について〔令和7年度町道関場線橋梁改築工事〕」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第8号「令和7年度柴田町一般会計繰越明許費繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "body": "報告第8号「令和7年度柴田町一般会計繰越明許費繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-13",
+      "bill_id": "shibata-r8-6-jun-09",
       "level": "normal",
-      "summary": "議案第27号「工事請負契約の締結について〔令和7年度薄木地区産業用地造成工事（第2工区）〕」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第27号「工事請負契約の締結について〔令和7年度薄木地区産業用地造成工事（第2工区）〕」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第9号「令和7年度柴田町水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "body": "報告第9号「令和7年度柴田町水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-14",
+      "bill_id": "shibata-r8-6-jun-10",
       "level": "normal",
-      "summary": "議案第28号「財産の取得について」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第28号「財産の取得について」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第10号「令和7年度柴田町下水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "body": "報告第10号「令和7年度柴田町下水道事業会計予算繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-15",
+      "bill_id": "shibata-r8-6-jun-11",
       "level": "normal",
-      "summary": "報告第4号「繰越明許費繰越計算書について〔令和7年度村田町一般会計〕」は、報告となりました。",
-      "body": "報告第4号「繰越明許費繰越計算書について〔令和7年度村田町一般会計〕」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第11号「令和7年度柴田町一般会計事故繰越し繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "body": "報告第11号「令和7年度柴田町一般会計事故繰越し繰越計算書について」は、報告を終結（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-16",
+      "bill_id": "shibata-r8-6-jun-12",
       "level": "normal",
-      "summary": "報告第5号「繰越明許費繰越計算書について〔令和7年度村田町宅地造成事業特別会計〕」は、報告となりました。",
-      "body": "報告第5号「繰越明許費繰越計算書について〔令和7年度村田町宅地造成事業特別会計〕」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "民生委員推薦「民生委員推薦会委員の推薦について」は、吉田謙治議員を推薦となりました。",
+      "body": "民生委員推薦「民生委員推薦会委員の推薦について」は、吉田謙治議員を推薦となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-17",
+      "bill_id": "shibata-r8-6-jun-13",
       "level": "normal",
-      "summary": "報告第6号「令和7年度村田町上水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
-      "body": "報告第6号「令和7年度村田町上水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "選挙第2号「柴田町選挙管理委員及び補充員の選挙について」は、原案可決（賛成16・反対0、指名推選）となりました。",
+      "body": "選挙第2号「柴田町選挙管理委員及び補充員の選挙について」は、原案可決（賛成16・反対0、指名推選）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-18",
+      "bill_id": "shibata-r8-6-jun-14",
       "level": "normal",
-      "summary": "報告第7号「令和7年度村田町下水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
-      "body": "報告第7号「令和7年度村田町下水道事業会計予算繰越計算書について〔建設改良費繰越〕」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第2号「柴田町町税条例の一部を改正する条例」は、原案可決（賛成14・反対2）となりました。",
+      "body": "議案第2号「柴田町町税条例の一部を改正する条例」は、原案可決（賛成14・反対2）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-3-jun-19",
+      "bill_id": "shibata-r8-6-jun-15",
       "level": "normal",
-      "summary": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
-      "body": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第3号「柴田町母子・父子家庭医療費の助成に関する条例等の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
+      "body": "議案第3号「柴田町母子・父子家庭医療費の助成に関する条例等の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-01",
+      "bill_id": "shibata-r8-6-jun-16",
       "level": "normal",
-      "summary": "承認第9号「専決処分事項の報告承認について〔損害額を定め和解することについて〕」は、承認（賛成11・反対0）となりました。",
-      "body": "承認第9号「専決処分事項の報告承認について〔損害額を定め和解することについて〕」は、承認（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第4号「柴田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
+      "body": "議案第4号「柴田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成16・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-02",
+      "bill_id": "shibata-r8-6-jun-17",
       "level": "normal",
-      "summary": "認定第1号「令和7年度村田町一般会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第1号「令和7年度村田町一般会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第5号「財産の取得について（小型消防ポンプ付軽積載車）」は、原案可決（賛成16・反対0）となりました。",
+      "body": "議案第5号「財産の取得について（小型消防ポンプ付軽積載車）」は、原案可決（賛成16・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-03",
+      "bill_id": "shibata-r8-6-jun-18",
       "level": "normal",
-      "summary": "認定第2号「令和7年度村田町国民健康保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第2号「令和7年度村田町国民健康保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第6号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成16・反対0）となりました。",
+      "body": "議案第6号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成16・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-04",
+      "bill_id": "shibata-r8-6-jun-19",
       "level": "normal",
-      "summary": "認定第3号「令和7年度村田町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第3号「令和7年度村田町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第7号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成16・反対0）となりました。",
+      "body": "議案第7号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成16・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-05",
+      "bill_id": "shibata-r8-6-jun-20",
       "level": "normal",
-      "summary": "認定第4号「令和7年度村田町介護保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第4号「令和7年度村田町介護保険事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第8号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成16・反対0）となりました。",
+      "body": "議案第8号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成16・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-06",
+      "bill_id": "shibata-r8-6-jun-21",
       "level": "normal",
-      "summary": "認定第5号「令和7年度村田町宅地造成事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第5号「令和7年度村田町宅地造成事業特別会計歳入歳出決算認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "請願第1号「選択的夫婦別姓制度の法制化を求める意見書提出の請願書」は、意見書案として提出・可決済みのため報告のみとなりました。",
+      "body": "請願第1号「選択的夫婦別姓制度の法制化を求める意見書提出の請願書」は、意見書案として提出・可決済みのため報告のみとなりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-07",
+      "bill_id": "shibata-r8-6-jun-22",
       "level": "normal",
-      "summary": "認定第6号「令和7年度村田町上水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第6号「令和7年度村田町上水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "陳情第1号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について（陳情）」は、配付のみ（議決なし）となりました。",
+      "body": "陳情第1号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出について（陳情）」は、配付のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-08",
+      "bill_id": "shibata-r8-6-jun-23",
       "level": "normal",
-      "summary": "認定第7号「令和7年度村田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第7号「令和7年度村田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "陳情第2号「mRNAワクチン（レプリコンワチンを含む）接種事業中止の意見書提出を求める陳情書」は、配付のみ（議決なし）となりました。",
+      "body": "陳情第2号「mRNAワクチン（レプリコンワチンを含む）接種事業中止の意見書提出を求める陳情書」は、配付のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-09",
+      "bill_id": "shibata-r8-6-jun-24",
       "level": "normal",
-      "summary": "認定第8号「令和7年度村田町工業用水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
-      "body": "認定第8号「令和7年度村田町工業用水道事業会計未処分利益剰余金の処分及び決算の認定について」は、認定（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "陳情第3号「国民健康保険財政への定率国庫負担の増額を求める陳情書」は、配付のみ（議決なし）となりました。",
+      "body": "陳情第3号「国民健康保険財政への定率国庫負担の増額を求める陳情書」は、配付のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-10",
+      "bill_id": "shibata-r8-6-jun-25",
       "level": "normal",
-      "summary": "議決事項「令和7年度村田町各種会計歳入歳出決算審査特別委員会審査結果について」は、原案可決となりました。",
-      "body": "議決事項「令和7年度村田町各種会計歳入歳出決算審査特別委員会審査結果について」は、原案可決となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "陳情第4号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」は、配付のみ（議決なし）となりました。",
+      "body": "陳情第4号「消炎鎮痛剤や抗アレルギー薬などへの追加負担導入の中止、および公的医療保険制度の堅持を求める陳情書」は、配付のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-11",
+      "bill_id": "shibata-r8-6-jun-26",
       "level": "normal",
-      "summary": "議案第29号「村田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第29号「村田町印鑑の登録及び証明に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "意見書案第1号「選択的夫婦別姓制度の法制化を求める意見書」は、原案可決（賛成12・反対3）となりました。",
+      "body": "意見書案第1号「選択的夫婦別姓制度の法制化を求める意見書」は、原案可決（賛成12・反対3）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.6-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-12",
+      "bill_id": "shibata-r8-6-jun-27",
       "level": "normal",
-      "summary": "議案第30号「村田町町税条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第30号「村田町町税条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議員辞職「石森靖明議長の議員辞職について」は、辞職を許可となりました。",
+      "body": "議員辞職「石森靖明議長の議員辞職について」は、辞職を許可となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-13",
+      "bill_id": "shibata-r8-6-jun-28",
       "level": "normal",
-      "summary": "議案第31号「地域活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第31号「地域活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "選挙第3号「議長の選挙」は、平間奈緒美議員が当選（11票、大橋武彦議員5票）となりました。",
+      "body": "選挙第3号「議長の選挙」は、平間奈緒美議員が当選（11票、大橋武彦議員5票）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-05-0611-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-14",
+      "bill_id": "shibata-r8-8-aug-01",
       "level": "normal",
-      "summary": "議案第32号「村田町ゲートボール場設置管理及び運営に関する条例を廃止する条例」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第32号「村田町ゲートボール場設置管理及び運営に関する条例を廃止する条例」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "委員会選任「常任委員会委員の補充選任について」は、山本由香里議員を総務常任委員会委員、平間俊博議員を文教厚生常任委員会委員に選任となりました。",
+      "body": "委員会選任「常任委員会委員の補充選任について」は、山本由香里議員を総務常任委員会委員、平間俊博議員を文教厚生常任委員会委員に選任となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-08r-01-0803-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-15",
+      "bill_id": "shibata-r8-9-sep-01",
       "level": "normal",
-      "summary": "議案第33号「令和8年度村田町一般会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第33号「令和8年度村田町一般会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "報告第12号「専決処分の報告について（令和7年度（仮称）地域防災センター整備工事請負変更契約について）」は、報告のみ（議決なし）となりました。",
+      "body": "報告第12号「専決処分の報告について（令和7年度（仮称）地域防災センター整備工事請負変更契約について）」は、報告のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-01-0901-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-16",
+      "bill_id": "shibata-r8-9-sep-02",
       "level": "normal",
-      "summary": "議案第34号「令和8年度村田町国民健康保険事業特別会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第34号「令和8年度村田町国民健康保険事業特別会計補正予算（第2号）」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて（伊藤佐和子氏の再推薦）」は、同意（賛成17・反対0）となりました。",
+      "body": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて（伊藤佐和子氏の再推薦）」は、同意（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-17",
+      "bill_id": "shibata-r8-9-sep-03",
       "level": "normal",
-      "summary": "議案第35号「令和8年度村田町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第35号「令和8年度村田町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "諮問第2号「人権擁護委員の推薦につき意見を求めることについて（伊藤良昭氏を新たに推薦）」は、同意（賛成17・反対0）となりました。",
+      "body": "諮問第2号「人権擁護委員の推薦につき意見を求めることについて（伊藤良昭氏を新たに推薦）」は、同意（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-18",
+      "bill_id": "shibata-r8-9-sep-04",
       "level": "normal",
-      "summary": "議案第36号「令和8年度村田町介護保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "body": "議案第36号「令和8年度村田町介護保険事業特別会計補正予算（第1号）」は、原案可決（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第9号「教育委員会委員の任命について（中里寛氏の再任）」は、同意（賛成17・反対0）となりました。",
+      "body": "議案第9号「教育委員会委員の任命について（中里寛氏の再任）」は、同意（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-19",
+      "bill_id": "shibata-r8-9-sep-05",
       "level": "normal",
-      "summary": "同意第1号「村田町教育委員会委員の任命について」は、同意（賛成11・反対0）となりました。",
-      "body": "同意第1号「村田町教育委員会委員の任命について」は、同意（賛成11・反対0）となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第10号「令和8年度旧槻木事務所解体工事請負契約について」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第10号「令和8年度旧槻木事務所解体工事請負契約について」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-20",
+      "bill_id": "shibata-r8-9-sep-06",
       "level": "normal",
-      "summary": "報告第8号「令和7年度一般財団法人村田町ふるさとリフレッシュセンター決算報告について」は、報告となりました。",
-      "body": "報告第8号「令和7年度一般財団法人村田町ふるさとリフレッシュセンター決算報告について」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第11号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第11号「和解及び損害賠償の額を定めることについて」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-21",
+      "bill_id": "shibata-r8-9-sep-07",
       "level": "normal",
-      "summary": "報告第9号「令和7年度村田町財政健全化判断比率の報告について」は、報告となりました。",
-      "body": "報告第9号「令和7年度村田町財政健全化判断比率の報告について」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第12号「町道路線の認定について」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第12号「町道路線の認定について」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-22",
+      "bill_id": "shibata-r8-9-sep-08",
       "level": "normal",
-      "summary": "報告第10号「令和7年度村田町宅地造成事業特別会計資金不足比率の報告について」は、報告となりました。",
-      "body": "報告第10号「令和7年度村田町宅地造成事業特別会計資金不足比率の報告について」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第13号「町道路線の変更について」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第13号「町道路線の変更について」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-23",
+      "bill_id": "shibata-r8-9-sep-09",
       "level": "normal",
-      "summary": "報告第11号「令和7年度村田町上水道事業会計資金不足比率の報告について」は、報告となりました。",
-      "body": "報告第11号「令和7年度村田町上水道事業会計資金不足比率の報告について」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第14号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第14号「令和8年度柴田町一般会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-24",
+      "bill_id": "shibata-r8-9-sep-10",
       "level": "normal",
-      "summary": "報告第12号「令和7年度村田町下水道事業会計資金不足比率の報告について」は、報告となりました。",
-      "body": "報告第12号「令和7年度村田町下水道事業会計資金不足比率の報告について」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第15号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第15号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-25",
+      "bill_id": "shibata-r8-9-sep-11",
       "level": "normal",
-      "summary": "報告第13号「令和7年度村田町工業用水道事業会計資金不足比率の報告について」は、報告となりました。",
-      "body": "報告第13号「令和7年度村田町工業用水道事業会計資金不足比率の報告について」は、報告となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第16号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第16号「令和8年度柴田町介護保険特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-4-sep-26",
+      "bill_id": "shibata-r8-9-sep-12",
       "level": "normal",
-      "summary": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
-      "body": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、許可となりました。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/kaigi_kekka/kekka_2026/index.html"
+      "summary": "議案第17号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第17号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-01",
+      "bill_id": "shibata-r8-9-sep-13",
       "level": "normal",
-      "summary": "議案第37号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議案第37号「村田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第18号「令和8年度柴田町水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第18号「令和8年度柴田町水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-02",
+      "bill_id": "shibata-r8-9-sep-14",
       "level": "normal",
-      "summary": "議案第38号「村田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議案第38号「村田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第19号「令和8年度柴田町下水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第19号「令和8年度柴田町下水道事業会計補正予算」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-03",
+      "bill_id": "shibata-r8-9-sep-15",
       "level": "normal",
-      "summary": "議案第39号「村田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議案第39号「村田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "報告第13号「令和7年度決算に基づく柴田町の健全化判断比率について」は、報告のみ（議決なし）となりました。",
+      "body": "報告第13号「令和7年度決算に基づく柴田町の健全化判断比率について」は、報告のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-04",
+      "bill_id": "shibata-r8-9-sep-16",
       "level": "normal",
-      "summary": "議案第40号「村田町景観条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議案第40号「村田町景観条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "報告第14号「令和7年度決算に基づく柴田町水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
+      "body": "報告第14号「令和7年度決算に基づく柴田町水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-05",
+      "bill_id": "shibata-r8-9-sep-17",
       "level": "normal",
-      "summary": "議案第41号「村田町水道事業等の設置等に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議案第41号「村田町水道事業等の設置等に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "報告第15号「令和7年度決算に基づく柴田町下水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
+      "body": "報告第15号「令和7年度決算に基づく柴田町下水道事業の資金不足比率について」は、報告のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-06",
+      "bill_id": "shibata-r8-9-sep-18",
       "level": "normal",
-      "summary": "議案第42号「村田町下水道条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議案第42号「村田町下水道条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "報告第16号「放棄した債権の報告について」は、報告のみ（議決なし）となりました。",
+      "body": "報告第16号「放棄した債権の報告について」は、報告のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-06-0908-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-07",
+      "bill_id": "shibata-r8-9-sep-19",
       "level": "normal",
-      "summary": "議案第43号「村田町職員の給与に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議案第43号「村田町職員の給与に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "認定第1号「令和7年度柴田町一般会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "body": "認定第1号「令和7年度柴田町一般会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-08",
+      "bill_id": "shibata-r8-9-sep-20",
       "level": "normal",
-      "summary": "議案第44号「令和8年度村田町一般会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
-      "body": "議案第44号「令和8年度村田町一般会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "認定第2号「令和7年度柴田町国民健康保険事業特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "body": "認定第2号「令和7年度柴田町国民健康保険事業特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-09",
+      "bill_id": "shibata-r8-9-sep-21",
       "level": "normal",
-      "summary": "議案第45号「令和8年度村田町国民健康保険事業特別会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
-      "body": "議案第45号「令和8年度村田町国民健康保険事業特別会計補正予算（第3号）」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "認定第3号「令和7年度柴田町介護保険特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "body": "認定第3号「令和7年度柴田町介護保険特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-10",
+      "bill_id": "shibata-r8-9-sep-22",
       "level": "normal",
-      "summary": "議案第46号「令和8年度村田町後期高齢者医療特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
-      "body": "議案第46号「令和8年度村田町後期高齢者医療特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "認定第4号「令和7年度柴田町後期高齢者医療特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "body": "認定第4号「令和7年度柴田町後期高齢者医療特別会計歳入歳出決算の認定について」は、認定（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-11",
+      "bill_id": "shibata-r8-9-sep-23",
       "level": "normal",
-      "summary": "議案第47号「令和8年度村田町介護保険事業特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
-      "body": "議案第47号「令和8年度村田町介護保険事業特別会計補正予算（第2号）」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "認定第5号「令和7年度柴田町水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
+      "body": "認定第5号「令和7年度柴田町水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-12",
+      "bill_id": "shibata-r8-9-sep-24",
       "level": "normal",
-      "summary": "議案第48号「令和8年度村田町上水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
-      "body": "議案第48号「令和8年度村田町上水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "認定第6号「令和7年度柴田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
+      "body": "認定第6号「令和7年度柴田町下水道事業会計未処分利益剰余金の処分及び決算の認定について」は、可決・認定（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-13",
+      "bill_id": "shibata-r8-9-sep-25",
       "level": "normal",
-      "summary": "議案第49号「令和8年度村田町下水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
-      "body": "議案第49号「令和8年度村田町下水道事業会計補正予算（第1号）」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第20号「令和8年度柴田町一般会計補正予算（追加議案、大雨対応・災害復旧費）」は、原案可決（賛成17・反対0）となりました。",
+      "body": "議案第20号「令和8年度柴田町一般会計補正予算（追加議案、大雨対応・災害復旧費）」は、原案可決（賛成17・反対0）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,c,html/27349/R8.9-shingikekka.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-14",
+      "bill_id": "shibata-r8-9-sep-26",
       "level": "normal",
-      "summary": "議案第50号「財産の無償譲渡について」は、結果は公式サイトで未公表です。",
-      "body": "議案第50号「財産の無償譲渡について」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "陳情第5号「地域社会に貢献するシルバー人材センターの新たな決意と支援の要望（陳情）」は、配付のみ（議決なし）となりました。",
+      "body": "陳情第5号「地域社会に貢献するシルバー人材センターの新たな決意と支援の要望（陳情）」は、配付のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-15",
+      "bill_id": "shibata-r8-9-sep-27",
       "level": "normal",
-      "summary": "議案第51号「指定管理者の指定について〔姥ヶ懐民話の里ふるさとおとぎ苑〕」は、結果は公式サイトで未公表です。",
-      "body": "議案第51号「指定管理者の指定について〔姥ヶ懐民話の里ふるさとおとぎ苑〕」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "陳情第6号「令和9年度理科教育設備整備費等補助金予算計上についてのお願い（陳情）」は、配付のみ（議決なし）となりました。",
+      "body": "陳情第6号「令和9年度理科教育設備整備費等補助金予算計上についてのお願い（陳情）」は、配付のみ（議決なし）となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-07-0917-cleaned.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-16",
+      "bill_id": "shibata-r8-12-dec-01",
       "level": "normal",
-      "summary": "議案第52号「指定管理者の指定について〔村田町老人憩の家〕」は、結果は公式サイトで未公表です。",
-      "body": "議案第52号「指定管理者の指定について〔村田町老人憩の家〕」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "報告第17号「専決処分の報告について（和解及び損害賠償の額を定めることについて）」は、結果は公式サイトで未公表となりました。",
+      "body": "報告第17号「専決処分の報告について（和解及び損害賠償の額を定めることについて）」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-17",
+      "bill_id": "shibata-r8-12-dec-02",
       "level": "normal",
-      "summary": "議案第53号「指定管理者の指定について〔村田町デイサービスセンター〕」は、結果は公式サイトで未公表です。",
-      "body": "議案第53号「指定管理者の指定について〔村田町デイサービスセンター〕」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "報告第18号「専決処分の報告について（柴田町景観条例の一部を改正する条例）」は、結果は公式サイトで未公表となりました。",
+      "body": "報告第18号「専決処分の報告について（柴田町景観条例の一部を改正する条例）」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-18",
+      "bill_id": "shibata-r8-12-dec-03",
       "level": "normal",
-      "summary": "議案第54号「仙南地域広域行政事務組合規約の変更について」は、結果は公式サイトで未公表です。",
-      "body": "議案第54号「仙南地域広域行政事務組合規約の変更について」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第21号「仙南地域広域行政事務組合規約の変更」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第21号「仙南地域広域行政事務組合規約の変更」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-19",
+      "bill_id": "shibata-r8-12-dec-04",
       "level": "normal",
-      "summary": "議案第55号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表です。",
-      "body": "議案第55号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第22号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第22号「みやぎ県南中核病院企業団を組織する地方公共団体の数の増加及びみやぎ県南中核病院企業団規約の変更について」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-20",
+      "bill_id": "shibata-r8-12-dec-05",
       "level": "normal",
-      "summary": "同意第2号「村田町農業委員会委員の任命について」は、結果は公式サイトで未公表です。",
-      "body": "同意第2号「村田町農業委員会委員の任命について」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第23号「特別職の非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第23号「特別職の非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-21",
+      "bill_id": "shibata-r8-12-dec-06",
       "level": "normal",
-      "summary": "議発案第1号「村田町議会の個人情報の保護に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "body": "議発案第1号「村田町議会の個人情報の保護に関する条例の一部を改正する条例」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第24号「柴田町国民健康保険税条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第24号「柴田町国民健康保険税条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
     },
     {
-      "bill_id": "murata-r8-5-dec-22",
+      "bill_id": "shibata-r8-12-dec-07",
       "level": "normal",
-      "summary": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、結果は公式サイトで未公表です。",
-      "body": "議決事項「常任委員会・議会運営委員会の閉会中の所管事務調査許可について」は、結果は公式サイトで未公表です。",
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_01.pdf"
+      "summary": "議案第25号「柴田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第25号「柴田町廃棄物の処理及び清掃に関する条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
+    },
+    {
+      "bill_id": "shibata-r8-12-dec-08",
+      "level": "normal",
+      "summary": "議案第26号「柴田町家庭的保育事業等の設備及び運営に関する基準を定める条例及び柴田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第26号「柴田町家庭的保育事業等の設備及び運営に関する基準を定める条例及び柴田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
+    },
+    {
+      "bill_id": "shibata-r8-12-dec-09",
+      "level": "normal",
+      "summary": "議案第27号「令和8年度柴田町一般会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第27号「令和8年度柴田町一般会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
+    },
+    {
+      "bill_id": "shibata-r8-12-dec-10",
+      "level": "normal",
+      "summary": "議案第28号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第28号「令和8年度柴田町国民健康保険事業特別会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
+    },
+    {
+      "bill_id": "shibata-r8-12-dec-11",
+      "level": "normal",
+      "summary": "議案第29号「令和8年度柴田町介護保険特別会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第29号「令和8年度柴田町介護保険特別会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
+    },
+    {
+      "bill_id": "shibata-r8-12-dec-12",
+      "level": "normal",
+      "summary": "議案第30号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第30号「令和8年度柴田町後期高齢者医療特別会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
+    },
+    {
+      "bill_id": "shibata-r8-12-dec-13",
+      "level": "normal",
+      "summary": "議案第31号「令和8年度柴田町水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第31号「令和8年度柴田町水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
+    },
+    {
+      "bill_id": "shibata-r8-12-dec-14",
+      "level": "normal",
+      "summary": "議案第32号「令和8年度柴田町下水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "body": "議案第32号「令和8年度柴田町下水道事業会計補正予算」は、結果は公式サイトで未公表となりました。",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-093601.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-3-jun",
-      "member_name": "菊地睦夫",
+      "session_id": "r8-6-jun",
+      "member_name": "大橋武彦",
       "faction": null,
       "topics": [
-        "地域公共交通の現状と将来を見据えた体系の構築について"
+        "6期24年の滝口町政の総括と、次代へつなぐ説明責任と教育投資を問う"
       ],
-      "answer_summary": "みやぎ県南中核病院通院等タクシー利用助成は登録者数・利用実績とも着実に推移し、大きな要望はないとして、町長は交通事業者と連携し安定的運用に努めると答弁。デマンド型乗合タクシーへのAI配車システム導入は、高齢者の電話予約が基本であることや費用対効果を踏まえ慎重に検討するとした（議会だより第151号）。",
+      "answer_summary": "町長は三町合併問題、住民自治基本条例と行財政改革、学校施設整備、防災・コロナ対応などに力を入れてきたと述べ、最大の課題は人口減少と職員・財源不足で、住民や企業をまちづくりの担い手として巻き込む仕組みが必要だと答弁。教育投資は施設・ICT・人的支援で「生きる力」を育むものとした（会議録第1号）。",
       "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-3-jun",
-      "member_name": "山家大",
-      "faction": null,
+      "session_id": "r8-6-jun",
+      "member_name": "吉田清",
+      "faction": "公明党柴田支部",
       "topics": [
-        "町民体育館の利用環境と健康づくり"
+        "滝口町政24年の総括と、次代へつなぐ政治信念を問う",
+        "選挙事務に従事する職員の負担軽減と労働環境確保を問う"
       ],
-      "answer_summary": "教育長は町民体育館を社会体育の基幹施設・地域コミュニティの重要拠点と位置付け、指定管理者導入後は窓口申請が可能になり利用者が増加したと答弁。定期教室の拡充や、夜間の空き時間を活用した個人利用枠の設置を指定管理者と検討し、アンケートで町民ニーズを精査するとした（議会だより第151号）。",
+      "answer_summary": "町長は「いばらず、おごらず、親しみやすく」と国の資金等を活用する政策手法を信念として挙げた。選挙事務は配慮が必要な職員を従事から外す調整、投票所のバリアフリー化と職員増による介助などを述べた（会議録第1号）。",
       "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-01-0605-cleaned.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-3-jun",
-      "member_name": "髙橋勝",
+      "session_id": "r8-6-jun",
+      "member_name": "吉田謙治",
       "faction": null,
       "topics": [
-        "世界的なエネルギー情勢変化が町民生活に与える影響と支援対策は"
+        "町の歴史資源を生かす取組を問う"
       ],
-      "answer_summary": "町長は町独自の支援策について国の動向を見定め、物価高騰や経済への影響を注視して町民負担緩和策を検討すると答弁。中小企業支援などは宮城県町村会を通じて要望しており、公共施設の太陽光発電・LED化・高効率空調など省エネと再生可能エネルギー活用拡大を進めるとした（議会だより第151号）。",
+      "answer_summary": "「お山の方」ブランドは不明な部分が多いためまず調査・研究を進め活用を検討すると答弁。伊達政宗公没後400年の大河ドラマ誘致は署名活動への協力などできる取組を検討するとした（会議録第2号）。",
       "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-3-jun",
-      "member_name": "山家寛二",
+      "session_id": "r8-6-jun",
+      "member_name": "笠松均",
       "faction": null,
       "topics": [
-        "住民の安心・安全を守るためのクマ対策について"
+        "災害対策の抜本的強化を"
       ],
-      "answer_summary": "町はLINEやテレビ回覧板での注意喚起、誘因木伐採、爆竹配布などを行い、指定管理鳥獣対策事業を活用した誘因木伐採を進めると答弁。住宅に居座った場合の避難行動マニュアル作成を検討し、児童生徒全員へのクマよけ鈴配布を進めているとした（議会だより第151号）。",
+      "answer_summary": "自助・共助・公助の連携を前提にハザードマップ全戸配布、避難所備蓄、耐震診断・改修助成、排水ポンプ車、防災行政無線デジタル化などを挙げ、今後は参加型防災訓練や計画的な雨水対策工事を進めると答弁（会議録第2号）。",
       "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/151.pdf",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-4-sep",
-      "member_name": "大久保廣信",
+      "session_id": "r8-6-jun",
+      "member_name": "佐々木裕子",
       "faction": null,
       "topics": [
-        "村田町の成長戦略は"
+        "滝口町政24年の総括と今後の柴田町の方向性を問う"
       ],
-      "answer_summary": "町長はフードテック産業誘致について地域資源や立地条件との適合性を見極め可能性を検討すると答弁。インターチェンジやジャンクションを有する地理的特性を活かした物流展開、重要鉱物リサイクルや部素材産業の誘致も検討・注視するとした（議会だより第152号）。",
+      "answer_summary": "まちづくりに完成形はなく、人材・財源確保の難しさを引き継ぐべき課題として挙げた。今後30年は人口減少を前提としたコンパクト化、施設統廃合・複合化、外国人労働者との共生、デジタル化、防災力強化が必要だと答弁（会議録第2号）。",
       "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "太田初美",
-      "faction": null,
-      "topics": [
-        "町民体育館の耐震化・大規模改修工事について"
-      ],
-      "answer_summary": "町長は設計で示された事業費が想定を上回り、当初金額の約4倍に跳ね上がっているとして、財政シミュレーションを行い施設内容を精査して着手時期を検討すると答弁。工事期間は約2年、総額や児童館移転の供用開始年度は答弁を差し控えた（議会だより第152号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "村上登",
-      "faction": null,
-      "topics": [
-        "町内の交通量の変化に伴う交通安全対策や地域活性化対策について",
-        "小・中学校の統合に伴う諸問題について"
-      ],
-      "answer_summary": "都市計画道路小池石生線の供用に伴う交通安全対策では、学校下交差点への歩行者用信号機設置で安全が確保されると答弁。統合中学校は現在地での建設とし、可変性のある教室や多目的スペース、ミニ校庭・緊急時広場の確保などを検討しているとした（議会だより第152号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "山家寛二",
-      "faction": null,
-      "topics": [
-        "旧第三小学校跡地利用と廃校予定学校の使途は"
-      ],
-      "answer_summary": "町長は旧第三小学校跡地の利活用策は現時点で示せる状況にないとし、都市計画の将来像を見据えて検討していると答弁。廃校予定の第二小・第二中学校跡地は活用方法未定で、地域住民と意見交換しながら幅広い選択肢を検討するとした（議会だより第152号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-4-sep",
-      "member_name": "髙橋勝",
-      "faction": null,
-      "topics": [
-        "町が管理している街路樹等の安全対策は"
-      ],
-      "answer_summary": "町長は町道5路線で約300本、都市公園5カ所で中・高木約800本を管理していると答弁。巡回点検や道路パトロール、剪定を通じて樹木の状況を把握し、枯れ枝や腐食などが確認されれば剪定・伐採などの安全確保策を講じるとした（議会だより第152号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-4-sep",
-      "member_name": "菊地睦夫",
+      "session_id": "r8-6-jun",
+      "member_name": "小田部峰之",
       "faction": null,
       "topics": [
-        "災害時における自治体間の支援方針について"
+        "休止中の船岡城址公園スロープカーの活用進捗と新車両導入に向けた観光展開は"
       ],
-      "answer_summary": "町長は熊本地震の被災者支援として町内5カ所に募金箱を設置し日本赤十字社を通じて送ると答弁。兵庫県多可町との災害時相互応援協定や総務省の応急対策職員派遣制度による支援体制がある一方、応援メッセージの取りまとめは被災地自治体の負担を懸念し慎重に対応するとした（議会だより第152号）。",
+      "answer_summary": "部品販売と旧車両本体の保存は困難、クラウドファンディングやネーミングライツの予定はなく、新車両は外装を大きく変えず内装を一新して空調・静穏走行を備えると答弁。「さくらの里」は営業時間延長などを指定管理者と協議するとした（会議録第2号）。",
       "notice_only": false,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/gikai_dayori/file/152.pdf",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-5-dec",
-      "member_name": "太田初美",
-      "faction": null,
+      "session_id": "r8-6-jun",
+      "member_name": "吉田和夫",
+      "faction": "公明党柴田支部",
       "topics": [
-        "2027年度の予算編成について"
+        "高齢者に補聴器購入の助成を"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "村上登",
-      "faction": null,
-      "topics": [
-        "第5次村田町総合計画前期の実績と後期の推進について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "髙橋勝",
-      "faction": null,
-      "topics": [
-        "本町の介護提供と対策は"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "加藤喜太郎",
-      "faction": null,
-      "topics": [
-        "街路灯の修繕計画とLED化について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "鈴木正信",
-      "faction": null,
-      "topics": [
-        "スマート農業への支援",
-        "自治体DXの取り組みと推進状況"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "山家大",
-      "faction": null,
-      "topics": [
-        "巻橋の現状と今後のあり方について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-5-dec",
-      "member_name": "菊地睦夫",
-      "faction": null,
-      "topics": [
-        "道の駅村田の施設の老朽化対策について",
-        "魅力ある農産物の生産・販売促進に向けた農家への支援の考えは"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
+      "answer_summary": "町内75歳以上の約4,730人が軽度以上の難聴と推計。加齢性難聴への購入費助成は他自治体の実績・財源・介護予防効果を踏まえて前向きに検討し、来年度へ制度づくりを申し伝えたいと答弁（会議録第2号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-02-0608-cleaned.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-5-dec",
-      "member_name": "鈴木宏",
-      "faction": null,
+      "session_id": "r8-6-jun",
+      "member_name": "平間奈緒美",
+      "faction": "幸政会",
       "topics": [
-        "「安心して豊かに暮らせるまち むらた」の実現に向けた諸課題への対応について"
+        "2026しばた桜まつりの検証は"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
+      "answer_summary": "観光客の満足度は高かったと推察する一方、一目千本桜を大河原町と勘違いする人がおり認知度向上が課題と答弁。駐車場混雑のリアルタイム発信は渋滞緩和につながり、次年度は出店動線と案内表示、デジタルマップなど情報発信を強化するとした（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-5-dec",
-      "member_name": "山家寛二",
+      "session_id": "r8-6-jun",
+      "member_name": "白内恵美子",
       "faction": null,
       "topics": [
-        "持続可能な消防団組織と地域の消防力について"
+        "ワンコイン浸水センサ実証実験参加への現状は",
+        "林野火災時の避難について早急に検討を"
+      ],
+      "answer_summary": "浸水センサは38か所設置計画だが国の予算が確保できず未導入。林野火災はメールや公式LINE等によるリアルタイム周知体制を整え、地域防災計画の次回修正時に避難を明記すると答弁（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-6-jun",
+      "member_name": "平間康弘",
+      "faction": "幸政会",
+      "topics": [
+        "本町の都市計画マスタープラン・立地適正化計画について問う",
+        "滝口町長の「町政だより」について問う"
+      ],
+      "answer_summary": "居住誘導区域の人口密度目標に向けて拠点施設整備や用途地域・都市計画道路の見直しを進めるが、町独自の居住誘導支援は現時点では考えていないと答弁。企業誘致用地確保は政策転換ではなく政策の発展だと説明した（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-6-jun",
+      "member_name": "髙橋たい子",
+      "faction": null,
+      "topics": [
+        "柴田町の環境美化促進は"
+      ],
+      "answer_summary": "環境美化推進協議会は2008年に解散し現在は学校・企業・地域団体が自主的に活動。町は18人の環境指導員と連携して清掃・啓発・不法投棄監視を行い、環境美化条例の改正・廃止を含めて今後検討すると答弁（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-6-jun",
+      "member_name": "広沢真",
+      "faction": null,
+      "topics": [
+        "桜の害虫対策を"
+      ],
+      "answer_summary": "クビアカツヤカミキリは宮城県内で未発見で町では対策を行っていないが、ホームページで注意喚起を行うと答弁。職員が白石川の桜を点検し特徴的なフラスは確認されなかったとした（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-03-0609-cleaned.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-6-jun",
+      "member_name": "平間幸弘",
+      "faction": "幸政会",
+      "topics": [
+        "町道四日市場1号線ほか2路線道路改良工事の計画は",
+        "今年度の桜まつりの車両の規制とその対応は",
+        "滝口町政24年の総括を"
+      ],
+      "answer_summary": "四日市場1号線ほか2路線は用地買収・軟弱地盤対策・橋梁工事等に約8年を要し2033年度内の供用開始を想定。桜まつりの車両規制では障害者手帳の有無だけにとらわれず柔軟に対応すべきだったとして謝罪し、関係者を指導すると答弁（会議録第4号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-04-0610-cleaned.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-6-jun",
+      "member_name": "大坂三男",
+      "faction": null,
+      "topics": [
+        "滝口町長の7選不出馬についてを問う"
+      ],
+      "answer_summary": "町長は24年前の公約6件のうち三町合併と女性の審議会登用率50％は達成できなかったがおおむね実現できたと答弁。企業誘致ではなく「花のまち柴田」を重視した理由として、財政破綻が迫る中で地域資源と観光による内発的振興へ比重を移す必要があったと説明した（会議録第4号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-06t-04-0610-cleaned.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "小田部峰之",
+      "faction": null,
+      "topics": [
+        "柴田町長選挙・柴田町議会議員補欠選挙の投票率と投票環境は",
+        "船岡城址公園・旧スロープカー車両の活用の進捗状況は",
+        "ふるさと納税制度改正に伴う町の対応は"
+      ],
+      "answer_summary": "投票率は43.29％で、投票所統合による大きな影響・苦情はなかったと答弁。旧スロープカー車両の保存・モニュメント化・部品売却は課題が多く困難で方針不変。ふるさと納税は募集経費率47.64％の削減を目指すとした（会議録第2号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "吉田謙治",
+      "faction": null,
+      "topics": [
+        "大地震に備えた町の対応を問う"
+      ],
+      "answer_summary": "震度計は令和7年度に更新され精度・観測システムに問題はなく、町面積から1か所で十分と答弁。地震ハザードマップ更新は地域防災計画改定に合わせ調査・研究するとした（会議録第2号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "吉田清",
+      "faction": "公明党柴田支部",
+      "topics": [
+        "「はなみちゃんGO」の利便性向上と高齢者の交通支援は"
+      ],
+      "answer_summary": "75歳到達時の利用券配付は予約集中と運転手確保難、費用から導入に至っていないと答弁。午前便への小型タクシー増便で利用分散を図り、総合南東北病院への広域運行は合意や費用負担から困難とした（会議録第2号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "笠松均",
+      "faction": null,
+      "topics": [
+        "手ぶら登園サブスク導入を"
+      ],
+      "answer_summary": "紙おむつサブスクは一部のみの利用では管理が煩雑になり、公費全額負担は公平性・財源の面で現状極めて困難と答弁。保護者任意申込みの形は他自治体や現場の声を参考に調査研究を続けるとした（会議録第2号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-02-0902-cleaned.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "大橋武彦",
+      "faction": null,
+      "topics": [
+        "新町長の町政運営の基本姿勢と、子ども・若者の声を生かすまちづくりについて問う"
+      ],
+      "answer_summary": "新町長は持続可能な行財政運営を引き継ぎ、中学校給食費無償化と0〜2歳児保育料負担軽減を財政状況を見極めながら恒久的施策として実施すると答弁。全行政区でタウンミーティングを開くとした（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "吉田和夫",
+      "faction": "公明党柴田支部",
+      "topics": [
+        "災害時に役立つ井戸の活用を"
+      ],
+      "answer_summary": "防災井戸への助成制度新設は水道網整備で必要性が低下しており難しいと答弁。井戸は公助ではなく地域の共助として自主防災組織等で所在把握と利用調整を図るのが望ましいとした（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "山本由香里",
+      "faction": null,
+      "topics": [
+        "町立保育所の紙おむつサブスクリプションサービスの検討を",
+        "現学校給食センターの安全性と給食提供の継続について問う"
+      ],
+      "answer_summary": "紙おむつサブスクは具体的な導入検討に至っておらず調査研究すると答弁。給食センターは耐震基準を満たし、調理困難時はおかずのみ弁当持参の協力を求める可能性があるとした（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "白内恵美子",
+      "faction": null,
+      "topics": [
+        "全国視覚障害者福祉大会決議の尊重を",
+        "災害時の優先避難所の増設を",
+        "住民との協働により、水害対策を一歩前へ",
+        "「市民の図書館」から「市民と図書館の未来プロジェクト」へ"
+      ],
+      "answer_summary": "はなみちゃんGOは町外在住の同行支援者も利用登録すれば同乗可能とすると答弁。優先避難所は臨時3か所を含め計10か所体制で、仙台大学は優先避難所指定を前向きに協議。新図書館は令和10年1月開館へ向けサービス充実に努めるとした（会議録第3号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-03-0903-cleaned.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "安藤義憲",
+      "faction": null,
+      "topics": [
+        "新町長の町政運営を問う"
+      ],
+      "answer_summary": "基本姿勢として「町民の皆様とともに創るまち」などを提示。新学校給食センターは槻木地区を優先調査中だが候補地は未決定で、令和12年度から建設着手を目指すと答弁。中学校給食費無償化には約5,000万円の恒久的財源が必要とした（会議録第4号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-04-0904-cleaned.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "平間俊博",
+      "faction": null,
+      "topics": [
+        "町道の現在の維持管理方法は"
+      ],
+      "answer_summary": "町道総延長約345キロメートルで、点検は日常確認や橋梁・トンネルの5年一巡点検等を組み合わせると答弁。令和7年度の道路維持要望は419件で、町独自のスマホ通報システムは構築せず電話・メール等で運用するとした（会議録第4号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-04-0904-cleaned.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-9-sep",
+      "member_name": "平間康弘",
+      "faction": "幸政会",
+      "topics": [
+        "企業誘致の現状と政策を問う",
+        "白幡橋槻木側に横断歩道と区画線の設置を"
+      ],
+      "answer_summary": "相談中の企業は具体的に答えられないが、企業誘致はこれまでよりフェーズを上げて取り組むべき政策とし県連携やトップセールスを進めると答弁。白幡橋槻木側の横断歩道は関係機関との一体整備と協議が必要で直ちに設置することは非常に困難とした（会議録第4号）。",
+      "notice_only": false,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,45463,c,html/45463/r08-09t-04-0904-cleaned.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "平間俊博",
+      "faction": null,
+      "topics": [
+        "学校周辺における交通安全対策は"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/nittei/file/202612_02.pdf",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "小田部峰之",
+      "faction": null,
+      "topics": [
+        "町全体の魅力向上と居心地の良い環境づくりを"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "吉田謙治",
+      "faction": null,
+      "topics": [
+        "町外医療機関へのより良いアクセスを"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "吉田和夫",
+      "faction": "公明党柴田支部",
+      "topics": [
+        "防災の備えを社会全体で進めよ"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "吉田清",
+      "faction": "公明党柴田支部",
+      "topics": [
+        "一般廃棄物処理行政の根幹をなす「家庭ごみ収集運搬の委託業務」について問う",
+        "新スロープカー運行開始に伴う船岡城址公園の整備並びに売店「さくらの里」の魅力向上と受入体制について問う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "笠松均",
+      "faction": null,
+      "topics": [
+        "コスメ産業を核とした地域振興を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "平間康弘",
+      "faction": "幸政会",
+      "topics": [
+        "行政手続きのオンライン化と郵便コストの削減に向けた取組は"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "白内恵美子",
+      "faction": null,
+      "topics": [
+        "防災ワクチンの活用を",
+        "地域防災の先進地から学び新たな防災の実践を",
+        "充実した図書館サービスを"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "平間幸弘",
+      "faction": "幸政会",
+      "topics": [
+        "槻木地区における行政サービスの再構築を",
+        "デジタル化推進に伴う情報格差対策を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
       "sort_order": 9
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "髙橋たい子",
+      "faction": null,
+      "topics": [
+        "柴田町の環境美化について問う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "山本由香里",
+      "faction": null,
+      "topics": [
+        "公園などの維持管理と美化支援は",
+        "小中学校の通級指導について問う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "佐々木裕子",
+      "faction": null,
+      "topics": [
+        "若年女性の定住促進施策と働きやすい環境について問う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-12-dec",
+      "member_name": "広沢真",
+      "faction": null,
+      "topics": [
+        "桜の害虫クビアカツヤカミキリの対策を早急に"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,72422,c,html/72422/20261202-095229.pdf",
+      "sort_order": 13
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "加藤喜太郎",
+      "name": "平間俊博",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 2,
-      "name": "山家寛二",
+      "name": "山本由香里",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 3,
-      "name": "大久保廣信",
+      "name": "吉田謙治",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 4,
-      "name": "山家大",
+      "name": "大橋武彦",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 5,
-      "name": "鈴木宏",
+      "name": "平間康弘",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "faction": "幸政会",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 6,
-      "name": "鈴木正信",
+      "name": "笠松均",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 7,
-      "name": "菊地睦夫",
+      "name": "吉田清",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "faction": "公明党柴田支部",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 8,
-      "name": "大沼吉隆",
+      "name": "小田部峰之",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 9,
-      "name": "髙橋勝",
+      "name": "安藤義憲",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 10,
-      "name": "村上登",
+      "name": "平間幸弘",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "faction": "幸政会",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 11,
-      "name": "太田初美",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "name": "桜場政行",
+      "role": null,
+      "faction": "幸政会",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     },
     {
       "seat_number": 12,
-      "name": "遠藤実",
-      "role": "議長",
+      "name": "大坂三男",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.murata.miyagi.jp/cyosei/gikai/meibo/index.html"
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
+    },
+    {
+      "seat_number": 13,
+      "name": "佐々木裕子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
+    },
+    {
+      "seat_number": 14,
+      "name": "髙橋たい子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
+    },
+    {
+      "seat_number": 15,
+      "name": "広沢真",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
+    },
+    {
+      "seat_number": 16,
+      "name": "白内恵美子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
+    },
+    {
+      "seat_number": 17,
+      "name": "吉田和夫",
+      "role": "副議長",
+      "faction": "公明党柴田支部",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
+    },
+    {
+      "seat_number": 18,
+      "name": "平間奈緒美",
+      "role": "議長",
+      "faction": "幸政会",
+      "source_url": "https://www.town.shibata.miyagi.jp/index.cfm/82,27339,169,html"
     }
   ]
 }
