@@ -21,13 +21,13 @@ export const metadata: Metadata = {
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: SITE_TITLE,
   description:
-    "春日井市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。令和8年度の全会期の議案・審議結果と一般質問をまとめています。",
+    "豊川市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。令和8年度の全会期の議案・審議結果と一般質問をまとめています。",
   icons: { icon: "/favicon.svg" },
   manifest: "/manifest.json",
   openGraph: {
     title: SITE_TITLE,
     description:
-      "春日井市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。令和8年度の全会期の議案・審議結果と一般質問をまとめています。",
+      "豊川市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。令和8年度の全会期の議案・審議結果と一般質問をまとめています。",
     type: "website",
     locale: "ja_JP",
     images: [
@@ -43,12 +43,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_TITLE,
     description:
-      "春日井市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。令和8年度の全会期の議案・審議結果と一般質問をまとめています。",
+      "豊川市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。令和8年度の全会期の議案・審議結果と一般質問をまとめています。",
     images: [{ url: HERO_IMAGE_PATH, alt: HERO_IMAGE_ALT }],
   },
 };
 
-export const viewport: Viewport = { themeColor: "#5a2d3a" };
+export const viewport: Viewport = { themeColor: "#7a2e1d" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
