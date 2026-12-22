@@ -1,2928 +1,1546 @@
 {
  "sessions": [
   {
-   "id": "r8-rinji5",
-   "name": "令和8年5月臨時会",
+   "id": "r8-rinji2",
+   "name": "令和8年第2回臨時会",
    "kind": "臨時会",
-   "starts_on": "2026-05-13",
+   "starts_on": "2026-05-12",
    "ends_on": "2026-05-13",
    "status": "held",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka0512.html",
    "sort_order": 1,
-   "summary": "2026年5月13日に開催。議長に冨田潤議員、副議長に中川雅之議員を選出し、議案1件・同意3件・報告2件の計6件を審議しました。一般会計補正予算（第1号）は会派別賛否で意見が分かれました。一般質問はありませんでした。"
+   "summary": "2026年5月12日から13日に開催。議長に宇藤久子議員、副議長に服部哲也議員を選出し、専決処分の承認2件・人事案件1件の計3件を審議しました。3件とも議員別賛否で意見が分かれました。一般質問はありませんでした。"
   },
   {
    "id": "r8-02",
    "name": "令和8年第2回定例会（6月）",
    "kind": "定例会",
-   "starts_on": "2026-06-04",
-   "ends_on": "2026-06-23",
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-06-24",
    "status": "held",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "sort_order": 2,
-   "summary": "2026年6月4日から6月23日まで開催。議案13件・同意1件・報告10件・諮問1件・陳情9件の計34件。一般質問は18人が行い、答弁要旨は議会だより第218号に掲載されています。一般会計補正予算（第2号）など3件で会派別賛否が分かれました。陳情9件はいずれも各派交渉会で「聞きおく」と決定しました。"
+   "summary": "2026年6月1日から24日に開催。議案9件・人事案件1件の計10件を審議し、10件中8件で議員別賛否が分かれました（多くは賛成15・反対1、補正予算2件は賛成14・反対2）。一般質問は議会だより掲載11人分を収録しています。"
   },
   {
    "id": "r8-03",
    "name": "令和8年第3回定例会（9月）",
    "kind": "定例会",
-   "starts_on": "2026-08-25",
+   "starts_on": "2026-08-24",
    "ends_on": "2026-09-18",
    "status": "held",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "sort_order": 3,
-   "summary": "2026年8月25日から9月18日まで開催。決算認定14件を含む議案等42件を審議し、補聴器購入の公的助成を高める請願は不採択となりました。一般質問は13人が行い、答弁要旨は議会だより第219号に掲載されています。会派別賛否は第219号に公表済みですが目視転記待ちです。"
+   "summary": "2026年8月24日から9月18日に開催。議案6件・認定3件・人事案件1件・議員提出議案2件・請願7件の計19件を審議しました。請願7件はすべて不採択で、井桁亮議員に対する議員辞職勧告決議が可決されました。一般質問は議会だより掲載13人分を収録しています。"
   },
   {
    "id": "r8-04",
    "name": "令和8年第4回定例会（12月）",
    "kind": "定例会",
-   "starts_on": "2026-11-26",
-   "ends_on": "2026-12-14",
+   "starts_on": "2026-11-30",
+   "ends_on": "2026-12-23",
    "status": "held",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
    "sort_order": 4,
-   "summary": "2026年11月26日から12月14日まで開催。議案等33件と陳情3件の計36件を審議し、審議結果は公式サイトで公表済みです。少年愛護センター条例と青少年問題協議会条例の廃止が可決され、陳情2件は委員会審査で不採択、1件は「聞きおく」となりました。一般質問は14人で通告段階、答弁要旨と会派別賛否は未公表です。"
+   "summary": "2026年11月30日から12月23日までの会期で、12月22日時点では会期中です。市長提出議案20件（第47〜66号）が上程され、採決は12月23日予定のため審議結果は公式サイトで未公表です。一般質問は通告11人分を通告段階として収録しています。"
   },
   {
    "id": "r9-01",
-   "name": "令和9年第1回定例会（3月）",
+   "name": "令和9年第1回定例会",
    "kind": "定例会",
-   "starts_on": "2027-02-22",
-   "ends_on": "2027-03-23",
+   "starts_on": null,
+   "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r9-3kaiki.pdf",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/index.html",
    "sort_order": 5,
-   "summary": "2027年2月22日から3月23日まで開催予定（公式の年間会期日程予定）。議案は未公表です。"
+   "summary": "開催予定です。予定日程は2026年12月22日時点で公式サイトで未公表のため、議案等の資料は掲載していません。"
   }
  ],
  "bills": [
   {
-   "id": "toyokawa-r8-rinji5-01",
-   "session_id": "r8-rinji5",
-   "number_label": "第44号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市一般会計補正予算（第1号）",
-   "result": "可決（会派別賛否が分かれた。内訳は目視転記待ち）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "toyokawa-r8-rinji5-02",
-   "session_id": "r8-rinji5",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "固定資産評価員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "toyokawa-r8-rinji5-03",
-   "session_id": "r8-rinji5",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会の委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "toyokawa-r8-rinji5-04",
-   "session_id": "r8-rinji5",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "監査委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "toyokawa-r8-rinji5-05",
-   "session_id": "r8-rinji5",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "豊川市市税条例の一部を改正する条例の専決処分の承認を求めることについて",
-   "result": "承認",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "toyokawa-r8-rinji5-06",
-   "session_id": "r8-rinji5",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "損害賠償の額の決定に関する専決処分の報告について",
-   "result": "報告（議決なし）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "toyokawa-r8-02-01",
-   "session_id": "r8-02",
-   "number_label": "第45号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市一般会計補正予算（第2号）",
-   "result": "可決（会派別賛否: 日本共産党豊川市議団のみ反対）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "toyokawa-r8-02-02",
-   "session_id": "r8-02",
-   "number_label": "第46号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "toyokawa-r8-02-03",
-   "session_id": "r8-02",
-   "number_label": "第47号議案",
-   "kind": "議案",
-   "title": "豊川市地区市民館条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "toyokawa-r8-02-04",
-   "session_id": "r8-02",
-   "number_label": "第48号議案",
-   "kind": "議案",
-   "title": "豊川市職員の特殊勤務手当に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "toyokawa-r8-02-05",
-   "session_id": "r8-02",
-   "number_label": "第49号議案",
-   "kind": "議案",
-   "title": "豊川市市税条例の一部改正について",
-   "result": "可決（会派別賛否が分かれた。内訳は目視転記待ち）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "toyokawa-r8-02-06",
-   "session_id": "r8-02",
-   "number_label": "第50号議案",
-   "kind": "議案",
-   "title": "市道路線の廃止について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "toyokawa-r8-02-07",
-   "session_id": "r8-02",
-   "number_label": "第51号議案",
-   "kind": "議案",
-   "title": "豊川市役所ネットワークシステム機器等の取得について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "toyokawa-r8-02-08",
-   "session_id": "r8-02",
-   "number_label": "第52号議案",
-   "kind": "議案",
-   "title": "仮想基盤システム機器の取得について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "toyokawa-r8-02-09",
-   "session_id": "r8-02",
-   "number_label": "第53号議案",
-   "kind": "議案",
-   "title": "モバイルパソコンの取得について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "toyokawa-r8-02-10",
-   "session_id": "r8-02",
-   "number_label": "第54号議案",
-   "kind": "議案",
-   "title": "LED照明設備の取得について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "toyokawa-r8-02-11",
-   "session_id": "r8-02",
-   "number_label": "第55号議案",
-   "kind": "議案",
-   "title": "東海道本線愛知御津駅自由通路新設及び橋上駅舎化工事の施行に関する協定の変更について",
-   "result": "可決（会派別賛否が分かれた。内訳は目視転記待ち）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "toyokawa-r8-02-12",
-   "session_id": "r8-02",
-   "number_label": "第56号議案",
-   "kind": "議案",
-   "title": "御油生涯学習センター建替工事のうち建築工事請負契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "toyokawa-r8-02-13",
-   "session_id": "r8-02",
-   "number_label": "第57号議案",
-   "kind": "議案",
-   "title": "プリオビル外壁等改修工事請負契約の締結について",
-   "result": "可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "toyokawa-r8-02-14",
-   "session_id": "r8-02",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "農業委員会の委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "toyokawa-r8-02-15",
-   "session_id": "r8-02",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "令和7年度豊川市一般会計継続費に係る繰越しについて",
-   "result": "報告（議決なし）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "toyokawa-r8-02-16",
-   "session_id": "r8-02",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度豊川市一般会計繰越明許費に係る繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "toyokawa-r8-02-17",
-   "session_id": "r8-02",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "令和7年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計繰越明許費に係る繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "toyokawa-r8-02-18",
-   "session_id": "r8-02",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "令和7年度豊川市東三河都市計画事業豊川駅東土地区画整理事業特別会計繰越明許費に係る繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "toyokawa-r8-02-19",
-   "session_id": "r8-02",
-   "number_label": "報告第10号",
-   "kind": "報告",
-   "title": "令和7年度豊川市公共駐車場事業特別会計繰越明許費に係る繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "toyokawa-r8-02-20",
-   "session_id": "r8-02",
-   "number_label": "報告第11号",
-   "kind": "報告",
-   "title": "令和7年度豊川市一般会計予算の事故繰越しに係る繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "toyokawa-r8-02-21",
-   "session_id": "r8-02",
-   "number_label": "報告第12号",
-   "kind": "報告",
-   "title": "令和7年度豊川市水道事業会計予算の繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "toyokawa-r8-02-22",
-   "session_id": "r8-02",
-   "number_label": "報告第13号",
-   "kind": "報告",
-   "title": "令和7年度豊川市下水道事業会計予算の繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "toyokawa-r8-02-23",
-   "session_id": "r8-02",
-   "number_label": "報告第14号",
-   "kind": "報告",
-   "title": "令和7年度豊川市病院事業会計予算の繰越しについて",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "toyokawa-r8-02-24",
-   "session_id": "r8-02",
-   "number_label": "報告第15号",
-   "kind": "報告",
-   "title": "豊川市土地開発公社の令和8年度事業計画の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "toyokawa-r8-02-25",
-   "session_id": "r8-02",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "異議ない",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "toyokawa-r8-02-26",
-   "session_id": "r8-02",
-   "number_label": "陳情第2号",
-   "kind": "陳情",
-   "title": "市営住宅における管理・施工の適正性および個人情報保護の遵守に関する陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "toyokawa-r8-02-27",
-   "session_id": "r8-02",
-   "number_label": "陳情第3号",
-   "kind": "陳情",
-   "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "toyokawa-r8-02-28",
-   "session_id": "r8-02",
-   "number_label": "陳情第4号",
-   "kind": "陳情",
-   "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "toyokawa-r8-02-29",
-   "session_id": "r8-02",
-   "number_label": "陳情第5号",
-   "kind": "陳情",
-   "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "toyokawa-r8-02-30",
-   "session_id": "r8-02",
-   "number_label": "陳情第6号",
-   "kind": "陳情",
-   "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "toyokawa-r8-02-31",
-   "session_id": "r8-02",
-   "number_label": "陳情第7号",
-   "kind": "陳情",
-   "title": "地方財政の拡充を求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "toyokawa-r8-02-32",
-   "session_id": "r8-02",
-   "number_label": "陳情第8号",
-   "kind": "陳情",
-   "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "toyokawa-r8-02-33",
-   "session_id": "r8-02",
-   "number_label": "陳情第9号",
-   "kind": "陳情",
-   "title": "介護・障害福祉職場の１人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "toyokawa-r8-02-34",
-   "session_id": "r8-02",
-   "number_label": "陳情第10号",
-   "kind": "陳情",
-   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」と決定）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "toyokawa-r8-03-01",
-   "session_id": "r8-03",
-   "number_label": "第58号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "id": "tsushima-r8-rinji2-01",
+   "session_id": "r8-rinji2",
+   "number_label": "専決第2号",
+   "kind": "専決",
+   "title": "専決処分の承認について（津島市市税条例の一部を改正する条例）",
+   "result": "承認（賛成15・反対1）、反対は井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka0512.html",
    "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "toyokawa-r8-03-02",
-   "session_id": "r8-03",
-   "number_label": "第59号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市公共駐車場事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "id": "tsushima-r8-rinji2-02",
+   "session_id": "r8-rinji2",
+   "number_label": "専決第3号",
+   "kind": "専決",
+   "title": "専決処分の承認について（津島市国民健康保険税賦課徴収条例の一部を改正する条例）",
+   "result": "承認（賛成14・反対2）、反対は太田幸江、井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka0512.html",
    "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "toyokawa-r8-03-03",
-   "session_id": "r8-03",
-   "number_label": "第60号議案",
+   "id": "tsushima-r8-rinji2-03",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第29号",
    "kind": "議案",
-   "title": "令和8年度豊川市後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "津島市監査委員の選任について",
+   "result": "同意（賛成14・反対1）、反対は井桁亮議員（垣見啓之議員は除斥）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka0512.html",
    "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "toyokawa-r8-03-04",
-   "session_id": "r8-03",
-   "number_label": "第61号議案",
+   "id": "tsushima-r8-02-01",
+   "session_id": "r8-02",
+   "number_label": "議案第30号",
    "kind": "議案",
-   "title": "令和8年度豊川市水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "市長等の給与の特例に関する条例及び市長等の退職手当の特例に関する条例の一部改正について",
+   "result": "原案可決（賛成15・反対1）、反対は井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "tsushima-r8-02-02",
+   "session_id": "r8-02",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "津島市介護保険条例の一部改正について",
+   "result": "原案可決（賛成15・反対1）、反対は井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "tsushima-r8-02-03",
+   "session_id": "r8-02",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "津島市民病院事業の設置等に関する条例の一部改正について",
+   "result": "原案可決（賛成16・反対0）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "tsushima-r8-02-04",
+   "session_id": "r8-02",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "津島市上水道事業及び下水道事業の設置等に関する条例の一部改正について",
+   "result": "原案可決（賛成16・反対0）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "source_is_pdf": false,
    "sort_order": 4
   },
   {
-   "id": "toyokawa-r8-03-05",
-   "session_id": "r8-03",
-   "number_label": "第62号議案",
+   "id": "tsushima-r8-02-05",
+   "session_id": "r8-02",
+   "number_label": "議案第34号",
    "kind": "議案",
-   "title": "令和8年度豊川市下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "令和8年度津島市一般会計補正予算（第1号）について",
+   "result": "原案可決（賛成14・反対2）、反対は太田幸江、井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "source_is_pdf": false,
    "sort_order": 5
   },
   {
-   "id": "toyokawa-r8-03-06",
-   "session_id": "r8-03",
-   "number_label": "第63号議案",
+   "id": "tsushima-r8-02-06",
+   "session_id": "r8-02",
+   "number_label": "議案第35号",
    "kind": "議案",
-   "title": "豊川市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "令和8年度津島市コミュニティ・プラント事業特別会計補正予算（第1号）について",
+   "result": "原案可決（賛成14・反対2）、反対は太田幸江、井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "source_is_pdf": false,
    "sort_order": 6
   },
   {
-   "id": "toyokawa-r8-03-07",
-   "session_id": "r8-03",
-   "number_label": "第64号議案",
+   "id": "tsushima-r8-02-07",
+   "session_id": "r8-02",
+   "number_label": "議案第36号",
    "kind": "議案",
-   "title": "豊川市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "財産の買入れについて（議会だより委員会報告では水槽付消防ポンプ自動車の買入れ）",
+   "result": "原案可決（賛成15・反対1）、反対は井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "source_is_pdf": false,
    "sort_order": 7
   },
   {
-   "id": "toyokawa-r8-03-08",
-   "session_id": "r8-03",
-   "number_label": "第65号議案",
+   "id": "tsushima-r8-02-08",
+   "session_id": "r8-02",
+   "number_label": "議案第37号",
    "kind": "議案",
-   "title": "豊川市長等の損害賠償責任の一部免責に関する条例等の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "財産の買入れについて",
+   "result": "原案可決（賛成15・反対1）、反対は井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "toyokawa-r8-03-09",
-   "session_id": "r8-03",
-   "number_label": "第66号議案",
+   "id": "tsushima-r8-02-09",
+   "session_id": "r8-02",
+   "number_label": "議案第38号",
    "kind": "議案",
-   "title": "豊川市消防団員等公務災害補償条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "津島市消防団員等公務災害補償条例の一部改正について",
+   "result": "原案可決（賛成15・反対1）、反対は井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "toyokawa-r8-03-10",
-   "session_id": "r8-03",
-   "number_label": "第67号議案",
+   "id": "tsushima-r8-02-10",
+   "session_id": "r8-02",
+   "number_label": "議案第39号",
    "kind": "議案",
-   "title": "市道路線の廃止について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "津島市農業委員会委員の選任について",
+   "result": "同意（賛成15・反対1）、反対は井桁亮議員",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html",
    "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "toyokawa-r8-03-11",
+   "id": "tsushima-r8-03-01",
    "session_id": "r8-03",
-   "number_label": "第68号議案",
+   "number_label": "議案第40号",
    "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "津島市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "原案可決（賛成16・反対0）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
-   "sort_order": 11
+   "sort_order": 1
   },
   {
-   "id": "toyokawa-r8-03-12",
+   "id": "tsushima-r8-03-02",
    "session_id": "r8-03",
-   "number_label": "第69号議案",
+   "number_label": "議案第41号",
    "kind": "議案",
-   "title": "訴訟上の和解について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "令和8年度津島市一般会計補正予算（第2号）について",
+   "result": "原案可決（賛成14・反対2）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
-   "sort_order": 12
+   "sort_order": 2
   },
   {
-   "id": "toyokawa-r8-03-13",
+   "id": "tsushima-r8-03-03",
    "session_id": "r8-03",
-   "number_label": "第70号議案",
+   "number_label": "議案第42号",
    "kind": "議案",
-   "title": "令和7年度豊川市水道事業会計未処分利益剰余金の処分について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "令和8年度津島市国民健康保険特別会計補正予算（第1号）について",
+   "result": "原案可決（賛成14・反対2）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
-   "sort_order": 13
+   "sort_order": 3
   },
   {
-   "id": "toyokawa-r8-03-14",
+   "id": "tsushima-r8-03-04",
    "session_id": "r8-03",
-   "number_label": "第71号議案",
+   "number_label": "議案第43号",
    "kind": "議案",
-   "title": "令和7年度豊川市下水道事業会計未処分利益剰余金の処分について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "令和8年度津島市介護保険特別会計補正予算（第1号）について",
+   "result": "原案可決（賛成15・反対1）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
-   "sort_order": 14
+   "sort_order": 4
   },
   {
-   "id": "toyokawa-r8-03-15",
+   "id": "tsushima-r8-03-05",
    "session_id": "r8-03",
-   "number_label": "第72号議案",
+   "number_label": "議案第44号",
    "kind": "議案",
-   "title": "令和7年度豊川市下水道事業会計資本剰余金の処分について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "令和7年度津島市上水道事業会計未処分利益剰余金の処分について",
+   "result": "原案可決（賛成15・反対1）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
-   "sort_order": 15
+   "sort_order": 5
   },
   {
-   "id": "toyokawa-r8-03-16",
+   "id": "tsushima-r8-03-06",
    "session_id": "r8-03",
-   "number_label": "第73号議案",
+   "number_label": "議案第45号",
    "kind": "議案",
-   "title": "令和8年度豊川市一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "令和8年度津島市一般会計補正予算（第3号）について",
+   "result": "原案可決（賛成16・反対0）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
-   "sort_order": 16
+   "sort_order": 6
   },
   {
-   "id": "toyokawa-r8-03-17",
+   "id": "tsushima-r8-03-07",
    "session_id": "r8-03",
-   "number_label": "第74号議案",
+   "number_label": "議案第46号",
    "kind": "議案",
-   "title": "令和8年度豊川市後期高齢者医療特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
+   "title": "津島市公平委員会委員の選任について",
+   "result": "同意（賛成16・反対0）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
-   "sort_order": 17
+   "sort_order": 7
   },
   {
-   "id": "toyokawa-r8-03-18",
-   "session_id": "r8-03",
-   "number_label": "請願第10号",
-   "kind": "請願",
-   "title": "補聴器購入に対する公的助成を高める請願",
-   "result": "不採択",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "toyokawa-r8-03-19",
+   "id": "tsushima-r8-03-08",
    "session_id": "r8-03",
    "number_label": "認定第1号",
    "kind": "認定",
-   "title": "令和7年度豊川市一般会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "toyokawa-r8-03-20",
-   "session_id": "r8-03",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 20
-  },
-  {
-   "id": "toyokawa-r8-03-21",
-   "session_id": "r8-03",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度豊川市東三河都市計画事業豊川駅東土地区画整理事業特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "toyokawa-r8-03-22",
-   "session_id": "r8-03",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度豊川市公共駐車場事業特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "toyokawa-r8-03-23",
-   "session_id": "r8-03",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度豊川市国民健康保険特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "toyokawa-r8-03-24",
-   "session_id": "r8-03",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度豊川市後期高齢者医療特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "toyokawa-r8-03-25",
-   "session_id": "r8-03",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度豊川市土地取得特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "toyokawa-r8-03-26",
-   "session_id": "r8-03",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "令和7年度豊川市一宮財産区管理事業特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "toyokawa-r8-03-27",
-   "session_id": "r8-03",
-   "number_label": "認定第9号",
-   "kind": "認定",
-   "title": "令和7年度豊川市赤坂財産区管理事業特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "toyokawa-r8-03-28",
-   "session_id": "r8-03",
-   "number_label": "認定第10号",
-   "kind": "認定",
-   "title": "令和7年度豊川市長沢財産区管理事業特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "toyokawa-r8-03-29",
-   "session_id": "r8-03",
-   "number_label": "認定第11号",
-   "kind": "認定",
-   "title": "令和7年度豊川市萩財産区管理事業特別会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "toyokawa-r8-03-30",
-   "session_id": "r8-03",
-   "number_label": "認定第12号",
-   "kind": "認定",
-   "title": "令和7年度豊川市水道事業決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 30
-  },
-  {
-   "id": "toyokawa-r8-03-31",
-   "session_id": "r8-03",
-   "number_label": "認定第13号",
-   "kind": "認定",
-   "title": "令和7年度豊川市下水道事業決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 31
-  },
-  {
-   "id": "toyokawa-r8-03-32",
-   "session_id": "r8-03",
-   "number_label": "認定第14号",
-   "kind": "認定",
-   "title": "令和7年度豊川市病院事業決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 32
-  },
-  {
-   "id": "toyokawa-r8-03-33",
-   "session_id": "r8-03",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "公平委員会の委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 33
-  },
-  {
-   "id": "toyokawa-r8-03-34",
-   "session_id": "r8-03",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "監査委員の選任につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 34
-  },
-  {
-   "id": "toyokawa-r8-03-35",
-   "session_id": "r8-03",
-   "number_label": "報告第16号",
-   "kind": "報告",
-   "title": "令和7年度豊川市内部統制評価報告書について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 35
-  },
-  {
-   "id": "toyokawa-r8-03-36",
-   "session_id": "r8-03",
-   "number_label": "報告第17号",
-   "kind": "報告",
-   "title": "損害賠償の額の決定に関する専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 36
-  },
-  {
-   "id": "toyokawa-r8-03-37",
-   "session_id": "r8-03",
-   "number_label": "報告第18号",
-   "kind": "報告",
-   "title": "変更契約の締結に関する専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 37
-  },
-  {
-   "id": "toyokawa-r8-03-38",
-   "session_id": "r8-03",
-   "number_label": "報告第19号",
-   "kind": "報告",
-   "title": "令和7年度豊川市一般会計継続費の精算について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 38
-  },
-  {
-   "id": "toyokawa-r8-03-39",
-   "session_id": "r8-03",
-   "number_label": "報告第20号",
-   "kind": "報告",
-   "title": "豊川市土地開発公社の令和7年度事業報告について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 39
-  },
-  {
-   "id": "toyokawa-r8-03-40",
-   "session_id": "r8-03",
-   "number_label": "報告第21号",
-   "kind": "報告",
-   "title": "株式会社本宮の経営状況について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 40
-  },
-  {
-   "id": "toyokawa-r8-03-41",
-   "session_id": "r8-03",
-   "number_label": "報告第22号",
-   "kind": "報告",
-   "title": "公益財団法人豊川市国際交流協会の経営状況について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 41
-  },
-  {
-   "id": "toyokawa-r8-03-42",
-   "session_id": "r8-03",
-   "number_label": "報告第23号",
-   "kind": "報告",
-   "title": "公益社団法人豊川文化協会の経営状況について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html",
-   "source_is_pdf": false,
-   "sort_order": 42
-  },
-  {
-   "id": "toyokawa-r8-04-01",
-   "session_id": "r8-04",
-   "number_label": "第75号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "toyokawa-r8-04-02",
-   "session_id": "r8-04",
-   "number_label": "第76号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "toyokawa-r8-04-03",
-   "session_id": "r8-04",
-   "number_label": "第77号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市後期高齢者医療特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "toyokawa-r8-04-04",
-   "session_id": "r8-04",
-   "number_label": "第78号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "toyokawa-r8-04-05",
-   "session_id": "r8-04",
-   "number_label": "第79号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市下水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "toyokawa-r8-04-06",
-   "session_id": "r8-04",
-   "number_label": "第80号議案",
-   "kind": "議案",
-   "title": "令和8年度豊川市病院事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "toyokawa-r8-04-07",
-   "session_id": "r8-04",
-   "number_label": "第81号議案",
-   "kind": "議案",
-   "title": "豊川市ボランティア・市民活動センター条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "toyokawa-r8-04-08",
-   "session_id": "r8-04",
-   "number_label": "第82号議案",
-   "kind": "議案",
-   "title": "豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "title": "令和7年度津島市一般会計歳入歳出決算、津島市国民健康保険特別会計歳入歳出決算、津島市コミュニティ・プラント事業特別会計歳入歳出決算、津島市介護保険特別会計歳入歳出決算及び津島市後期高齢者医療特別会計歳入歳出決算の認定について",
+   "result": "認定（賛成14・反対2）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "toyokawa-r8-04-09",
-   "session_id": "r8-04",
-   "number_label": "第83号議案",
-   "kind": "議案",
-   "title": "豊川市職員給与条例及び豊川市一般職の任期付職員の採用等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-09",
+   "session_id": "r8-03",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度津島市民病院事業会計決算の認定について",
+   "result": "認定（賛成15・反対1）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "toyokawa-r8-04-10",
-   "session_id": "r8-04",
-   "number_label": "第84号議案",
-   "kind": "議案",
-   "title": "豊川市青少年問題協議会条例の廃止について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-10",
+   "session_id": "r8-03",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度津島市上水道事業会計及び下水道事業会計決算の認定について",
+   "result": "認定（賛成15・反対1）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "toyokawa-r8-04-11",
-   "session_id": "r8-04",
-   "number_label": "第85号議案",
-   "kind": "議案",
-   "title": "豊川市少年愛護センター条例の廃止について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-11",
+   "session_id": "r8-03",
+   "number_label": "議員提出議案第1号",
+   "kind": "議員提出議案",
+   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+   "result": "原案可決（賛成16・反対0）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "toyokawa-r8-04-12",
-   "session_id": "r8-04",
-   "number_label": "第86号議案",
-   "kind": "議案",
-   "title": "豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-12",
+   "session_id": "r8-03",
+   "number_label": "議員提出議案第2号",
+   "kind": "議員提出議案",
+   "title": "井桁亮議員に対する議員辞職勧告決議",
+   "result": "原案可決（賛成15・反対0）（井桁亮議員は除斥）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "toyokawa-r8-04-13",
-   "session_id": "r8-04",
-   "number_label": "第87号議案",
-   "kind": "議案",
-   "title": "豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-13",
+   "session_id": "r8-03",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "市内小・中学校の体育館などにエアコン設置を求める請願",
+   "result": "不採択（採択賛成2・反対14）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "toyokawa-r8-04-14",
-   "session_id": "r8-04",
-   "number_label": "第88号議案",
-   "kind": "議案",
-   "title": "豊川市廃棄物の減量及び適正処理に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-14",
+   "session_id": "r8-03",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "物価対策として水道基本料金の減免を求める請願",
+   "result": "不採択（採択賛成2・反対14）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "toyokawa-r8-04-15",
-   "session_id": "r8-04",
-   "number_label": "第89号議案",
-   "kind": "議案",
-   "title": "東三河都市計画事業豊川西部土地区画整理事業施行規程及び東三河都市計画事業豊川駅東土地区画整理事業施行規程の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-15",
+   "session_id": "r8-03",
+   "number_label": "請願第3号",
+   "kind": "請願",
+   "title": "津島市議会のクローバーテレビ中継再開・再放送を求める請願",
+   "result": "不採択（採択賛成3・反対13）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 15
   },
   {
-   "id": "toyokawa-r8-04-16",
-   "session_id": "r8-04",
-   "number_label": "第90号議案",
-   "kind": "議案",
-   "title": "豊川市農業集落排水施設条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-16",
+   "session_id": "r8-03",
+   "number_label": "請願第4号",
+   "kind": "請願",
+   "title": "津島市議会本会議の映像配信再開を求める請願",
+   "result": "不採択（採択賛成3・反対13）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 16
   },
   {
-   "id": "toyokawa-r8-04-17",
-   "session_id": "r8-04",
-   "number_label": "第91号議案",
-   "kind": "議案",
-   "title": "豊川市火災予防条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-17",
+   "session_id": "r8-03",
+   "number_label": "請願第5号",
+   "kind": "請願",
+   "title": "地方自治法103条2項に関する請願",
+   "result": "不採択（採択賛成1・反対15）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 17
   },
   {
-   "id": "toyokawa-r8-04-18",
-   "session_id": "r8-04",
-   "number_label": "第92号議案",
-   "kind": "議案",
-   "title": "豊川市公共下水道区域外流入受益者分担金に関する条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-18",
+   "session_id": "r8-03",
+   "number_label": "請願第6号",
+   "kind": "請願",
+   "title": "加藤隆志副市長の罷免を求める請願",
+   "result": "不採択（採択賛成1・反対15）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 18
   },
   {
-   "id": "toyokawa-r8-04-19",
-   "session_id": "r8-04",
-   "number_label": "第93号議案",
-   "kind": "議案",
-   "title": "福祉部が所管する公の施設に係る指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "id": "tsushima-r8-03-19",
+   "session_id": "r8-03",
+   "number_label": "請願第7号",
+   "kind": "請願",
+   "title": "「非核三原則の堅持」のため国に意見書提出を求める請願",
+   "result": "不採択（採択賛成1・反対15）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html",
    "source_is_pdf": false,
    "sort_order": 19
   },
   {
-   "id": "toyokawa-r8-04-20",
+   "id": "tsushima-r8-04-01",
    "session_id": "r8-04",
-   "number_label": "第94号議案",
+   "number_label": "議案第47号",
    "kind": "議案",
-   "title": "市民部が所管する公の施設に係る指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+   "title": "津島市屋外広告物条例の制定について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "tsushima-r8-04-02",
+   "session_id": "r8-04",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "津島市景観条例の制定について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "tsushima-r8-04-03",
+   "session_id": "r8-04",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "津島市職員の給与に関する条例等の一部改正について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "tsushima-r8-04-04",
+   "session_id": "r8-04",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "津島市「財政状況」の公表に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "tsushima-r8-04-05",
+   "session_id": "r8-04",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "津島市市税条例の一部改正について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "tsushima-r8-04-06",
+   "session_id": "r8-04",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "津島市産業廃棄物処理施設等の設置等に係る紛争の予防に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "tsushima-r8-04-07",
+   "session_id": "r8-04",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "津島市手数料条例の一部改正について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "tsushima-r8-04-08",
+   "session_id": "r8-04",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "津島市民病院事業の設置等に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "tsushima-r8-04-09",
+   "session_id": "r8-04",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "津島市上水道事業及び下水道事業の設置等に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "tsushima-r8-04-10",
+   "session_id": "r8-04",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "市道の路線の廃止について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "tsushima-r8-04-11",
+   "session_id": "r8-04",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "令和8年度津島市一般会計補正予算（第4号）について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "tsushima-r8-04-12",
+   "session_id": "r8-04",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "令和8年度津島市国民健康保険特別会計補正予算（第2号）について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "tsushima-r8-04-13",
+   "session_id": "r8-04",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "令和8年度津島市介護保険特別会計補正予算（第2号）について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "tsushima-r8-04-14",
+   "session_id": "r8-04",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "令和8年度津島市後期高齢者医療特別会計補正予算（第1号）について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "tsushima-r8-04-15",
+   "session_id": "r8-04",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "財産の買入れについて",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "tsushima-r8-04-16",
+   "session_id": "r8-04",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "指定管理者の指定について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "tsushima-r8-04-17",
+   "session_id": "r8-04",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "指定管理者の指定について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "tsushima-r8-04-18",
+   "session_id": "r8-04",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "指定管理者の指定について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "tsushima-r8-04-19",
+   "session_id": "r8-04",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "指定管理者の指定について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "tsushima-r8-04-20",
+   "session_id": "r8-04",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "指定管理者の指定について",
+   "result": "結果は公式サイトで未公表（12月23日採決予定）",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html",
    "source_is_pdf": false,
    "sort_order": 20
-  },
-  {
-   "id": "toyokawa-r8-04-21",
-   "session_id": "r8-04",
-   "number_label": "第95号議案",
-   "kind": "議案",
-   "title": "市道路線の認定について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "toyokawa-r8-04-22",
-   "session_id": "r8-04",
-   "number_label": "第96号議案",
-   "kind": "議案",
-   "title": "蒸気式天吊りコンテナ消毒装置の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "toyokawa-r8-04-23",
-   "session_id": "r8-04",
-   "number_label": "第97号議案",
-   "kind": "議案",
-   "title": "水槽付消防ポンプ自動車の取得について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "toyokawa-r8-04-24",
-   "session_id": "r8-04",
-   "number_label": "第98号議案",
-   "kind": "議案",
-   "title": "小学校教育用コンピュータ機器等の処分について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "toyokawa-r8-04-25",
-   "session_id": "r8-04",
-   "number_label": "第99号議案",
-   "kind": "議案",
-   "title": "豊川市保健センター解体工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "toyokawa-r8-04-26",
-   "session_id": "r8-04",
-   "number_label": "第100号議案",
-   "kind": "議案",
-   "title": "豊川市消防署本署庁舎整備工事のうち建築工事請負契約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "toyokawa-r8-04-27",
-   "session_id": "r8-04",
-   "number_label": "第101号議案",
-   "kind": "議案",
-   "title": "一宮地域交流会館（仮称）整備工事（複合施設）のうち建築工事請負契約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "toyokawa-r8-04-28",
-   "session_id": "r8-04",
-   "number_label": "第102号議案",
-   "kind": "議案",
-   "title": "豊川市役所ネットワークシステム機器等の取得の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "toyokawa-r8-04-29",
-   "session_id": "r8-04",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "農業委員会の委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "toyokawa-r8-04-30",
-   "session_id": "r8-04",
-   "number_label": "報告第24号",
-   "kind": "報告",
-   "title": "損害賠償の額の決定に関する専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 30
-  },
-  {
-   "id": "toyokawa-r8-04-31",
-   "session_id": "r8-04",
-   "number_label": "報告第25号",
-   "kind": "報告",
-   "title": "変更契約の締結に関する専決処分の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 31
-  },
-  {
-   "id": "toyokawa-r8-04-32",
-   "session_id": "r8-04",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "異議ない",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 32
-  },
-  {
-   "id": "toyokawa-r8-04-33",
-   "session_id": "r8-04",
-   "number_label": "議発第3号",
-   "kind": "議員提出",
-   "title": "豊川市議会の個人情報の保護に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
-   "source_is_pdf": false,
-   "sort_order": 33
-  },
-  {
-   "id": "toyokawa-r8-04-34",
-   "session_id": "r8-04",
-   "number_label": "陳情第11号",
-   "kind": "陳情",
-   "title": "介護・福祉・医療など社会保障の施策拡充についての陳情",
-   "result": "不採択（福祉委員会審査）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/8-4-chinjo.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "toyokawa-r8-04-35",
-   "session_id": "r8-04",
-   "number_label": "陳情第12号",
-   "kind": "陳情",
-   "title": "介護・福祉・医療など社会保障の施策拡充についての陳情",
-   "result": "不採択（市民文教委員会審査）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/8-4-chinjo.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "toyokawa-r8-04-36",
-   "session_id": "r8-04",
-   "number_label": "陳情第13号",
-   "kind": "陳情",
-   "title": "介護・福祉・医療など社会保障の施策拡充についての陳情",
-   "result": "議決なし（各派交渉会で「聞きおく」）",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/8-4-chinjo.pdf",
-   "source_is_pdf": true,
-   "sort_order": 36
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "toyokawa-r8-rinji5-01",
+   "bill_id": "tsushima-r8-rinji2-01",
    "level": "normal",
-   "summary": "「令和8年度豊川市一般会計補正予算（第1号）」（第44号議案）は、可決（会派別賛否が分かれた。内訳は目視転記待ち）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市一般会計補正予算（第1号）」（第44号議案）は、可決（会派別賛否が分かれた。内訳は目視転記待ち）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf"
+   "summary": "「専決処分の承認について（津島市市税条例の一部を改正する条例）」（専決第2号）は、承認（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「専決処分の承認について（津島市市税条例の一部を改正する条例）」（専決第2号）は、承認（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka0512.html"
   },
   {
-   "bill_id": "toyokawa-r8-rinji5-02",
+   "bill_id": "tsushima-r8-rinji2-02",
    "level": "normal",
-   "summary": "「固定資産評価員の選任につき同意を求めることについて」（同意第2号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「固定資産評価員の選任につき同意を求めることについて」（同意第2号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf"
+   "summary": "「専決処分の承認について（津島市国民健康保険税賦課徴収条例の一部を改正する条例）」（専決第3号）は、承認（賛成14・反対2）、反対は太田幸江、井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「専決処分の承認について（津島市国民健康保険税賦課徴収条例の一部を改正する条例）」（専決第3号）は、承認（賛成14・反対2）、反対は太田幸江、井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka0512.html"
   },
   {
-   "bill_id": "toyokawa-r8-rinji5-03",
+   "bill_id": "tsushima-r8-rinji2-03",
    "level": "normal",
-   "summary": "「固定資産評価審査委員会の委員の選任につき同意を求めることについて」（同意第3号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「固定資産評価審査委員会の委員の選任につき同意を求めることについて」（同意第3号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf"
+   "summary": "「津島市監査委員の選任について」（議案第29号）は、同意（賛成14・反対1）、反対は井桁亮議員（垣見啓之議員は除斥）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市監査委員の選任について」（議案第29号）は、同意（賛成14・反対1）、反対は井桁亮議員（垣見啓之議員は除斥）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka0512.html"
   },
   {
-   "bill_id": "toyokawa-r8-rinji5-04",
+   "bill_id": "tsushima-r8-02-01",
    "level": "normal",
-   "summary": "「監査委員の選任につき同意を求めることについて」（同意第4号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「監査委員の選任につき同意を求めることについて」（同意第4号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf"
+   "summary": "「市長等の給与の特例に関する条例及び市長等の退職手当の特例に関する条例の一部改正について」（議案第30号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「市長等の給与の特例に関する条例及び市長等の退職手当の特例に関する条例の一部改正について」（議案第30号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-rinji5-05",
+   "bill_id": "tsushima-r8-02-02",
    "level": "normal",
-   "summary": "「豊川市市税条例の一部を改正する条例の専決処分の承認を求めることについて」（報告第4号）は、承認となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市市税条例の一部を改正する条例の専決処分の承認を求めることについて」（報告第4号）は、承認となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf"
+   "summary": "「津島市介護保険条例の一部改正について」（議案第31号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市介護保険条例の一部改正について」（議案第31号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-rinji5-06",
+   "bill_id": "tsushima-r8-02-03",
    "level": "normal",
-   "summary": "「損害賠償の額の決定に関する専決処分の報告について」（報告第5号）は、報告（議決なし）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「損害賠償の額の決定に関する専決処分の報告について」（報告第5号）は、報告（議決なし）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-4-7.pdf"
+   "summary": "「津島市民病院事業の設置等に関する条例の一部改正について」（議案第32号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市民病院事業の設置等に関する条例の一部改正について」（議案第32号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-01",
+   "bill_id": "tsushima-r8-02-04",
    "level": "normal",
-   "summary": "「令和8年度豊川市一般会計補正予算（第2号）」（第45号議案）は、可決（会派別賛否: 日本共産党豊川市議団のみ反対）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市一般会計補正予算（第2号）」（第45号議案）は、可決（会派別賛否: 日本共産党豊川市議団のみ反対）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「津島市上水道事業及び下水道事業の設置等に関する条例の一部改正について」（議案第33号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市上水道事業及び下水道事業の設置等に関する条例の一部改正について」（議案第33号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-02",
+   "bill_id": "tsushima-r8-02-05",
    "level": "normal",
-   "summary": "「令和8年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計補正予算（第1号）」（第46号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計補正予算（第1号）」（第46号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和8年度津島市一般会計補正予算（第1号）について」（議案第34号）は、原案可決（賛成14・反対2）、反対は太田幸江、井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和8年度津島市一般会計補正予算（第1号）について」（議案第34号）は、原案可決（賛成14・反対2）、反対は太田幸江、井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-03",
+   "bill_id": "tsushima-r8-02-06",
    "level": "normal",
-   "summary": "「豊川市地区市民館条例の一部改正について」（第47号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市地区市民館条例の一部改正について」（第47号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和8年度津島市コミュニティ・プラント事業特別会計補正予算（第1号）について」（議案第35号）は、原案可決（賛成14・反対2）、反対は太田幸江、井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和8年度津島市コミュニティ・プラント事業特別会計補正予算（第1号）について」（議案第35号）は、原案可決（賛成14・反対2）、反対は太田幸江、井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-04",
+   "bill_id": "tsushima-r8-02-07",
    "level": "normal",
-   "summary": "「豊川市職員の特殊勤務手当に関する条例の一部改正について」（第48号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市職員の特殊勤務手当に関する条例の一部改正について」（第48号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「財産の買入れについて（議会だより委員会報告では水槽付消防ポンプ自動車の買入れ）」（議案第36号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「財産の買入れについて（議会だより委員会報告では水槽付消防ポンプ自動車の買入れ）」（議案第36号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-05",
+   "bill_id": "tsushima-r8-02-08",
    "level": "normal",
-   "summary": "「豊川市市税条例の一部改正について」（第49号議案）は、可決（会派別賛否が分かれた。内訳は目視転記待ち）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市市税条例の一部改正について」（第49号議案）は、可決（会派別賛否が分かれた。内訳は目視転記待ち）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「財産の買入れについて」（議案第37号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「財産の買入れについて」（議案第37号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-06",
+   "bill_id": "tsushima-r8-02-09",
    "level": "normal",
-   "summary": "「市道路線の廃止について」（第50号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「市道路線の廃止について」（第50号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「津島市消防団員等公務災害補償条例の一部改正について」（議案第38号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市消防団員等公務災害補償条例の一部改正について」（議案第38号）は、原案可決（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-07",
+   "bill_id": "tsushima-r8-02-10",
    "level": "normal",
-   "summary": "「豊川市役所ネットワークシステム機器等の取得について」（第51号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市役所ネットワークシステム機器等の取得について」（第51号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「津島市農業委員会委員の選任について」（議案第39号）は、同意（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市農業委員会委員の選任について」（議案第39号）は、同意（賛成15・反対1）、反対は井桁亮議員となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080624.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-08",
+   "bill_id": "tsushima-r8-03-01",
    "level": "normal",
-   "summary": "「仮想基盤システム機器の取得について」（第52号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「仮想基盤システム機器の取得について」（第52号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「津島市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第40号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第40号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-09",
+   "bill_id": "tsushima-r8-03-02",
    "level": "normal",
-   "summary": "「モバイルパソコンの取得について」（第53号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「モバイルパソコンの取得について」（第53号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和8年度津島市一般会計補正予算（第2号）について」（議案第41号）は、原案可決（賛成14・反対2）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和8年度津島市一般会計補正予算（第2号）について」（議案第41号）は、原案可決（賛成14・反対2）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-10",
+   "bill_id": "tsushima-r8-03-03",
    "level": "normal",
-   "summary": "「LED照明設備の取得について」（第54号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「LED照明設備の取得について」（第54号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和8年度津島市国民健康保険特別会計補正予算（第1号）について」（議案第42号）は、原案可決（賛成14・反対2）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和8年度津島市国民健康保険特別会計補正予算（第1号）について」（議案第42号）は、原案可決（賛成14・反対2）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-11",
+   "bill_id": "tsushima-r8-03-04",
    "level": "normal",
-   "summary": "「東海道本線愛知御津駅自由通路新設及び橋上駅舎化工事の施行に関する協定の変更について」（第55号議案）は、可決（会派別賛否が分かれた。内訳は目視転記待ち）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「東海道本線愛知御津駅自由通路新設及び橋上駅舎化工事の施行に関する協定の変更について」（第55号議案）は、可決（会派別賛否が分かれた。内訳は目視転記待ち）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和8年度津島市介護保険特別会計補正予算（第1号）について」（議案第43号）は、原案可決（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和8年度津島市介護保険特別会計補正予算（第1号）について」（議案第43号）は、原案可決（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-12",
+   "bill_id": "tsushima-r8-03-05",
    "level": "normal",
-   "summary": "「御油生涯学習センター建替工事のうち建築工事請負契約の締結について」（第56号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「御油生涯学習センター建替工事のうち建築工事請負契約の締結について」（第56号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和7年度津島市上水道事業会計未処分利益剰余金の処分について」（議案第44号）は、原案可決（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和7年度津島市上水道事業会計未処分利益剰余金の処分について」（議案第44号）は、原案可決（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-13",
+   "bill_id": "tsushima-r8-03-06",
    "level": "normal",
-   "summary": "「プリオビル外壁等改修工事請負契約の締結について」（第57号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「プリオビル外壁等改修工事請負契約の締結について」（第57号議案）は、可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和8年度津島市一般会計補正予算（第3号）について」（議案第45号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和8年度津島市一般会計補正予算（第3号）について」（議案第45号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-14",
+   "bill_id": "tsushima-r8-03-07",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命につき同意を求めることについて」（同意第5号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「農業委員会の委員の任命につき同意を求めることについて」（同意第5号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「津島市公平委員会委員の選任について」（議案第46号）は、同意（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市公平委員会委員の選任について」（議案第46号）は、同意（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-15",
+   "bill_id": "tsushima-r8-03-08",
    "level": "normal",
-   "summary": "「令和7年度豊川市一般会計継続費に係る繰越しについて」（報告第6号）は、報告（議決なし）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市一般会計継続費に係る繰越しについて」（報告第6号）は、報告（議決なし）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和7年度津島市一般会計歳入歳出決算、津島市国民健康保険特別会計歳入歳出決算、津島市コミュニティ・プラント事業特別会計歳入歳出決算、津島市介護保険特別会計歳入歳出決算及び津島市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第1号）は、認定（賛成14・反対2）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和7年度津島市一般会計歳入歳出決算、津島市国民健康保険特別会計歳入歳出決算、津島市コミュニティ・プラント事業特別会計歳入歳出決算、津島市介護保険特別会計歳入歳出決算及び津島市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第1号）は、認定（賛成14・反対2）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-16",
+   "bill_id": "tsushima-r8-03-09",
    "level": "normal",
-   "summary": "「令和7年度豊川市一般会計繰越明許費に係る繰越しについて」（報告第7号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市一般会計繰越明許費に係る繰越しについて」（報告第7号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和7年度津島市民病院事業会計決算の認定について」（認定第2号）は、認定（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和7年度津島市民病院事業会計決算の認定について」（認定第2号）は、認定（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-17",
+   "bill_id": "tsushima-r8-03-10",
    "level": "normal",
-   "summary": "「令和7年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計繰越明許費に係る繰越しについて」（報告第8号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計繰越明許費に係る繰越しについて」（報告第8号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「令和7年度津島市上水道事業会計及び下水道事業会計決算の認定について」（認定第3号）は、認定（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「令和7年度津島市上水道事業会計及び下水道事業会計決算の認定について」（認定第3号）は、認定（賛成15・反対1）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-18",
+   "bill_id": "tsushima-r8-03-11",
    "level": "normal",
-   "summary": "「令和7年度豊川市東三河都市計画事業豊川駅東土地区画整理事業特別会計繰越明許費に係る繰越しについて」（報告第9号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市東三河都市計画事業豊川駅東土地区画整理事業特別会計繰越明許費に係る繰越しについて」（報告第9号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（議員提出議案第1号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（議員提出議案第1号）は、原案可決（賛成16・反対0）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-19",
+   "bill_id": "tsushima-r8-03-12",
    "level": "normal",
-   "summary": "「令和7年度豊川市公共駐車場事業特別会計繰越明許費に係る繰越しについて」（報告第10号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市公共駐車場事業特別会計繰越明許費に係る繰越しについて」（報告第10号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「井桁亮議員に対する議員辞職勧告決議」（議員提出議案第2号）は、原案可決（賛成15・反対0）（井桁亮議員は除斥）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「井桁亮議員に対する議員辞職勧告決議」（議員提出議案第2号）は、原案可決（賛成15・反対0）（井桁亮議員は除斥）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-20",
+   "bill_id": "tsushima-r8-03-13",
    "level": "normal",
-   "summary": "「令和7年度豊川市一般会計予算の事故繰越しに係る繰越しについて」（報告第11号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市一般会計予算の事故繰越しに係る繰越しについて」（報告第11号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「市内小・中学校の体育館などにエアコン設置を求める請願」（請願第1号）は、不採択（採択賛成2・反対14）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「市内小・中学校の体育館などにエアコン設置を求める請願」（請願第1号）は、不採択（採択賛成2・反対14）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-21",
+   "bill_id": "tsushima-r8-03-14",
    "level": "normal",
-   "summary": "「令和7年度豊川市水道事業会計予算の繰越しについて」（報告第12号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市水道事業会計予算の繰越しについて」（報告第12号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「物価対策として水道基本料金の減免を求める請願」（請願第2号）は、不採択（採択賛成2・反対14）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「物価対策として水道基本料金の減免を求める請願」（請願第2号）は、不採択（採択賛成2・反対14）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-22",
+   "bill_id": "tsushima-r8-03-15",
    "level": "normal",
-   "summary": "「令和7年度豊川市下水道事業会計予算の繰越しについて」（報告第13号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市下水道事業会計予算の繰越しについて」（報告第13号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「津島市議会のクローバーテレビ中継再開・再放送を求める請願」（請願第3号）は、不採択（採択賛成3・反対13）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市議会のクローバーテレビ中継再開・再放送を求める請願」（請願第3号）は、不採択（採択賛成3・反対13）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-23",
+   "bill_id": "tsushima-r8-03-16",
    "level": "normal",
-   "summary": "「令和7年度豊川市病院事業会計予算の繰越しについて」（報告第14号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市病院事業会計予算の繰越しについて」（報告第14号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「津島市議会本会議の映像配信再開を求める請願」（請願第4号）は、不採択（採択賛成3・反対13）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「津島市議会本会議の映像配信再開を求める請願」（請願第4号）は、不採択（採択賛成3・反対13）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-24",
+   "bill_id": "tsushima-r8-03-17",
    "level": "normal",
-   "summary": "「豊川市土地開発公社の令和8年度事業計画の報告について」（報告第15号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市土地開発公社の令和8年度事業計画の報告について」（報告第15号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「地方自治法103条2項に関する請願」（請願第5号）は、不採択（採択賛成1・反対15）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「地方自治法103条2項に関する請願」（請願第5号）は、不採択（採択賛成1・反対15）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-25",
+   "bill_id": "tsushima-r8-03-18",
    "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」（諮問第1号）は、異議ないとなりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」（諮問第1号）は、異議ないとなりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-2-6.pdf"
+   "summary": "「加藤隆志副市長の罷免を求める請願」（請願第6号）は、不採択（採択賛成1・反対15）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「加藤隆志副市長の罷免を求める請願」（請願第6号）は、不採択（採択賛成1・反対15）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-26",
+   "bill_id": "tsushima-r8-03-19",
    "level": "normal",
-   "summary": "「市営住宅における管理・施工の適正性および個人情報保護の遵守に関する陳情」（陳情第2号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「市営住宅における管理・施工の適正性および個人情報保護の遵守に関する陳情」（陳情第2号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「「非核三原則の堅持」のため国に意見書提出を求める請願」（請願第7号）は、不採択（採択賛成1・反対15）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "body": "「「非核三原則の堅持」のため国に意見書提出を求める請願」（請願第7号）は、不採択（採択賛成1・反対15）となりました。公式資料（津島市議会公式サイトの議決結果一覧・議案一覧表、議員別賛否は議会だより）に基づきます。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/giketsukekka/giketukekka080918.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-27",
+   "bill_id": "tsushima-r8-04-01",
    "level": "normal",
-   "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第3号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第3号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市屋外広告物条例の制定について」（議案第47号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市屋外広告物条例の制定について」（議案第47号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-28",
+   "bill_id": "tsushima-r8-04-02",
    "level": "normal",
-   "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第4号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第4号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市景観条例の制定について」（議案第48号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市景観条例の制定について」（議案第48号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-29",
+   "bill_id": "tsushima-r8-04-03",
    "level": "normal",
-   "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第5号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第5号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市職員の給与に関する条例等の一部改正について」（議案第49号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市職員の給与に関する条例等の一部改正について」（議案第49号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-30",
+   "bill_id": "tsushima-r8-04-04",
    "level": "normal",
-   "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第6号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第6号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市「財政状況」の公表に関する条例の一部改正について」（議案第50号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市「財政状況」の公表に関する条例の一部改正について」（議案第50号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-31",
+   "bill_id": "tsushima-r8-04-05",
    "level": "normal",
-   "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第7号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第7号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市市税条例の一部改正について」（議案第51号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市市税条例の一部改正について」（議案第51号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-32",
+   "bill_id": "tsushima-r8-04-06",
    "level": "normal",
-   "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第8号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第8号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市産業廃棄物処理施設等の設置等に係る紛争の予防に関する条例の一部改正について」（議案第52号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市産業廃棄物処理施設等の設置等に係る紛争の予防に関する条例の一部改正について」（議案第52号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-33",
+   "bill_id": "tsushima-r8-04-07",
    "level": "normal",
-   "summary": "「介護・障害福祉職場の１人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第9号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「介護・障害福祉職場の１人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第9号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市手数料条例の一部改正について」（議案第53号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市手数料条例の一部改正について」（議案第53号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-02-34",
+   "bill_id": "tsushima-r8-04-08",
    "level": "normal",
-   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第10号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第10号）は、議決なし（各派交渉会で「聞きおく」と決定）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-14-15-3.pdf"
+   "summary": "「津島市民病院事業の設置等に関する条例の一部改正について」（議案第54号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市民病院事業の設置等に関する条例の一部改正について」（議案第54号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-01",
+   "bill_id": "tsushima-r8-04-09",
    "level": "normal",
-   "summary": "「令和8年度豊川市一般会計補正予算（第3号）」（第58号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市一般会計補正予算（第3号）」（第58号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「津島市上水道事業及び下水道事業の設置等に関する条例の一部改正について」（議案第55号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「津島市上水道事業及び下水道事業の設置等に関する条例の一部改正について」（議案第55号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-02",
+   "bill_id": "tsushima-r8-04-10",
    "level": "normal",
-   "summary": "「令和8年度豊川市公共駐車場事業特別会計補正予算（第1号）」（第59号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市公共駐車場事業特別会計補正予算（第1号）」（第59号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「市道の路線の廃止について」（議案第56号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「市道の路線の廃止について」（議案第56号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-03",
+   "bill_id": "tsushima-r8-04-11",
    "level": "normal",
-   "summary": "「令和8年度豊川市後期高齢者医療特別会計補正予算（第1号）」（第60号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市後期高齢者医療特別会計補正予算（第1号）」（第60号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「令和8年度津島市一般会計補正予算（第4号）について」（議案第57号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「令和8年度津島市一般会計補正予算（第4号）について」（議案第57号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-04",
+   "bill_id": "tsushima-r8-04-12",
    "level": "normal",
-   "summary": "「令和8年度豊川市水道事業会計補正予算（第1号）」（第61号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市水道事業会計補正予算（第1号）」（第61号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「令和8年度津島市国民健康保険特別会計補正予算（第2号）について」（議案第58号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「令和8年度津島市国民健康保険特別会計補正予算（第2号）について」（議案第58号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-05",
+   "bill_id": "tsushima-r8-04-13",
    "level": "normal",
-   "summary": "「令和8年度豊川市下水道事業会計補正予算（第1号）」（第62号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市下水道事業会計補正予算（第1号）」（第62号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「令和8年度津島市介護保険特別会計補正予算（第2号）について」（議案第59号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「令和8年度津島市介護保険特別会計補正予算（第2号）について」（議案第59号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-06",
+   "bill_id": "tsushima-r8-04-14",
    "level": "normal",
-   "summary": "「豊川市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（第63号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（第63号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「令和8年度津島市後期高齢者医療特別会計補正予算（第1号）について」（議案第60号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「令和8年度津島市後期高齢者医療特別会計補正予算（第1号）について」（議案第60号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-07",
+   "bill_id": "tsushima-r8-04-15",
    "level": "normal",
-   "summary": "「豊川市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第64号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第64号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「財産の買入れについて」（議案第61号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「財産の買入れについて」（議案第61号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-08",
+   "bill_id": "tsushima-r8-04-16",
    "level": "normal",
-   "summary": "「豊川市長等の損害賠償責任の一部免責に関する条例等の一部改正について」（第65号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市長等の損害賠償責任の一部免責に関する条例等の一部改正について」（第65号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「指定管理者の指定について」（議案第62号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「指定管理者の指定について」（議案第62号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-09",
+   "bill_id": "tsushima-r8-04-17",
    "level": "normal",
-   "summary": "「豊川市消防団員等公務災害補償条例の一部改正について」（第66号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市消防団員等公務災害補償条例の一部改正について」（第66号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「指定管理者の指定について」（議案第63号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「指定管理者の指定について」（議案第63号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-10",
+   "bill_id": "tsushima-r8-04-18",
    "level": "normal",
-   "summary": "「市道路線の廃止について」（第67号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「市道路線の廃止について」（第67号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「指定管理者の指定について」（議案第64号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「指定管理者の指定について」（議案第64号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-11",
+   "bill_id": "tsushima-r8-04-19",
    "level": "normal",
-   "summary": "「市道路線の認定について」（第68号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「市道路線の認定について」（第68号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
+   "summary": "「指定管理者の指定について」（議案第65号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「指定管理者の指定について」（議案第65号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   },
   {
-   "bill_id": "toyokawa-r8-03-12",
+   "bill_id": "tsushima-r8-04-20",
    "level": "normal",
-   "summary": "「訴訟上の和解について」（第69号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「訴訟上の和解について」（第69号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-13",
-   "level": "normal",
-   "summary": "「令和7年度豊川市水道事業会計未処分利益剰余金の処分について」（第70号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市水道事業会計未処分利益剰余金の処分について」（第70号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-14",
-   "level": "normal",
-   "summary": "「令和7年度豊川市下水道事業会計未処分利益剰余金の処分について」（第71号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市下水道事業会計未処分利益剰余金の処分について」（第71号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-15",
-   "level": "normal",
-   "summary": "「令和7年度豊川市下水道事業会計資本剰余金の処分について」（第72号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市下水道事業会計資本剰余金の処分について」（第72号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-16",
-   "level": "normal",
-   "summary": "「令和8年度豊川市一般会計補正予算（第4号）」（第73号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市一般会計補正予算（第4号）」（第73号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-17",
-   "level": "normal",
-   "summary": "「令和8年度豊川市後期高齢者医療特別会計補正予算（第2号）」（第74号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市後期高齢者医療特別会計補正予算（第2号）」（第74号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-18",
-   "level": "normal",
-   "summary": "「補聴器購入に対する公的助成を高める請願」（請願第10号）は、不採択となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「補聴器購入に対する公的助成を高める請願」（請願第10号）は、不採択となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-19",
-   "level": "normal",
-   "summary": "「令和7年度豊川市一般会計決算の認定について」（認定第1号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市一般会計決算の認定について」（認定第1号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-20",
-   "level": "normal",
-   "summary": "「令和7年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計決算の認定について」（認定第2号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市東三河都市計画事業豊川西部土地区画整理事業特別会計決算の認定について」（認定第2号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-21",
-   "level": "normal",
-   "summary": "「令和7年度豊川市東三河都市計画事業豊川駅東土地区画整理事業特別会計決算の認定について」（認定第3号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市東三河都市計画事業豊川駅東土地区画整理事業特別会計決算の認定について」（認定第3号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-22",
-   "level": "normal",
-   "summary": "「令和7年度豊川市公共駐車場事業特別会計決算の認定について」（認定第4号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市公共駐車場事業特別会計決算の認定について」（認定第4号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-23",
-   "level": "normal",
-   "summary": "「令和7年度豊川市国民健康保険特別会計決算の認定について」（認定第5号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市国民健康保険特別会計決算の認定について」（認定第5号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-24",
-   "level": "normal",
-   "summary": "「令和7年度豊川市後期高齢者医療特別会計決算の認定について」（認定第6号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市後期高齢者医療特別会計決算の認定について」（認定第6号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-25",
-   "level": "normal",
-   "summary": "「令和7年度豊川市土地取得特別会計決算の認定について」（認定第7号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市土地取得特別会計決算の認定について」（認定第7号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-26",
-   "level": "normal",
-   "summary": "「令和7年度豊川市一宮財産区管理事業特別会計決算の認定について」（認定第8号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市一宮財産区管理事業特別会計決算の認定について」（認定第8号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-27",
-   "level": "normal",
-   "summary": "「令和7年度豊川市赤坂財産区管理事業特別会計決算の認定について」（認定第9号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市赤坂財産区管理事業特別会計決算の認定について」（認定第9号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-28",
-   "level": "normal",
-   "summary": "「令和7年度豊川市長沢財産区管理事業特別会計決算の認定について」（認定第10号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市長沢財産区管理事業特別会計決算の認定について」（認定第10号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-29",
-   "level": "normal",
-   "summary": "「令和7年度豊川市萩財産区管理事業特別会計決算の認定について」（認定第11号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市萩財産区管理事業特別会計決算の認定について」（認定第11号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-30",
-   "level": "normal",
-   "summary": "「令和7年度豊川市水道事業決算の認定について」（認定第12号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市水道事業決算の認定について」（認定第12号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-31",
-   "level": "normal",
-   "summary": "「令和7年度豊川市下水道事業決算の認定について」（認定第13号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市下水道事業決算の認定について」（認定第13号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-32",
-   "level": "normal",
-   "summary": "「令和7年度豊川市病院事業決算の認定について」（認定第14号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市病院事業決算の認定について」（認定第14号）は、認定となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-33",
-   "level": "normal",
-   "summary": "「公平委員会の委員の選任につき同意を求めることについて」（同意第6号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「公平委員会の委員の選任につき同意を求めることについて」（同意第6号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-34",
-   "level": "normal",
-   "summary": "「監査委員の選任につき同意を求めることについて」（同意第7号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「監査委員の選任につき同意を求めることについて」（同意第7号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-35",
-   "level": "normal",
-   "summary": "「令和7年度豊川市内部統制評価報告書について」（報告第16号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市内部統制評価報告書について」（報告第16号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-36",
-   "level": "normal",
-   "summary": "「損害賠償の額の決定に関する専決処分の報告について」（報告第17号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「損害賠償の額の決定に関する専決処分の報告について」（報告第17号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-37",
-   "level": "normal",
-   "summary": "「変更契約の締結に関する専決処分の報告について」（報告第18号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「変更契約の締結に関する専決処分の報告について」（報告第18号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-38",
-   "level": "normal",
-   "summary": "「令和7年度豊川市一般会計継続費の精算について」（報告第19号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和7年度豊川市一般会計継続費の精算について」（報告第19号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-39",
-   "level": "normal",
-   "summary": "「豊川市土地開発公社の令和7年度事業報告について」（報告第20号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市土地開発公社の令和7年度事業報告について」（報告第20号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-40",
-   "level": "normal",
-   "summary": "「株式会社本宮の経営状況について」（報告第21号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「株式会社本宮の経営状況について」（報告第21号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-41",
-   "level": "normal",
-   "summary": "「公益財団法人豊川市国際交流協会の経営状況について」（報告第22号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「公益財団法人豊川市国際交流協会の経営状況について」（報告第22号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-03-42",
-   "level": "normal",
-   "summary": "「公益社団法人豊川文化協会の経営状況について」（報告第23号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「公益社団法人豊川文化協会の経営状況について」（報告第23号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/30905.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-01",
-   "level": "normal",
-   "summary": "「令和8年度豊川市一般会計補正予算（第5号）」（第75号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市一般会計補正予算（第5号）」（第75号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-02",
-   "level": "normal",
-   "summary": "「令和8年度豊川市国民健康保険特別会計補正予算（第1号）」（第76号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市国民健康保険特別会計補正予算（第1号）」（第76号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-03",
-   "level": "normal",
-   "summary": "「令和8年度豊川市後期高齢者医療特別会計補正予算（第3号）」（第77号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市後期高齢者医療特別会計補正予算（第3号）」（第77号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-04",
-   "level": "normal",
-   "summary": "「令和8年度豊川市水道事業会計補正予算（第2号）」（第78号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市水道事業会計補正予算（第2号）」（第78号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-05",
-   "level": "normal",
-   "summary": "「令和8年度豊川市下水道事業会計補正予算（第2号）」（第79号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市下水道事業会計補正予算（第2号）」（第79号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-06",
-   "level": "normal",
-   "summary": "「令和8年度豊川市病院事業会計補正予算（第1号）」（第80号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「令和8年度豊川市病院事業会計補正予算（第1号）」（第80号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-07",
-   "level": "normal",
-   "summary": "「豊川市ボランティア・市民活動センター条例の一部改正について」（第81号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市ボランティア・市民活動センター条例の一部改正について」（第81号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-08",
-   "level": "normal",
-   "summary": "「豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について」（第82号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について」（第82号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-09",
-   "level": "normal",
-   "summary": "「豊川市職員給与条例及び豊川市一般職の任期付職員の採用等に関する条例の一部改正について」（第83号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市職員給与条例及び豊川市一般職の任期付職員の採用等に関する条例の一部改正について」（第83号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-10",
-   "level": "normal",
-   "summary": "「豊川市青少年問題協議会条例の廃止について」（第84号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市青少年問題協議会条例の廃止について」（第84号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-11",
-   "level": "normal",
-   "summary": "「豊川市少年愛護センター条例の廃止について」（第85号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市少年愛護センター条例の廃止について」（第85号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-12",
-   "level": "normal",
-   "summary": "「豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第86号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第86号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-13",
-   "level": "normal",
-   "summary": "「豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第87号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第87号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-14",
-   "level": "normal",
-   "summary": "「豊川市廃棄物の減量及び適正処理に関する条例の一部改正について」（第88号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市廃棄物の減量及び適正処理に関する条例の一部改正について」（第88号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-15",
-   "level": "normal",
-   "summary": "「東三河都市計画事業豊川西部土地区画整理事業施行規程及び東三河都市計画事業豊川駅東土地区画整理事業施行規程の一部改正について」（第89号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「東三河都市計画事業豊川西部土地区画整理事業施行規程及び東三河都市計画事業豊川駅東土地区画整理事業施行規程の一部改正について」（第89号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-16",
-   "level": "normal",
-   "summary": "「豊川市農業集落排水施設条例の一部改正について」（第90号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市農業集落排水施設条例の一部改正について」（第90号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-17",
-   "level": "normal",
-   "summary": "「豊川市火災予防条例の一部改正について」（第91号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市火災予防条例の一部改正について」（第91号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-18",
-   "level": "normal",
-   "summary": "「豊川市公共下水道区域外流入受益者分担金に関する条例の制定について」（第92号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市公共下水道区域外流入受益者分担金に関する条例の制定について」（第92号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-19",
-   "level": "normal",
-   "summary": "「福祉部が所管する公の施設に係る指定管理者の指定について」（第93号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「福祉部が所管する公の施設に係る指定管理者の指定について」（第93号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-20",
-   "level": "normal",
-   "summary": "「市民部が所管する公の施設に係る指定管理者の指定について」（第94号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「市民部が所管する公の施設に係る指定管理者の指定について」（第94号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-21",
-   "level": "normal",
-   "summary": "「市道路線の認定について」（第95号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「市道路線の認定について」（第95号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-22",
-   "level": "normal",
-   "summary": "「蒸気式天吊りコンテナ消毒装置の取得について」（第96号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「蒸気式天吊りコンテナ消毒装置の取得について」（第96号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-23",
-   "level": "normal",
-   "summary": "「水槽付消防ポンプ自動車の取得について」（第97号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「水槽付消防ポンプ自動車の取得について」（第97号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-24",
-   "level": "normal",
-   "summary": "「小学校教育用コンピュータ機器等の処分について」（第98号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「小学校教育用コンピュータ機器等の処分について」（第98号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-25",
-   "level": "normal",
-   "summary": "「豊川市保健センター解体工事請負契約の締結について」（第99号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市保健センター解体工事請負契約の締結について」（第99号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-26",
-   "level": "normal",
-   "summary": "「豊川市消防署本署庁舎整備工事のうち建築工事請負契約の変更について」（第100号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市消防署本署庁舎整備工事のうち建築工事請負契約の変更について」（第100号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-27",
-   "level": "normal",
-   "summary": "「一宮地域交流会館（仮称）整備工事（複合施設）のうち建築工事請負契約の変更について」（第101号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「一宮地域交流会館（仮称）整備工事（複合施設）のうち建築工事請負契約の変更について」（第101号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-28",
-   "level": "normal",
-   "summary": "「豊川市役所ネットワークシステム機器等の取得の変更について」（第102号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市役所ネットワークシステム機器等の取得の変更について」（第102号議案）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-29",
-   "level": "normal",
-   "summary": "「農業委員会の委員の任命につき同意を求めることについて」（同意第8号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「農業委員会の委員の任命につき同意を求めることについて」（同意第8号）は、同意となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-30",
-   "level": "normal",
-   "summary": "「損害賠償の額の決定に関する専決処分の報告について」（報告第24号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「損害賠償の額の決定に関する専決処分の報告について」（報告第24号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-31",
-   "level": "normal",
-   "summary": "「変更契約の締結に関する専決処分の報告について」（報告第25号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「変更契約の締結に関する専決処分の報告について」（報告第25号）は、報告となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-32",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」（諮問第2号）は、異議ないとなりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」（諮問第2号）は、異議ないとなりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-33",
-   "level": "normal",
-   "summary": "「豊川市議会の個人情報の保護に関する条例の一部改正について」（議発第3号）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「豊川市議会の個人情報の保護に関する条例の一部改正について」（議発第3号）は、原案可決となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-34",
-   "level": "normal",
-   "summary": "「介護・福祉・医療など社会保障の施策拡充についての陳情」（陳情第11号）は、不採択（福祉委員会審査）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「介護・福祉・医療など社会保障の施策拡充についての陳情」（陳情第11号）は、不採択（福祉委員会審査）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/8-4-chinjo.pdf"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-35",
-   "level": "normal",
-   "summary": "「介護・福祉・医療など社会保障の施策拡充についての陳情」（陳情第12号）は、不採択（市民文教委員会審査）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「介護・福祉・医療など社会保障の施策拡充についての陳情」（陳情第12号）は、不採択（市民文教委員会審査）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/8-4-chinjo.pdf"
-  },
-  {
-   "bill_id": "toyokawa-r8-04-36",
-   "level": "normal",
-   "summary": "「介護・福祉・医療など社会保障の施策拡充についての陳情」（陳情第13号）は、議決なし（各派交渉会で「聞きおく」）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "body": "「介護・福祉・医療など社会保障の施策拡充についての陳情」（陳情第13号）は、議決なし（各派交渉会で「聞きおく」）となりました。公式資料（豊川市議会公式サイトの審議状況一覧・議会だより）に基づきます。",
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/8-4-chinjo.pdf"
+   "summary": "「指定管理者の指定について」（議案第66号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "body": "「指定管理者の指定について」（議案第66号）は令和8年第4回定例会に上程され、採決は2026年12月23日予定です。審議結果は公式サイトで未公表です。",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_1teireigian.html"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-02",
-   "member_name": "堀内重佳",
-   "faction": "とよかわ未来",
+   "member_name": "清水基史",
+   "faction": "新市民クラブ",
    "topics": [
-    "豊川市の教育行政の取組について"
+    "市民の皆さまからいただいた声について"
    ],
-   "answer_summary": "第3期計画の目標はおおむね達成しているとし、小規模特認校（萩小学校等）の入学状況や音羽中学校区アンケート結果を踏まえ、小中一貫校の設置等も含め将来の子どもたちを一番に考えて検討を進め、保護者・地域へ丁寧に説明するとした。",
+   "answer_summary": "浸水対策品購入補助: 補正予算の浸水対策品購入補助事業とソフト面の雨水対策の概要を質問。総合政策部長は、止水板・防水シートの購入費の一部を補助する制度を創設すること、雨水管理総合計画による排水路整備や下水道による浸水対策など中長期的なハード対策と併せ、市民の命と暮らしを守るため直ちに取り組むと答弁。 所有者のいない猫の取扱い: 地域猫活動団体を設立せず、町内会の同意や猫の管理など一定の条件をクリアできる場合は個人が町内会に申し出て町内要望として申請できるようにできないかと質問。市民生活部長は、市では地域猫活動団体に対して補助を行っているが、団体の活動や補助金の活用状況などの推移を見ながら、現行の所有者のいない猫への対策の促進を図るため、別の手法等も検討すると答弁。 市制施行80周年イベント: 来年迎える市制施行80周年イベントの開催検討と目的を質問。まちづくり推進部長は、開催を検討しているとし、目的は80周年という大きな節目を市民と祝うとともに、市に関わる全ての人が先人たちが積み重ねてきた歴史を見詰め直すことにより、まちへの誇りや愛着を深めるとともに、改めて本市の魅力を確認し、未来を見据えたまちづくりを考える契機とすることだと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "倉橋英樹",
-   "faction": "清廉の会",
+   "member_name": "森口達也",
+   "faction": "公明党つしま",
    "topics": [
-    "市営住宅について",
-    "空家バンクについて"
+    "下水道事業に関する件",
+    "教育施策に関する件"
    ],
-   "answer_summary": "市営住宅での嫌がらせ行為等は条例に抵触し、程度により明け渡し請求の可能性もあるとした。共用部へのカメラ設置はプライバシーに配慮し設置場所等を検討するとし、空家バンク協力事業者の選定は宅建協会と確認を行い偏りのないよう努めるとした。",
+   "answer_summary": "管路空洞調査: 令和7年3月議会で、直径50cm以上の管路約6kmの道路空洞調査と直径2mの管路約2kmの巡視・カメラ調査を実施するとの答弁があったが、その結果を質問。上下水道部長は、空洞が疑わしい13カ所が特定され、うち2カ所は空洞が最も大きいと判断したことから道路を掘削して空洞を充填する修繕を行い、残る11カ所も破損箇所を特定した上で補修を終えたと答弁。 雨水ポンプ再整備: 令和7年9月議会で雨水ポンプ等の再整備が急務との答弁があったが、その後の計画を質問。上下水道部長は、新たな下水道本管が通るルートや口径などの整備計画案が示されるため、これを基に新たな雨水ポンプ施設の更新計画を検討すると答弁。雨水ポンプを設置している建屋は昭和38年度に完成。 雨水貯留施設: 設置という方法もあるが見解を質問。上下水道部長は、都市整備課で進めている雨水管理総合計画において市域全体での雨水排除の方法を多角的に検討していく中で、雨水貯留施設の必要性や有効性を検討していきたいと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "井川郁恵",
-   "faction": "公明党市議団",
+   "member_name": "浦上文顕",
+   "faction": "市民・維新・政治参加クラブ",
    "topics": [
-    "本市の防災対策について"
+    "学校行事に関する件",
+    "定住促進の件"
    ],
-   "answer_summary": "在宅避難の必要性を認識し、地区防災計画の必要性は極めて高いとして、自主防災会への働き掛けや防災訓練を通じた啓発を継続し、防災センターを拠点とした取組を進めるとした。",
+   "answer_summary": "修学旅行の行き先: 最近の市内小・中学校の修学旅行の行き先を質問。教育委員会事務局長は、小学校は奈良・京都方面で奈良公園や東大寺、金閣寺、清水寺など、中学校は関東方面で国会議事堂や伝統工芸体験など歴史学習や文化体験を主眼とした旅行先を検討していると答弁。 地理・歴史学習や主権者教育の要素: 取り入れているか質問。教育委員会事務局長は、訪問先の歴史、地理、文化について事前に学習を行い、現地では歴史的建造物、国会の見学などで体験を通じた学習を実施していると答弁。 政治的中立性: 修学旅行の計画に当たり政治的中立性に留意しながら適切に計画しているか質問。教育委員会事務局長は、教育基本法第14条第2項に基づく政治的中立の原則を踏まえ、訪問先は特定の政治的立場や思想を推奨する施設や活動を目的としないようにしており、事前学習などを通じて多角的視点から歴史、文化、社会を学ぶ機会として学校、保護者、旅行業者などと連携し適切に計画していると答弁。 修学旅行の意義: 教育長の見解を質問。教育長は、首都や古都で文化財などに出会い、本物を見たり聞いたり体験したりする中で深い学びができると思う、修学旅行を通して家族からの自立の意識が芽生え、友達との仲間意識が強く育まれることを期待していると答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "北澤伸道",
-   "faction": "とよかわ未来",
+   "member_name": "那須幸子",
+   "faction": "公明党つしま",
    "topics": [
-    "東三河環状線について",
-    "本市の中学校部活動の地域展開について"
+    "福祉施策に関する件"
    ],
-   "answer_summary": "東三河環状線の開通予定時期は未定で、県から聞いており、歩道への防護柵設置など安全対策に取り組むとした。部活動の地域展開は検討部会で詳細な検討を行い、地域クラブ認定制度の導入や指導者研修、手続き窓口の一本化等を検討するとした。",
+   "answer_summary": "愛知県パーキング・パーミット制度: 県で令和8年6月から開始された制度の概要を質問。福祉部長は、公共施設や商業施設等の障がい者等の専用駐車区画を利用できる利用証を交付することで利用対象者を明確にし、当該駐車区画の適正利用を図ることが目的であり、利用対象者は身体障がい者、知的障がい者、精神障がい者、難病患者、要介護認定を受けている方、妊産婦、けが人など歩行が困難と認められる方で、利用希望者は愛知県パーキング・パーミット制度事務局宛てに郵送または電子申請により交付申請して県から利用証の交付を受けること、施設管理者は対象駐車区画を県に届け出ることで協力施設として登録され県ウェブページに掲載されること、同様の制度を実施する他自治体の対象駐車区画でも県で交付した利用証を掲示して駐車できることを答弁。 制度の周知: 対象者だけでなく対象ではない方にも制度の理解が重要であり、広報紙など多様な手段を活用した周知が必要と考えるが見解を質問。福祉部長は、県の制度開始に当たり市公式ホームページに掲載し、福祉課窓口でポスター掲示とチラシ設置を行っており、今後も広報紙や市公式インスタグラムへの掲載等により周知していくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "松下和司",
-   "faction": "とよかわ未来",
+   "member_name": "安井英和",
+   "faction": "新市民クラブ",
    "topics": [
-    "南海トラフ地震対策の実効性向上について"
+    "天王通りの活性化策に関する件",
+    "天王通りの現状について",
+    "訪日外国人観光客誘致の強化について",
+    "回遊性向上に向けた取り組みについて",
+    "通年型の観光コンテンツづくりについて"
    ],
-   "answer_summary": "豊川稲荷の午年開帳で多くの観光客が見込まれることから、豊川稲荷と協議し一時滞在施設の確保など連携を図るとした。災害時協力井戸登録制度の概要や登録状況を示し、総合防災訓練の進化など実効性を高める取組を進めるとした。",
+   "answer_summary": "本町筋の景観計画: 景観保全について景観計画策定の進捗と今後の予定を質問。まちづくり推進部長は、令和5年度に景観計画の策定に着手し、8年度7月に景観計画案の説明会を開催すること、その後パブリックコメントを経て、完成した景観計画は第4回市議会定例会にて景観条例案として上程し、9年度からの施行を目指すと答弁。 天王通りの無電柱化: 県との協議状況を質問。まちづくり推進部長は、県における第9期無電柱化推進計画への位置づけに向け、事業主体である県に対し市長と地元選出の県議会議員で毎年要望活動を実施しており、今後、天王通りが計画に位置づけられたら県と市で連携して設計を進め、円滑な無電柱化事業の推進に取り組んでいくと答弁。 市長の見解・意気込み: 天王通りの活性化に関する総合的な取り組みについて市長の見解を質問。市長は、今後もまちづくりを止めることなく、天王川公園、津島神社、つしまクロス、津島駅など各拠点をつなぐ天王通りの無電柱化、天王通りや本町筋周辺の景観づくりを進め、各拠点のにぎわいを点から線へ、線から面へと広げていくこと、それによって津島駅周辺の正面玄関にふさわしい歩いて楽しめるエリアとしてまちづくりを進めていくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "深谷崇允",
-   "faction": "とよかわ未来",
+   "member_name": "野口航希",
+   "faction": "市民・維新・政治参加クラブ",
    "topics": [
-    "立地適正化計画によるコンパクトシティの形成について"
+    "子育て支援の件"
    ],
-   "answer_summary": "まちなか居住補助金の申請者は30代が最も多く子育て世帯が中心であること等を示し、制度の効果を検証してより効果的な施策へ見直しを行うとした。",
+   "answer_summary": "子育て支援トータルプラン: 主な事業内容を質問。総合政策部長は、18歳まで子ども医療費完全無料化、第2子以降の保育料完全無料化、小・中学校の給食費の完全無料化及び3歳から5歳児までの保育所、幼稚園、認定こども園等の副食費無償化、0歳児を対象にした子育て用品を無料で自宅にお届けする子育てサポート選べる無料定期便、保育所、認定こども園等における紙おむつの保護者持ち帰り廃止の5つであると答弁。 転入転出の状況: 子育て世帯の中心となる20歳から49歳までの転入転出の状況を質問。総合政策部長は、子育て支援トータルプランが開始された以後の3年間の転出超過は11人となっており、開始前に比べて約16分の1と大きく改善していると答弁。 転入理由アンケート: 当市を選んだ理由や子育て支援施策が定住判断に与えた影響を把握するため転入理由のアンケートを実施しているか質問。総合政策部長は、第5次津島市総合計画中間見直しに関する市民意識調査において実施していると答弁。 今後の転出抑制・転入促進: どのように進めていくか質問。市長は、LINEでの情報発信、インスタグラムやユーチューブで市の魅力や情報をコンパクトにまとめたショート動画の発信、子育て支援など効果的なコンテンツを発信し、魅力あるまちの見える化を進めていくこと、市の価値をさらに高められるよう魅力を高めていくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "遠山剛",
-   "faction": "一人会派（えがおになれる会）",
+   "member_name": "中川喜文",
+   "faction": "新市民クラブ",
    "topics": [
-    "理科教育およびSTEAM教育の推進について"
+    "一宮西港道路に関する件",
+    "公共施設内での労組加入に関する調査及び是正を求める陳情について",
+    "政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情について"
    ],
-   "answer_summary": "理科教育は観察・実験を通じて科学的な見方・考え方を育てる活動と捉え、STEAM教育の理念や外部人材との連携、プログラミング教育の活用など探究的な学びの展開に努めるとした。",
+   "answer_summary": "インターチェンジの整備予定: 昨年3ルート案の中から中央ルートに決定されたが、市内を通過するルート計画には市内にインターチェンジなどが整備される予定か質問。まちづくり推進部長は、現在公表されているインターチェンジの検討位置は、あま愛西線上付近の日光川と目比川に挟まれた辺りと、市内の元寺町付近の津島蟹江線が検討位置と示されていると答弁。 サービスエリア設置の要望: 名古屋津島線と交差する付近へのサービスエリア設置について今後国や県に対しての要望を検討してほしい、また市においてはインターチェンジやサービスエリアの整備効果を最大限に生かせるよう企業誘致や土地利用計画、防災対策などについても一体的に検討してほしい、今後一宮西港道路が通過することでどのようなまちづくりを進めるのか市長の見解を質問。市長は、一宮西港道路が完成した際には企業立地や雇用の促進、広域交通のアクセス向上、さらには災害発生時における防災拠点へのアクセス向上に大きく寄与するものと考えていること、また市内にサービスエリアなどが設置されれば東公園や市民の森などを活用しながら一体的にまちづくりを進めることができること、国や県、また地元国会議員への要望活動を力強く実施し早期実現を目指すと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "林正子",
-   "faction": "一人会派（いのちの党豊川）",
+   "member_name": "太田幸江",
+   "faction": null,
    "topics": [
-    "ペット同行避難について"
+    "物価高騰対策について",
+    "低所得世帯のエアコン購入費等への補助について",
+    "子どもの熱中症対策について",
+    "自衛官募集に係る情報提供について",
+    "広島平和記念式典への中学生派遣について"
    ],
-   "answer_summary": "県の手引きを参考に、本市の特性に合ったペット同行避難に関する基本方針を策定する考えを示し、飼養場所の設営・運営は飼い主が主体となって行うことが基本とした。",
+   "answer_summary": "プレミアム付商品券事業の経費: 令和5年度津島市プレミアム付商品券事業にかかった経費を質問。まちづくり推進部長は、主な経費として委託料が2,790万円、プレミアム分の交付金が8,973万6,000円で、合計1億1,763万6,000円であったと答弁。 取扱店舗と利用率: 商品券取扱店舗は幾つあったか、また商品券の使用が多かった店舗の上位5位までの利用率、そして上位10位までの利用率はどのぐらいか質問。まちづくり推進部長は、商品券取扱店舗数は433店舗で、商品券の使用が多かった店舗の利用率は上位5位までで20.4％、上位10位までで32.1％であったと答弁。 水道基本料金の免除: 商品券事業の事務経費は約3,000万円であった、私どもは物価高騰対策として水道基本料金の免除を提案してきた、水道料金の基本料金を全世帯免除した場合1カ月当たり減収額は幾らか質問。上下水道部長は、全体で1カ月当たり約4,000万円の減収となると答弁。基本料金を免除する場合の事務経費、事務負担額は幾らになるかとの質問には、事務経費として主なものは水道料金計算システム改修費で約200万円となると答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "松井俊満",
-   "faction": "とよかわ未来",
+   "member_name": "長屋大和",
+   "faction": null,
    "topics": [
-    "本市の行政サービスの維持と今後について"
+    "中日ドラゴンズの誘致について"
    ],
-   "answer_summary": "採用後は3部門を経験するジョブローテーションを基本とし、業務の見直しを全庁的に進めるとした。介護保険事業では介護予防や高齢者の就労支援などを引き続き行うとした。",
+   "answer_summary": "市の負担額: 税金がいくら使われるのか、用地の取得費や造成費、道路整備費、上下水道整備費など具体的にどの程度市が負担するのか質問。まちづくり推進部長は、市の負担は球団が示す公募条件を基に今後算出すると答弁。 来客者数の見込み: 年間どの程度の来客者数を見込んでいるか質問。まちづくり推進部長は、中日ドラゴンズ2軍公式戦、令和7年の観客総動員数は10万307人との発表で、1試合当たり約1,700人程度、新球場は同程度の来場があると考えると答弁。 試合日以外の活用: 球場施設は毎日試合がなく試合日のみ人が集まり、それ以外は閑散とする施設であれば投資効果は限定的になる、試合日以外の活用をどのように考えているか質問。まちづくり推進部長は、野球振興だけでなく地域の共有資産として施設運営をする意向が示されており、今後球団と協議を重ね年間を通じた活用を検討していくと答弁。 交通渋滞対策: 周辺住民の生活への影響、1試合約1,700人程度の来場者が想定され交通対策は避けて通れない、試合開催時の交通渋滞などはどう考えているか質問。まちづくり推進部長は、対策は公共交通機関の利用促進、必要な駐車場の確保に加え、周辺幹線道路を管理する県に対し渋滞緩和対策について働きかけをしていくこと、また球団とも協議を重ね周辺住民の負担が軽減できるよう対策を検討していくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "神谷謙太郎",
-   "faction": "とよかわ未来",
+   "member_name": "浅井英昭",
+   "faction": "新市民クラブ",
    "topics": [
-    "異常渇水に対する対応について",
-    "上下水道事業における広域連携、官民連携について",
-    "上下水道の布設について"
+    "まちづくりに関する件",
+    "庁内DXに関する件"
    ],
-   "answer_summary": "上下水道の広域連携では準備会で一本化組織の方向性や基本方針を取りまとめること、官民連携では包括的維持管理業務への民間委託の導入を予定していること等が示された。異常渇水と布設に関する答弁の細部は抽出の乱れで確定できなかった。",
+   "answer_summary": "永和駅周辺の検討状況: これまでの検討状況を質問。まちづくり推進部長は、令和3年12月に改定した津島市都市計画マスタープランでは、永和駅北側は南の玄関として位置づけ、幹線道路やインターチェンジ、永和駅などの広域交通の利便性を生かした工業・物流拠点の形成を目指していると答弁。 日光川右岸堤防災道路と佐屋踏切の渋滞対策: 現在進めている永和駅周辺の事業として県による日光川右岸堤防災道路と佐屋踏切の渋滞対策が挙げられるが進捗状況を質問。まちづくり推進部長は、JR関西本線の南側と東名阪自動車道から日光橋までの区間の合計約6.7kmが完成しており、現在はJR関西本線区間の早期開通に向けて引き続き検討が進められていること、また現在の永和駅西側にある佐屋踏切の交通渋滞対策についてはこの防災道路等が整備されることにより軽減が図られると伺っていると答弁。 永和駅北口設置の見通し: 市民生活の利便性の向上のためには永和駅の北側改札口が必要であり、また市民も切望している、永和駅の北口設置に向けた今後の見通しを質問。まちづくり推進部長は、南の玄関構想の実現には永和駅の北口からのアクセスが必要不可欠であると認識しており、整備には愛西市や蟹江町、県の協力が必要となるので今後も継続的に協議を行い、永和駅周辺の市町と協力してまちづくりを検討していくこと、その中で永和駅の管理者であるJRとも協議し、永和駅の北口設置についても検討していきたいと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-02",
-   "member_name": "鈴木佳孝",
-   "faction": "とよかわ未来",
+   "member_name": "伊藤久夫",
+   "faction": "新市民クラブ",
    "topics": [
-    "工業団地の開発について",
-    "災害時の遺体の取り扱いについて"
+    "施政方針に関する件（防災・減災モデル都市、つしま）",
+    "津島市定住促進事業補助金に関する件"
    ],
-   "answer_summary": "白鳥地区等の工業団地開発は造成工事やインフラ整備の準備を進めている段階とした。災害時の遺体安置訓練は関係機関の役割を明確にして継続実施し、ご遺族へ早くお返しできる体制づくりに取り組むとした。",
+   "answer_summary": "日光川東西地域の交流促進: 災害時の助け合い体制づくりのため日光川の東西地域の交流を促進すべきと考えるが市の見解を質問。総合政策部長は、災害が起きたときに広域共助を実効性のあるものにするためにも平時から顔の見える関係を築いておくことは必要不可欠であり、まつりを始めとする平時の地域活動での交流、連携、協力体制の構築にもつながり、市がその関係づくりの橋渡し役となって支援していくことが必要であると答弁。 共助の位置付け: 共助を公共政策としてどう位置付け、支援、促進していくか質問。市長は、共助を支援、促進することは公助の責務であると考えていること、大規模災害時には共助の担い手も被災することが想定されるなど地域で支えあう共助には限界があり、この厳しい現実を行政が受け止めることが真の共助支援の第一歩であること、その上で「共助の支援・促進」とは地域の方が「これなら自分たちでもできる」と思えるような持続可能な環境づくりを行政が作り上げることであると答弁。 地区防災計画作成支援補助金: 内容を質問。総合政策部長は、地区防災計画を作成する自主防災組織に対し、講師謝礼や先進地視察用の旅費、地域の周知に係る印刷経費等の計画作成に要する経費の一部を補助するもので、補助上限額は1団体当たり30万円を予定していると答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
-  },
-  {
-   "session_id": "r8-02",
-   "member_name": "安間寛子",
-   "faction": "日本共産党豊川市議団",
-   "topics": [
-    "『市営住宅における管理・施工の適正性および個人情報保護の遵守に関する陳情』について",
-    "国道151号線の一宮バイパス道路建設について",
-    "県道31号東三河環状線（駅前通り）と市道前田豊川線の2車線化事業について",
-    "無電柱化事業について",
-    "物価高騰と中東危機の悪影響から市民の暮らしを守る施策について"
-   ],
-   "answer_summary": "議会だより掲載分は市営住宅陳情の項目中心で、住み替え不許可に至った経過や許可基準、シックハウス症候群の疑いを訴える健康被害相談への対応について、内容や状況をよく確認し適切な対応に努めるとした。その他4項目の答弁は議会だよりの抜粋掲載では確認できなかった。",
-   "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
-  },
-  {
-   "session_id": "r8-02",
-   "member_name": "佐々木和美",
-   "faction": "とよかわ未来",
-   "topics": [
-    "こども計画の策定について",
-    "5歳児健康診査の実施について"
-   ],
-   "answer_summary": "こども計画はこども基本法に基づき策定するもので、子育て当事者の意見集約やワークショップ等を行うとした。5歳児健診は2段階方式の採用を検討し、令和9年度の開始を目指すとした。",
-   "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
-  },
-  {
-   "session_id": "r8-02",
-   "member_name": "中村太治",
-   "faction": "とよかわ未来",
-   "topics": [
-    "地域医療の要である豊川市民病院を護る取り組みについて",
-    "ご当地ナンバープレートの活用による魅力発信や地域愛の醸成について"
-   ],
-   "answer_summary": "市民病院の令和7年度決算の赤字額は見込みより若干縮小する見通しとし、国の基準に基づく適正な繰り出しにより今後も支援していくとした。ご当地ナンバーは図柄入りプレートの導入が前提で、導入に向け検討を進めるとした。",
-   "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
-  },
-  {
-   "session_id": "r8-02",
-   "member_name": "佐藤郁恵",
-   "faction": "日本共産党豊川市議団",
-   "topics": [
-    "原油高・ナフサ不足、物価高騰の影響と対策について",
-    "おいでん祭での自衛隊ブースでの高校生の個人情報取得活動の認識と対応について",
-    "国府駅東ロータリー建設を、駅周辺開発より優先して行う考えについて"
-   ],
-   "answer_summary": "指定可燃ごみ袋は在庫が品薄の状況で問い合わせが増えており、代替品を利用可とすることについては他自治体の動向を注視しつつ検討するとした。自衛隊ブースでの個人情報取得については、利用目的の明示や本人の同意を得た上で行われることが必要との認識を示した。国府駅東ロータリーの答弁は抜粋掲載では確認できなかった。",
-   "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
-  },
-  {
-   "session_id": "r8-02",
-   "member_name": "奥澤和行",
-   "faction": "とよかわ未来",
-   "topics": [
-    "本市の公共交通について"
-   ],
-   "answer_summary": "コミバスの増便は車両と運転手の確保や経費の増加から難しい状況とし、利用状況やアンケート結果、人口カバー率等を総合的に踏まえて判断するとした。デマンド型交通や「おためしカー」実証実験の結果、自動運転バスの実証実験の予定にも触れた。",
-   "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
-  },
-  {
-   "session_id": "r8-02",
-   "member_name": "八木月子",
-   "faction": "清廉の会",
-   "topics": [
-    "豊川産花きの更なる活用とPRについて"
-   ],
-   "answer_summary": "とよかわバラは婚姻届を提出した50組に花束を贈る事業や各種イベントでの配布、セレモニー等で積極的に活用しており、今後もブランド化の普及啓発などPRを継続していくとした。",
-   "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
-  },
-  {
-   "session_id": "r8-02",
-   "member_name": "野本逸郎",
-   "faction": "とよかわ未来",
-   "topics": [
-    "担い手三法について"
-   ],
-   "answer_summary": "建設資材が納入不能となった場合の工事の一時中止や契約変更、必要経費の計上等について対応を示した。熱中症対策では仮設の冷房設備等の費用を共通仮設費に計上する助成の内容等を説明し、担い手確保に向けた処遇改善や働き方改革に努めるとした。",
-   "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/218-7-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/080722gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "北澤伸道",
-   "faction": "とよかわ未来",
+   "member_name": "清水基史",
+   "faction": "新市民クラブ",
    "topics": [
-    "こども性暴力防止法（日本版DBS）への本市の対応について"
+    "いじめ対策について"
    ],
-   "answer_summary": "令和8年12月25日施行に向け、学校・保育所等への周知、従事者向け研修の実施、相談窓口の設置や対応ルールの策定など、市の取組を進めるとした。",
+   "answer_summary": "いじめ認知件数・不登校件数の推移: 市の直近3年間の推移を質問。教育委員会事務局長は、いじめの認知件数は令和5年度は小学校79件、中学校28件の合計107件、6年度は小学校90件、中学校44件、合計134件、7年度は小学校67件、中学校41件、合計108件、不登校児童・生徒は5年度は小学校83人、中学校121人の合計204人、6年度は小学校69人、中学校122人、合計191人、7年度は小学校79人、中学校107人、合計186人と答弁。 寝屋川モデルの評価: 教育委員会だけに依存しない市長部局が直接関与する仕組み、寝屋川モデルをどのように評価されているのか、また今後いじめ対策にどのように向き合っていくのか教育長の見解を質問。教育長は、いじめ対策はスピード感のある対応と当事者間の話合いをよく聞き、正しく理解し判断することが肝要と考える、と答弁。 市長部局と教育委員会が併走する組織体制: いじめはこどもの心だけでなくその貴い命を奪いかねない絶対に見逃してはならない重大な問題であり、いじめを教育問題だけでなくこどもの命に関わる人権問題として捉え、市長部局が教育委員会と併走してチェックする組織体制の構築について市長の決意を質問。市長は、こどもの命を守ることは非常に大切であると認識しており、提案の先進的な取組はその手法の一つとして参考にすると答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "井川郁恵",
-   "faction": "公明党市議団",
+   "member_name": "森口達也",
+   "faction": "公明党つしま",
    "topics": [
-    "本市の高齢化対策について"
+    "一般会計に関する件"
    ],
-   "answer_summary": "高齢者増加が介護給付費や市財政に与える影響を認識し、介護認定審査会の回数を増やし事務補助を担う会計年度任用職員を増員するなど認定の迅速化に取り組むとした。フレイル状態の高齢者への予防事業を展開し、自立した生活の維持・回復を図るとした。",
+   "answer_summary": "国民健康保険特別会計への繰出金: 令和5年度からの3年間の推移を質問。福祉部長は、令和5年度は約4億9,900万円、6年度は約5億9,300万円、7年度は約6億4,000万円と答弁。 介護保険特別会計への繰出金: 令和5年度からの3年間の推移を質問。福祉部長は、令和5年度は約8億7,000万円、6年度は約8億2,900万円、7年度は約8億7,500万円と答弁。 後期高齢者医療特別会計への繰出金: 令和5年度からの3年間の推移を質問。福祉部長は、令和5年度は約9億1,000万円、6年度は約10億3,400万円、7年度は約10億9,000万円と答弁。 市民病院への繰出金: 過去3年間の推移を質問。市民病院事務局長は、令和5年度は約14億9,900万円、6年度は約14億7,800万円、7年度は約15億1,500万円と答弁。 財政調整基金残高: 令和5年度から過去3年間の残高の推移を質問。総務部長は、令和5年度は約47億300万円、6年度は約40億3,700万円、7年度は約36億300万円と答弁。現時点での残高については、令和8年度当初予算および6月補正予算で約21億円取り崩すこととしており残高は約15億円となるが、前年度繰越金等により相当の水準を決算で維持できる見込みと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "深谷崇允",
-   "faction": "とよかわ未来",
+   "member_name": "中川喜文",
+   "faction": "新市民クラブ",
    "topics": [
-    "御馬地区海岸の環境保全について",
-    "御津緑地の利活用について"
+    "盛土規制法及び開発許可の権限移譲に関する件"
    ],
-   "answer_summary": "御馬地区海岸は年1回の草刈りと定期的な漂流ごみの回収で対応できているとした。御津緑地は地域活性化につなげるよう利用促進に取り組み、可搬式ゴール等の備品購入は利用者の要望・ニーズを把握して判断するとした。",
+   "answer_summary": "開発許可制度の概要: 都市計画法における開発許可制度の概要を質問。まちづくり推進部長は、無秩序な市街化を防ぎ、安全で良好な市街地環境を確保するための制度であると答弁。 開発による雨水流出増への見解: 開発によって農地などが工場や店舗、駐車場などへ変われれば、それまで土に浸透していた雨水が舗装された地面から道路や水路へ流れるようになる、特に津島市は平たんな地形であり水害への備えという観点からも開発に伴う雨水への影響をしっかりと考えていく必要がある、開発許可の際このような雨水流出量の増加についての見解を質問。まちづくり推進部長は、大規模な開発行為に当たっては都市計画法に基づく技術基準により土地利用の状況等を踏まえて計画雨水量を算定し、開発区域及びその周辺地域に溢水等の被害が生じないよう排水施設の配置や放流先の流下能力などを確認していると答弁。 市独自の確認項目・指導基準の提案: 1つの土地を盛土によって高くすることで雨水が周辺の低い土地へ流れて近隣住宅や農地の水害リスクを高めるということも可能性として懸念される、そういった地理的状況を踏まえ周辺への雨水対策や排水対策などについて市独自の確認項目や指導基準を設けてはどうかと質問。まちづくり推進部長は、今後関係部署及び関係機関と連携し、必要性や実効性を含め他市の状況も参考に対処していくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "中村浩之",
-   "faction": "一人会派（東風会）",
+   "member_name": "浦上文顕",
+   "faction": "市民・維新・政治参加クラブ",
    "topics": [
-    "豊川市が設置する入浴施設の利用ルールについて"
+    "有事の市民保護対策の件",
+    "津島市制施行80周年の件"
    ],
-   "answer_summary": "入れ墨・タトゥーがある人の入浴を制限する看板について差別的だとの声があることを認識しているが、現時点で利用ルールを変更する考えはないとしつつ、時代の変化や近隣市町の状況等を見据えていくとした。",
+   "answer_summary": "緊急一時避難施設: 弾道ミサイル飛来時などの市内の緊急一時避難施設は何カ所あるか質問。総合政策部長は、文化会館、錬成館など31カ所が指定されており、また小・中学校の校舎の指定について教育委員会などと調整を進めていると答弁。 地下シェルター: 弾道ミサイルなどの攻撃に対処する地下シェルターは市内にあるか質問。総合政策部長は、地下シェルターはないが、市立図書館と文化会館の地下駐車場を緊急一時避難施設として指定できるよう施設所管課などと調整を進めていると答弁。 住民避難訓練: 令和7年度に全国33カ所で弾道ミサイルを想定した住民避難訓練が行われたが市では予定はないのか質問。総合政策部長は、弾道ミサイルを想定した住民避難訓練を実施する予定はないが、自然災害に備えた避難行動訓練を日頃から実施しており、それが円滑な避難行動にもつながるものと認識していると答弁。 今後の有事への取組・方針: 市としてどう考えているか質問。総合政策部長は、津島市国民保護計画に基づき、有事の際に警報や避難に関する情報が迅速かつ確実に市民に届くよう情報伝達体制の維持、強化に努めていくこと、また緊急事態に対応できる危機管理体制の充実に取り組むと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "倉橋英樹",
-   "faction": "清廉の会",
+   "member_name": "安井英和",
+   "faction": "新市民クラブ",
    "topics": [
-    "スポットワーク事業の導入について",
-    "豊川海軍工廠被爆の歴史認識及び教訓について"
+    "津島市の財政状況と次世代への投資の件",
+    "税収基盤強化策について",
+    "教育費の拡充について"
    ],
-   "answer_summary": "スポットワークは現時点で市行政に導入する考えはないが、他市の取組や民間サービスの利用状況等を注視していくとした。海軍工廠の項目の答弁は議会だよりの抜粋掲載では確認できなかった。",
+   "answer_summary": "財政状況改善の具体策: 経常収支比率など財政状況の改善に向けた具体策を質問。総務部長は、今年度から令和12年度の5年間を期間とする「津島市行財政改革プラン2026」に沿って、民間活力の更なる活用等による財源の確保、事務の効率化などに取り組み、収入の確保、支出の抑制などを進めると答弁。 民生費増大への構造的対策: 質問に対し福祉部長は、社会保障関係経費の増加に対応していくためには必要な福祉サービスを適切に提供するとともに、課題の早期把握や重度化防止などに取り組むことが重要であると認識しており、扶助費を含む社会保障関係経費の適正化につなげると答弁。 次世代投資の優先順位: 教育環境の充実など次世代への投資領域をどのように優先順位づけるか質問。総務部長は、教育環境の充実、子育て支援、まちづくり、デジタル化、防災など次世代に対しての投資は重点施策の中でも特に必要と考え、積極的に力を注いでいくと答弁。 市民生活予算と将来投資の両立: 市民生活を支える予算と教育やインフラ整備など将来の津島市をつくるための投資を今後どのような考え方で両立させていくか質問。市長は、市民生活を支える予算も将来のための投資もどちらも必要であり、行財政改革に不断に取り組み、限られた財源を必要な施策に効果的に投資、投入することで市の持続性の確保と未来への投資を両立していくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "中村太治",
-   "faction": "とよかわ未来",
+   "member_name": "那須幸子",
+   "faction": "公明党つしま",
    "topics": [
-    "第7次総合計画における『子ども・若者』施策の具体化と応援策について"
+    "高齢者支援・認知症施策に関する件"
    ],
-   "answer_summary": "児童発達支援事業所に通う児童の給食費支援は東三河4市の状況等を踏まえ検討するとし、奨学金返還支援の拡充や不妊治療の保険適用外部分への支援拡充も検討するとした。地域の伝統行事等は文化財審議会の意見を踏まえ指定の必要性を検討するとした。",
+   "answer_summary": "高齢者世帯アンケートの認知症課題: 本市で高齢者のいる世帯を対象に行ったアンケートにおいて認知症に関する課題を質問。福祉部長は、相談窓口や施策を知らない方が多く認知症への対応が最も多いこと、介護者の不安、負担について軽減できる支援の必要性、在宅介護の難しさを把握したと答弁。 ユマニチュードの活用提案: 尊厳ある暮らしを守るためには認知症の方に対する適切な接し方を身につけることが重要であり、効果的な技法として近年ユマニチュードが注目されている（フランス発祥の認知症ケア技法で人間らしさを取り戻すという意味の造語、見る・話す・触れる・立つという4つの柱を用いて相手に伝わる形で行うケア）、本市においてもユマニチュードを活用したケアの普及に取り組んではどうかと質問。福祉部長は、ユマニチュードの考え方は認知症サポーター養成講座や捜索模擬訓練において接し方の基本として周知しており、今後も誰もが認知症への理解を深め適切に対応できるよう普及啓発に取り組んでいくと答弁。 認知症ヘルプマークの活用: 認知症ヘルプマークは令和6年に大府市が作成したもので、提案したのは認知症の父を鉄道事故で亡くした男性、認知症の方の一人歩きは気づかれにくく声をかけづらい課題がある、周囲の支援を受けやすいように作成された認知症ヘルプマークの活用について見解を質問。福祉部長は、周囲の理解や配慮につながる一方で本人の意思やプライバシーへの配慮、既存のヘルプマークとの整理などの課題もあり、必要性や有効性など研究していくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "奥澤和行",
-   "faction": "とよかわ未来",
+   "member_name": "太田幸江",
+   "faction": null,
    "topics": [
-    "町内会運営について"
+    "防災に関する件"
    ],
-   "answer_summary": "町内会加入率は令和8年度64.65％で、50％を下回る町内会もあることから加入率低下と役員の負担増加を課題と捉え、依頼事項の削減や簡素化、ICT活用による運営の省力化に取り組むとした。地区集会施設の空調設備が猛暑の中で故障した場合の緊急対応については、補助対象となる事業計画の申し出が前年度からある場合等の対応を示した。",
+   "answer_summary": "避難所取組指針・ガイドライン改定への対応: 内閣府は自治体向けの避難所に関する取組指針・ガイドラインの改定を公表した、当市はこれを受けてどうするのか質問。総合政策部長は、国の避難生活における良好な生活環境の確保に向けた取組指針の改定や在宅・車中泊避難者に対する支援の必要性を踏まえ、当市避難所運営マニュアルの改定に向けて検討を行っており、新しいマニュアルではこれまでの避難所という場所に対する支援から避難者という人の支援に着目した内容とする予定をしていると答弁。 小・中学校体育館へのエアコン設置: 当市の全ての小・中学校の体育館は災害時の指定避難所となっている、体育館にエアコンを設置すべきと思うが質問。市長は、本市では既に令和4年度に小・中学校の体育館や武道場にスポットエアコンを設置しており、空調設備設置率は100％であると答弁。 空調設備設置率100％の実態: 空調設備設置率は100％となっているがその数字と実態が合っているのか大変問題がある、真夏の災害は全国どこでも起こり得る、スポットエアコンで市民の命が守れるか甚だ疑問である、エアコン設置を決断すべきと思うがどうかと質問。市長は、スポットエアコンは必要な場所へ移動させ避難者が集まる場所や高齢者、乳幼児などの要配慮者の周辺を重点的に冷やすことができるという利点があり、災害時にはスポットエアコンの効果的な配置に加えて避難者の健康状態の把握、水分補給、換気、休養場所の確保などを組合せて熱中症や災害関連死の防止に努めていくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "松井俊満",
-   "faction": "とよかわ未来",
+   "member_name": "垣見啓之",
+   "faction": "新市民クラブ",
    "topics": [
-    "本市の地域経営を支えるNPO法人等の中間支援機能の強化について"
+    "部活動の地域展開に関して"
    ],
-   "answer_summary": "中間支援機能の全体像を把握する部署が必要との考えを示し、行政と地域の役割分担のもと、分野を横断して人や組織をつなぐコーディネートの仕組みの整備を進め、機能を充実させていくとした。",
+   "answer_summary": "部活動の教育的意義: 学習指導要領において部活動は教育の一環とされているがその教育的意義を質問。教育委員会事務局長は、体力や技能の向上を図る以外に生徒同士や生徒と教師などの人間関係の構築を図り、学習意欲の向上や自己肯定感、責任感、連帯感の涵養に資するなど、学校という環境下における生徒の自主的・多様な学びの場を有していると答弁。 学校以外の主体に委ねることへの考え: 学校教育の一環である部活動を学校以外の主体に委ねることについてどのように考えるか質問。教育委員会事務局長は、部活動の教育的意義を否定するものではなく、むしろその意義を将来にわたって維持するためであると答弁。 市として決定していること: 地域展開を進めるにあたり現在市として決定していることは何か質問。教育委員会事務局長は、部活動指導員の募集・研修、派遣をすること、そして今後は学校単独で実施する部活動、複数校が合同で行う部活動、外部の団体に任せる部活動に分類していくと答弁。 教育長の所感と今後の意向: 長年教員として現場を見聞きしてきた当時の状況と現在の状況をどう感じているか、また今後についての考えを質問。教育長は、自分が教員になった昭和56年は校内暴力や対教師暴力が横行していた、部活動は学校生活をメリハリのある規則正しいものにし生徒指導においても大切な活動であった、強い指導もあったが教科の学習以上にこどもたちの心に残り人生に大きな影響を与えるものだった、令和10年4月には教職員のみによる休日部活動は廃止し地域展開を進めたいと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "星川博文",
-   "faction": "とよかわ未来",
+   "member_name": "西山良夫",
+   "faction": "新市民クラブ",
    "topics": [
-    "道路交通法等改正による本市の交通安全施策について"
+    "市の下水道事業に関する件"
    ],
-   "answer_summary": "自転車への青切符適用開始後の交付状況や、ヘルメット着用促進事業の利用状況、損害賠償責任保険の加入状況等を示した。生活道路の法定速度引き下げに伴う交通安全対策として、停止線の書き直しや速度抑制のための区画線設置、交通安全ポールの設置などを進めるとした。",
+   "answer_summary": "津島駅周辺の道路冠水と排水機能強化: 津島駅周辺では道路冠水被害が発生した、排水機能の強化、水害被害軽減に向けて下水道整備事業をどう進めるか質問。上下水道部長は、津島駅周辺の浸水被害軽減に関し2つ課題があるとして、①当市の下水道管や雨水ポンプ能力は昭和53年に設定した降雨データを基に1時間当たり56mmの基準にて設計されており、昭和55年に計画した下水道本管や本管の排水能力に対応する雨水ポンプが未整備な状態である、これまで整備していなかった新開第6汚水管線の本管について降雨強度の見直しを行い現在概略設計を行っている、②河川と下水道、排水路などによる総合的な流域治水への転換であり、現在雨水管理総合計画の策定を進め雨水対策を実施していく、と答弁。 雨水対策への市長の決意: 未来に向けて当市として雨水対策をどう進めていくか市長の決意を質問。市長は、雨水対策は市民が安心で快適に暮らすためまさに根幹となるインフラであり、まちづくりと雨水対策を一体的に進めていきたいと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "加藤典子",
-   "faction": "とよかわ未来",
+   "member_name": "浅井英昭",
+   "faction": "新市民クラブ",
    "topics": [
-    "本市における情報発信等について"
+    "市民病院の現状と経営改善に関する件"
    ],
-   "answer_summary": "市公式LINEで利用できる「みちログ」等のアプリやオンライン申請の対象手続きの状況を示し、母子健康手帳のデジタル化は国の検討を踏まえつつ進めるとした。災害時の情報発信は緊急性や重要性を考慮し、必要な情報を精査して発信しているとした。",
+   "answer_summary": "令和7年度決算: 市民病院事業会計の令和7年度決算について医業収益、医業費用、経常収支、年度末の現金預金残高はそれぞれいくらか質問。市民病院事務局長は、医業収益は約81億3,200万円、医業費用は約93億5,700万円、経常収支は約5億1,400万円の経常損失で、年度末の現金預金残高は約1億4,400万円であったと答弁。 病床稼働率: 令和7年度の市民病院全体の病床稼働率は何％か質問。市民病院事務局長は、令和7年度の病床稼働率は病院全体では73.1％で、入院患者数の減少により6年度から1.6ポイント減少したと答弁。 経営支援業務委託で指摘された特殊要因: 市民病院事業経営支援等業務委託で示された改善策で指摘された市民病院の特殊な要因とは何か質問。総務部長は、財政規模から見た繰出金の額と患者の地域構成が市民病院の特殊な要因であると答弁。改善策で市の人口や財政規模と現在の市民病院の規模について特殊な要因からどのような見解なのかとの質問には、市民病院は市の人口と財政規模に対し規模が過大で、持続可能な病院機能、規模、運営形態の検討が必要との見解であったと答弁。 経営改善の提案: 市民病院の経営改善に当たって講じるべき方策はどのようなことが提案されたのか質問。総務部長は、3つの提案があり、1つ目は近隣の愛西市との共同運営、2つ目は経営形態を地方公営企業法の全部適用に変更、3つ目は病床の適正化であったと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "安間寛子",
-   "faction": "日本共産党豊川市議団",
+   "member_name": "野口航希",
+   "faction": "市民・維新・政治参加クラブ",
    "topics": [
-    "豊川霞堤地区浸水被害軽減対策について",
-    "関連死を防ぐ国際基準『スフィア基準』に基づく避難所整備について",
-    "『とよかわ元気応援券』は紙での発行を",
-    "前田豊川線の無電柱化は撤回を",
-    "国道151号一宮バイパスについて",
-    "地域福祉活動推進委員会への助成基準の見直しに伴う、持続可能な活動支援について"
+    "子ども支援の件"
    ],
-   "answer_summary": "議会だより掲載分は元気応援券と一宮バイパスの項目中心で、スマホ等を持たない市民が応援券を受け取れない制度設計は不公平・不公正との指摘に対し、デジタル設計についておおむね理解をいただいていると認識しているとした。一宮バイパスについては地元説明会を今後開催する方針で、県に要望していくとした。その他4項目の答弁は抜粋掲載では確認できなかった。",
+   "answer_summary": "夏休みのこどもの居場所づくり事業の利用状況: 質問に対しこども健康部長は、市内4小学校と中央児童館の計5カ所で実施し、定員237人に対し281人の申込みがあり、調整の上256人を受け入れた、利用できなかった児童は25人で、そのうち5・6年生が15人だったと答弁。 居場所づくり事業の拡大: 拡大できないか質問。こども健康部長は、期間限定の事業であるためこどもの見守りに従事するスタッフの確保に毎回苦慮しており、スタッフの確保が課題となっていると答弁。 休止中の総合プール: 今後どのようにするのか質問。教育委員会事務局長は、屋外プールは廃止し屋内プールに機能を集約すること、市民利用や学校プール事業への活用、民間連携も含め検討していくと答弁。 こどもの意見反映: こどもの意見を市政に反映するためどのような取組を行っているのか質問。こども健康部長は、津島市子ども条例に基づき、こどもが主体的に参加し意見を表明できるよう取り組んでいると答弁。 「こどもが喜ぶなら、つしま」: 「子育てするなら、つしま」から一歩進め「こどもが喜ぶなら、つしま」を目指してはどうかと質問。市長は、祭りやプログラミング大会、こども記者プロジェクトなど、こども自身が参加しワクワクできる体験活動を実施しており、今後もこどもたちが健やかに育ち、幸せに暮らすことができる「こどもが喜ぶなら、つしま」を目指していくと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "佐藤郁恵",
-   "faction": "日本共産党豊川市議団",
+   "member_name": "長屋大和",
+   "faction": null,
    "topics": [
-    "放課後児童クラブの子どもの権利条約を生かした質の向上と、指導員の常勤・複数配置等について",
-    "東三河地域の上下水道の一本化についての考え方について",
-    "小中一貫校の考え方について"
+    "令和7年度決算について"
    ],
-   "answer_summary": "子どもは人権の主体であり意見を尊重し参加することが保障されるべきとの認識を示し、児童クラブでの行き過ぎた指導については是正したとした。上下水道の一本化は西三河地域と東三河地域一体での組織設立を視野に検討を進める考えが示され、選択肢が増えたとの認識を示した。小中一貫校の項目の答弁は抜粋掲載では確認できなかった。",
+   "answer_summary": "財政調整基金残高: 市の貯金は前年度と比較してどうなったか質問。総務部長は、令和7年度末で財政調整基金残高は約36億円、6年度末は約40億円で約4億円の減額と答弁。 市債残高: 市の借金残高は前年度と比較してどうか質問。総務部長は、市債残高は約173億8,000万円、6年度末は約169億3,000万円、約4億5,000万円の増加と答弁。 組織改編での職員配置・人件費の変化: 質問に対し総合政策部長は、令和7年度末の職員数は前年度末と比較し3人増、人件費も増加したと答弁。 組織改編での業務効率の変化: 決算上変化があったか質問。総合政策部長は、効果を測定する具体的な指標は設定していないと答弁。職員数が3人増、人件費も1億円以上増加し、組織に対して人的、財政的な資源を投資している、効果を測る具体的な指標を設定していないが将来にわたり組織改正が成功かあるいは別の組織体のほうがより効率的だったか客観的に比較することが難しくなる、人件費が増え投入したコストに対してどのような成果があったか検証する仕組みは必要、機構改革による効果を客観的に検証するため事業の進捗、市民サービスの利用状況、事業の処理期間など成果の指標を設定する考えはあるかとの質問には、総合政策部長は具体的な成果指標を設定する考えはないと答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-03",
-   "member_name": "八木月子",
-   "faction": "清廉の会",
+   "member_name": "伊藤久夫",
+   "faction": "新市民クラブ",
    "topics": [
-    "豊川市における男女共同参画について"
+    "頼れる身寄りのない高齢者等への支援について"
    ],
-   "answer_summary": "男女共同参画に関する条例等の認知度が低いことを踏まえ、情報誌「ゆい」の配布先の拡大や出前講座の案内、講演会等の充実を図るとした。DV防止に向けた啓発や相談窓口の周知を今後も実施していくとした。",
+   "answer_summary": "支援範囲と制度の狭間: 社会福祉法の改正を踏まえ、頼れる身寄りのない高齢者等の方々をどこまで支援できるか、現在の制度では対応できない「制度の狭間」の課題をどのように認識しているか質問。福祉部長は、身元保証、入院・入所時の対応、金銭管理、死後事務などは本人との契約により専門職や民間事業者が担っている部分であり、そこへの「つなぎ」が重要と認識していると答弁。 終活支援の仕組み構築: 関係機関等と連携し、本人が元気なうちから将来の生活や死後について考え意思表示できる「終活支援」の仕組みを構築する考えはないか質問。福祉部長は、元気なうちから将来の生活や死後について考え意思を示しておくことは重要と認識しており、社会福祉協議会や専門機関等と連携し、既存の相談支援やエンディングノート等を活用しながら情報提供や相談対応を進めていくと答弁。 令和9年度の調査・準備予算: 令和10年度以降の本格的な事業実施を見据え、地域福祉の視点に立って9年度に調査・準備・体制づくりを行うための予算を当初予算に計上する考えを質問。市長は、身寄りのない高齢者等への支援や災害時の福祉支援は社会福祉協議会をはじめとする関係機関との連携が重要であり、令和10年度の本格実施を見据え9年度から制度の整理、支援ニーズや地域支援の把握、関係機関との役割分担、支援手順の検討等の準備を進める、追加的な経費が必要となる事業については予算計上すると答弁。",
    "notice_only": false,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/219-9-13.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/gikaidayori/r8gikaidayori.files/081021gikaidayori.pdf"
   },
   {
    "session_id": "r8-04",
-   "member_name": "北澤伸道",
-   "faction": "とよかわ未来",
+   "member_name": "清水基史",
+   "faction": "新市民クラブ",
    "topics": [
-    "上下水道の広域連携について"
+    "防災減災対策の強化について",
+    "地域コミュニティが抱える担い手不足について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "倉橋英樹",
-   "faction": "清廉の会",
+   "member_name": "森口達也",
+   "faction": "公明党つしま",
    "topics": [
-    "コンパクトシティ政策とマンション管理適正化推進計画について"
+    "市民病院事業に関する件",
+    "介護保険特別会計に関する件"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "松下和司",
-   "faction": "とよかわ未来",
+   "member_name": "野口航希",
+   "faction": "市民・維新・政治参加クラブ",
    "topics": [
-    "農地の保全と有効活用について"
+    "職員の人事異動制度の件",
+    "大規模災害時の地域防災体制の件",
+    "妊娠期における医療費負担の軽減の件"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "松井俊満",
-   "faction": "とよかわ未来",
+   "member_name": "安井英和",
+   "faction": "新市民クラブ",
    "topics": [
-    "本市の行政経営の効率化について"
+    "駅周辺の住宅供給による人口増加策の件"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "柴田訓成",
-   "faction": "公明党市議団",
+   "member_name": "中川喜文",
+   "faction": "新市民クラブ",
    "topics": [
-    "地区市民館及び防犯灯の維持管理について"
+    "歴史・文化を活かしたまちづくりと市の将来像に関する件"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "林正子",
-   "faction": "一人会派（いのちの党豊川）",
+   "member_name": "太田幸江",
+   "faction": null,
    "topics": [
-    "安全保障と自治体行政について",
-    "困難な問題を抱える女性への支援について"
+    "国民健康保険に関する件",
+    "加齢性難聴の早期発見と補聴器購入助成に関する件",
+    "まちづくりに関する件"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "遠山剛",
-   "faction": "一人会派（えがおになれる会）",
+   "member_name": "那須幸子",
+   "faction": "公明党つしま",
    "topics": [
-    "人口減少時代における関係人口の創出と市内企業の魅力発信について"
+    "防災対策に関する件",
+    "こども・子育て支援施策に関する件"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "中村太治",
-   "faction": "とよかわ未来",
+   "member_name": "浅井英昭",
+   "faction": "新市民クラブ",
    "topics": [
-    "市役所業務における生成AIの活用と今後の展望について"
+    "津島市公式LINE等デジタルの活用に関する件"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "加藤典子",
-   "faction": "とよかわ未来",
+   "member_name": "長屋大和",
+   "faction": null,
    "topics": [
-    "本市職員のワークライフバランスについて",
-    "高齢者の障害者控除対象者認定について"
+    "今後の市民サービスについて"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "神谷謙太郎",
-   "faction": "とよかわ未来",
+   "member_name": "井桁亮",
+   "faction": null,
    "topics": [
-    "本市における放課後児童健全育成事業の現状と今後の運営方針について",
-    "町内会をはじめとする地域活動団体の持続可能な活動に向けた市との関わりについて"
+    "指定管理制度の適正運用",
+    "市議の政治倫理",
+    "市長の公選法違反疑惑について",
+    "人事管理について",
+    "市内のヤードについて",
+    "北コミュニティーへの補助金について",
+    "選挙妨害について",
+    "言論弾圧について",
+    "入札制度について",
+    "市長公約",
+    "インフラ整備について",
+    "図書館運営について",
+    "情報開示訴訟について",
+    "副市長のモラルについて",
+    "市補助金不正使用"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   },
   {
    "session_id": "r8-04",
-   "member_name": "奥澤和行",
-   "faction": "とよかわ未来",
+   "member_name": "伊藤久夫",
+   "faction": "新市民クラブ",
    "topics": [
-    "建設業の現状と今後の展望について",
-    "民間住宅の建築について"
+    "災害時の避難所について",
+    "雨水管理総合計画について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
-  },
-  {
-   "session_id": "r8-04",
-   "member_name": "安間寛子",
-   "faction": "日本共産党豊川市議団",
-   "topics": [
-    "豊川市民病院並びに地域医療の充実について",
-    "国民健康保険料と後期高齢者医療保険料の引き下げについて",
-    "小中学校体育館のエアコン設置と体育館の雨漏りなど改修について",
-    "国道151号一宮バイパス建設について",
-    "豊川稲荷周辺整備および市道前田豊川線無電柱化事業の妥当性と優先順位について",
-    "小中学校不登校児童生徒に寄り添う施策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
-  },
-  {
-   "session_id": "r8-04",
-   "member_name": "佐藤郁恵",
-   "faction": "日本共産党豊川市議団",
-   "topics": [
-    "『住まいは人権』だれもが安心して地域で住み続けられる対策について",
-    "いわゆる『ごみ屋敷』対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
-  },
-  {
-   "session_id": "r8-04",
-   "member_name": "野本逸郎",
-   "faction": "とよかわ未来",
-   "topics": [
-    "災害対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/51/r8-4-ippanshitsumon.pdf"
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/honkaigiannai/r8_2teireishitsumon.html"
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "林正子",
+   "name": "西山良夫",
    "role": null,
-   "faction": "一人会派（いのちの党豊川）",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 2,
-   "name": "遠山剛",
-   "role": null,
-   "faction": "一人会派（えがおになれる会）",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "name": "宇藤久子",
+   "role": "議長",
+   "faction": "市民・維新・政治参加クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 3,
-   "name": "深谷崇允",
+   "name": "加藤哲司",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 4,
-   "name": "中村太治",
+   "name": "森口達也",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "公明党つしま",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 5,
-   "name": "鈴木佳孝",
+   "name": "太田幸江",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": null,
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 6,
-   "name": "北澤伸道",
+   "name": "垣見啓之",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 7,
-   "name": "松井俊満",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "name": "服部哲也",
+   "role": "副議長",
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 8,
-   "name": "松下和司",
+   "name": "伊藤久夫",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 9,
-   "name": "八木月子",
+   "name": "井桁亮",
    "role": null,
-   "faction": "清廉の会",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": null,
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 10,
-   "name": "倉橋英樹",
+   "name": "浅井英昭",
    "role": null,
-   "faction": "清廉の会",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 11,
-   "name": "中村浩之",
+   "name": "中川喜文",
    "role": null,
-   "faction": "一人会派（東風会）",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 12,
-   "name": "柴田訓成",
+   "name": "長屋大和",
    "role": null,
-   "faction": "公明党市議団",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": null,
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 13,
-   "name": "加藤典子",
+   "name": "那須幸子",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "公明党つしま",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 14,
-   "name": "木本朗善",
+   "name": "浦上文顕",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "市民・維新・政治参加クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 15,
-   "name": "佐々木和美",
+   "name": "安井英和",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 16,
-   "name": "奥澤和行",
+   "name": "清水基史",
    "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "新市民クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   },
   {
    "seat_number": 17,
-   "name": "安間寛子",
+   "name": "野口航希",
    "role": null,
-   "faction": "日本共産党豊川市議団",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 18,
-   "name": "佐藤郁恵",
-   "role": null,
-   "faction": "日本共産党豊川市議団",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 19,
-   "name": "中川雅之",
-   "role": "副議長",
-   "faction": "公明党市議団",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 20,
-   "name": "井川郁恵",
-   "role": null,
-   "faction": "公明党市議団",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 21,
-   "name": "神谷謙太郎",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 22,
-   "name": "星川博文",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 23,
-   "name": "早川喬俊",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 24,
-   "name": "堀内重佳",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 25,
-   "name": "柴田輝明",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 26,
-   "name": "野本逸郎",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 27,
-   "name": "山本和美",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 28,
-   "name": "冨田潤",
-   "role": "議長",
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 29,
-   "name": "中村直巳",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
-  },
-  {
-   "seat_number": 30,
-   "name": "今泉淳乙",
-   "role": null,
-   "faction": "とよかわ未来",
-   "source_url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_1/15957.html"
+   "faction": "市民・維新・政治参加クラブ",
+   "source_url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
   }
  ]
 }
