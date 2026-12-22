@@ -12,3 +12,5 @@
 - デプロイキーは岩沼市版専用鍵（~/.ssh/id_ed25519_iwanuma）を使う。他の自治体版の鍵とは別。
 
 - Neon連携後に再デプロイし、ビルド時のseed投入を確認すること。
+
+- 2026-12-22 Neon公式連携（Singapore）接続後、再デプロイしてデータ投入を確認する。公開URLは https://mirai-gikai-iwanuma-miyagi.vercel.app/ （通常URLは別運営者のサイト）。
