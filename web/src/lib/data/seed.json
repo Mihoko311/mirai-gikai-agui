@@ -1,1491 +1,1560 @@
 {
- "sessions": [
-  {
-   "id": "r8-2-jun",
-   "name": "令和8年第2回定例会（6月）",
-   "kind": "定例会",
-   "starts_on": "2026-06-02",
-   "ends_on": "2026-06-05",
-   "status": "held",
-   "summary": "6月2日から5日まで。請願4件を委員会へ付託し（閉会中継続審査、審査期限は9月定例会）、報告2件、議案第29〜46号、諮問第2〜6号を審議。議案第32〜38号は起立全員で原案可決。一般質問は9人・20件。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "sort_order": 1
-  },
-  {
-   "id": "r8-3-sep",
-   "name": "令和8年第3回定例会（9月）",
-   "kind": "定例会",
-   "starts_on": "2026-09-01",
-   "ends_on": "2026-09-15",
-   "status": "held",
-   "summary": "9月1日から15日まで。議案第47〜63号（令和7年度決算認定8件含む）と議員提案の意見書2件は賛成13・反対0。6月に付託された請願は、第2号が採択（賛成13・反対0）、第1号が不採択（賛成1・反対12）、第3号が不採択（賛成2・反対11）と意見が分かれた。諮問第7〜10号は適任と答申。一般質問は9人。報告・陳情・請願第4号の結果は公式資料で確認できていない。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 2
-  },
-  {
-   "id": "r8-4-dec",
-   "name": "令和8年第4回定例会（12月）",
-   "kind": "定例会",
-   "starts_on": "2026-12-01",
-   "ends_on": null,
-   "status": "held",
-   "summary": "一般質問は12月1日から4日まで9人・21件が通告された。議案一覧・審議結果・会議録・議会だよりの12月分は2026年12月22日時点で公式資料を確認できていないため、議案は未掲載、一般質問は通告段階として掲載している。一般会計補正予算への修正動議は報道のみで公式記録未確認のため掲載していない。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 3
-  },
-  {
-   "id": "r9-1-mar",
-   "name": "令和9年第1回定例会（3月）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "summary": "開催予定。日程・議案等は公式サイトで未公表（2026年12月22日時点）。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 4
-  }
- ],
- "bills": [
-  {
-   "id": "matsushima-r8-2-jun-01",
-   "session_id": "r8-2-jun",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
-   "result": "教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "matsushima-r8-2-jun-02",
-   "session_id": "r8-2-jun",
-   "number_label": "請願第2号",
-   "kind": "請願",
-   "title": "国民健康保険財政への定率国庫負担の増額を求める請願",
-   "result": "教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "matsushima-r8-2-jun-03",
-   "session_id": "r8-2-jun",
-   "number_label": "請願第3号",
-   "kind": "請願",
-   "title": "子ども・子育て支援金制度の創設に伴う支援納金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願",
-   "result": "教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "matsushima-r8-2-jun-04",
-   "session_id": "r8-2-jun",
-   "number_label": "請願第4号",
-   "kind": "請願",
-   "title": "松島町議会議員定数削減に関する請願について",
-   "result": "議会運営委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "matsushima-r8-2-jun-05",
-   "session_id": "r8-2-jun",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "令和7年度松島町一般会計繰越明許費繰越計算書",
-   "result": "報告",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "matsushima-r8-2-jun-06",
-   "session_id": "r8-2-jun",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度松島町一般会計事故繰越し繰越計算書",
-   "result": "報告",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "matsushima-r8-2-jun-07",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて（松島町町税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "matsushima-r8-2-jun-08",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて（松島町都市計画税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "matsushima-r8-2-jun-09",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて（松島町国民健康保険税条例の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "matsushima-r8-2-jun-10",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "和解及び損害賠償の額の決定について",
-   "result": "原案可決（起立全員）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "matsushima-r8-2-jun-11",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "和解及び損害賠償の額の決定について",
-   "result": "原案可決（起立全員）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "matsushima-r8-2-jun-12",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "令和8年度松島町一般会計補正予算（第1号）",
-   "result": "原案可決（起立全員）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "matsushima-r8-2-jun-13",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "令和8年度松島町国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決（起立全員）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "matsushima-r8-2-jun-14",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "令和8年度松島町介護保険特別会計補正予算（第1号）",
-   "result": "原案可決（起立全員）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "matsushima-r8-2-jun-15",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和8年度松島町水道事業会計補正予算（第1号）",
-   "result": "原案可決（起立全員）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "matsushima-r8-2-jun-16",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和8年度松島町下水道事業会計補正予算（第1号）",
-   "result": "原案可決（起立全員）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "matsushima-r8-2-jun-17",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "matsushima-r8-2-jun-18",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "matsushima-r8-2-jun-19",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "matsushima-r8-2-jun-20",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "matsushima-r8-2-jun-21",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "matsushima-r8-2-jun-22",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "matsushima-r8-2-jun-23",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "matsushima-r8-2-jun-24",
-   "session_id": "r8-2-jun",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "松島町農業委員会委員の任命につき同意を求めることについて",
-   "result": "同意",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "matsushima-r8-2-jun-25",
-   "session_id": "r8-2-jun",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "matsushima-r8-2-jun-26",
-   "session_id": "r8-2-jun",
-   "number_label": "諮問第3号",
-   "kind": "諮問",
-   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "matsushima-r8-2-jun-27",
-   "session_id": "r8-2-jun",
-   "number_label": "諮問第4号",
-   "kind": "諮問",
-   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "matsushima-r8-2-jun-28",
-   "session_id": "r8-2-jun",
-   "number_label": "諮問第5号",
-   "kind": "諮問",
-   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "matsushima-r8-2-jun-29",
-   "session_id": "r8-2-jun",
-   "number_label": "諮問第6号",
-   "kind": "諮問",
-   "title": "松島町入札監視委員会委員の選任につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "matsushima-r8-3-sep-01",
-   "session_id": "r8-3-sep",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
-   "result": "不採択（賛成1・反対12）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "matsushima-r8-3-sep-02",
-   "session_id": "r8-3-sep",
-   "number_label": "請願第2号",
-   "kind": "請願",
-   "title": "国民健康保険財政への定率国庫負担の増額を求める請願",
-   "result": "採択（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "matsushima-r8-3-sep-03",
-   "session_id": "r8-3-sep",
-   "number_label": "請願第3号",
-   "kind": "請願",
-   "title": "子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願",
-   "result": "不採択（賛成2・反対11）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "matsushima-r8-3-sep-04",
-   "session_id": "r8-3-sep",
-   "number_label": "諮問第7号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "matsushima-r8-3-sep-05",
-   "session_id": "r8-3-sep",
-   "number_label": "諮問第8号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "matsushima-r8-3-sep-06",
-   "session_id": "r8-3-sep",
-   "number_label": "諮問第9号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "matsushima-r8-3-sep-07",
-   "session_id": "r8-3-sep",
-   "number_label": "諮問第10号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-   "result": "適任と答申",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "matsushima-r8-3-sep-08",
-   "session_id": "r8-3-sep",
-   "number_label": "議員提案第1号",
-   "kind": "議員提案",
-   "title": "交通事故等による被害を受けた胎児に係る法整備についての意見書について",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "matsushima-r8-3-sep-09",
-   "session_id": "r8-3-sep",
-   "number_label": "議員提案第2号",
-   "kind": "議員提案",
-   "title": "国民健康保険制度の財政に対する定率国庫負担の増額を求める意見書について",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "matsushima-r8-3-sep-10",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "松島町町税条例の一部改正について",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "matsushima-r8-3-sep-11",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "松島町印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "matsushima-r8-3-sep-12",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "和解及び損害賠償の額の決定について",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "matsushima-r8-3-sep-13",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "町道の路線認定について",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "matsushima-r8-3-sep-14",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "令和8年度松島町一般会計補正予算（第2号）",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "matsushima-r8-3-sep-15",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "令和8年度松島町国民健康保険特別会計補正予算（第2号）",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "matsushima-r8-3-sep-16",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "令和8年度松島町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "matsushima-r8-3-sep-17",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "令和8年度松島町介護保険特別会計補正予算（第2号）",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "matsushima-r8-3-sep-18",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "令和8年度松島町観瀾亭等特別会計補正予算（第1号）",
-   "result": "原案可決（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "matsushima-r8-3-sep-19",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "令和7年度松島町一般会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "matsushima-r8-3-sep-20",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "令和7年度松島町国民健康保険特別会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "matsushima-r8-3-sep-21",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "令和7年度松島町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "matsushima-r8-3-sep-22",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "令和7年度松島町介護保険特別会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "matsushima-r8-3-sep-23",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "令和7年度松島町介護サービス事業特別会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "matsushima-r8-3-sep-24",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "令和7年度松島町観瀾亭等特別会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "matsushima-r8-3-sep-25",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "令和7年度松島町水道事業会計剰余金の処分及び決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "matsushima-r8-3-sep-26",
-   "session_id": "r8-3-sep",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "令和7年度松島町下水道事業会計剰余金の処分及び決算認定について",
-   "result": "認定（賛成13・反対0）",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "matsushima-r8-2-jun-01",
-   "level": "normal",
-   "summary": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
-   "body": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-02",
-   "level": "normal",
-   "summary": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
-   "body": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-03",
-   "level": "normal",
-   "summary": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
-   "body": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願」は、教育民生常任委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-04",
-   "level": "normal",
-   "summary": "請願第4号「松島町議会議員定数削減に関する請願について」は、議会運営委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。",
-   "body": "請願第4号「松島町議会議員定数削減に関する請願について」は、議会運営委員会へ付託（閉会中継続審査、審査期限は令和8年9月定例会）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-05",
-   "level": "normal",
-   "summary": "報告第1号「令和7年度松島町一般会計繰越明許費繰越計算書」は、報告となりました。",
-   "body": "報告第1号「令和7年度松島町一般会計繰越明許費繰越計算書」は、報告となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-06",
-   "level": "normal",
-   "summary": "報告第2号「令和7年度松島町一般会計事故繰越し繰越計算書」は、報告となりました。",
-   "body": "報告第2号「令和7年度松島町一般会計事故繰越し繰越計算書」は、報告となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-07",
-   "level": "normal",
-   "summary": "議案第29号「専決処分の承認を求めることについて（松島町町税条例の一部を改正する条例）」は、承認となりました。",
-   "body": "議案第29号「専決処分の承認を求めることについて（松島町町税条例の一部を改正する条例）」は、承認となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-08",
-   "level": "normal",
-   "summary": "議案第30号「専決処分の承認を求めることについて（松島町都市計画税条例の一部を改正する条例）」は、承認となりました。",
-   "body": "議案第30号「専決処分の承認を求めることについて（松島町都市計画税条例の一部を改正する条例）」は、承認となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-09",
-   "level": "normal",
-   "summary": "議案第31号「専決処分の承認を求めることについて（松島町国民健康保険税条例の一部を改正する条例）」は、承認となりました。",
-   "body": "議案第31号「専決処分の承認を求めることについて（松島町国民健康保険税条例の一部を改正する条例）」は、承認となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-10",
-   "level": "normal",
-   "summary": "議案第32号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。",
-   "body": "議案第32号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-11",
-   "level": "normal",
-   "summary": "議案第33号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。",
-   "body": "議案第33号「和解及び損害賠償の額の決定について」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-12",
-   "level": "normal",
-   "summary": "議案第34号「令和8年度松島町一般会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
-   "body": "議案第34号「令和8年度松島町一般会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-13",
-   "level": "normal",
-   "summary": "議案第35号「令和8年度松島町国民健康保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
-   "body": "議案第35号「令和8年度松島町国民健康保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-14",
-   "level": "normal",
-   "summary": "議案第36号「令和8年度松島町介護保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
-   "body": "議案第36号「令和8年度松島町介護保険特別会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-15",
-   "level": "normal",
-   "summary": "議案第37号「令和8年度松島町水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
-   "body": "議案第37号「令和8年度松島町水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-16",
-   "level": "normal",
-   "summary": "議案第38号「令和8年度松島町下水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。",
-   "body": "議案第38号「令和8年度松島町下水道事業会計補正予算（第1号）」は、原案可決（起立全員）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-17",
-   "level": "normal",
-   "summary": "議案第39号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第39号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-18",
-   "level": "normal",
-   "summary": "議案第40号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第40号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-19",
-   "level": "normal",
-   "summary": "議案第41号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第41号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-20",
-   "level": "normal",
-   "summary": "議案第42号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第42号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-21",
-   "level": "normal",
-   "summary": "議案第43号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第43号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-22",
-   "level": "normal",
-   "summary": "議案第44号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第44号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-23",
-   "level": "normal",
-   "summary": "議案第45号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第45号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-24",
-   "level": "normal",
-   "summary": "議案第46号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。",
-   "body": "議案第46号「松島町農業委員会委員の任命につき同意を求めることについて」は、同意となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-25",
-   "level": "normal",
-   "summary": "諮問第2号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第2号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-26",
-   "level": "normal",
-   "summary": "諮問第3号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第3号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-27",
-   "level": "normal",
-   "summary": "諮問第4号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第4号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-28",
-   "level": "normal",
-   "summary": "諮問第5号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第5号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-2-jun-29",
-   "level": "normal",
-   "summary": "諮問第6号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第6号「松島町入札監視委員会委員の選任につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5775.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-01",
-   "level": "normal",
-   "summary": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、不採択（賛成1・反対12）となりました。",
-   "body": "請願第1号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、不採択（賛成1・反対12）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-02",
-   "level": "normal",
-   "summary": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、採択（賛成13・反対0）となりました。",
-   "body": "請願第2号「国民健康保険財政への定率国庫負担の増額を求める請願」は、採択（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-03",
-   "level": "normal",
-   "summary": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」は、不採択（賛成2・反対11）となりました。",
-   "body": "請願第3号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」は、不採択（賛成2・反対11）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-04",
-   "level": "normal",
-   "summary": "諮問第7号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第7号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-05",
-   "level": "normal",
-   "summary": "諮問第8号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第8号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-06",
-   "level": "normal",
-   "summary": "諮問第9号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第9号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-07",
-   "level": "normal",
-   "summary": "諮問第10号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。",
-   "body": "諮問第10号「人権擁護委員候補者の推薦につき意見を求めることについて」は、適任と答申となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-08",
-   "level": "normal",
-   "summary": "議員提案第1号「交通事故等による被害を受けた胎児に係る法整備についての意見書について」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議員提案第1号「交通事故等による被害を受けた胎児に係る法整備についての意見書について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-09",
-   "level": "normal",
-   "summary": "議員提案第2号「国民健康保険制度の財政に対する定率国庫負担の増額を求める意見書について」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議員提案第2号「国民健康保険制度の財政に対する定率国庫負担の増額を求める意見書について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-10",
-   "level": "normal",
-   "summary": "議案第47号「松島町町税条例の一部改正について」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第47号「松島町町税条例の一部改正について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-11",
-   "level": "normal",
-   "summary": "議案第48号「松島町印鑑の登録及び証明に関する条例の一部改正について」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第48号「松島町印鑑の登録及び証明に関する条例の一部改正について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-12",
-   "level": "normal",
-   "summary": "議案第49号「和解及び損害賠償の額の決定について」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第49号「和解及び損害賠償の額の決定について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-13",
-   "level": "normal",
-   "summary": "議案第50号「町道の路線認定について」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第50号「町道の路線認定について」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-14",
-   "level": "normal",
-   "summary": "議案第51号「令和8年度松島町一般会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第51号「令和8年度松島町一般会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-15",
-   "level": "normal",
-   "summary": "議案第52号「令和8年度松島町国民健康保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第52号「令和8年度松島町国民健康保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-16",
-   "level": "normal",
-   "summary": "議案第53号「令和8年度松島町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第53号「令和8年度松島町後期高齢者医療特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-17",
-   "level": "normal",
-   "summary": "議案第54号「令和8年度松島町介護保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第54号「令和8年度松島町介護保険特別会計補正予算（第2号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-18",
-   "level": "normal",
-   "summary": "議案第55号「令和8年度松島町観瀾亭等特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。",
-   "body": "議案第55号「令和8年度松島町観瀾亭等特別会計補正予算（第1号）」は、原案可決（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-19",
-   "level": "normal",
-   "summary": "議案第56号「令和7年度松島町一般会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第56号「令和7年度松島町一般会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-20",
-   "level": "normal",
-   "summary": "議案第57号「令和7年度松島町国民健康保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第57号「令和7年度松島町国民健康保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-21",
-   "level": "normal",
-   "summary": "議案第58号「令和7年度松島町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第58号「令和7年度松島町後期高齢者医療特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-22",
-   "level": "normal",
-   "summary": "議案第59号「令和7年度松島町介護保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第59号「令和7年度松島町介護保険特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-23",
-   "level": "normal",
-   "summary": "議案第60号「令和7年度松島町介護サービス事業特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第60号「令和7年度松島町介護サービス事業特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-24",
-   "level": "normal",
-   "summary": "議案第61号「令和7年度松島町観瀾亭等特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第61号「令和7年度松島町観瀾亭等特別会計歳入歳出決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-25",
-   "level": "normal",
-   "summary": "議案第62号「令和7年度松島町水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第62号「令和7年度松島町水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  },
-  {
-   "bill_id": "matsushima-r8-3-sep-26",
-   "level": "normal",
-   "summary": "議案第63号「令和7年度松島町下水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。",
-   "body": "議案第63号「令和7年度松島町下水道事業会計剰余金の処分及び決算認定について」は、認定（賛成13・反対0）となりました。公式資料（松島町公式サイト）に基づきます。",
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "菅野隆二",
-   "faction": null,
-   "topics": [
-    "公共施設利用申請手続きのオンライン化について",
-    "町民への情報発信の充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "米川修司",
-   "faction": null,
-   "topics": [
-    "長期総合計画における新たな重点戦略「産業」について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "井上浩",
-   "faction": null,
-   "topics": [
-    "通学バスと町民バスの利用状況と今後の地域公共交通について",
-    "総務省が推進する「ふるさと住民登録制度」について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "中西傳",
-   "faction": null,
-   "topics": [
-    "石田沢防災センターの利活用について",
-    "磯崎白萩地区の擁壁について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5390.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "櫻井靖",
-   "faction": null,
-   "topics": [
-    "台湾視察を踏まえた小規模校の可能性について",
-    "自転車利用環境の変化を踏まえた交通安全対策について"
-   ],
-   "answer_summary": "教育長は小規模校について「統合ありきではない」とし、地域資源を生かした特色ある教育と台湾・双冬国民小学との交流充実を図ると答弁。自転車の青切符適用を踏まえ交通安全教室・啓発を進め、ヘルメット購入補助は他自治体の効果を見極めて検討するとした（会議録第2日目）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "安部孝",
-   "faction": null,
-   "topics": [
-    "松島湾ダーランド構想実現に向けての取り組みについて",
-    "みちのく潮風トレイルと宮城オルレ事業の参入について",
-    "蓮池の美観保持と観光ルート創出について",
-    "福浦橋の整備と福浦島の魅力向上の取り組みについて",
-    "ゼロカーボンシティ宣言に伴う環境政策について",
-    "小中学校の再編統合と幼保一元化の取り組みについて"
-   ],
-   "answer_summary": "松島湾ダーランド構想は県主導の広域連携を尊重して受入環境整備を継続し、トレイル・オルレは歩道未整備で安全確保できず歩道整備を国へ要望し続けると答弁。福浦橋の大人300円への改定は年間約2,300万円の増収見込みを維持管理と基金積立に充て、公共施設LED化率は約4割で役場庁舎は令和9年度予定、小中再編・幼保一元化は検討業務委託の段階とした（会議録第2日目）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "色川晴夫",
-   "faction": null,
-   "topics": [
-    "町制施行100周年事業及び「宮城のかき祭り」の開催について"
-   ],
-   "answer_summary": "100周年ロゴマークには269点の応募があり、令和9年度記念事業は未決定で今年度早い段階の決定を目指し、町史編さんは通史編が校正中で今年度刊行予定と答弁。かき祭りは衛生面等の課題が多く関係者と詰めて考えるとし、開催決定の答弁ではなかった（会議録第2日目）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "熊谷拓郎",
-   "faction": null,
-   "topics": [
-    "松島中学校におけるトイレ環境改善について",
-    "未満児保育料無償化の可能性について"
-   ],
-   "answer_summary": "中学校トイレは和式22基・洋式14基で、洋式化の必要性を認めつつ和式も一定数残し、学校再編検討と並行して改善に取り組むと答弁。未満児保育料無償化は0〜2歳で年間約3,168万円の継続財源が必要で、在宅子育て世帯との公平性も含め状況判断するとした（会議録第2日目）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-2-jun",
-   "member_name": "本田翔也",
-   "faction": null,
-   "topics": [
-    "令和10年1月1日 松島町町制施行100周年記念イベントについて",
-    "給食費、保育料の滞納者と町の奨学金の滞納者への対応について"
-   ],
-   "answer_summary": "100周年記念事業は確定したものがなく検討中で、花火大会復活は安全基準厳格化で従来規模は難しいと答弁。滞納対応は児童手当からの申出徴収を実施して一定の成果があり、支払い督促は納付相談の状況を踏まえて検討するとした（会議録第2日目）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6100.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "菅野隆二",
-   "faction": null,
-   "topics": [
-    "将来の上下水道事業をどう維持するか"
-   ],
-   "answer_summary": "上下水道料金は毎年度検証し、5年を目安に料金見直しを検討すると答弁（議会だより第168号。本文詳細は目視転記待ち）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "櫻井靖",
-   "faction": null,
-   "topics": [
-    "町制施行100周年を契機とした公共施設の整備と活用は"
-   ],
-   "answer_summary": "公共施設の設備不具合が事業運営に影響しないよう進めていくと答弁。文化観光交流館の舞台設備等の更新が論点となった（議会だより第168号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "井上浩",
-   "faction": null,
-   "topics": [
-    "木造住宅の耐震改修補助の拡大は"
-   ],
-   "answer_summary": "耐震改修補助拡大は松島町耐震改修促進計画を踏まえて検討すると答弁。非喫食児童への支援や勤労青少年ホーム修繕も取り上げられた（議会だより第168号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "米川修司",
-   "faction": null,
-   "topics": [
-    "保健・医療・福祉分野に関する今後の取り組みは"
-   ],
-   "answer_summary": "松島三師会と意見を交換しながら支援していくと答弁。在宅医療やリハビリ特化型デイサービスの不足が論点となった（議会だより第168号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "安部孝",
-   "faction": null,
-   "topics": [
-    "松島イノベーションヒルズ（IH）とまちづくりは"
-   ],
-   "answer_summary": "イノベーションヒルズは重要施策であり産業全体の基盤強化を目指すと答弁。観瀾亭の収支改善や高齢者福祉も問われた（議会だより第168号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "櫻井貞子",
-   "faction": null,
-   "topics": [
-    "子ども見守り事業の拡大を"
-   ],
-   "answer_summary": "朝の子どもの居場所は有意義だが当面制度化の予定はないと答弁。脱炭素・再生可能エネルギーや緑化についても質疑があった（議会だより第168号。氏名表記は議会だよりでは「桜井ていこ」）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "色川晴夫",
-   "faction": null,
-   "topics": [
-    "宿泊税をどう観光振興策に反映させるのか"
-   ],
-   "answer_summary": "宿泊税は貴重な財源と捉え、関係団体と検討して本町の魅力を高めるよう知恵を絞っていくと答弁（議会だより第168号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "中西傳",
-   "faction": null,
-   "topics": [
-    "磯崎白萩地区擁壁の維持管理と住民への支援についての考えは"
-   ],
-   "answer_summary": "擁壁への助成については考えていないと答弁。イノベーションヒルズへの企業誘致やアクセス道路整備も問われた（議会だより第168号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-3-sep",
-   "member_name": "赤間幸夫",
-   "faction": null,
-   "topics": [
-    "行政区の持続可能性を高めるために"
-   ],
-   "answer_summary": "あらゆる手段と機会を捉え行政区に寄り添うと答弁。行政区長の負担軽減や地域農業・地域計画も論点となった（議会だより第168号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6390.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "菅野隆二",
-   "faction": null,
-   "topics": [
-    "物価高騰対策と省エネ家電買換促進事業の検証について",
-    "生成ＡＩの活用による行政事務の効率化と町民サービスの向上について",
-    "職員の意欲と能力を引き出す人事評価・報奨制度について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "米川修司",
-   "faction": null,
-   "topics": [
-    "長期総合計画における重点戦略「交流」と「持続可能な観光地域づくり」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "井上浩",
-   "faction": null,
-   "topics": [
-    "予防接種における町民の自己負担軽減について",
-    "防災情報配信サービスの不正アクセスに伴う個人情報管理と町民への説明責任について",
-    "若い世代の結婚と新生活を応援する支援制度の拡充について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "色川晴夫",
-   "faction": null,
-   "topics": [
-    "町制100周年記念事業に向けて町民参加の実行委員会設置について",
-    "国道45号道珍浜地区 歩道拡幅整備の進捗について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "櫻井靖",
-   "faction": null,
-   "topics": [
-    "町が考える高齢者の見守りとは",
-    "町が所有する備品や文化財の整理と有効活用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "本田翔也",
-   "faction": null,
-   "topics": [
-    "令和8年9月29日に発生した学校給食における異物混入（ネジ）事故の検証と再発防止について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "熊谷拓郎",
-   "faction": null,
-   "topics": [
-    "児童生徒の学力向上と健全な学習・生活環境の確保について",
-    "幼保再編を契機とした子育て支援の充実について",
-    "誰もが安心して暮らし続けられる地域公共交通のあり方について",
-    "松島町シルバー人材センターの持続的運営に向けた支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "中西傳",
-   "faction": null,
-   "topics": [
-    "仙石線アンダーパスの大雨時冠水対策と安全確保について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-4-dec",
-   "member_name": "安部孝",
-   "faction": null,
-   "topics": [
-    "町営住宅愛宕団地の用途廃止、建て替え方針と若者定住に向けた総合型住宅団地の整備について",
-    "老朽化した町営住宅上初原団地の抜本的見直しと、松島イノベーションヒルズ完成を見据えた住宅政策の転換について",
-    "旧松島第二小学校跡地の利用方針の見直しと若者定住住宅の整備について",
-    "松島町学校給食センターの今後のあり方と旧松島第二小学校跡地等を含めた一体的な土地利用、若者定住促進策等について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6507.pdf",
-   "sort_order": 9
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "熊谷拓郎",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 2,
-   "name": "本田翔也",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 3,
-   "name": "櫻井貞子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 4,
-   "name": "中西傳",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 5,
-   "name": "菅野隆二",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 6,
-   "name": "米川修司",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 7,
-   "name": "井上浩",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 8,
-   "name": "櫻井靖",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "安部孝",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 10,
-   "name": "赤間幸夫",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 11,
-   "name": "色川晴夫",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 12,
-   "name": "片山正弘",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 13,
-   "name": "髙橋幸彦",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  },
-  {
-   "seat_number": 14,
-   "name": "髙橋利典",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/6101.pdf"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-jun",
+      "name": "令和8年定例会6月会議",
+      "kind": "定例会",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-04",
+      "status": "held",
+      "summary": "通年開催の定例会6月会議。6月3日から4日まで。報告9件、議案第27〜32号、議員提出議案第1号（巡視船「ざおう」重油流出事故の補償・再発防止を求める意見書）を審議し、請願4件を委員会へ付託した。一般質問は6人・14件。議会だより第168号に審議と答弁の要旨が掲載されている。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "sort_order": 1
+    },
+    {
+      "id": "r8-jul",
+      "name": "令和8年定例会7月会議",
+      "kind": "定例会",
+      "starts_on": "2026-07-28",
+      "ends_on": "2026-07-28",
+      "status": "held",
+      "summary": "7月28日に開催。議案第33〜35号（小中学校照明LED化の工事請負契約、一般会計・水道事業会計補正予算）を審議し、請願第5号（選択的夫婦別姓制度の法制化）を委員会へ付託した。一般質問の通告一覧は公表されていない。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "sort_order": 2
+    },
+    {
+      "id": "r8-sep",
+      "name": "令和8年定例会9月会議",
+      "kind": "定例会",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-14",
+      "status": "held",
+      "summary": "9月1日から14日まで。令和7年度決算7件を認定（一般会計・国民健康保険・介護保険・後期高齢者医療・水道事業は賛成10・反対2、公園墓地・下水道は全員賛成）。6・7月会議で付託された請願5件は4件が不採択、選択的夫婦別姓の請願が採択され、意見書も異議なく可決。議員定数・報酬見直しの決議も可決した。一般質問は8人・17件。議会だより第169号に要旨が掲載されている。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "sort_order": 3
+    },
+    {
+      "id": "r8-dec",
+      "name": "令和8年定例会12月会議",
+      "kind": "定例会",
+      "starts_on": "2026-12-02",
+      "ends_on": null,
+      "status": "held",
+      "summary": "12月2日に開会し、一般質問は12月2〜3日に行われた。議案第46〜56号（条例改正5件、補正予算6件の計11件）はすべて原案可決。答弁要旨を載せる議会だより第170号は未発行のため、一般質問は通告段階の掲載。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "sort_order": 4
+    },
+    {
+      "id": "r9-mar",
+      "name": "令和9年定例会3月会議",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "summary": "開催予定。日程・議案は公式サイトで未公表。令和9年1〜2月会議の開催の有無も未公表。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/gikai4-010-10958.html",
+      "sort_order": 5
+    }
+  ],
+  "bills": [
+    {
+      "id": "shichigahama-r8-jun-01",
+      "session_id": "r8-jun",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分の報告「七ヶ浜町町税条例の一部を改正する条例」",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shichigahama-r8-jun-02",
+      "session_id": "r8-jun",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "専決処分の報告「七ヶ浜町都市計画税条例の一部を改正する条例」",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shichigahama-r8-jun-03",
+      "session_id": "r8-jun",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "専決処分の報告「七ヶ浜町国民健康保険税条例の一部を改正する条例」",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shichigahama-r8-jun-04",
+      "session_id": "r8-jun",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "専決処分の報告「工事請負変更契約の締結について（令和6年度七ヶ浜健康スポーツセンター機械設備改修工事）」",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shichigahama-r8-jun-05",
+      "session_id": "r8-jun",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "専決処分の報告「令和8年度七ヶ浜町下水道事業会計補正予算（第1号）」",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shichigahama-r8-jun-06",
+      "session_id": "r8-jun",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度一般会計継続費繰越計算書の報告",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shichigahama-r8-jun-07",
+      "session_id": "r8-jun",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度一般会計繰越明許費繰越計算書の報告",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shichigahama-r8-jun-08",
+      "session_id": "r8-jun",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度水道事業会計予算繰越計算書の報告",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shichigahama-r8-jun-09",
+      "session_id": "r8-jun",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度下水道事業会計予算繰越計算書の報告",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shichigahama-r8-jun-10",
+      "session_id": "r8-jun",
+      "number_label": "議案第27号",
+      "kind": "議案",
+      "title": "東日本大震災における原子力発電所の事故による災害被災者に対する国民健康保険税及び介護保険料の減免に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shichigahama-r8-jun-11",
+      "session_id": "r8-jun",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "七ヶ浜町被害漁業者生活資金貸付基金条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shichigahama-r8-jun-12",
+      "session_id": "r8-jun",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "七ヶ浜町スポーツ施設条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shichigahama-r8-jun-13",
+      "session_id": "r8-jun",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shichigahama-r8-jun-14",
+      "session_id": "r8-jun",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "令和8年度国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shichigahama-r8-jun-15",
+      "session_id": "r8-jun",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "令和8年度介護保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "shichigahama-r8-jun-16",
+      "session_id": "r8-jun",
+      "number_label": "議員提出議案第1号",
+      "kind": "議員提出議案",
+      "title": "巡視船「ざおう」からの重油流出事故に対する万全な補償及び再発防止を求める意見書の提出について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "shichigahama-r8-jun-17",
+      "session_id": "r8-jun",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "国民健康保険財政への定率国庫負担の増額を求める請願",
+      "result": "委員会付託",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "shichigahama-r8-jun-18",
+      "session_id": "r8-jun",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願",
+      "result": "委員会付託",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "shichigahama-r8-jun-19",
+      "session_id": "r8-jun",
+      "number_label": "請願第3号",
+      "kind": "請願",
+      "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
+      "result": "委員会付託",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "shichigahama-r8-jun-20",
+      "session_id": "r8-jun",
+      "number_label": "請願第4号",
+      "kind": "請願",
+      "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する請願",
+      "result": "委員会付託",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "shichigahama-r8-jul-01",
+      "session_id": "r8-jul",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について「令和8年度七ヶ浜町立小中学校施設等照明設備ＬＥＤ化事業」",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shichigahama-r8-jul-02",
+      "session_id": "r8-jul",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shichigahama-r8-jul-03",
+      "session_id": "r8-jul",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "令和8年度水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shichigahama-r8-jul-04",
+      "session_id": "r8-jul",
+      "number_label": "請願第5号",
+      "kind": "請願",
+      "title": "選択的夫婦別姓制度の法制化を求める請願書",
+      "result": "委員会付託",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shichigahama-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shichigahama-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shichigahama-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "教育委員会の委員の任命について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shichigahama-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "固定資産評価審査委員会の委員の選任について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shichigahama-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "特定復興産業集積区域における固定資産税及び都市計画税の課税免除に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shichigahama-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "七ヶ浜町印鑑条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shichigahama-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "道路占用料等条例等の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shichigahama-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shichigahama-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "令和8年度国民健康保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shichigahama-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和8年度介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shichigahama-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shichigahama-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度一般会計歳入歳出決算の認定について",
+      "result": "認定（賛成10・反対2）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shichigahama-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度国民健康保険事業特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成10・反対2）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shichigahama-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度公園墓地事業特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shichigahama-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度介護保険特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成10・反対2）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "shichigahama-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成10・反対2）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "shichigahama-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度水道事業会計決算の認定について",
+      "result": "認定（賛成10・反対2）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "shichigahama-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度下水道事業会計決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "shichigahama-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "令和7年度七ヶ浜町の健全化判断比率及び資金不足比率の報告について",
+      "result": "議決なし",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "shichigahama-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和7年度水道事業会計未処分利益剰余金の処分及び減債積立金の目的外使用について",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "shichigahama-r8-sep-21",
+      "session_id": "r8-sep",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "国民健康保険の定率国庫負担の増額を求める請願",
+      "result": "不採択（採択に賛成した議員は少数）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "shichigahama-r8-sep-22",
+      "session_id": "r8-sep",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願",
+      "result": "不採択（採択に賛成した議員は少数）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "shichigahama-r8-sep-23",
+      "session_id": "r8-sep",
+      "number_label": "請願第3号",
+      "kind": "請願",
+      "title": "消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願",
+      "result": "不採択（採択に賛成した議員は少数）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "shichigahama-r8-sep-24",
+      "session_id": "r8-sep",
+      "number_label": "請願第4号",
+      "kind": "請願",
+      "title": "日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する請願",
+      "result": "不採択（採択に賛成した議員は少数）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "shichigahama-r8-sep-25",
+      "session_id": "r8-sep",
+      "number_label": "請願第5号",
+      "kind": "請願",
+      "title": "選択的夫婦別姓制度の法制化を求める請願書",
+      "result": "採択（異議なく）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "shichigahama-r8-sep-26",
+      "session_id": "r8-sep",
+      "number_label": "議員提出議案第2号",
+      "kind": "議員提出議案",
+      "title": "選択的夫婦別姓制度の法制化を求める意見書の提出について",
+      "result": "原案可決（異議なく）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "shichigahama-r8-sep-27",
+      "session_id": "r8-sep",
+      "number_label": "議員提出議案第3号",
+      "kind": "議員提出議案",
+      "title": "議員定数、議員報酬及び費用弁償の見直し並びに今後の検証に関する決議について",
+      "result": "原案可決（多数意思による決議）",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "shichigahama-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "職員等の旅費に関する条例の全部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shichigahama-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "七ヶ浜町議会議員及び七ヶ浜町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shichigahama-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "七ヶ浜町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shichigahama-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "七ヶ浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shichigahama-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "七ヶ浜町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shichigahama-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shichigahama-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度国民健康保険事業特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shichigahama-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和8年度公園墓地事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shichigahama-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度介護保険特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shichigahama-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shichigahama-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度下水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "shichigahama-r8-jun-01",
+      "level": "normal",
+      "summary": "報告第3号「専決処分の報告「七ヶ浜町町税条例の一部を改正する条例」」は、議決なしとなりました。",
+      "body": "報告第3号「専決処分の報告「七ヶ浜町町税条例の一部を改正する条例」」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-02",
+      "level": "normal",
+      "summary": "報告第4号「専決処分の報告「七ヶ浜町都市計画税条例の一部を改正する条例」」は、議決なしとなりました。",
+      "body": "報告第4号「専決処分の報告「七ヶ浜町都市計画税条例の一部を改正する条例」」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-03",
+      "level": "normal",
+      "summary": "報告第5号「専決処分の報告「七ヶ浜町国民健康保険税条例の一部を改正する条例」」は、議決なしとなりました。",
+      "body": "報告第5号「専決処分の報告「七ヶ浜町国民健康保険税条例の一部を改正する条例」」は、議決なしとなりました。議会だより第168号によると、国の子ども・子育て支援金制度の創設に伴い新たな納付金を創設し、課税限度額の見直しや低所得世帯への軽減措置の拡充を行うもので、18歳未満の均等割額は全額軽減される。制度が複雑で分かりにくいとの質疑に、町民生活課長はホームページや広報紙への掲載、資格確認書更新時のパンフレット配布などにより周知を行うと答えた。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-04",
+      "level": "normal",
+      "summary": "報告第6号「専決処分の報告「工事請負変更契約の締結について（令和6年度七ヶ浜健康スポーツセンター機械設備改修工事）」」は、議決なしとなりました。",
+      "body": "報告第6号「専決処分の報告「工事請負変更契約の締結について（令和6年度七ヶ浜健康スポーツセンター機械設備改修工事）」」は、議決なしとなりました。議会だより第168号によると、アスベスト撤去や設備基礎補修などの追加工事が必要となったため、契約額を増額する変更契約を締結したもの。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-05",
+      "level": "normal",
+      "summary": "報告第7号「専決処分の報告「令和8年度七ヶ浜町下水道事業会計補正予算（第1号）」」は、議決なしとなりました。",
+      "body": "報告第7号「専決処分の報告「令和8年度七ヶ浜町下水道事業会計補正予算（第1号）」」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-06",
+      "level": "normal",
+      "summary": "報告第8号「令和7年度一般会計継続費繰越計算書の報告」は、議決なしとなりました。",
+      "body": "報告第8号「令和7年度一般会計継続費繰越計算書の報告」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-07",
+      "level": "normal",
+      "summary": "報告第9号「令和7年度一般会計繰越明許費繰越計算書の報告」は、議決なしとなりました。",
+      "body": "報告第9号「令和7年度一般会計繰越明許費繰越計算書の報告」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-08",
+      "level": "normal",
+      "summary": "報告第10号「令和7年度水道事業会計予算繰越計算書の報告」は、議決なしとなりました。",
+      "body": "報告第10号「令和7年度水道事業会計予算繰越計算書の報告」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-09",
+      "level": "normal",
+      "summary": "報告第11号「令和7年度下水道事業会計予算繰越計算書の報告」は、議決なしとなりました。",
+      "body": "報告第11号「令和7年度下水道事業会計予算繰越計算書の報告」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-10",
+      "level": "normal",
+      "summary": "議案第27号「東日本大震災における原子力発電所の事故による災害被災者に対する国民健康保険税及び介護保険料の減免に関する条例の一部を改正する条例について」は、原案可決となりました。",
+      "body": "議案第27号「東日本大震災における原子力発電所の事故による災害被災者に対する国民健康保険税及び介護保険料の減免に関する条例の一部を改正する条例について」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-11",
+      "level": "normal",
+      "summary": "議案第28号「七ヶ浜町被害漁業者生活資金貸付基金条例について」は、原案可決となりました。",
+      "body": "議案第28号「七ヶ浜町被害漁業者生活資金貸付基金条例について」は、原案可決となりました。議会だより第168号によると、仙台塩釜港で発生した巡視船「ざおう」の重油流出事故により被害を受けた漁業者を支援するため、新たに被害漁業者生活資金貸付基金を設置するもの。基金総額1億円、対象は被害を受けた七ヶ浜支所所属の漁業者、貸付額は1人当たり500万円以内、無利子、返済期間5年以内。質疑では、申請書は1枚とし必要最小限の手続きとして漁協を通じて受付を行い速やかな貸付につなげること、公金による貸付であるため連帯保証人は必要だが個別の事情は相談を受けながら対応していくことが示された。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-12",
+      "level": "normal",
+      "summary": "議案第29号「七ヶ浜町スポーツ施設条例の一部を改正する条例について」は、原案可決となりました。",
+      "body": "議案第29号「七ヶ浜町スポーツ施設条例の一部を改正する条例について」は、原案可決となりました。議会だより第168号によると、武道館大規模改修工事の完了に伴い、利用料金の見直し及び冷房使用料金を新たに設定するもので、新料金は令和8年10月から適用。討論では、歌川渡議員が料金算定の根拠や利用者負担の考え方に疑問があり利用者負担が大きいとして反対し、仁田秀和議員が施設を将来にわたり維持していくためには一定の受益者負担が必要で持続可能な施設運営につながるとして賛成した。賛成・反対の人数は議会だよりに記載がない。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-13",
+      "level": "normal",
+      "summary": "議案第30号「令和8年度一般会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第30号「令和8年度一般会計補正予算（第1号）」は、原案可決となりました。議会だより第168号によると、1億1,291万円を追加し総額を80億2,791万円とした。主な歳入は財政調整基金繰入金1億536万円（重油流出事故の被害漁業者生活資金貸付基金設立等の財源）、歳出は被害漁業者生活資金貸付基金1億円。質疑では、人生100年時代づくり・地域創生ソフト事業交付金（236万円）の対象事業にアロープログラムを選定した理由や、児童・生徒用図書購入（10万円）の選定方法（学校に司書は配置されていないが各学校で必要な図書は把握し児童生徒からの意見も聞いて購入する）が取り上げられた。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-14",
+      "level": "normal",
+      "summary": "議案第31号「令和8年度国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第31号「令和8年度国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。議会だより第168号によると、1,135万円を追加し総額を19億6,235万円とした。国の子ども・子育て支援金制度の開始に伴い、支援金納付に必要な予算が計上されたもの（歳入は子ども・子育て納付金現年課税分893万円、保険基盤安定繰入金242万円。歳出は子ども・子育て支援納付金1,135万円を県へ納付）。討論では、歌川渡議員が国民健康保険法の目的から加入者被保険者への税の引き上げ改定に続く子ども・子育て支援金の上乗せを行うべきではないとして反対し、鈴木博議員が子育て支援は社会全体で支えるべきものであり未来世代への支援と社会保障制度の持続可能性の確保につながるとして賛成した。賛成・反対の人数は議会だよりに記載がない。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-15",
+      "level": "normal",
+      "summary": "議案第32号「令和8年度介護保険特別会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第32号「令和8年度介護保険特別会計補正予算（第1号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-16",
+      "level": "normal",
+      "summary": "議員提出議案第1号「巡視船「ざおう」からの重油流出事故に対する万全な補償及び再発防止を求める意見書の提出について」は、原案可決となりました。",
+      "body": "議員提出議案第1号「巡視船「ざおう」からの重油流出事故に対する万全な補償及び再発防止を求める意見書の提出について」は、原案可決となりました。議会だより第168号によると、令和8年3月に発生した巡視船「ざおう」からの重油流出事故により七ヶ浜町を含む沿岸地域の漁場や海洋環境に深刻な影響が生じ、本町では養殖ノリの出荷停止や養殖網の破損などの被害が発生し、来季以降の生産体制や地域経済への影響も懸念されているとして、被害を受けた漁業者や関連事業者への十分かつ迅速な補償、資金繰り支援、海洋環境調査の継続実施及び事故原因の徹底検証及び再発防止策の実施などを求める意見書。提出者は仁田秀和議員、提出先は内閣総理大臣、国土交通大臣、農林水産大臣、環境大臣。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-17",
+      "level": "normal",
+      "summary": "請願第1号「国民健康保険財政への定率国庫負担の増額を求める請願」は、委員会付託となりました。",
+      "body": "請願第1号「国民健康保険財政への定率国庫負担の増額を求める請願」は、委員会付託となりました。9月会議で不採択となった（9月会議の請願第1号を参照）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-18",
+      "level": "normal",
+      "summary": "請願第2号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」は、委員会付託となりました。",
+      "body": "請願第2号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置等を求める請願」は、委員会付託となりました。9月会議で不採択となった（9月会議の請願第2号を参照）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-19",
+      "level": "normal",
+      "summary": "請願第3号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、委員会付託となりました。",
+      "body": "請願第3号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、委員会付託となりました。9月会議で不採択となった（9月会議の請願第3号を参照）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jun-20",
+      "level": "normal",
+      "summary": "請願第4号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する請願」は、委員会付託となりました。",
+      "body": "請願第4号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する請願」は、委員会付託となりました。9月会議で不採択となった（9月会議の請願第4号を参照）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A6%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jul-01",
+      "level": "normal",
+      "summary": "議案第33号「工事請負契約の締結について「令和8年度七ヶ浜町立小中学校施設等照明設備ＬＥＤ化事業」」は、原案可決（賛成多数）となりました。",
+      "body": "議案第33号「工事請負契約の締結について「令和8年度七ヶ浜町立小中学校施設等照明設備ＬＥＤ化事業」」は、原案可決（賛成多数）となりました。議会だより第169号によると、令和8年度小中学校施設等照明設備LED化事業の調査設計施工一括契約で、契約方法は随意契約（公募型プロポーザル方式）、契約金額2億3,707万円、相手方は大和リース株式会社仙台支社、工期は令和9年3月19日まで、対象は小・中学校および学校給食センターの照明設備4,427台。質疑では、応募が1者のみとなった要因（募集要項に基づき広く募集したが結果的に1者になった。審査要領の基準点に満たない場合は優先交渉権者として認めない中で審査し基準はクリアしている）、落札率100％の理由（募集時点で公表している上限額は事業費の増額に伴い再度予定価格を設定したことによる）が問われた。討論では、歌川渡議員が議会への説明が不十分で事業資料も理解できないとして十分な説明と理解を得てからの再提出を求めて反対し、鈴木洋市議員が契約手続きの適正性や事業内容・手法の妥当性が確認でき教育環境の向上や環境負荷・将来的な財政負担の軽減にも資するとして賛成した。賛成多数で可決（人数の記載なし）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jul-02",
+      "level": "normal",
+      "summary": "議案第34号「令和8年度一般会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第34号「令和8年度一般会計補正予算（第2号）」は、原案可決となりました。議会だより第169号によると、物価高騰対応重点支援地方創生臨時交付金を活用し、上水道基本料金1カ月分を減免する補正予算。質疑では本事業が物価高騰対策として最も効果的と判断した理由が問われ、企画財政課長は迅速に対応ができることと町民と町内の事業所に対し幅広い支援ができるためと答えた。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jul-03",
+      "level": "normal",
+      "summary": "議案第35号「令和8年度水道事業会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第35号「令和8年度水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-jul-04",
+      "level": "normal",
+      "summary": "請願第5号「選択的夫婦別姓制度の法制化を求める請願書」は、委員会付託となりました。",
+      "body": "請願第5号「選択的夫婦別姓制度の法制化を求める請願書」は、委員会付託となりました。9月会議で採択された（9月会議の請願第5号を参照）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A7%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-01",
+      "level": "normal",
+      "summary": "諮問第1号「人権擁護委員の候補者の推薦につき意見を求めることについて」は、原案可決となりました。",
+      "body": "諮問第1号「人権擁護委員の候補者の推薦につき意見を求めることについて」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-02",
+      "level": "normal",
+      "summary": "諮問第2号「人権擁護委員の候補者の推薦につき意見を求めることについて」は、原案可決となりました。",
+      "body": "諮問第2号「人権擁護委員の候補者の推薦につき意見を求めることについて」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-03",
+      "level": "normal",
+      "summary": "議案第36号「教育委員会の委員の任命について」は、原案可決となりました。",
+      "body": "議案第36号「教育委員会の委員の任命について」は、原案可決となりました。議会だより第169号によると、任期満了に伴い議会の同意を得て渡邊裕子さんが再任された（任期4年間、令和8年10月1日から）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-04",
+      "level": "normal",
+      "summary": "議案第37号「固定資産評価審査委員会の委員の選任について」は、原案可決となりました。",
+      "body": "議案第37号「固定資産評価審査委員会の委員の選任について」は、原案可決となりました。議会だより第169号によると、任期満了に伴い議会の同意を得て前木幸悦さんが再任された（任期3年間、令和8年10月1日から）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-05",
+      "level": "normal",
+      "summary": "議案第38号「特定復興産業集積区域における固定資産税及び都市計画税の課税免除に関する条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第38号「特定復興産業集積区域における固定資産税及び都市計画税の課税免除に関する条例の一部を改正する条例」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-06",
+      "level": "normal",
+      "summary": "議案第39号「七ヶ浜町印鑑条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第39号「七ヶ浜町印鑑条例の一部を改正する条例」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-07",
+      "level": "normal",
+      "summary": "議案第40号「道路占用料等条例等の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第40号「道路占用料等条例等の一部を改正する条例」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-08",
+      "level": "normal",
+      "summary": "議案第41号「令和8年度一般会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第41号「令和8年度一般会計補正予算（第3号）」は、原案可決となりました。議会だより第169号によると、2億2,420万円を追加し総額を82億6,542万円とした。主な歳入は前年度繰越金2億6,905万円の追加、財政調整基金繰入金の減額（△5,971万円）、教育費県補助金267万円、市町村宿泊税交付金70万円。主な歳出は財政調整基金積立て1億3,453万円、国・県への返還金5,410万円、野外活動センター給水管引き直し448万円、観光ガイドブック印刷・更新290万円、大木囲貝塚旧屋外トイレ撤去など251万円、学校給食センター修繕96万円。質疑では、市町村宿泊税交付金は新たな観光振興事業に充てることが条件で既存観光施設の維持には使えず今回は観光ガイドブック更新や英語版作成に活用すること、国・県への返還金は障害者自立支援給付費や子どものための教育・保育給付など前年度交付金と実績額との差額であることが示された。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-09",
+      "level": "normal",
+      "summary": "議案第42号「令和8年度国民健康保険事業特別会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第42号「令和8年度国民健康保険事業特別会計補正予算（第2号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-10",
+      "level": "normal",
+      "summary": "議案第43号「令和8年度介護保険特別会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第43号「令和8年度介護保険特別会計補正予算（第2号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-11",
+      "level": "normal",
+      "summary": "議案第44号「令和8年度後期高齢者医療特別会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第44号「令和8年度後期高齢者医療特別会計補正予算（第1号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-12",
+      "level": "normal",
+      "summary": "認定第1号「令和7年度一般会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。",
+      "body": "認定第1号「令和7年度一般会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。議会だより第169号によると、収入88億7,257万円・支出83億9,330万円。決算審査特別委員会で審査された。討論では、仁田秀和議員が財政の健全性を保ちつつ個別避難計画策定完了、福祉・教育充実、交通利便性向上などがおおむね適正かつ効果的に執行されたと評価して賛成し、歌川渡議員が法令等から逸脱した施策や利用者への負担転嫁があるとして、サテライト投票所設置、通学路の防犯・減災対策強化、健康保健センター計画見直し、放課後児童クラブ直営化、給食費無償化、学校司書配置などを求めて反対した。賛成10・反対2で認定。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-13",
+      "level": "normal",
+      "summary": "認定第2号「令和7年度国民健康保険事業特別会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。",
+      "body": "認定第2号「令和7年度国民健康保険事業特別会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。議会だより第169号によると、収入20億7,702万円・支出20億4,216万円。討論では、鈴木博議員が繰越金増による基金繰入額減などの適正運営を評価して賛成し、歌川渡議員が過大な国保税徴収で加入者に負担が押しつけられているとして国・県への法定負担率遵守要求と税負担軽減を求めて反対した。賛成10・反対2で認定。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-14",
+      "level": "normal",
+      "summary": "認定第3号「令和7年度公園墓地事業特別会計歳入歳出決算の認定について」は、認定（全員賛成）となりました。",
+      "body": "認定第3号「令和7年度公園墓地事業特別会計歳入歳出決算の認定について」は、認定（全員賛成）となりました。議会だより第169号によると、収入1,327万円・支出1,286万円。全員賛成で認定。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-15",
+      "level": "normal",
+      "summary": "認定第4号「令和7年度介護保険特別会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。",
+      "body": "認定第4号「令和7年度介護保険特別会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。議会だより第169号によると、収入21億7,405万円・支出20億9,901万円。討論では、熊谷明美議員が成年後見支援センター設置等の権利擁護や認知症対策、予防教室充実を評価して賛成し、歌川渡議員が制度変更による利用者負担増、要支援者向け給付削減、保険料引上げを理由に反対し低所得者層への減免制度を求めた。賛成10・反対2で認定。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-16",
+      "level": "normal",
+      "summary": "認定第5号「令和7年度後期高齢者医療特別会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。",
+      "body": "認定第5号「令和7年度後期高齢者医療特別会計歳入歳出決算の認定について」は、認定（賛成10・反対2）となりました。議会だより第169号によると、収入2億9,859万円・支出2億8,976万円。討論では、佐藤直美議員が高い徴収率維持や補助金活用を評価して賛成し、歌川渡議員が窓口負担引上げや保険料増で高齢者の経済的負担が増えているとして町独自の支援策を求めて反対した。賛成10・反対2で認定。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-17",
+      "level": "normal",
+      "summary": "認定第6号「令和7年度水道事業会計決算の認定について」は、認定（賛成10・反対2）となりました。",
+      "body": "認定第6号「令和7年度水道事業会計決算の認定について」は、認定（賛成10・反対2）となりました。議会だより第169号によると、収益的収入4億9,731万円・支出4億5,031万円、資本的収支24万円・支出9,001万円。討論では、佐藤信輝議員が基本料金減免と純利益確保を両立した適正経営、老朽管更新や漏水対策など計画的維持管理を評価して賛成し、歌川渡議員が基本料金免除の延長、受水契約水量の適正化、高コストな受水先の見直し、余剰資金活用による料金引下げと経費削減を求めて反対した。賛成10・反対2で認定。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-18",
+      "level": "normal",
+      "summary": "認定第7号「令和7年度下水道事業会計決算の認定について」は、認定（全員賛成）となりました。",
+      "body": "認定第7号「令和7年度下水道事業会計決算の認定について」は、認定（全員賛成）となりました。議会だより第169号によると、収益的収入5億7,919万円・支出5億4,712万円、資本的収入2億4,524万円・支出3億7,934万円。全員賛成で認定。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-19",
+      "level": "normal",
+      "summary": "報告第12号「令和7年度七ヶ浜町の健全化判断比率及び資金不足比率の報告について」は、議決なしとなりました。",
+      "body": "報告第12号「令和7年度七ヶ浜町の健全化判断比率及び資金不足比率の報告について」は、議決なしとなりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-20",
+      "level": "normal",
+      "summary": "議案第45号「令和7年度水道事業会計未処分利益剰余金の処分及び減債積立金の目的外使用について」は、原案可決（賛成多数）となりました。",
+      "body": "議案第45号「令和7年度水道事業会計未処分利益剰余金の処分及び減債積立金の目的外使用について」は、原案可決（賛成多数）となりました。議会だより第169号によると、令和7年度決算で生じた未処分利益剰余金7,700万円のうち5,000万円を、今後の水道施設の更新や改良に充てるため建設改良積立金に積み立てるもの。討論では、歌川渡議員が後年の上水道の入れ替え・敷設に係る財源費用を現在の町民が負担すべきではないとして反対し、仁田秀和議員が利益剰余金の処分は今後の施設更新等に備える財源確保として妥当で目的外使用も将来の更新需要を踏まえた内部留保の有効活用であるとして賛成した。賛成多数で可決（人数の記載なし）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-21",
+      "level": "normal",
+      "summary": "請願第1号「国民健康保険の定率国庫負担の増額を求める請願」は、不採択（採択に賛成した議員は少数）となりました。",
+      "body": "請願第1号「国民健康保険の定率国庫負担の増額を求める請願」は、不採択（採択に賛成した議員は少数）となりました。議会だより第169号によると、6月会議で教育民生常任委員会に付託され、8月7日に参考人の説明を受けて審査された。委員会は、国保加入者の負担軽減という趣旨は理解できるが定率国庫負担の増額だけを求めるのではなく財源や制度全体のあり方も検討すべきとして不採択とすべきものとした。本会議の討論では、鈴木惠子議員が加入者の負担を軽くするよう国に求めるべきとして採択に賛成し、仁田秀和議員が公費負担全体や制度の持続可能性を含めて検討すべきとして反対した。採択に賛成した議員は少数で不採択（人数の記載なし）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-22",
+      "level": "normal",
+      "summary": "請願第2号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願」は、不採択（採択に賛成した議員は少数）となりました。",
+      "body": "請願第2号「子ども・子育て支援金制度の創設に伴う支援納付金に係る保険料負担が実質負担増とならないよう国に財政支援措置を求める請願」は、不採択（採択に賛成した議員は少数）となりました。議会だより第169号によると、6月会議で教育民生常任委員会に付託され、8月7日に参考人の説明を受けて審査された。委員会は、子育て支援の重要性は認めるが制度全体の財源や負担の公平性、求める財政支援の内容を十分に検討する必要があるとして不採択とすべきものとした。本会議の討論では、鈴木惠子議員が具体的な財政措置を国に求めるべきとして採択に賛成し、仁田秀和議員が現時点で新たな財政支援措置を求めることには慎重であるべきとして反対した。採択に賛成した議員は少数で不採択（人数の記載なし）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-23",
+      "level": "normal",
+      "summary": "請願第3号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、不採択（採択に賛成した議員は少数）となりました。",
+      "body": "請願第3号「消炎鎮痛剤や抗アレルギー薬など、薬の追加負担を行わないことを求める請願」は、不採択（採択に賛成した議員は少数）となりました。議会だより第169号によると、6月会議で教育民生常任委員会に付託され、8月7日に参考人の説明を受けて審査された。委員会は、薬を必要とする患者への影響には配慮が必要としながら医療保険制度の持続可能性や患者への配慮措置の検討を踏まえるべきとして不採択とすべきものとした。本会議の討論では、鈴木惠子議員が安心して医療を受けられるよう追加負担を行わないべきとして採択に賛成し、仁田秀和議員が追加負担を一律に行わないよう求めることには賛同できないとして反対した。採択に賛成した議員は少数で不採択（人数の記載なし）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-24",
+      "level": "normal",
+      "summary": "請願第4号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する請願」は、不採択（採択に賛成した議員は少数）となりました。",
+      "body": "請願第4号「日本政府に「非核三原則を厳守し、実行を求める」意見書提出に関する請願」は、不採択（採択に賛成した議員は少数）となりました。議会だより第169号によると、6月会議で総務産業常任委員会に付託され、8月17日に参考人の説明を受けて審査された。委員会は、核兵器のない世界と非核三原則の重要性には共感する一方、政府が三原則を堅持すると説明している現時点では町議会から意見書を提出する必要性を慎重に判断すべきとして不採択とすべきものとした。本会議の討論では、歌川渡議員が将来の見直しが懸念されることから三原則の厳守を国に求めるべきとして採択に賛成し、仁田秀和議員が非核三原則や核兵器廃絶の重要性は共有するが現時点で改めて提出する必要性は認められないとして反対した。採択に賛成した議員は少数で不採択（人数の記載なし）。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-25",
+      "level": "normal",
+      "summary": "請願第5号「選択的夫婦別姓制度の法制化を求める請願書」は、採択（異議なく）となりました。",
+      "body": "請願第5号「選択的夫婦別姓制度の法制化を求める請願書」は、採択（異議なく）となりました。議会だより第169号によると、総務産業常任委員会に付託され、8月17日に参考人の説明を受けて審査された。委員会は、希望する夫婦が婚姻前の姓を使える選択肢を設けることや婚姻時の氏変更に伴う負担などを踏まえ採択すべきものとした。本会議では賛成・反対の討論ともになく、異議なく採択された。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-26",
+      "level": "normal",
+      "summary": "議員提出議案第2号「選択的夫婦別姓制度の法制化を求める意見書の提出について」は、原案可決（異議なく）となりました。",
+      "body": "議員提出議案第2号「選択的夫婦別姓制度の法制化を求める意見書の提出について」は、原案可決（異議なく）となりました。議会だより第169号によると、旧姓の通称使用の法制化では根本的な問題の解消につながらないとして、選択的夫婦別姓制度の法制化を求める意見書を国へ提出するもの。請願第5号の採択に続いて、意見書案も異議なく可決された。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-sep-27",
+      "level": "normal",
+      "summary": "議員提出議案第3号「議員定数、議員報酬及び費用弁償の見直し並びに今後の検証に関する決議について」は、原案可決（多数意思による決議）となりました。",
+      "body": "議員提出議案第3号「議員定数、議員報酬及び費用弁償の見直し並びに今後の検証に関する決議について」は、原案可決（多数意思による決議）となりました。議会だより第169号によると、議員定数や議員報酬のあり方について議会機能や議員の担い手確保、財政負担などの観点から検討を重ね、8月に示された特別職給料等審議会の答申（報酬おおむね10％増、定数14人から12人へ、費用弁償廃止）を受けて全議員で協議した結果、多数意思により、議員報酬はおおむね10％増額、議員定数は現行の14人を維持、在勤地における費用弁償は現行制度を維持しながら検証することなどを盛り込んだ決議を行った。定数を維持する理由として、住民代表や行政監視・政策形成、委員会活動、地域の声、災害時の対応、担い手確保などを考慮し現時点で削減する十分な根拠はないと判断したことが示されている。報酬の増額は決議だけでは実施されず、今後、具体的な報酬額や施行時期、必要な予算措置を執行部と調整し条例改正に向けた協議を進めるとされている。賛成・反対の人数は議会だよりに記載がない。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A9%E6%9C%88%E4%BC%9A%E8%AD%B0%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-01",
+      "level": "normal",
+      "summary": "議案第46号「職員等の旅費に関する条例の全部を改正する条例について」は、原案可決となりました。",
+      "body": "議案第46号「職員等の旅費に関する条例の全部を改正する条例について」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-02",
+      "level": "normal",
+      "summary": "議案第47号「七ヶ浜町議会議員及び七ヶ浜町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、原案可決となりました。",
+      "body": "議案第47号「七ヶ浜町議会議員及び七ヶ浜町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-03",
+      "level": "normal",
+      "summary": "議案第48号「七ヶ浜町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
+      "body": "議案第48号「七ヶ浜町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-04",
+      "level": "normal",
+      "summary": "議案第49号「七ヶ浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
+      "body": "議案第49号「七ヶ浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-05",
+      "level": "normal",
+      "summary": "議案第50号「七ヶ浜町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。",
+      "body": "議案第50号「七ヶ浜町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-06",
+      "level": "normal",
+      "summary": "議案第51号「令和8年度一般会計補正予算（第4号）」は、原案可決となりました。",
+      "body": "議案第51号「令和8年度一般会計補正予算（第4号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-07",
+      "level": "normal",
+      "summary": "議案第52号「令和8年度国民健康保険事業特別会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第52号「令和8年度国民健康保険事業特別会計補正予算（第3号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-08",
+      "level": "normal",
+      "summary": "議案第53号「令和8年度公園墓地事業特別会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第53号「令和8年度公園墓地事業特別会計補正予算（第1号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-09",
+      "level": "normal",
+      "summary": "議案第54号「令和8年度介護保険特別会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第54号「令和8年度介護保険特別会計補正予算（第3号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-10",
+      "level": "normal",
+      "summary": "議案第55号「令和8年度水道事業会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第55号「令和8年度水道事業会計補正予算（第2号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "bill_id": "shichigahama-r8-dec-11",
+      "level": "normal",
+      "summary": "議案第56号「令和8年度下水道事業会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第56号「令和8年度下水道事業会計補正予算（第2号）」は、原案可決となりました。公式資料（七ヶ浜町公式サイトの議決結果）に基づきます。",
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-jun",
+      "member_name": "仁田秀和",
+      "faction": null,
+      "topics": [
+        "空き家再生と定住促進を一体化した地域循環型住宅施策の構築について",
+        "塩釜港における巡視船による重油流出事故への対応と本町への影響について",
+        "最先端科学施設「ナノテラス」を活用した理数探究・キャリア教育の推進について"
+      ],
+      "answer_summary": "空き家については、町長が町内の空き家は住宅・土地統計調査によると330件で、空き家バンク登録促進のため対象となり得る137件の所有者へ案内を行い3件の新規登録につながったと答え、人口減少が進む中で空き家管理は課題だが現時点では空き家バンクの運用や登録促進を中心に取り組んでいくとした。空き家が流通しにくい要因については、所有者からは「将来子どもが使うかもしれない」「仏壇がある」「解体費用をかけたくない」「倉庫として使っている」などの声があり、借りたい人と売りたい人の希望が一致しないケースも見られる一方で移住相談では「海が見える」「畑ができる」「日当たりが良い」といった七ヶ浜らしい住環境を求める声もあるとして、今後も地域の実情を踏まえながら可能性を探っていくとした。重油流出事故については、ノリ養殖では5月20日時点で4億2千万円の被害額が算定されており、町では被害漁業者生活資金貸付基金を設置し希望する漁業者への生活資金貸付を行うこと、県や関係機関と連携しながら安全性確認調査を進め風評被害防止に向けた情報発信にも取り組んでいくことが示された。再発防止に向けた国への働きかけについては、事故後、海上保安部長に対し徹底した原因究明と早急な損害賠償を直接求め、農林水産大臣らの現地視察の際には漁業者とともに要望書を提出し再発防止と確実な補償を強く訴えたとした。今後の対応体制の課題については、今回の事故は初動対応を担う海上保安部の巡視船が原因者であったことに加え流出量も膨大であったことから関係機関との迅速な連絡体制に課題があったと認識しており、今後は同様の事案に備えた連絡体制の強化も重要であるとした。ナノテラス等の最先端科学施設を活用した理数探究教育については、教育長が児童生徒が多様な学びや職業観に触れることは重要であり最先端科学施設との連携も科学分野への興味関心を高める一つの機会と考えている、町内小中学校では理科や総合的な学習の時間を通して探究的な学びを進めているが主体的に学びへ向かう意欲をどう高めるかが課題である、今後は大学や研究機関との連携事例も参考にしながら理数探究やキャリア教育の充実につながる可能性を研究していくと答えた（議会だより第168号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/168%EF%BC%88HP%E3%82%A2%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "熊谷明美",
+      "faction": null,
+      "topics": [
+        "ギャンブル依存症の理解と「こころの体温計」の導入は",
+        "聴覚情報処理障害と聞き取り困難症への理解を"
+      ],
+      "answer_summary": "ギャンブル依存症については、町長が家族の生活や多重債務、就労、子育て等にも影響を及ぼす社会問題と認識しており、依存症は正しい理解と早期相談につなげることが重要である、国や県、専門機関からの啓発資料や相談窓口に関しては町広報紙やホームページ等を活用し周知に努めていると答えた。健康福祉課長は、各種相談事業等を通じて正しい知識の普及と相談しやすい環境づくりに努めており、県や関係機関との連携、他の担当部署とも連携し適切な対応・支援をしているとした。小・中学生のゲーム依存については、教育長がギャンブルやゲーム、YouTubeも含めデジタル依存と考える、さまざまな角度から見ていく必要があり大人側が丁寧に対応策を考えないといけない、デジタルチャレンジやお金の価値を実感してもらう体験等を進めながら共同教育を確立したいと答えた。児童手当がギャンブルに使われている場合の振込先変更については、子ども未来課長が実態を詳細に聞き児童手当がギャンブルに使われておらず児童養育に支障がないことが明らかである場合、総合的に判断し変更の手続きを案内したいとした。「こころの体温計」の導入については、町長が町民向けストレスチェックをWEBで実施しており必要に応じて関連する相談機関等の情報を閲覧できる取り組みをしている、新たな項目の追加は考えていないと答えた。APD／LiDについては、教育長が症状を説明しても周囲に理解されにくいなど不自由を強いられていると考えられる、今後、国や県の動向、他自治体の取り組み事例などを参考にしながら教職員向けの研修や情報提供のあり方を探りたいと答え、無線式補聴援助装置や補聴器の購入助成については、健康福祉課長が医学的知見や支援体制も進んでいない分野であり町独自では考えていないとした（議会だより第168号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/168%EF%BC%88HP%E3%82%A2%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "鈴木惠子",
+      "faction": null,
+      "topics": [
+        "高齢者世帯の家庭用照明灯（LED）化への助成を求める"
+      ],
+      "answer_summary": "町長は、地球温暖化対策実行計画（区域施策編）では平成25年度を基準年度とし令和元年から12年度までの12年間で50％削減を目標としている、6年度の中間検証では基準年度と比較し29.4％削減できたと答えた。町民生活課長は、区域施策編では排出量が基準年と比べ約21％減少しており、その要因は町内の各家庭や事業所での様々な取り組みの結果である、家庭におけるLED化など省エネ家電への切り替えも削減の要因となったとした。今後の取り組みについては、町の施設は今後もLED化を図るが目標達成には厳しいものがあり、他市町の成功事例などを情報収集するだけでなく庁舎内で共有し目標達成に向け進めたいとした。計画の5部門の中で最も削減率が高いのが家庭部門で基準年度比71％削減するとしていることについては、厳しいところがあると考える、周知等も含めて町民の方々に認識をいただいて削減に向けて取り組んでいきたいとした。高齢者世帯が全てLED照明等に切り替えた場合の消費電力の削減とCO2削減の効果については、一般的にはLED照明への切り替えにより約50％削減とされている、なお消費電力量の削減量は把握できていないとした。2LDKの場合のLED化工事の想定費用については、照明器具も含めて交換した場合の費用は10万円から25万円ぐらいになると思われるとした。高齢者世帯のLED照明等の切り替え推進に向け相談体制をはじめ購入・設置工事費に対し助成制度を設ける考えについては、情報提供等に努める、なお助成制度は全国的に見て中小企業や事業所、工場等を対象としたものとなっており、町として家庭のLED照明等購入および設置工事のみを対象とした助成制度を設ける考えはないと答えた。年金生活の高齢者にとって10万円の支出は大きく、購入・設置する行為が一番の課題と思われることへの相談窓口については、LED化への切り替えや蛍光灯の製造・販売終了に関する相談体制はできている、ただし具体的な相談となると専門業者を案内するようになるとした。町内業者と連携し高齢者が安心してLED化に取り組める仕組みづくりについては、今はないが電気店に限定せず建設業も含め近隣の状況を情報収集していくと答えた（議会だより第168号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/168%EF%BC%88HP%E3%82%A2%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "歌川渡",
+      "faction": null,
+      "topics": [
+        "同意ない自衛隊への個人情報提供は“憲法違反”中止を",
+        "汐見小学校北校舎の和式トイレを「洋式トイレ」に改修を",
+        "野外活動センターの適時除草を"
+      ],
+      "answer_summary": "自衛隊への名簿提供については、町長が住民基本台帳法に基づく閲覧請求により対象者を抽出した台帳を作成し書き写していると答え、名簿記載者の同意の有無については名簿記載者の同意がなくても閲覧は可能であるとした。岐阜市の高校生が本人の同意なく提供されたことで国と市を相手に国家賠償請求訴訟を起こしたことについては、本町では住民基本台帳法に基づいた閲覧を行っており法的根拠が異なるものと捉えているとした。北海道弁護士会が「自衛隊法第97条1項を根拠とした提供は憲法第13条に違反する」という意見書を発表したことについては、プライバシー権の観点から法的な課題を提起されたものと認識しているとした。本人の同意なしの名簿提出を取りやめる考えについては、同意を得る考えははないが訴訟や県内自治体の対応状況を注視したいと答えた。野外活動センターの除草については、教育長が草の伸びが早い時期などまれに声を聞く、除草等の事業者選定の方法は町シルバー人材センターに委託している、現況では雑草の繁茂が利用の妨げにならない程度の状態を維持している、除草の年回数と実施月は年2回で5月から7月と9月から11月の間に実施している、今後も適宜除草を実施し適切な状況を保つよう努めていくと答えた。汐見小学校北校舎のトイレについては、教育長が使用している児童および保護者から改修の要望は聞いていない、各階女子トイレ7個中1個のみ洋式トイレであり施設管理者の学校長は北校舎の女子トイレの使用状況をどう認識しているかとの問いに洋式トイレ利用が集中する時間帯や順番を待つ様子も見られると答え、北校舎のトイレを洋式トイレに全面改修する費用は物価高騰の影響で変動する可能性があるが概算で1便器当たり50万円程度になると認識しているとし、洋式トイレに改修する考えについては施設整備計画や財政状況等を踏まえ優先順位を整理し改修に向け検討を始めたいと答えた（議会だより第168号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/168%EF%BC%88HP%E3%82%A2%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "遠藤喜二",
+      "faction": null,
+      "topics": [
+        "避難階段としてのS字カーブ階段の改修と集水桝の改善工事について",
+        "ながすか多目的広場場内の外灯増設と閉門について"
+      ],
+      "answer_summary": "S字避難階段については、町長が前回の回答通り登る途中でリズムが狂う部分があるが安全上支障があるとは感じないと答え、無責任や黙認という事ではなく瑕疵のある案件とは考えていないとした。蹴上げと踏面の奥行きが不均衡で段差の高さが改善されていないのではないかとの問いには、工事基準を満たした施工であり町では竣工検査を行い合格として認めた工事でもあると答えた。転落防止としての手すりを両側と中央部に取り付けるべきではとの問いには、勾配も緩やかなので未設置であるとした。蹴上げの高さが違うことへの今後の設計については、副町長が今後は高さや踏面はある程度一定で違いが大きくならないよう指導していくと答えた。階段中央部に手すりを設置すべきではとの問いには、今後の検討課題にしたいとした。集水桝は内径21cmと小さく図面とも違うようだが大きくすべきではとの問いには、町長が雨量が多い時に再度確認すると答えた。ながすか多目的広場の照明については、照明が駐車場道路芝生側にしかないので暗すぎる、防犯上・安全上、奥の駐車場側にも照明を取り付けるべきではとの問いに、町長が不審者の徘徊や若者たちのたまり場を提供する事にもなるので夜間の照明は夜8時にタイマーセットで消灯していると答えた。狭い小豆浜駐車場は夜間でも煌々と照明がついているがとの問いには、建設課長が県道沿いで道路照明と地理的特性もあり明るく見えるのではないかと答えた（議会だより第168号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/168%EF%BC%88HP%E3%82%A2%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "佐藤直美",
+      "faction": null,
+      "topics": [
+        "子ども会育成会の在り方について",
+        "町民プールの安全で持続可能な管理運営と今後の在り方について"
+      ],
+      "answer_summary": "子ども会育成会については、教育長が団体の自主性を尊重し事務局機能を民間に戻した経緯がある、再び行政に戻すことは社会教育関係団体の自立運営という原則から慎重にならざるを得ない、一方で共働き世帯の増加による役員の負担増は十分に理解しており時代に合った新たなあり方を共に探っていきたいと答えた。地域の人材育成という点で現状は危機的状況にあると感じていることについては、これまでの経緯を精査し行政と地域が力を合わせて新しい道を探っていきたいとした。近隣自治体では行政と子ども会育成会が密に連携し支えていることについては、本町でも行政がもっと関わり支えるべきではないかとの問いに答えた。町民プールについては、教育長が補修は6年間で71回、費用は総額1,308万円に上る、休館は合計129日で延べ約7,800人の利用機会に影響があったと推計していると答えた。突発的な休館による現場の過度な負担や減収への支援については、指定管理者とは月1回の定例会議の他、常に連絡を取り合い日頃から意思疎通を図っている、現時点では指摘のような過度な負担に関しては特に聞いていない、今後も聞き取りを行い必要があれば対応を考えるとした。近年の温暖化の影響により夏場の屋外プール利用が困難になっていること、子どもたちの泳力低下も懸念される中、町民プールを「憩いの場」や「教育の場」として守るための具体的な調査や検討状況については、現在、町内3つの小学校プールの維持管理コストの試算を進めている、この結果を現在の検討に生かしていくと答えた。今後は集約化や民間プールへの委託、近隣自治体との広域化など全国的な動向を注視しながら持続可能なあり方を検討するとした。夏の酷暑を避け子どもたちが水泳を学べる環境を整えるべきではないか、通年利用も視野に入れた今後の指導計画については、もし施設が年間を通じて利用可能になれば各学校の指導をばらける形で実施するなど新たな指導計画を立てることも可能になる、そうした可能性も視野に多様な動きを模索していくと答えた。子どもたちの健康増進や水泳教育の場を守るため大規模改修やプールの集約化など中長期的な運営方針をどのように描いているのかとの問いにも答えた（議会だより第168号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/168%EF%BC%88HP%E3%82%A2%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "仁田秀和",
+      "faction": null,
+      "topics": [
+        "重油流出事故を踏まえたトリガイ養殖事業の検証と今後の水産振興について",
+        "七ヶ浜町地球温暖化対策実行計画の推進と町民参加による環境意識の向上について"
+      ],
+      "answer_summary": "トリガイ養殖事業の最終的な到達目標を問われ、町長は漁業者が主体となって生産販売に取り組み持続的な収入源として定着させることを目標とし、漁業者の意向や作業負担などを見ながら段階的な体制を構築すると答えた。採算性や必要設備など具体的な材料については、市場単価を基に必要な生産量を試算し若手漁業者と協議を進めており、種苗の安定確保が見込めれば新たな施設整備も協議するとした。海面養殖だけでなく陸上養殖の可能性も探り事業性が見込めれば町の支援や投資も検討すべきとの提案には、自然採集だけでなく「育てる漁業」を幅広く振興し年間を通じた漁業収入につながる方策を町として考え支援していく、陸上養殖も県内外の事例を調べ本町の規模で可能か情報収集していくと答えた。重油流出事故については、関係機関との連携を深め情報共有や対応手順を整備しリスク低減に取り組むこと、安全が確認されても事故原因の究明や再発防止、被害への迅速な対応と補償を海上保安庁に適正な賠償と真摯な対応を求めてきたことが示された。トリガイを「七ヶ浜ブランド」として育てることについては、生産量を拡大し町内事業所や飲食店などで使ってもらい町民に食べてもらえるよう漁業者と進めていくとした。環境面では、地球温暖化対策実行計画の進捗や成果を「見える化」すべきとの問いに、区域施策編の指標の進捗は毎年度公表する予定で町民に分かりやすく伝わるよう工夫していくとした。「アースアワー」については、国・県や先行自治体の事例を調査し効果的な方法を検討しており、安全面等に配慮しながら公共施設の一部消灯や町民・事業者への呼びかけなどを行い参加してはとの提案に、素晴らしい活動だと思う、防犯面などに配慮しどこまで消灯できるかを調べたい、国際村から「平和の光」を発信するべくと述べた。ブルーフラッグや海などの地域資源を生かした体験型環境学習の充実については、教育長が地域との共生学習をこれまで以上に深め子どもたちの実践を基盤として継続的に広げていきたいと答えた（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "熊谷明美",
+      "faction": null,
+      "topics": [
+        "健康増進への取り組みは",
+        "癌患者への支援拡大を"
+      ],
+      "answer_summary": "三大疾病や生活習慣病にかかる町民が男女ともに県内上位を占めている状況を脱却するための具体策を問われ、町長は肥満やメタボリックシンドロームなどを含め改善すべき重要な健康課題と認識しており、特定健診の受診率向上や未受診者への受診勧奨に取り組み、無理なく継続できる普段着の健康づくり事業にも取り組んでいると答えた。「健幸」な町を目指すには町民や地域、関係機関等との連携が大事であり健康ポイント事業やパーソナルヘルスコード等の活用が必要ではないかとの問いには、健康ポイント事業は導入運用経費や事務負担、参加者の偏り等の課題があり導入は考えていない、パーソナルヘルスコードは国や県、他自治体の動向を注視したいとした。国民健康保険料（税）が年々増え町民負担が大きくなっていること、保険料上昇を抑えるためにも早期発見・早期治療が有効であり健診結果を重要と捉え治療するきっかけ作りが必要ではないかとの問いには、健康福祉課長が「高血圧ゼロのまち」を掲げ血圧を測ることで気づきを得たりナトリウムで塩分が体に与える影響を周知していると答えた。国内の慢性閉塞性肺疾患の治療患者数は約38万2,000人と推計され最大の原因は長期間の喫煙および受動喫煙であるとの指摘には、慢性の呼吸器疾患で定期受診が重要と認識しており、令和7年度からは県との取り組みで得られたノウハウを住民健診時での声がけや保健指導、心臓外科医による講演会などに取り組んでいるとした。女性の喫煙率が県内ワースト2位であり妊娠期や子育て期の喫煙は胎児や乳幼児の健康に大きく影響を与えるとの問いには、子ども未来課長が母子健康手帳交付時や各種健診の際に乳幼児に与える影響を具体的に示して危険性を周知していると答えた。小学生の肥満傾向児の出現率は男女共県平均を上回っていること、児童生徒の肥満傾向児や生活習慣病予備群改善のための取り組みについては、教育長が学校給食を通した食育や健康教育、体育運動活動等を通して児童が望ましい食生活や運動習慣を身に付けるための取り組みを行っており、健康診断等で指摘があった児童生徒に対しては個別に保護者へ知らせている他、児童の健康状態や生活習慣に関して考える機会を設けているとした。がん支援については、がん検診の普及や新薬開発が進みがんになっても就労や社会活躍が可能になってきている一方、AYA世代（15歳〜39歳）は介護保険が使えず若年がん患者在宅ターミナルケア支援事業の対象となるが要件が厳しいため多くの若年がん患者が支援を受けられるよう要件を緩和する考えはないかと問われ、町長は現行支援制度を基本としつつ当事者や家族の声に耳を傾けながら国や県の制度の動向を注視したいと答えた。がんによるアピアランス（外見）の変化に悩む人へのエピテーゼを対象に助成する考えについては、健康福祉課長が現行の助成制度を基本としており現時点では考えていないとした（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "歌川渡",
+      "faction": null,
+      "topics": [
+        "汐見小学校北校舎のすべてのトイレを洋式に",
+        "廃棄物の処理及び清掃に関する法律の改正（2026年7月1日施行）に伴う「資源物ヤード」施設の規制強化を",
+        "物価高騰に対応した水道料基本料金の免除月の追加延長を"
+      ],
+      "answer_summary": "汐見小北校舎トイレの現況に関して教職員間で改修の意見はあるのかとの問いに、教育長は改修の具体的な意見は出されていないと答えた。前回の質問後、保護者及び児童から聞き取りは実施したのかとの問いには聞き取りは行っていないとした。前回「施設整備計画や財政状況等で、優先順位を整理し、改修の実現に向けて検討を始めていきたい」と答弁していたことについて施設整備計画および財政状況等の説明を求められ、検討を継続していきたいとした。内閣府男女共同参画局の「女性用トイレにおける行列問題の改善に向けた取り組み」については、学校施設を対象としたものではないが改修の際は規模や便器数が必要と認識していると答えた。早急に改修する考えはないかとの問いには、優先して改修の内容を検討しているとした。資源物ヤードについては、遠山5丁目地内で使用済み金属・プラスチック等物品の回収・保管・再生をおこなっている事業所（資源物ヤード）の火災事故の原因を問われ、町長は全て原因不明となっていると答えた。事業所にどのような行政指導を行ってきたのかとの問いには、火災予防、環境保全対策を文書で指導しているとした。町内や地区内からの苦情、要望等はどのような内容かとの問いには、異臭やトラックの安全走行に関するものであるとした。「廃棄物の処理及び清掃に関する法律」の一部改正で新たに規制対象となる事項については、有価物（使用済み金属、プラスチック物品等）も対象となると答えた。町はこのような業種が町内で稼働した場合の問題点をどう捉えているのかとの問いには、騒音、粉じん、火災発生等により住民生活の支障・不安が生じる可能性があるとした。水道基本料金については、物価高騰に対応した軽減策として基本料金の免除月の追加延長をすべきではないかと問われ、町長は町単独事業では財政負担の観点から実施困難であると答えた。財政調整基金の取り崩しで基本料金の減免の実施の考えについては、取り崩して減免の考えはないとした。一般会計予備費の充用で基本料金の減免の実施の考えについては、不測の事態の備えのため考えはないとした（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木惠子",
+      "faction": null,
+      "topics": [
+        "災害時の指定避難所となっている小中学校体育館にエアコン設置を求める",
+        "七ヶ浜横断線の防犯灯を、歩道側に設置するよう求める"
+      ],
+      "answer_summary": "東日本大震災の町内小中学校への避難者数の推移と現在の避難計画における避難想定数を問われ、町長は小中学校への避難者は3月14日の3,030人が最大となっていると答え、防災対策室長は現在の避難計画では小中学校への避難者は810人を想定しているとした。県内の小中学校体育館のエアコン設置状況については、教育長が文部科学省の資料で調査時点令和8年5月1日現在で小学校では全国32.3％に対し県は8.5％、中学校は全国34.3％に対し県は15.8％と低い状況にあると答えた。今年の5月1日、県の小中学校体育館冷房空調設備の設置状況で町は2ヶ所設置と報告されているがどこかとの問いには、教育総務課長が向洋中の武道館と体育館にスポットクーラーを設置しているとした。スポットクーラーは避難所指定校の空調冷房設備としては十分か、施設全体を冷やすところまではいっていないのではないかとの問いには、施設全体を冷やすところまではいっていないと認めた。小中学校体育館にエアコン設置の計画については、教育長が現時点では設置の計画はない、新たな修繕計画に基づき見通しを立てると答えた。熊本地震では冷房設備のない小中学校を避難所として開設しなかった自治体があること、本町でも教室を避難所として活用するよう文部科学省から全国の教育委員会に通知が出されていることについては、町長が災害時には冷房が設置された教室を避難所として活用する、本町でも教室を利用して対応するとした。防犯灯については、通学路合同点検箇所No.15（白デイリーヤマザキから大政産業に下る町道）、No.43（大政産業から菖蒲田海水浴場に向かう町道）の防犯灯はそれぞれ何基かとの問いに、町長はNo.15は9基、No.43は18基を設置していると答えた。点灯時間はどのようになっているかとの問いには、防災対策室長が時間ではなくセンサーにより点灯・消灯するとした。No.15の危険理由「見通しが悪い」だが学校での注意喚起の内容については、教育長が小学校では放課後は学校等で遊ばずにまっすぐ帰宅すること、中学校では見通しの悪い道路や暗い時間帯の登下校は周囲に注意をしながら歩くことなどを指導していると答えた。防犯灯の周囲に草木が生い茂り路面や歩道に明かりが届いていない状況をどう評価するかとの問いには、本来であれば伐採できればと考えるが予算の関係上周りだけを伐採している、今後根本的な対応を検討するとした。No.43の危険理由「防犯灯が少なく暗い」に対して取り組みについては、設置可能な電柱に防犯灯を設置してきたことで暗さが解消できた、一基置きに角度を変えさらには照度の高い器具に変更して歩道側を照らす工夫を施し歩行者の安全確保をしてきたと町長が答えた。七ヶ浜町横断線の歩道側に防犯灯を設置する考えについては、新設は歩道が狭くなるなどの理由により難しいとした。今年の子ども議会で七ヶ浜中学校のアンケート調査で4割の生徒が下校中に危険を感じていること、歩道の明るさを確保するための対策が必要ではとの問いには、防災対策室長が対策を検証すると答えた（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "佐藤信輝",
+      "faction": null,
+      "topics": [
+        "スケートボードを活用したスポーツ振興と施設整備について"
+      ],
+      "answer_summary": "現在のスケートボード場の利用状況と成果、課題をどう評価しているかとの問いに、教育長は月平均で約100人が利用している、冬季は利用が少なくなるものの年間を通して利用され若者を中心とした施設として定着していると考えていると答えた。現在の施設をセクションの追加や見直しにより初心者や子ども、経験者がより楽しめる施設にしてはとの提案には、生涯学習課長が現在の施設は初心者が気軽に始められる「入口」として機能している、一方上達すると物足りなくなることも認識している、利用者のレベルに応じた施設整備は今後慎重に検討したい、また利用者にしか分からない滑走感覚などもあるため改修などを行う際には利用者から意見を聞く必要があると答えた。以前はローラースケート場だった設備をなぜスケートボード場として整備したのかとの問いには、ローラースケート場は当初利用が多かったが次第に利用者が減少した、スポーツにも流行り廃りがあることを踏まえスケートボード場として整備したと答えた。利用時間を季節に応じて見直す考えについては、通常は午前9時から午後5時までとしている、7月中旬から8月は午後6時までとするなど季節に応じて利用時間を調整しているとした。第2スケートボード場を計画した経緯と目的、事業費が大きくなった要因については、教育長が老朽化した相撲場を解体した跡地を活用しスポーツ振興くじ交付金を活用した施設整備を検討したものである、現在の施設が初心者向けであることから跡地の高低差を生かした中級者向けのコースを整備し利用者の拡大を目指した、工事費の高騰などにより事業費が大きくなり現在は保留としていると答えた。相撲場跡地の地形を生かしボウルなどを整備する計画なのかとの問いには、生涯学習課長が跡地は中心部が平らで周囲に高低差がある、R状の形状や障害物などを組み合わせ現在計画しているコースの形にする考えであると答えた。ボウルなど施設の核となる部分を残しセクションや付属施設などを見直して事業費を抑える考えについては、コースを工夫するほど工事費は高くなる、耐久性を考慮した施工なども積み重なり高額になったと認識している、今後見直しを行う場合には専門的な知識を持つ人や利用者の意見を聞き残すべき部分を選定することも必要と考えていると答えた。施設を一度に整備するのではなく段階的に整備する考えについては、段階的な整備も検討したが補助金が十分に見込めず町の負担軽減につながらないことから現時点では考えていないとした。スケートボードをサーフィンやキャンプなど七ヶ浜の地域資源と組み合わせ町外から人を呼び込むきっかけとして活用してはとの提案には、町長が第2スケートボード場は現在の初心者向け施設だけでは物足りないという思いから計画した、一方建設費が高額となり完成後の維持管理費も必要となることから現在は保留としている、近隣の多賀城市に大規模な施設が整備されたことも踏まえ施設ごとの役割や利用者の動向を見ながら補助金などの財源確保も含めて今後を検討していく考えであると答えた（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木篤",
+      "faction": null,
+      "topics": [
+        "本町のインクルーシブ教育は"
+      ],
+      "answer_summary": "実際に障がいをもった児童の保護者から「町内の保育施設すべてに入園を断られて、悔しい思いをした」との相談があったかとの問いに、子ども未来課長は保健師が保護者の意向を確認した上で町外の施設も含め通える園を一緒に探すなどのフォローをしていると答えた。児童と保護者が町内の施設を希望していたにも関わらず障がいがあることで入園できなかったという事実は大問題だと思うがとの指摘には、決して障がいがあるから受け入れないということではない、入念な話し合いは持つが保育園では安全性が最優先のため受け入れが難しい状況もあると答えた。補助金を出すなど予算を割いてでも町を挙げて協力体制を構築すべきではとの提案には、教育長が予算や施設側のコストの問題だけでなく安全性の問題もある、命に関わるようなケースもあり法で定められている合理的配慮の例外として認められている、そこは理解していただきたいと答えた。リスクがゼロになることはないと思う、だからこそ小中学校でも支援員を加配するなどして現場が安心して受け入れられるようフォローが必要なのではとの問いには、個人的な考えにはなるが足りないということは一切なく町には大変良くしていただいていると感じている、また今年度から支援員を配置しているところであると答えた。今の答弁と周囲から聞いている話の間にかなりギャップがあるように感じる、管理者だけが十分だと考えていて現場の教職員が困っているというようなことはないか、現場にしわ寄せがいくようなことはあってはならないと思うがとの問いには、私もあってはならないことだと考えている、そのために校長など管理職が現場の中に入っていって自分の目で確かめる体制を構築しているところであると答えた。海外にルーツを持つ児童や保護者は言葉の問題もありなかなか相談がしにくい、学校側からの積極的なフォローが必要だと思うが具体的な事案等はあるかとの問いには、密にコミュニケーションを取ることが肝要と考える、生徒と担任の間に管理職や日本語指導の先生が入ることで上手くいったケースもあった、また受験の際に日本語が上手く話せないことで問題になったことがあったが高校の校長と話し合いを持ち解決できたケースもあったと答えた。教育の現場では教職員個人の知見に頼るケースが多い、新しく赴任される教職員のためにも町の知的財産として集約すべきではとの提案には、指摘の通りである、今後は集約する形で進めていきたいと答えた。そういったケースがあった場合、情報が教育総務課に集約され町全体に共有されるべきだがそういった仕組みはあるのかとの問いには、管理職並びに教務主任、主幹教諭あたりまででしか共有できていないのが現状であると答えた。英検補助、プリマスとの交流事業といった取り組みは町外からの評価も高い、だからこそインクルーシブ教育にも力を入れれば七ヶ浜の価値がさらに高まると考える、意気込みはとの問いには、七ヶ浜ブランドの大きな一つだと自覚している、また来年度の7月からは町内の中学校も英語特区ということで進めていく段階で県の方に提出している、今後も力強く進めていきたいと答えた（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木洋市",
+      "faction": null,
+      "topics": [
+        "地域防災力を高める防災士の養成と資格取得支援について",
+        "災害時の避難所機能強化に向けた学校体育館への空調設備整備について",
+        "七ヶ浜町の将来を見据えた交通インフラ整備構想について"
+      ],
+      "answer_summary": "将来の交通インフラをどう考えているかとの問いに、町長は日常生活や経済を支える重要な社会インフラである、人口減少や少子高齢化などに対応し誰もが移動しやすい環境作りを目指し道路整備や公共交通の充実を一体的に進めると答えた。多賀城市方面への第2アクセス道路の構想については、災害時の孤立防止やリスク分散の観点から重要な課題と認識している、現時点で新たなバイパス整備の予定はないが県道の拡幅等を県に引き続き要望するとした。町民バスの夜間便や通学・通勤対策については、増便やダイヤ見直しを求める声が多く特に通勤・通学時間帯や駅からの最終便の充実が望まれている、利用実態や財政状況を踏まえ増便等を慎重に検討すると答えた。鉄道延伸やBRTなどを検討する考えについては、鉄道駅への需要や接続強化を望む声が多く重要な課題と認識している、まず既存公共交通の利便性向上を進めながら鉄道延伸や新たな交通システムも長期的に研究するとした。10年、20年先の交通ビジョンを策定する考えについては、人口動態や土地利用などを総合的に検討する必要がある、直ちに策定することは難しいが将来の交通体系を継続的に研究・検討すると答えた。防災士については、町の防災士資格取得者数と活動状況を問われ、町長は令和8年7月末現在52名、平常時は防災訓練の指導・支援、災害時は避難誘導や避難所運営などを行っていると答えた。自主防災組織や自治会等での配置・育成をどう考えるかとの問いには、現在防災士の活用は行っていない、今後活動実態を把握し活用方法や自主防災組織との連携を検討するとした。資格取得費用の補助制度を創設する考えはないかとの問いには、他自治体の制度や効果、財政負担等を調査し本町に適した支援のあり方を研究すると答えた。避難所機能強化については、学校体育館を避難所としてどう位置付けているかとの問いに、町長は災害時に地域住民の生命と生活を支える重要な拠点であり多くの避難者を受け入れる中核的な避難所と位置付けていると答えた。体育館の空調設備を避難所機能強化として整備する必要性をどう認識しているかとの問いには、国においても学校施設の防災機能強化の一環として体育館への空調設備整備を重点的に推進している、空調設備は教育環境だけでなく災害時に避難者の命と健康を守るための重要な防災設備と認識しているとした。避難所機能強化計画を策定し空調設備整備等の環境改善を計画的に進める考えについては、空調、非常用電源、トイレ、通信環境など指定避難所の現状と課題を整理し総合的な視点から整備の可能性を探っていくと答えた。停電時にも避難所機能を維持できる設備整備を検討しているかとの問いには、具体的な整備方針は未定だが重要な課題であると認識をしている、停電時の対応や費用対効果を含め検証するとした（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "遠藤喜二",
+      "faction": null,
+      "topics": [
+        "花渕浜表浜と鼻節神社を逍遥のまちづくりの一役を",
+        "花渕浜字山ノ神地区の大雨時等の雨水処理について"
+      ],
+      "answer_summary": "鼻節神社は約二千四百年の歴史がある、逍遥のまちづくりの一環として表浜側から鼻節神社への散策道を造れないかとの問いに、町長は松島景観条例が定められており厳しい規制があると答えた。表浜でも土器作りや塩づくりなど子ども向けの体験学習ができないかとの問いには、古代生活の痕跡が残る遺跡のため当該地での施設整備は難しいとした。震災時の堆積物については、東日本大震災時のワイヤー入りロープや複層ガラスのサッシが半分埋まったままで掘り起こせない、撤去に向けてどう対応するかとの問いに、町長は堆積物の撤去処理は地権者の方から町民生活課に相談いただいて対応を協議したいと答えた。現地を確認した、地権者と一緒に状況を確認し判断したいとも述べた。鼻節神社へ向かう山ノ神地内の道路右側にはガードのない急な法面があり雨や雪に転落する危険があるため安全策を講じられないかとの問いには、アスガードなど慎重に考えると答えた。大雨時、鼻節神社方面から流れる雨水などが道路下の私有地に流れ込む、集水桝を設けて対応できないかとの問いには、建設課長が現地確認した、もう一度確認し対処したいと答えた（議会だより第169号）。",
+      "notice_only": false,
+      "source_url": "https://www.shichigahama.com/benricho/joho/assets/%E3%81%97%E3%81%A1%E3%81%8C%E3%81%AF%E3%81%BE%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC169%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8829%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "熊谷明美",
+      "faction": null,
+      "topics": [
+        "生命と生活を守る防犯対策を",
+        "利便性を重視した公共交通の運行と高齢者等の足の確保を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "佐藤信輝",
+      "faction": null,
+      "topics": [
+        "菖蒲田海水浴場の運営と利用環境について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木惠子",
+      "faction": null,
+      "topics": [
+        "帯状疱疹ワクチンの公費助成拡充を求める",
+        "加齢性難聴者への町独自の補聴器購入助成制度実施を求める",
+        "長引く物価高騰に伴う低所得者等支援として「福祉灯油」の実施を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "歌川渡",
+      "faction": null,
+      "topics": [
+        "「みやぎ方式」木造住宅耐震助成事業を取り入れた本町の木造住宅耐震診断及び改修工事助成事業の実施を",
+        "県水道3事業「みやぎ型」を再県営化に"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木博",
+      "faction": null,
+      "topics": [
+        "モーターツーリズムによる交流人口の拡大と町内周遊の促進について",
+        "障がいのある方の外出にかかる経済的負担の軽減へ、福祉タクシー利用助成の充実を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "遠藤喜二",
+      "faction": null,
+      "topics": [
+        "ふるさと納税におけるパラグライダーの安全性とエンジン音に対する地域住民への対応は",
+        "地域おこし協力隊の活用は"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木篤",
+      "faction": null,
+      "topics": [
+        "教育現場の働き方改革は"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "佐藤直美",
+      "faction": null,
+      "topics": [
+        "小中学生期からの居場所づくりと、15歳〜18歳へつなぐ切れ目のない相談支援体制について",
+        "公共交通の利便性向上について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A12%E6%9C%88%E4%BC%9A%E8%AD%B0%E4%B8%80%E8%88%AC%E8%B3%AA%E5%95%8F%E4%B8%80%E8%A6%A7.pdf",
+      "sort_order": 8
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "鈴木洋市",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "鈴木篤",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "佐藤信輝",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "鈴木博",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "鈴木惠子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "佐藤直美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "熊谷明美",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "佐藤壮一",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "遠藤喜二",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "岡﨑正憲",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "歌川渡",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "仁田秀和",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "安倍敏彦",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.shichigahama.com/benricho/oshirase/gikai3-010-11233.html"
+    }
+  ]
 }
