@@ -1,2316 +1,2465 @@
 {
- "sessions": [
-  {
-   "id": "r8-may-rinji",
-   "name": "令和8年5月臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-05-14",
-   "ends_on": "2026-05-14",
-   "status": "held",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "sort_order": 1,
-   "summary": "2026年5月14日に開催。議長に神谷悟議員（第78代）、副議長に藤浦伸介議員（第77代）を選出し、委員会委員の選任、同意2件・承認1件など15件を審議しました。監査委員の選任は賛成18・反対2で意見が分かれました。一般質問はありませんでした。"
-  },
-  {
-   "id": "r8-jun",
-   "name": "令和8年6月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-06-10",
-   "ends_on": "2026-06-26",
-   "status": "held",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "sort_order": 2,
-   "summary": "2026年6月10日から26日に開催。議案等31件と陳情8件の計39件を審議し、陳情8件はすべて不採択でした。水道料金改定を含む水道事業給水条例改正（議案第36号）は再付託され継続審査となりました。一般質問は15人が行い、答弁要旨は議会だより150号に掲載されています（目視転記待ち）。"
-  },
-  {
-   "id": "r8-aug-rinji",
-   "name": "令和8年8月臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-08-10",
-   "ends_on": "2026-08-10",
-   "status": "held",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/ed70f383b8d4d1d77eeb3e2f847e7800.pdf",
-   "sort_order": 3,
-   "summary": "2026年8月10日に開催。6月定例会から継続審査となっていた水道事業給水条例の一部改正（議案第36号）1件を審議し、賛成17・反対3で原案可決しました。一般質問はありませんでした。"
-  },
-  {
-   "id": "r8-sep",
-   "name": "令和8年9月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-09-02",
-   "ends_on": "2026-09-18",
-   "status": "held",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "sort_order": 4,
-   "summary": "2026年9月2日から18日に開催。議案等16件・陳情1件などを審議し、令和7年度病院事業会計決算は不認定、陳情1件は不採択でした。一般質問は13人が行い、答弁要旨は議会だより151号に掲載されています（目視転記待ち）。"
-  },
-  {
-   "id": "r8-dec",
-   "name": "令和8年12月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-12-02",
-   "ends_on": "2026-12-17",
-   "status": "held",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "sort_order": 5,
-   "summary": "2026年12月2日から17日に開催。議案等24件を審議し、議員報酬・期末手当に関する条例改正（議案第45号）は否決、社会保障施策拡充の請願は不採択でした。一般質問は12月2日から4日に行われましたが、通告一覧の公式資料は確認できておらず、答弁要旨と議員別賛否は議会だより次号待ちです。"
-  },
-  {
-   "id": "r9-mar",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/meeting/results.php",
-   "sort_order": 6,
-   "summary": "開催予定です。日程と議案は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "hekinan-r8-may-rinji-01",
-   "session_id": "r8-may-rinji",
-   "number_label": "許可",
-   "kind": "手続等",
-   "title": "碧南市議会議長の辞職の許可について",
-   "result": "許可",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "hekinan-r8-may-rinji-02",
-   "session_id": "r8-may-rinji",
-   "number_label": "選挙",
-   "kind": "手続等",
-   "title": "碧南市議会議長の選挙",
-   "result": "選挙（神谷悟議員を選出）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "hekinan-r8-may-rinji-03",
-   "session_id": "r8-may-rinji",
-   "number_label": "許可",
-   "kind": "手続等",
-   "title": "碧南市議会副議長の辞職の許可について",
-   "result": "許可",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "hekinan-r8-may-rinji-04",
-   "session_id": "r8-may-rinji",
-   "number_label": "選挙",
-   "kind": "手続等",
-   "title": "碧南市議会副議長の選挙",
-   "result": "選挙（藤浦伸介議員を選出）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "hekinan-r8-may-rinji-05",
-   "session_id": "r8-may-rinji",
-   "number_label": "選任",
-   "kind": "手続等",
-   "title": "碧南市議会常任委員会委員の選任",
-   "result": "選任",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "hekinan-r8-may-rinji-06",
-   "session_id": "r8-may-rinji",
-   "number_label": "選任",
-   "kind": "手続等",
-   "title": "碧南市議会議会運営委員会委員の選任",
-   "result": "選任",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "hekinan-r8-may-rinji-07",
-   "session_id": "r8-may-rinji",
-   "number_label": "選任",
-   "kind": "手続等",
-   "title": "碧南市議会議会基本条例推進特別委員会委員の選任",
-   "result": "選任",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "hekinan-r8-may-rinji-08",
-   "session_id": "r8-may-rinji",
-   "number_label": "選任",
-   "kind": "手続等",
-   "title": "碧南市議会臨海・北部産業地対策特別委員会委員の選任",
-   "result": "選任",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "hekinan-r8-may-rinji-09",
-   "session_id": "r8-may-rinji",
-   "number_label": "選挙",
-   "kind": "手続等",
-   "title": "衣浦東部広域連合議会議員の選挙",
-   "result": "選挙",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "hekinan-r8-may-rinji-10",
-   "session_id": "r8-may-rinji",
-   "number_label": "選挙",
-   "kind": "手続等",
-   "title": "衣浦衛生組合議会議員の選挙",
-   "result": "選挙",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "hekinan-r8-may-rinji-11",
-   "session_id": "r8-may-rinji",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "碧南市固定資産評価員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "hekinan-r8-may-rinji-12",
-   "session_id": "r8-may-rinji",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "碧南市監査委員の選任について",
-   "result": "同意（賛成18・反対2）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "hekinan-r8-may-rinji-13",
-   "session_id": "r8-may-rinji",
-   "number_label": "承認第2号",
-   "kind": "承認",
-   "title": "碧南市市税条例の一部を改正する条例の専決処分について",
-   "result": "承認",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "hekinan-r8-may-rinji-14",
-   "session_id": "r8-may-rinji",
-   "number_label": "申出",
-   "kind": "手続等",
-   "title": "常任委員会の閉会中継続調査申出事件について",
-   "result": "議決なし（申出）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "hekinan-r8-may-rinji-15",
-   "session_id": "r8-may-rinji",
-   "number_label": "申出",
-   "kind": "手続等",
-   "title": "議会運営委員会の閉会中継続調査申出事件について",
-   "result": "議決なし（申出）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "hekinan-r8-jun-01",
-   "session_id": "r8-jun",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意（賛成18・反対1）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "hekinan-r8-jun-02",
-   "session_id": "r8-jun",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "hekinan-r8-jun-03",
-   "session_id": "r8-jun",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "hekinan-r8-jun-04",
-   "session_id": "r8-jun",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "hekinan-r8-jun-05",
-   "session_id": "r8-jun",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "hekinan-r8-jun-06",
-   "session_id": "r8-jun",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "hekinan-r8-jun-07",
-   "session_id": "r8-jun",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "hekinan-r8-jun-08",
-   "session_id": "r8-jun",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "hekinan-r8-jun-09",
-   "session_id": "r8-jun",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "hekinan-r8-jun-10",
-   "session_id": "r8-jun",
-   "number_label": "同意第13号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "hekinan-r8-jun-11",
-   "session_id": "r8-jun",
-   "number_label": "同意第14号",
-   "kind": "同意",
-   "title": "碧南市農業委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "hekinan-r8-jun-12",
-   "session_id": "r8-jun",
-   "number_label": "同意第15号",
-   "kind": "同意",
-   "title": "碧南市公平委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "hekinan-r8-jun-13",
-   "session_id": "r8-jun",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "異議ない旨答申",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "hekinan-r8-jun-14",
-   "session_id": "r8-jun",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "碧南市市税条例の一部を改正する条例",
-   "result": "原案可決（賛成18・反対1）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "hekinan-r8-jun-15",
-   "session_id": "r8-jun",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "碧南市消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "hekinan-r8-jun-16",
-   "session_id": "r8-jun",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "碧南市介護保険条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "hekinan-r8-jun-17",
-   "session_id": "r8-jun",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "碧南市国民健康保険税条例の一部を改正する条例",
-   "result": "原案可決（賛成18・反対1）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "hekinan-r8-jun-18",
-   "session_id": "r8-jun",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "碧南市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "hekinan-r8-jun-19",
-   "session_id": "r8-jun",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "碧南市公共駐車場の設置及び管理に関する条例の一部を改正する条例",
-   "result": "原案可決（賛成18・反対1）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "hekinan-r8-jun-20",
-   "session_id": "r8-jun",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "碧南市水道事業の設置等に関する条例等の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "hekinan-r8-jun-21",
-   "session_id": "r8-jun",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "碧南市水道事業給水条例の一部を改正する条例",
-   "result": "再付託（継続審査）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "hekinan-r8-jun-22",
-   "session_id": "r8-jun",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和8年度碧南市一般会計補正予算（第1号）",
-   "result": "原案可決（議員別賛否は議会だより150号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "hekinan-r8-jun-23",
-   "session_id": "r8-jun",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和8年度碧南市介護保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "hekinan-r8-jun-24",
-   "session_id": "r8-jun",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "令和7年度碧南市一般会計繰越明許費について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "hekinan-r8-jun-25",
-   "session_id": "r8-jun",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度碧南市水道事業会計予算の繰越について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "hekinan-r8-jun-26",
-   "session_id": "r8-jun",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "令和7年度碧南市下水道事業会計予算の繰越について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "hekinan-r8-jun-27",
-   "session_id": "r8-jun",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "損害賠償に係る専決処分について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "hekinan-r8-jun-28",
-   "session_id": "r8-jun",
-   "number_label": "提出第1号",
-   "kind": "提出",
-   "title": "碧南市土地開発公社の経営状況について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "hekinan-r8-jun-29",
-   "session_id": "r8-jun",
-   "number_label": "提出第2号",
-   "kind": "提出",
-   "title": "公益財団法人碧南市健康増進会の経営状況について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "hekinan-r8-jun-30",
-   "session_id": "r8-jun",
-   "number_label": "提出第3号",
-   "kind": "提出",
-   "title": "一般財団法人衣浦港福祉協会の経営状況について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "hekinan-r8-jun-31",
-   "session_id": "r8-jun",
-   "number_label": "提出第4号",
-   "kind": "提出",
-   "title": "一般財団法人ヘキナンシティカンパニーの経営状況について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "hekinan-r8-jun-32",
-   "session_id": "r8-jun",
-   "number_label": "陳情第2号",
-   "kind": "陳情",
-   "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "hekinan-r8-jun-33",
-   "session_id": "r8-jun",
-   "number_label": "陳情第3号",
-   "kind": "陳情",
-   "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  },
-  {
-   "id": "hekinan-r8-jun-34",
-   "session_id": "r8-jun",
-   "number_label": "陳情第4号",
-   "kind": "陳情",
-   "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 34
-  },
-  {
-   "id": "hekinan-r8-jun-35",
-   "session_id": "r8-jun",
-   "number_label": "陳情第5号",
-   "kind": "陳情",
-   "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 35
-  },
-  {
-   "id": "hekinan-r8-jun-36",
-   "session_id": "r8-jun",
-   "number_label": "陳情第6号",
-   "kind": "陳情",
-   "title": "地方財政の拡充を求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 36
-  },
-  {
-   "id": "hekinan-r8-jun-37",
-   "session_id": "r8-jun",
-   "number_label": "陳情第7号",
-   "kind": "陳情",
-   "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 37
-  },
-  {
-   "id": "hekinan-r8-jun-38",
-   "session_id": "r8-jun",
-   "number_label": "陳情第8号",
-   "kind": "陳情",
-   "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 38
-  },
-  {
-   "id": "hekinan-r8-jun-39",
-   "session_id": "r8-jun",
-   "number_label": "陳情第9号",
-   "kind": "陳情",
-   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf",
-   "source_is_pdf": true,
-   "sort_order": 39
-  },
-  {
-   "id": "hekinan-r8-aug-rinji-01",
-   "session_id": "r8-aug-rinji",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "碧南市水道事業給水条例の一部を改正する条例",
-   "result": "原案可決（賛成17・反対3）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/ed70f383b8d4d1d77eeb3e2f847e7800.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "hekinan-r8-sep-01",
-   "session_id": "r8-sep",
-   "number_label": "同意第16号",
-   "kind": "同意",
-   "title": "碧南市教育委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "hekinan-r8-sep-02",
-   "session_id": "r8-sep",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "碧南市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "hekinan-r8-sep-03",
-   "session_id": "r8-sep",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "令和8年度碧南市一般会計補正予算（第2号）",
-   "result": "原案可決（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "hekinan-r8-sep-04",
-   "session_id": "r8-sep",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "令和8年度碧南市介護保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "hekinan-r8-sep-05",
-   "session_id": "r8-sep",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "碧南市いじめの防止等のための組織に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "hekinan-r8-sep-06",
-   "session_id": "r8-sep",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "令和8年度碧南市一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "hekinan-r8-sep-07",
-   "session_id": "r8-sep",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度碧南市一般会計歳入歳出決算の認定について",
-   "result": "認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "hekinan-r8-sep-08",
-   "session_id": "r8-sep",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度碧南市国民健康保険特別会計歳入歳出決算の認定について",
-   "result": "認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "hekinan-r8-sep-09",
-   "session_id": "r8-sep",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度碧南市訪問看護事業特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "hekinan-r8-sep-10",
-   "session_id": "r8-sep",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度碧南市介護保険特別会計歳入歳出決算の認定について",
-   "result": "認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "hekinan-r8-sep-11",
-   "session_id": "r8-sep",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度碧南市後期高齢者医療保険特別会計歳入歳出決算の認定について",
-   "result": "認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "hekinan-r8-sep-12",
-   "session_id": "r8-sep",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度碧南市水道事業会計決算の認定について",
-   "result": "認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "hekinan-r8-sep-13",
-   "session_id": "r8-sep",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度碧南市下水道事業会計決算の認定について",
-   "result": "認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "hekinan-r8-sep-14",
-   "session_id": "r8-sep",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "令和7年度碧南市病院事業会計決算の認定について",
-   "result": "不認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "hekinan-r8-sep-15",
-   "session_id": "r8-sep",
-   "number_label": "報告第10号",
-   "kind": "報告",
-   "title": "令和7年度碧南市健全化判断比率及び公営企業の資金不足比率について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "hekinan-r8-sep-16",
-   "session_id": "r8-sep",
-   "number_label": "提出第5号",
-   "kind": "提出",
-   "title": "株式会社ヘキナンシティカンパニーの経営状況及び清算結了について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "hekinan-r8-sep-17",
-   "session_id": "r8-sep",
-   "number_label": "報告",
-   "kind": "手続等",
-   "title": "臨海・北部産業地対策特別委員会の中間報告",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "hekinan-r8-sep-18",
-   "session_id": "r8-sep",
-   "number_label": "決定",
-   "kind": "手続等",
-   "title": "議員派遣について",
-   "result": "決定",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "hekinan-r8-sep-19",
-   "session_id": "r8-sep",
-   "number_label": "陳情第10号",
-   "kind": "陳情",
-   "title": "「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "hekinan-r8-dec-01",
-   "session_id": "r8-dec",
-   "number_label": "同意第17号",
-   "kind": "同意",
-   "title": "碧南市固定資産評価審査委員会委員の選任について",
-   "result": "同意",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "hekinan-r8-dec-02",
-   "session_id": "r8-dec",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "碧南市職員の給与に関する条例及び碧南市会計年度任用職員の給与等に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "hekinan-r8-dec-03",
-   "session_id": "r8-dec",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "碧南市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
-   "result": "否決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "hekinan-r8-dec-04",
-   "session_id": "r8-dec",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "碧南市職員の公益的法人等への派遣等に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "hekinan-r8-dec-05",
-   "session_id": "r8-dec",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "碧南市民図書館の設置及び管理に関する条例及び碧南市使用料及び手数料条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "hekinan-r8-dec-06",
-   "session_id": "r8-dec",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "碧南市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "hekinan-r8-dec-07",
-   "session_id": "r8-dec",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "碧南市在宅ねたきり高齢者等福祉手当支給条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "hekinan-r8-dec-08",
-   "session_id": "r8-dec",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "碧南市元気っ子医療費助成に関する条例等の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "hekinan-r8-dec-09",
-   "session_id": "r8-dec",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "碧南市家庭的保育事業等の設備及び運営に関する基準を定める条例及び碧南市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "hekinan-r8-dec-10",
-   "session_id": "r8-dec",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "碧南市特定乳児等通園支援事業の運営に関する基準を定める条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "hekinan-r8-dec-11",
-   "session_id": "r8-dec",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "碧南市景観条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "hekinan-r8-dec-12",
-   "session_id": "r8-dec",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "令和8年度碧南市一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "hekinan-r8-dec-13",
-   "session_id": "r8-dec",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "令和8年度碧南市国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "hekinan-r8-dec-14",
-   "session_id": "r8-dec",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "令和8年度碧南市介護保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "hekinan-r8-dec-15",
-   "session_id": "r8-dec",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "令和8年度碧南市後期高齢者医療保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "hekinan-r8-dec-16",
-   "session_id": "r8-dec",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "令和8年度碧南市下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "hekinan-r8-dec-17",
-   "session_id": "r8-dec",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "碧南中央駅公共駐車場の指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "hekinan-r8-dec-18",
-   "session_id": "r8-dec",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "令和8年度碧南市病院事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "hekinan-r8-dec-19",
-   "session_id": "r8-dec",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "損害賠償に係る額の確定について",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "hekinan-r8-dec-20",
-   "session_id": "r8-dec",
-   "number_label": "報告第11号",
-   "kind": "報告",
-   "title": "損害賠償に係る専決処分について",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "hekinan-r8-dec-21",
-   "session_id": "r8-dec",
-   "number_label": "議員提出議案第2号",
-   "kind": "議員提出議案",
-   "title": "碧南市議会の個人情報の保護に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "hekinan-r8-dec-22",
-   "session_id": "r8-dec",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "介護・福祉・医療など社会保障の施策拡充についての請願",
-   "result": "不採択",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "hekinan-r8-dec-23",
-   "session_id": "r8-dec",
-   "number_label": "報告",
-   "kind": "手続等",
-   "title": "常任委員会の報告",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "hekinan-r8-dec-24",
-   "session_id": "r8-dec",
-   "number_label": "報告",
-   "kind": "手続等",
-   "title": "議会運営委員会の報告",
-   "result": "議決なし（報告）",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "hekinan-r8-may-rinji-01",
-   "level": "normal",
-   "summary": "「碧南市議会議長の辞職の許可について」（許可）は、許可となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会議長の辞職の許可について」（許可）は、許可となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-02",
-   "level": "normal",
-   "summary": "「碧南市議会議長の選挙」（選挙）は、選挙（神谷悟議員を選出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会議長の選挙」（選挙）は、選挙（神谷悟議員を選出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-03",
-   "level": "normal",
-   "summary": "「碧南市議会副議長の辞職の許可について」（許可）は、許可となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会副議長の辞職の許可について」（許可）は、許可となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-04",
-   "level": "normal",
-   "summary": "「碧南市議会副議長の選挙」（選挙）は、選挙（藤浦伸介議員を選出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会副議長の選挙」（選挙）は、選挙（藤浦伸介議員を選出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-05",
-   "level": "normal",
-   "summary": "「碧南市議会常任委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会常任委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-06",
-   "level": "normal",
-   "summary": "「碧南市議会議会運営委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会議会運営委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-07",
-   "level": "normal",
-   "summary": "「碧南市議会議会基本条例推進特別委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会議会基本条例推進特別委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-08",
-   "level": "normal",
-   "summary": "「碧南市議会臨海・北部産業地対策特別委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会臨海・北部産業地対策特別委員会委員の選任」（選任）は、選任となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-09",
-   "level": "normal",
-   "summary": "「衣浦東部広域連合議会議員の選挙」（選挙）は、選挙となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「衣浦東部広域連合議会議員の選挙」（選挙）は、選挙となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-10",
-   "level": "normal",
-   "summary": "「衣浦衛生組合議会議員の選挙」（選挙）は、選挙となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「衣浦衛生組合議会議員の選挙」（選挙）は、選挙となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-11",
-   "level": "normal",
-   "summary": "「碧南市固定資産評価員の選任について」（同意第2号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市固定資産評価員の選任について」（同意第2号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-12",
-   "level": "normal",
-   "summary": "「碧南市監査委員の選任について」（同意第3号）は、同意（賛成18・反対2）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市監査委員の選任について」（同意第3号）は、同意（賛成18・反対2）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-13",
-   "level": "normal",
-   "summary": "「碧南市市税条例の一部を改正する条例の専決処分について」（承認第2号）は、承認となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市市税条例の一部を改正する条例の専決処分について」（承認第2号）は、承認となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-14",
-   "level": "normal",
-   "summary": "「常任委員会の閉会中継続調査申出事件について」（申出）は、議決なし（申出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「常任委員会の閉会中継続調査申出事件について」（申出）は、議決なし（申出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-may-rinji-15",
-   "level": "normal",
-   "summary": "「議会運営委員会の閉会中継続調査申出事件について」（申出）は、議決なし（申出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「議会運営委員会の閉会中継続調査申出事件について」（申出）は、議決なし（申出）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/bc8ed46a60521120ce430dff255dc3c9.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-01",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第4号）は、同意（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第4号）は、同意（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-02",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第5号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第5号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-03",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第6号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第6号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-04",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第7号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第7号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-05",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第8号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第8号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-06",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第9号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第9号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-07",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第10号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第10号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-08",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第11号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第11号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-09",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第12号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第12号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-10",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第13号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第13号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-11",
-   "level": "normal",
-   "summary": "「碧南市農業委員会委員の選任について」（同意第14号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市農業委員会委員の選任について」（同意第14号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-12",
-   "level": "normal",
-   "summary": "「碧南市公平委員会委員の選任について」（同意第15号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市公平委員会委員の選任について」（同意第15号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-13",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」（諮問第1号）は、異議ない旨答申となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」（諮問第1号）は、異議ない旨答申となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-14",
-   "level": "normal",
-   "summary": "「碧南市市税条例の一部を改正する条例」（議案第29号）は、原案可決（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市市税条例の一部を改正する条例」（議案第29号）は、原案可決（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-15",
-   "level": "normal",
-   "summary": "「碧南市消防団員等公務災害補償条例の一部を改正する条例」（議案第30号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市消防団員等公務災害補償条例の一部を改正する条例」（議案第30号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-16",
-   "level": "normal",
-   "summary": "「碧南市介護保険条例の一部を改正する条例」（議案第31号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市介護保険条例の一部を改正する条例」（議案第31号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-17",
-   "level": "normal",
-   "summary": "「碧南市国民健康保険税条例の一部を改正する条例」（議案第32号）は、原案可決（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市国民健康保険税条例の一部を改正する条例」（議案第32号）は、原案可決（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-18",
-   "level": "normal",
-   "summary": "「碧南市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例」（議案第33号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例」（議案第33号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-19",
-   "level": "normal",
-   "summary": "「碧南市公共駐車場の設置及び管理に関する条例の一部を改正する条例」（議案第34号）は、原案可決（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市公共駐車場の設置及び管理に関する条例の一部を改正する条例」（議案第34号）は、原案可決（賛成18・反対1）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-20",
-   "level": "normal",
-   "summary": "「碧南市水道事業の設置等に関する条例等の一部を改正する条例」（議案第35号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市水道事業の設置等に関する条例等の一部を改正する条例」（議案第35号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-21",
-   "level": "normal",
-   "summary": "「碧南市水道事業給水条例の一部を改正する条例」（議案第36号）は、再付託（継続審査）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市水道事業給水条例の一部を改正する条例」（議案第36号）は、再付託（継続審査）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-22",
-   "level": "normal",
-   "summary": "「令和8年度碧南市一般会計補正予算（第1号）」（議案第37号）は、原案可決（議員別賛否は議会だより150号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市一般会計補正予算（第1号）」（議案第37号）は、原案可決（議員別賛否は議会だより150号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-23",
-   "level": "normal",
-   "summary": "「令和8年度碧南市介護保険特別会計補正予算（第1号）」（議案第38号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市介護保険特別会計補正予算（第1号）」（議案第38号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-24",
-   "level": "normal",
-   "summary": "「令和7年度碧南市一般会計繰越明許費について」（報告第6号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市一般会計繰越明許費について」（報告第6号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-25",
-   "level": "normal",
-   "summary": "「令和7年度碧南市水道事業会計予算の繰越について」（報告第7号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市水道事業会計予算の繰越について」（報告第7号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-26",
-   "level": "normal",
-   "summary": "「令和7年度碧南市下水道事業会計予算の繰越について」（報告第8号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市下水道事業会計予算の繰越について」（報告第8号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-27",
-   "level": "normal",
-   "summary": "「損害賠償に係る専決処分について」（報告第9号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「損害賠償に係る専決処分について」（報告第9号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-28",
-   "level": "normal",
-   "summary": "「碧南市土地開発公社の経営状況について」（提出第1号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市土地開発公社の経営状況について」（提出第1号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-29",
-   "level": "normal",
-   "summary": "「公益財団法人碧南市健康増進会の経営状況について」（提出第2号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「公益財団法人碧南市健康増進会の経営状況について」（提出第2号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-30",
-   "level": "normal",
-   "summary": "「一般財団法人衣浦港福祉協会の経営状況について」（提出第3号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「一般財団法人衣浦港福祉協会の経営状況について」（提出第3号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-31",
-   "level": "normal",
-   "summary": "「一般財団法人ヘキナンシティカンパニーの経営状況について」（提出第4号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「一般財団法人ヘキナンシティカンパニーの経営状況について」（提出第4号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-32",
-   "level": "normal",
-   "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第2号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第2号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-33",
-   "level": "normal",
-   "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第3号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第3号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-34",
-   "level": "normal",
-   "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-35",
-   "level": "normal",
-   "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-36",
-   "level": "normal",
-   "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-37",
-   "level": "normal",
-   "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第7号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第7号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-38",
-   "level": "normal",
-   "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第8号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第8号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-jun-39",
-   "level": "normal",
-   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第9号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第9号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/2e6ecd650b56e1924e5259c3b61b1334.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-aug-rinji-01",
-   "level": "normal",
-   "summary": "「碧南市水道事業給水条例の一部を改正する条例」（議案第36号）は、原案可決（賛成17・反対3）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市水道事業給水条例の一部を改正する条例」（議案第36号）は、原案可決（賛成17・反対3）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/ed70f383b8d4d1d77eeb3e2f847e7800.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-01",
-   "level": "normal",
-   "summary": "「碧南市教育委員会委員の選任について」（同意第16号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市教育委員会委員の選任について」（同意第16号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-02",
-   "level": "normal",
-   "summary": "「碧南市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例」（議案第39号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例」（議案第39号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-03",
-   "level": "normal",
-   "summary": "「令和8年度碧南市一般会計補正予算（第2号）」（議案第40号）は、原案可決（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市一般会計補正予算（第2号）」（議案第40号）は、原案可決（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-04",
-   "level": "normal",
-   "summary": "「令和8年度碧南市介護保険特別会計補正予算（第2号）」（議案第41号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市介護保険特別会計補正予算（第2号）」（議案第41号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-05",
-   "level": "normal",
-   "summary": "「碧南市いじめの防止等のための組織に関する条例の一部を改正する条例」（議案第42号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市いじめの防止等のための組織に関する条例の一部を改正する条例」（議案第42号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-06",
-   "level": "normal",
-   "summary": "「令和8年度碧南市一般会計補正予算（第3号）」（議案第43号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市一般会計補正予算（第3号）」（議案第43号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-07",
-   "level": "normal",
-   "summary": "「令和7年度碧南市一般会計歳入歳出決算の認定について」（認定第1号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市一般会計歳入歳出決算の認定について」（認定第1号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-08",
-   "level": "normal",
-   "summary": "「令和7年度碧南市国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-09",
-   "level": "normal",
-   "summary": "「令和7年度碧南市訪問看護事業特別会計歳入歳出決算の認定について」（認定第3号）は、認定となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市訪問看護事業特別会計歳入歳出決算の認定について」（認定第3号）は、認定となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-10",
-   "level": "normal",
-   "summary": "「令和7年度碧南市介護保険特別会計歳入歳出決算の認定について」（認定第4号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市介護保険特別会計歳入歳出決算の認定について」（認定第4号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-11",
-   "level": "normal",
-   "summary": "「令和7年度碧南市後期高齢者医療保険特別会計歳入歳出決算の認定について」（認定第5号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市後期高齢者医療保険特別会計歳入歳出決算の認定について」（認定第5号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-12",
-   "level": "normal",
-   "summary": "「令和7年度碧南市水道事業会計決算の認定について」（認定第6号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市水道事業会計決算の認定について」（認定第6号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-13",
-   "level": "normal",
-   "summary": "「令和7年度碧南市下水道事業会計決算の認定について」（認定第7号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市下水道事業会計決算の認定について」（認定第7号）は、認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-14",
-   "level": "normal",
-   "summary": "「令和7年度碧南市病院事業会計決算の認定について」（認定第8号）は、不認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市病院事業会計決算の認定について」（認定第8号）は、不認定（議員別賛否は議会だより151号掲載、人数は目視転記待ち）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-15",
-   "level": "normal",
-   "summary": "「令和7年度碧南市健全化判断比率及び公営企業の資金不足比率について」（報告第10号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和7年度碧南市健全化判断比率及び公営企業の資金不足比率について」（報告第10号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-16",
-   "level": "normal",
-   "summary": "「株式会社ヘキナンシティカンパニーの経営状況及び清算結了について」（提出第5号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「株式会社ヘキナンシティカンパニーの経営状況及び清算結了について」（提出第5号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-17",
-   "level": "normal",
-   "summary": "「臨海・北部産業地対策特別委員会の中間報告」（報告）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「臨海・北部産業地対策特別委員会の中間報告」（報告）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-18",
-   "level": "normal",
-   "summary": "「議員派遣について」（決定）は、決定となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「議員派遣について」（決定）は、決定となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-sep-19",
-   "level": "normal",
-   "summary": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第10号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第10号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/7f1d0c255b3d07a9c138e962f9213157.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-01",
-   "level": "normal",
-   "summary": "「碧南市固定資産評価審査委員会委員の選任について」（同意第17号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市固定資産評価審査委員会委員の選任について」（同意第17号）は、同意となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-02",
-   "level": "normal",
-   "summary": "「碧南市職員の給与に関する条例及び碧南市会計年度任用職員の給与等に関する条例の一部を改正する条例」（議案第44号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市職員の給与に関する条例及び碧南市会計年度任用職員の給与等に関する条例の一部を改正する条例」（議案第44号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-03",
-   "level": "normal",
-   "summary": "「碧南市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」（議案第45号）は、否決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」（議案第45号）は、否決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-04",
-   "level": "normal",
-   "summary": "「碧南市職員の公益的法人等への派遣等に関する条例の一部を改正する条例」（議案第46号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市職員の公益的法人等への派遣等に関する条例の一部を改正する条例」（議案第46号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-05",
-   "level": "normal",
-   "summary": "「碧南市民図書館の設置及び管理に関する条例及び碧南市使用料及び手数料条例の一部を改正する条例」（議案第47号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市民図書館の設置及び管理に関する条例及び碧南市使用料及び手数料条例の一部を改正する条例」（議案第47号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-06",
-   "level": "normal",
-   "summary": "「碧南市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例」（議案第48号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例」（議案第48号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-07",
-   "level": "normal",
-   "summary": "「碧南市在宅ねたきり高齢者等福祉手当支給条例の一部を改正する条例」（議案第49号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市在宅ねたきり高齢者等福祉手当支給条例の一部を改正する条例」（議案第49号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-08",
-   "level": "normal",
-   "summary": "「碧南市元気っ子医療費助成に関する条例等の一部を改正する条例」（議案第50号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市元気っ子医療費助成に関する条例等の一部を改正する条例」（議案第50号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-09",
-   "level": "normal",
-   "summary": "「碧南市家庭的保育事業等の設備及び運営に関する基準を定める条例及び碧南市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」（議案第51号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市家庭的保育事業等の設備及び運営に関する基準を定める条例及び碧南市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」（議案第51号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-10",
-   "level": "normal",
-   "summary": "「碧南市特定乳児等通園支援事業の運営に関する基準を定める条例」（議案第52号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市特定乳児等通園支援事業の運営に関する基準を定める条例」（議案第52号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-11",
-   "level": "normal",
-   "summary": "「碧南市景観条例の一部を改正する条例」（議案第53号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市景観条例の一部を改正する条例」（議案第53号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-12",
-   "level": "normal",
-   "summary": "「令和8年度碧南市一般会計補正予算（第4号）」（議案第54号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市一般会計補正予算（第4号）」（議案第54号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-13",
-   "level": "normal",
-   "summary": "「令和8年度碧南市国民健康保険特別会計補正予算（第1号）」（議案第55号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市国民健康保険特別会計補正予算（第1号）」（議案第55号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-14",
-   "level": "normal",
-   "summary": "「令和8年度碧南市介護保険特別会計補正予算（第3号）」（議案第56号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市介護保険特別会計補正予算（第3号）」（議案第56号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-15",
-   "level": "normal",
-   "summary": "「令和8年度碧南市後期高齢者医療保険特別会計補正予算（第1号）」（議案第57号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市後期高齢者医療保険特別会計補正予算（第1号）」（議案第57号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-16",
-   "level": "normal",
-   "summary": "「令和8年度碧南市下水道事業会計補正予算（第1号）」（議案第58号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市下水道事業会計補正予算（第1号）」（議案第58号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-17",
-   "level": "normal",
-   "summary": "「碧南中央駅公共駐車場の指定管理者の指定について」（議案第59号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南中央駅公共駐車場の指定管理者の指定について」（議案第59号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-18",
-   "level": "normal",
-   "summary": "「令和8年度碧南市病院事業会計補正予算（第1号）」（議案第60号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「令和8年度碧南市病院事業会計補正予算（第1号）」（議案第60号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-19",
-   "level": "normal",
-   "summary": "「損害賠償に係る額の確定について」（議案第61号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「損害賠償に係る額の確定について」（議案第61号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-20",
-   "level": "normal",
-   "summary": "「損害賠償に係る専決処分について」（報告第11号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「損害賠償に係る専決処分について」（報告第11号）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-21",
-   "level": "normal",
-   "summary": "「碧南市議会の個人情報の保護に関する条例の一部を改正する条例」（議員提出議案第2号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「碧南市議会の個人情報の保護に関する条例の一部を改正する条例」（議員提出議案第2号）は、原案可決となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-22",
-   "level": "normal",
-   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願」（請願第1号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願」（請願第1号）は、不採択となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-23",
-   "level": "normal",
-   "summary": "「常任委員会の報告」（報告）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「常任委員会の報告」（報告）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  },
-  {
-   "bill_id": "hekinan-r8-dec-24",
-   "level": "normal",
-   "summary": "「議会運営委員会の報告」（報告）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "body": "「議会運営委員会の報告」（報告）は、議決なし（報告）となりました。公式資料（碧南市議会公式サイトの会議結果一覧、議員別賛否は議会だより）に基づきます。",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/mresult/file/e7f64a6b7711c1388dd9fce534261d00.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-jun",
-   "member_name": "森下敏弥",
-   "faction": "翔政会",
-   "topics": [
-    "市民病院の経営改革状況について",
-    "社会教育関係団体の半額減免に代わる新補助金制度の検討状況について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "岩月ひろし",
-   "faction": null,
-   "topics": [
-    "碧南市指定可燃ごみ袋について",
-    "ふるさと応援寄附金について（見出しの文言は目視転記待ち）"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "山口春美",
-   "faction": "日本共産党碧南市会議員団",
-   "topics": [
-    "財政非常事態宣言の撤回を求める質問（見出しの文言は目視転記待ち）",
-    "中学校給食費の無償化を求める質問（見出しの文言は目視転記待ち）",
-    "環境問題について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "大竹敦子",
-   "faction": "公明党",
-   "topics": [
-    "心豊かな暮らしと市民サービス向上について",
-    "不育症の周知と患者支援の推進について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "小林晃三",
-   "faction": "心政会",
-   "topics": [
-    "アジア競技大会について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "長﨑章浩",
-   "faction": null,
-   "topics": [
-    "共同親権制度施行後の本市の対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "鈴木みのり",
-   "faction": "みらい市民クラブ",
-   "topics": [
-    "新規条例制定について（見出しの文言は目視転記待ち）",
-    "碧南市土地開発公社について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "生田綱夫",
-   "faction": "心政会",
-   "topics": [
-    "財政非常事態宣言による弊害について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "髙木洋和",
-   "faction": "心政会",
-   "topics": [
-    "碧南市の少子化問題について",
-    "不妊治療費助成について（見出しの文言は目視転記待ち）"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "磯貝忠通",
-   "faction": "心政会",
-   "topics": [
-    "商店街・商店施策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "祢宜田拓治",
-   "faction": "翔政会",
-   "topics": [
-    "中学校の部活動について",
-    "学校プールの再考について",
-    "改正道路交通法の対処について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "加藤厚雄",
-   "faction": "公明党",
-   "topics": [
-    "福祉避難所の確保・運営ガイドラインについて",
-    "成年後見人制度と市民後見人制度の促進について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "杉浦文俊",
-   "faction": "みらい市民クラブ",
-   "topics": [
-    "公共施設の在り方について",
-    "市民病院の今後の在り方について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "生田悠",
-   "faction": "心政会",
-   "topics": [
-    "碧南市人材育成・確保基本方針について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "林田かなめ",
-   "faction": "心政会",
-   "topics": [
-    "こどもの居場所の安心・安全について",
-    "公共施設の安全・安心について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/866d97a459ac07e2e24fc9ed04d3c8c2.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "岩月ひろし",
-   "faction": "みどりクラブ",
-   "topics": [
-    "ごみ処理及びごみ収集行政について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "磯貝忠通",
-   "faction": "心政会",
-   "topics": [
-    "財政非常事態宣言の功罪について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "森下敏弥",
-   "faction": "翔政会",
-   "topics": [
-    "市民病院緊急経営対策の進捗について",
-    "緊急行財政対策の進捗について",
-    "ごみ袋有料化について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "藤田宇哉",
-   "faction": "みらい市民クラブ",
-   "topics": [
-    "実効性ある災害対応体制の確保について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "林田かなめ",
-   "faction": "心政会",
-   "topics": [
-    "GIGAスクール構想の推進と課題について",
-    "こども・児童生徒のインフルエンザ対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "長﨑章浩",
-   "faction": "碧南維新の会",
-   "topics": [
-    "生成AI時代における情報モラル教育と犯罪被害防止教育について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "山口春美",
-   "faction": "日本共産党碧南市会議員団",
-   "topics": [
-    "財政非常事態宣言の撤回を求める質問（見出しの文言は目視転記待ち）",
-    "令和8年度の教育について",
-    "加齢性難聴者への補聴器補助を求める質問（見出しの文言は目視転記待ち）"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "大竹敦子",
-   "faction": "公明党",
-   "topics": [
-    "防災・減災対策の充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "加藤厚雄",
-   "faction": "公明党",
-   "topics": [
-    "障がい者等の「18歳の壁」解消支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "髙木洋和",
-   "faction": "心政会",
-   "topics": [
-    "碧南市の農業について",
-    "碧南市民病院について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "生田充夫",
-   "faction": "碧南市民の会",
-   "topics": [
-    "ICF（国際生活機能分類）を活用した支援の充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "祢宜田拓治",
-   "faction": "翔政会",
-   "topics": [
-    "骨太の方針と碧南市政について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "中西里江",
-   "faction": "心政会",
-   "topics": [
-    "5歳児健診の重要性と就学に向けた切れ目のない支援について",
-    "社会教育関係団体の減免制度の見直しについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/_upload/cnews/file/92a99d0ff3f7353ee4d356c1ee2a4297.pdf"
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "山口春美",
-   "role": null,
-   "faction": "日本共産党碧南市会議員団",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 3,
-   "name": "大竹敦子",
-   "role": null,
-   "faction": "公明党",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 4,
-   "name": "加藤厚雄",
-   "role": null,
-   "faction": "公明党",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 5,
-   "name": "小林晃三",
-   "role": null,
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 6,
-   "name": "長﨑章浩",
-   "role": null,
-   "faction": "碧南維新の会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 7,
-   "name": "森下敏弥",
-   "role": null,
-   "faction": "翔政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 8,
-   "name": "藤田宇哉",
-   "role": null,
-   "faction": "みらい市民クラブ",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 9,
-   "name": "生田悠",
-   "role": null,
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 10,
-   "name": "中西里江",
-   "role": null,
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 11,
-   "name": "髙木洋和",
-   "role": null,
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 12,
-   "name": "藤浦伸介",
-   "role": "副議長",
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 13,
-   "name": "岩月ひろし",
-   "role": null,
-   "faction": "みどりクラブ",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 14,
-   "name": "生田充夫",
-   "role": null,
-   "faction": "碧南市民の会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 15,
-   "name": "磯貝忠通",
-   "role": null,
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 16,
-   "name": "杉浦文俊",
-   "role": null,
-   "faction": "みらい市民クラブ",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 17,
-   "name": "生田綱夫",
-   "role": null,
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 18,
-   "name": "林田かなめ",
-   "role": null,
-   "faction": "心政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 19,
-   "name": "神谷悟",
-   "role": "議長",
-   "faction": "みらい市民クラブ",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 20,
-   "name": "祢宜田拓治",
-   "role": null,
-   "faction": "翔政会",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 21,
-   "name": "石川輝彦",
-   "role": null,
-   "faction": "みらい市民クラブ",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  },
-  {
-   "seat_number": 22,
-   "name": "鈴木みのり",
-   "role": null,
-   "faction": "みらい市民クラブ",
-   "source_url": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-jun",
+      "name": "令和8年6月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-26",
+      "status": "held",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "sort_order": 1,
+      "summary": "2026年6月3日から26日まで開催。一般質問は19人・39項目で、答弁要旨は議会だより第185号に掲載済みですが縦書きPDFのため目視転記待ちです。議案など18件と陳情8件を審議し、市税条例改正と一般会計補正予算は賛成25・反対1で意見が分かれました。陳情8件はすべて不採択でした。"
+    },
+    {
+      "id": "r8-aug-rinji",
+      "name": "令和8年8月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-08-07",
+      "ends_on": "2026-08-07",
+      "status": "held",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html",
+      "sort_order": 2,
+      "summary": "2026年8月7日に開催。議長に佐原充恭議員（第84代）、副議長に深谷英貴議員（第85代）を選出し、報告2件・同意1件を審議しました。監査委員の選任は賛成21・反対4で意見が分かれました。一般質問はありませんでした。"
+    },
+    {
+      "id": "r8-sep",
+      "name": "令和8年9月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-09-25",
+      "status": "held",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "sort_order": 3,
+      "summary": "2026年9月2日から25日まで開催。一般質問は17人・29項目で、答弁要旨は議会だより11月1日号掲載分が目視転記待ちです。議案など34件と陳情3件を審議し、刈谷城石垣・辰巳櫓工事や決算認定などで意見が分かれました。刈谷城建設中止と非核三原則の請願2件は不採択、陳情は採択2件・不採択1件でした。"
+    },
+    {
+      "id": "r8-dec",
+      "name": "令和8年12月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-18",
+      "status": "held",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "sort_order": 4,
+      "summary": "2026年12月2日から18日まで開催。審議結果は公式公表済みです。一般質問は19人・43項目で通告段階、答弁要旨は議会だより令和9年2月1日号掲載予定です。議案など18件と陳情1件を審議し、議員報酬条例改正などは賛成20・反対6で意見が分かれました。社会保障施策拡充の請願は不採択でした。"
+    },
+    {
+      "id": "r9-mar",
+      "name": "令和9年3月定例会",
+      "kind": "定例会",
+      "starts_on": "2027-02-18",
+      "ends_on": "2027-03-24",
+      "status": "scheduled",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/1001346.html",
+      "sort_order": 5,
+      "summary": "開催予定です。公式日程では2027年2月18日に開会し、3月24日に採決の予定です。議案は公式サイトで未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "kariya-r8-jun-01",
+      "session_id": "r8-jun",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "工事請負契約の額を変更する専決処分について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "kariya-r8-jun-02",
+      "session_id": "r8-jun",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "刈谷市土地開発公社経営状況について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "kariya-r8-jun-03",
+      "session_id": "r8-jun",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市一般会計継続費の繰越しについて",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "kariya-r8-jun-04",
+      "session_id": "r8-jun",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市一般会計繰越明許費の繰越しについて",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "kariya-r8-jun-05",
+      "session_id": "r8-jun",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市水道事業会計継続費の繰越しについて",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "kariya-r8-jun-06",
+      "session_id": "r8-jun",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市水道事業会計予算の繰越しについて",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "kariya-r8-jun-07",
+      "session_id": "r8-jun",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市下水道事業会計継続費の繰越しについて",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "kariya-r8-jun-08",
+      "session_id": "r8-jun",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市下水道事業会計予算の繰越しについて",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "kariya-r8-jun-09",
+      "session_id": "r8-jun",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分について（刈谷市税条例等の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "kariya-r8-jun-10",
+      "session_id": "r8-jun",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "固定資産評価員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "kariya-r8-jun-11",
+      "session_id": "r8-jun",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "kariya-r8-jun-12",
+      "session_id": "r8-jun",
+      "number_label": "議案第28号",
+      "kind": "議案",
+      "title": "刈谷市税条例の一部改正について",
+      "result": "原案可決（賛成25・反対1）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "kariya-r8-jun-13",
+      "session_id": "r8-jun",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "刈谷市都市計画税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "kariya-r8-jun-14",
+      "session_id": "r8-jun",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "刈谷市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "kariya-r8-jun-15",
+      "session_id": "r8-jun",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（市道01－40号線道路新設改良工事（橋りょう下部工その2）（週休2日））",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "kariya-r8-jun-16",
+      "session_id": "r8-jun",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "刈谷市下水道事業の設置等に関する条例及び刈谷市水道事業の設置等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "kariya-r8-jun-17",
+      "session_id": "r8-jun",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（（仮称）ぶんれい交流館建設（建築）工事（週休2日））",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "kariya-r8-jun-18",
+      "session_id": "r8-jun",
+      "number_label": "議案第33号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市一般会計補正予算（第1号）",
+      "result": "原案可決（賛成25・反対1）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "kariya-r8-jun-19",
+      "session_id": "r8-jun",
+      "number_label": "陳情第4号",
+      "kind": "陳情",
+      "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
+      "result": "不採択（企画総務委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "kariya-r8-jun-20",
+      "session_id": "r8-jun",
+      "number_label": "陳情第5号",
+      "kind": "陳情",
+      "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
+      "result": "不採択（企画総務委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "kariya-r8-jun-21",
+      "session_id": "r8-jun",
+      "number_label": "陳情第6号",
+      "kind": "陳情",
+      "title": "地方財政の拡充を求める意見書の提出を求める陳情",
+      "result": "不採択（企画総務委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "kariya-r8-jun-22",
+      "session_id": "r8-jun",
+      "number_label": "陳情第7号",
+      "kind": "陳情",
+      "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
+      "result": "不採択（福祉産業委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "kariya-r8-jun-23",
+      "session_id": "r8-jun",
+      "number_label": "陳情第8号",
+      "kind": "陳情",
+      "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
+      "result": "不採択（福祉産業委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "kariya-r8-jun-24",
+      "session_id": "r8-jun",
+      "number_label": "陳情第9号",
+      "kind": "陳情",
+      "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
+      "result": "不採択（福祉産業委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "kariya-r8-jun-25",
+      "session_id": "r8-jun",
+      "number_label": "陳情第10号",
+      "kind": "陳情",
+      "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
+      "result": "不採択（市民文教委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "kariya-r8-jun-26",
+      "session_id": "r8-jun",
+      "number_label": "陳情第11号",
+      "kind": "陳情",
+      "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
+      "result": "不採択（市民文教委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "kariya-r8-aug-rinji-01",
+      "session_id": "r8-aug-rinji",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "損害賠償の額を定める専決処分について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "kariya-r8-aug-rinji-02",
+      "session_id": "r8-aug-rinji",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "工事請負契約の額を変更する専決処分について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "kariya-r8-aug-rinji-03",
+      "session_id": "r8-aug-rinji",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "監査委員の選任について",
+      "result": "同意（賛成21・反対4）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "kariya-r8-aug-rinji-04",
+      "session_id": "r8-aug-rinji",
+      "number_label": "手続",
+      "kind": "手続等",
+      "title": "議長選挙・副議長選挙（佐原充恭議長、深谷英貴副議長就任）",
+      "result": "就任（公式あいさつページ）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/1001333.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "kariya-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "損害賠償の額を定める専決処分について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "kariya-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "工事請負契約の額を変更する専決処分について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "kariya-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "報告第15号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市一般会計継続費の精算について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "kariya-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "報告第16号",
+      "kind": "報告",
+      "title": "令和7年度刈谷市水道事業会計継続費の精算について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "kariya-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "報告第17号",
+      "kind": "報告",
+      "title": "刈谷市一般会計に係る債権の放棄について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "kariya-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "報告第18号",
+      "kind": "報告",
+      "title": "刈谷市水道事業会計に係る債権の放棄について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "kariya-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "公平委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "kariya-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "固定資産評価審査委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "kariya-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "教育委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "kariya-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "刈谷市廃棄物の減量及び適正処理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "kariya-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（西境住宅1期建設（建築）工事（週休2日））",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "kariya-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（フローラルガーデンよさみ）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "kariya-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（刈谷城石垣築造工事）",
+      "result": "原案可決（賛成20・反対5）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "kariya-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（刈谷城辰巳櫓等建設工事）",
+      "result": "原案可決（賛成20・反対5）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "kariya-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（刈谷市民ボランティア活動センター）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "kariya-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "刈谷市児童発達支援センター条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "kariya-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "刈谷市国際プラザ条例等の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "kariya-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（刈谷市総合運動公園、逢妻川緑地、逢妻川桜づつみ、ウィングアリーナ刈谷、ウェーブスタジアム刈谷及びグリーングラウンド刈谷）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "kariya-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市一般会計歳入歳出決算認定について",
+      "result": "原案認定（賛成20・反対5）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "kariya-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市刈谷小垣江駅東部土地区画整理事業特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "kariya-r8-sep-21",
+      "session_id": "r8-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市刈谷野田北部土地区画整理事業特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "kariya-r8-sep-22",
+      "session_id": "r8-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成20・反対5）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "kariya-r8-sep-23",
+      "session_id": "r8-sep",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成23・反対2）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "kariya-r8-sep-24",
+      "session_id": "r8-sep",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成23・反対2）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "kariya-r8-sep-25",
+      "session_id": "r8-sep",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市水道事業会計決算認定について",
+      "result": "原案認定（賛成20・反対5）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "kariya-r8-sep-26",
+      "session_id": "r8-sep",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度刈谷市下水道事業会計決算認定について",
+      "result": "原案認定（賛成20・反対5）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "kariya-r8-sep-27",
+      "session_id": "r8-sep",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市一般会計補正予算（第2号）",
+      "result": "原案可決（賛成20・反対5）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "kariya-r8-sep-28",
+      "session_id": "r8-sep",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成23・反対2）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 28
+    },
+    {
+      "id": "kariya-r8-sep-29",
+      "session_id": "r8-sep",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（賛成23・反対2）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 29
+    },
+    {
+      "id": "kariya-r8-sep-30",
+      "session_id": "r8-sep",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市介護保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成24・反対1）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 30
+    },
+    {
+      "id": "kariya-r8-sep-31",
+      "session_id": "r8-sep",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "刈谷城建設総額65億円の中止を求める請願",
+      "result": "不採択（建設委員会付託）（賛成5・反対20）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 31
+    },
+    {
+      "id": "kariya-r8-sep-32",
+      "session_id": "r8-sep",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "非核三原則を堅持するよう国への意見書の提出を求める請願",
+      "result": "不採択（企画総務委員会付託）（賛成7・反対18）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 32
+    },
+    {
+      "id": "kariya-r8-sep-33",
+      "session_id": "r8-sep",
+      "number_label": "議長発議",
+      "kind": "手続等",
+      "title": "議員の派遣について",
+      "result": "決定",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 33
+    },
+    {
+      "id": "kariya-r8-sep-34",
+      "session_id": "r8-sep",
+      "number_label": "議員提出議案第1号",
+      "kind": "議員提出",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 34
+    },
+    {
+      "id": "kariya-r8-sep-35",
+      "session_id": "r8-sep",
+      "number_label": "陳情第12号",
+      "kind": "陳情",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情",
+      "result": "採択（市民文教委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 35
+    },
+    {
+      "id": "kariya-r8-sep-36",
+      "session_id": "r8-sep",
+      "number_label": "陳情第13号",
+      "kind": "陳情",
+      "title": "刈谷駅北口及び南口におけるバス利用者に向けた、地下バスターミナル設置を求める陳情",
+      "result": "不採択（建設委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 36
+    },
+    {
+      "id": "kariya-r8-sep-37",
+      "session_id": "r8-sep",
+      "number_label": "陳情第14号",
+      "kind": "陳情",
+      "title": "スクールカウンセラーおよびスクールソーシャルワーカーの充実を求める陳情",
+      "result": "採択（市民文教委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html",
+      "source_is_pdf": false,
+      "sort_order": 37
+    },
+    {
+      "id": "kariya-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "報告第19号",
+      "kind": "報告",
+      "title": "損害賠償の額を定める専決処分について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "kariya-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "報告第20号",
+      "kind": "報告",
+      "title": "工事請負契約の額を変更する専決処分について",
+      "result": "原案了承",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "kariya-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "異議ない旨答申",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "kariya-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "刈谷市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "result": "原案可決（賛成20・反対6）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "kariya-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "特別職に属する職員の給与及び旅費に関する条例の一部改正について",
+      "result": "原案可決（賛成20・反対6）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "kariya-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "職員の給与に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "kariya-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "刈谷市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "kariya-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "工事請負契約の変更について（ウイングデッキ整備工事（上部工）（週休2日））",
+      "result": "原案可決（賛成25・反対1）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "kariya-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "指定管理者の指定について（刈谷市体育館、刈谷球場、小垣江グラウンド、井ケ谷グラウンド、亀城グラウンド、双葉グラウンド及び港町グラウンド）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "kariya-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市一般会計補正予算（第3号）",
+      "result": "原案可決（賛成20・反対6）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "kariya-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市刈谷小垣江駅東部土地区画整理事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "kariya-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市刈谷野田北部土地区画整理事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "kariya-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "kariya-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市介護保険特別会計補正予算（第2号）",
+      "result": "原案可決（賛成24・反対2）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "kariya-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "kariya-r8-dec-16",
+      "session_id": "r8-dec",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和8年度刈谷市下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "kariya-r8-dec-17",
+      "session_id": "r8-dec",
+      "number_label": "請願第3号",
+      "kind": "請願",
+      "title": "介護・福祉・医療など社会保障の施策拡充についての請願",
+      "result": "不採択（福祉産業委員会付託）（賛成4・反対22）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "kariya-r8-dec-18",
+      "session_id": "r8-dec",
+      "number_label": "議員提出議案第2号",
+      "kind": "議員提出",
+      "title": "刈谷市議会個人情報保護条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "kariya-r8-dec-19",
+      "session_id": "r8-dec",
+      "number_label": "陳情第15号",
+      "kind": "陳情",
+      "title": "刈谷駅南口におけるバス・タクシーレーンでの一般車両駐停車撲滅の陳情",
+      "result": "不採択（建設委員会）",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "kariya-r8-jun-01",
+      "level": "normal",
+      "summary": "「工事請負契約の額を変更する専決処分について」（報告第3号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の額を変更する専決処分について」（報告第3号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-02",
+      "level": "normal",
+      "summary": "「刈谷市土地開発公社経営状況について」（報告第4号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市土地開発公社経営状況について」（報告第4号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-03",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市一般会計継続費の繰越しについて」（報告第5号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市一般会計継続費の繰越しについて」（報告第5号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-04",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市一般会計繰越明許費の繰越しについて」（報告第6号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市一般会計繰越明許費の繰越しについて」（報告第6号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-05",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市水道事業会計継続費の繰越しについて」（報告第7号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市水道事業会計継続費の繰越しについて」（報告第7号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-06",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市水道事業会計予算の繰越しについて」（報告第8号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市水道事業会計予算の繰越しについて」（報告第8号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-07",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市下水道事業会計継続費の繰越しについて」（報告第9号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市下水道事業会計継続費の繰越しについて」（報告第9号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-08",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市下水道事業会計予算の繰越しについて」（報告第10号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市下水道事業会計予算の繰越しについて」（報告第10号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-09",
+      "level": "normal",
+      "summary": "「専決処分について（刈谷市税条例等の一部を改正する条例）」（承認第2号）は、原案承認となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「専決処分について（刈谷市税条例等の一部を改正する条例）」（承認第2号）は、原案承認となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-10",
+      "level": "normal",
+      "summary": "「固定資産評価員の選任について」（同意第2号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「固定資産評価員の選任について」（同意第2号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-11",
+      "level": "normal",
+      "summary": "「農業委員会委員の選任について」（同意第3号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「農業委員会委員の選任について」（同意第3号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-12",
+      "level": "normal",
+      "summary": "「刈谷市税条例の一部改正について」（議案第28号）は、原案可決（賛成25・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市税条例の一部改正について」（議案第28号）は、原案可決（賛成25・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-13",
+      "level": "normal",
+      "summary": "「刈谷市都市計画税条例の一部改正について」（議案第29号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市都市計画税条例の一部改正について」（議案第29号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-14",
+      "level": "normal",
+      "summary": "「刈谷市消防団員等公務災害補償条例の一部改正について」（議案第34号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市消防団員等公務災害補償条例の一部改正について」（議案第34号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-15",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（市道01－40号線道路新設改良工事（橋りょう下部工その2）（週休2日））」（議案第30号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の締結について（市道01－40号線道路新設改良工事（橋りょう下部工その2）（週休2日））」（議案第30号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-16",
+      "level": "normal",
+      "summary": "「刈谷市下水道事業の設置等に関する条例及び刈谷市水道事業の設置等に関する条例の一部改正について」（議案第31号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市下水道事業の設置等に関する条例及び刈谷市水道事業の設置等に関する条例の一部改正について」（議案第31号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-17",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（（仮称）ぶんれい交流館建設（建築）工事（週休2日））」（議案第32号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の締結について（（仮称）ぶんれい交流館建設（建築）工事（週休2日））」（議案第32号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-18",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市一般会計補正予算（第1号）」（議案第33号）は、原案可決（賛成25・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市一般会計補正予算（第1号）」（議案第33号）は、原案可決（賛成25・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-19",
+      "level": "normal",
+      "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、不採択（企画総務委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、不採択（企画総務委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-20",
+      "level": "normal",
+      "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、不採択（企画総務委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、不採択（企画総務委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-21",
+      "level": "normal",
+      "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、不採択（企画総務委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、不採択（企画総務委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-22",
+      "level": "normal",
+      "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第7号）は、不採択（福祉産業委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第7号）は、不採択（福祉産業委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-23",
+      "level": "normal",
+      "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第8号）は、不採択（福祉産業委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第8号）は、不採択（福祉産業委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-24",
+      "level": "normal",
+      "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第9号）は、不採択（福祉産業委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第9号）は、不採択（福祉産業委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-25",
+      "level": "normal",
+      "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第10号）は、不採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第10号）は、不採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-jun-26",
+      "level": "normal",
+      "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第11号）は、不採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第11号）は、不採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "bill_id": "kariya-r8-aug-rinji-01",
+      "level": "normal",
+      "summary": "「損害賠償の額を定める専決処分について」（報告第11号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「損害賠償の額を定める専決処分について」（報告第11号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html"
+    },
+    {
+      "bill_id": "kariya-r8-aug-rinji-02",
+      "level": "normal",
+      "summary": "「工事請負契約の額を変更する専決処分について」（報告第12号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の額を変更する専決処分について」（報告第12号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html"
+    },
+    {
+      "bill_id": "kariya-r8-aug-rinji-03",
+      "level": "normal",
+      "summary": "「監査委員の選任について」（同意第4号）は、同意（賛成21・反対4）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「監査委員の選任について」（同意第4号）は、同意（賛成21・反対4）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html"
+    },
+    {
+      "bill_id": "kariya-r8-aug-rinji-04",
+      "level": "normal",
+      "summary": "「議長選挙・副議長選挙（佐原充恭議長、深谷英貴副議長就任）」（手続）は、就任（公式あいさつページ）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「議長選挙・副議長選挙（佐原充恭議長、深谷英貴副議長就任）」（手続）は、就任（公式あいさつページ）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/1001333.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-01",
+      "level": "normal",
+      "summary": "「損害賠償の額を定める専決処分について」（報告第13号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「損害賠償の額を定める専決処分について」（報告第13号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-02",
+      "level": "normal",
+      "summary": "「工事請負契約の額を変更する専決処分について」（報告第14号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の額を変更する専決処分について」（報告第14号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-03",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市一般会計継続費の精算について」（報告第15号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市一般会計継続費の精算について」（報告第15号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-04",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市水道事業会計継続費の精算について」（報告第16号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市水道事業会計継続費の精算について」（報告第16号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-05",
+      "level": "normal",
+      "summary": "「刈谷市一般会計に係る債権の放棄について」（報告第17号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市一般会計に係る債権の放棄について」（報告第17号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-06",
+      "level": "normal",
+      "summary": "「刈谷市水道事業会計に係る債権の放棄について」（報告第18号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市水道事業会計に係る債権の放棄について」（報告第18号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-07",
+      "level": "normal",
+      "summary": "「公平委員会委員の選任について」（同意第5号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「公平委員会委員の選任について」（同意第5号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-08",
+      "level": "normal",
+      "summary": "「固定資産評価審査委員会委員の選任について」（同意第6号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任について」（同意第6号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-09",
+      "level": "normal",
+      "summary": "「教育委員会委員の選任について」（同意第7号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「教育委員会委員の選任について」（同意第7号）は、同意となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-10",
+      "level": "normal",
+      "summary": "「刈谷市廃棄物の減量及び適正処理に関する条例の一部改正について」（議案第35号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市廃棄物の減量及び適正処理に関する条例の一部改正について」（議案第35号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-11",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（西境住宅1期建設（建築）工事（週休2日））」（議案第36号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の締結について（西境住宅1期建設（建築）工事（週休2日））」（議案第36号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-12",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（フローラルガーデンよさみ）」（議案第37号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「指定管理者の指定について（フローラルガーデンよさみ）」（議案第37号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-13",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（刈谷城石垣築造工事）」（議案第38号）は、原案可決（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の締結について（刈谷城石垣築造工事）」（議案第38号）は、原案可決（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-14",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（刈谷城辰巳櫓等建設工事）」（議案第39号）は、原案可決（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の締結について（刈谷城辰巳櫓等建設工事）」（議案第39号）は、原案可決（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-15",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（刈谷市民ボランティア活動センター）」（議案第40号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「指定管理者の指定について（刈谷市民ボランティア活動センター）」（議案第40号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-16",
+      "level": "normal",
+      "summary": "「刈谷市児童発達支援センター条例の一部改正について」（議案第41号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市児童発達支援センター条例の一部改正について」（議案第41号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-17",
+      "level": "normal",
+      "summary": "「刈谷市国際プラザ条例等の一部改正について」（議案第42号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市国際プラザ条例等の一部改正について」（議案第42号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-18",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（刈谷市総合運動公園、逢妻川緑地、逢妻川桜づつみ、ウィングアリーナ刈谷、ウェーブスタジアム刈谷及びグリーングラウンド刈谷）」（議案第43号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「指定管理者の指定について（刈谷市総合運動公園、逢妻川緑地、逢妻川桜づつみ、ウィングアリーナ刈谷、ウェーブスタジアム刈谷及びグリーングラウンド刈谷）」（議案第43号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-19",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-20",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市刈谷小垣江駅東部土地区画整理事業特別会計歳入歳出決算認定について」（認定第2号）は、原案認定となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市刈谷小垣江駅東部土地区画整理事業特別会計歳入歳出決算認定について」（認定第2号）は、原案認定となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-21",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市刈谷野田北部土地区画整理事業特別会計歳入歳出決算認定について」（認定第3号）は、原案認定となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市刈谷野田北部土地区画整理事業特別会計歳入歳出決算認定について」（認定第3号）は、原案認定となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-22",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市国民健康保険特別会計歳入歳出決算認定について」（認定第4号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市国民健康保険特別会計歳入歳出決算認定について」（認定第4号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-23",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市後期高齢者医療特別会計歳入歳出決算認定について」（認定第5号）は、原案認定（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市後期高齢者医療特別会計歳入歳出決算認定について」（認定第5号）は、原案認定（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-24",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市介護保険特別会計歳入歳出決算認定について」（認定第6号）は、原案認定（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市介護保険特別会計歳入歳出決算認定について」（認定第6号）は、原案認定（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-25",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市水道事業会計決算認定について」（認定第7号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市水道事業会計決算認定について」（認定第7号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-26",
+      "level": "normal",
+      "summary": "「令和7年度刈谷市下水道事業会計決算認定について」（認定第8号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和7年度刈谷市下水道事業会計決算認定について」（認定第8号）は、原案認定（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-27",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市一般会計補正予算（第2号）」（議案第44号）は、原案可決（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市一般会計補正予算（第2号）」（議案第44号）は、原案可決（賛成20・反対5）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-28",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市国民健康保険特別会計補正予算（第1号）」（議案第45号）は、原案可決（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市国民健康保険特別会計補正予算（第1号）」（議案第45号）は、原案可決（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-29",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市後期高齢者医療特別会計補正予算（第1号）」（議案第46号）は、原案可決（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市後期高齢者医療特別会計補正予算（第1号）」（議案第46号）は、原案可決（賛成23・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-30",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市介護保険特別会計補正予算（第1号）」（議案第47号）は、原案可決（賛成24・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市介護保険特別会計補正予算（第1号）」（議案第47号）は、原案可決（賛成24・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-31",
+      "level": "normal",
+      "summary": "「刈谷城建設総額65億円の中止を求める請願」（請願第1号）は、不採択（建設委員会付託）（賛成5・反対20）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷城建設総額65億円の中止を求める請願」（請願第1号）は、不採択（建設委員会付託）（賛成5・反対20）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-32",
+      "level": "normal",
+      "summary": "「非核三原則を堅持するよう国への意見書の提出を求める請願」（請願第2号）は、不採択（企画総務委員会付託）（賛成7・反対18）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「非核三原則を堅持するよう国への意見書の提出を求める請願」（請願第2号）は、不採択（企画総務委員会付託）（賛成7・反対18）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-33",
+      "level": "normal",
+      "summary": "「議員の派遣について」（議長発議）は、決定となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「議員の派遣について」（議長発議）は、決定となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-34",
+      "level": "normal",
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（議員提出議案第1号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（議員提出議案第1号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-35",
+      "level": "normal",
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第12号）は、採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第12号）は、採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-36",
+      "level": "normal",
+      "summary": "「刈谷駅北口及び南口におけるバス利用者に向けた、地下バスターミナル設置を求める陳情」（陳情第13号）は、不採択（建設委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷駅北口及び南口におけるバス利用者に向けた、地下バスターミナル設置を求める陳情」（陳情第13号）は、不採択（建設委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-sep-37",
+      "level": "normal",
+      "summary": "「スクールカウンセラーおよびスクールソーシャルワーカーの充実を求める陳情」（陳情第14号）は、採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「スクールカウンセラーおよびスクールソーシャルワーカーの充実を求める陳情」（陳情第14号）は、採択（市民文教委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-01",
+      "level": "normal",
+      "summary": "「損害賠償の額を定める専決処分について」（報告第19号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「損害賠償の額を定める専決処分について」（報告第19号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-02",
+      "level": "normal",
+      "summary": "「工事請負契約の額を変更する専決処分について」（報告第20号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の額を変更する専決処分について」（報告第20号）は、原案了承となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-03",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」（諮問第1号）は、異議ない旨答申となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「人権擁護委員の候補者の推薦について」（諮問第1号）は、異議ない旨答申となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-04",
+      "level": "normal",
+      "summary": "「刈谷市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第48号）は、原案可決（賛成20・反対6）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第48号）は、原案可決（賛成20・反対6）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-05",
+      "level": "normal",
+      "summary": "「特別職に属する職員の給与及び旅費に関する条例の一部改正について」（議案第49号）は、原案可決（賛成20・反対6）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「特別職に属する職員の給与及び旅費に関する条例の一部改正について」（議案第49号）は、原案可決（賛成20・反対6）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-06",
+      "level": "normal",
+      "summary": "「職員の給与に関する条例の一部改正について」（議案第50号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「職員の給与に関する条例の一部改正について」（議案第50号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-07",
+      "level": "normal",
+      "summary": "「刈谷市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第51号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第51号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-08",
+      "level": "normal",
+      "summary": "「工事請負契約の変更について（ウイングデッキ整備工事（上部工）（週休2日））」（議案第52号）は、原案可決（賛成25・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「工事請負契約の変更について（ウイングデッキ整備工事（上部工）（週休2日））」（議案第52号）は、原案可決（賛成25・反対1）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-09",
+      "level": "normal",
+      "summary": "「指定管理者の指定について（刈谷市体育館、刈谷球場、小垣江グラウンド、井ケ谷グラウンド、亀城グラウンド、双葉グラウンド及び港町グラウンド）」（議案第53号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「指定管理者の指定について（刈谷市体育館、刈谷球場、小垣江グラウンド、井ケ谷グラウンド、亀城グラウンド、双葉グラウンド及び港町グラウンド）」（議案第53号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-10",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市一般会計補正予算（第3号）」（議案第54号）は、原案可決（賛成20・反対6）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市一般会計補正予算（第3号）」（議案第54号）は、原案可決（賛成20・反対6）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-11",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市刈谷小垣江駅東部土地区画整理事業特別会計補正予算（第1号）」（議案第55号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市刈谷小垣江駅東部土地区画整理事業特別会計補正予算（第1号）」（議案第55号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-12",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市刈谷野田北部土地区画整理事業特別会計補正予算（第1号）」（議案第56号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市刈谷野田北部土地区画整理事業特別会計補正予算（第1号）」（議案第56号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-13",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市国民健康保険特別会計補正予算（第2号）」（議案第57号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市国民健康保険特別会計補正予算（第2号）」（議案第57号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-14",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市介護保険特別会計補正予算（第2号）」（議案第58号）は、原案可決（賛成24・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市介護保険特別会計補正予算（第2号）」（議案第58号）は、原案可決（賛成24・反対2）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-15",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市水道事業会計補正予算（第1号）」（議案第59号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市水道事業会計補正予算（第1号）」（議案第59号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-16",
+      "level": "normal",
+      "summary": "「令和8年度刈谷市下水道事業会計補正予算（第1号）」（議案第60号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「令和8年度刈谷市下水道事業会計補正予算（第1号）」（議案第60号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-17",
+      "level": "normal",
+      "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願」（請願第3号）は、不採択（福祉産業委員会付託）（賛成4・反対22）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「介護・福祉・医療など社会保障の施策拡充についての請願」（請願第3号）は、不採択（福祉産業委員会付託）（賛成4・反対22）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-18",
+      "level": "normal",
+      "summary": "「刈谷市議会個人情報保護条例の一部改正について」（議員提出議案第2号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷市議会個人情報保護条例の一部改正について」（議員提出議案第2号）は、原案可決となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "bill_id": "kariya-r8-dec-19",
+      "level": "normal",
+      "summary": "「刈谷駅南口におけるバス・タクシーレーンでの一般車両駐停車撲滅の陳情」（陳情第15号）は、不採択（建設委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "body": "「刈谷駅南口におけるバス・タクシーレーンでの一般車両駐停車撲滅の陳情」（陳情第15号）は、不採択（建設委員会）となりました。公式資料（刈谷市議会公式サイトの議決結果一覧表、議員別賛否は同ページの賛否表）に基づきます。",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-jun",
+      "member_name": "深谷英貴",
+      "faction": "市民クラブ",
+      "topics": [
+        "刈谷スマートシティの取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "武藤美智代",
+      "faction": "公明クラブ",
+      "topics": [
+        "多様な学びを支える教育環境の支援について",
+        "新総合防災情報システム(SOBO－WEB)について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "星野雅春",
+      "faction": "清風クラブ",
+      "topics": [
+        "不登校について",
+        "地域活動への支援について",
+        "建設業を取り巻く課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "大山実",
+      "faction": "自民クラブ",
+      "topics": [
+        "自転車の安全な利用について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "城内志津",
+      "faction": "にじいろの会",
+      "topics": [
+        "地域共生社会の実現に向けた包括的支援体制の整備について",
+        "制服リユースを通じた循環型地域づくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "中嶋祥元",
+      "faction": "市民クラブ",
+      "topics": [
+        "刈谷市のごみ減量事業について",
+        "かりまるについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "上田昌哉",
+      "faction": "清風クラブ",
+      "topics": [
+        "刈谷城建設について",
+        "奨学金について",
+        "放課後児童クラブについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "蜂須賀信明",
+      "faction": "無所属議員の会",
+      "topics": [
+        "刈谷市地域防災計画について",
+        "EBPMの視点を踏まえた地域防災計画について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "新海真規",
+      "faction": "清風クラブ",
+      "topics": [
+        "中東紛争による市政への影響について",
+        "刈谷球場の改修工事について",
+        "人事異動について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "稲垣雅弘",
+      "faction": "自民クラブ",
+      "topics": [
+        "高齢者のQOL向上のための施策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "鈴木絹男",
+      "faction": "無所属議員の会",
+      "topics": [
+        "北部地域の充実と市域全体が響き合う“生活先進都市”について",
+        "「人生の最終段階における安心支援」の在り方について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "森島公祐",
+      "faction": "参政党",
+      "topics": [
+        "刈谷市いじめ問題対策委員会について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "山本シモ子",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "物価高騰下による市民生活への影響について",
+        "給食費無償化の拡充について",
+        "平和行政の位置づけについて",
+        "中東情勢による事業への影響について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "松永寿",
+      "faction": "公明クラブ",
+      "topics": [
+        "市制施行75周年記念事業について",
+        "市北部の今後について",
+        "亀城公園整備事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "揚張慎一",
+      "faction": "自民クラブ",
+      "topics": [
+        "防災センターについて",
+        "岩ケ池公園（ハイウェイオアシス）駐車場について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "外山鉱一",
+      "faction": "自民クラブ",
+      "topics": [
+        "市道01－12号線計画の現状について",
+        "刈谷市の治水対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "鈴木定晴",
+      "faction": "市民クラブ",
+      "topics": [
+        "自転車活用推進計画について",
+        "地域防災計画について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "谷口睦生",
+      "faction": "公明クラブ",
+      "topics": [
+        "誰もが安心の地域共生社会の実現について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "佐原充恭",
+      "faction": "市民クラブ",
+      "topics": [
+        "アジア・アジアパラ競技大会について",
+        "プッシュ型行政サービスについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1022636.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "新海真規",
+      "faction": "清風クラブ",
+      "topics": [
+        "防犯対策について",
+        "防災対策について",
+        "広小路交番について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木絹男",
+      "faction": "無所属議員の会",
+      "topics": [
+        "大災害から市民の命と暮らしを守る備えについて―発災前・発災時・発災後をつなぐ防災体制―"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "佐々木隆教",
+      "faction": "市民クラブ",
+      "topics": [
+        "カーボンニュートラルの取組について",
+        "災害への取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "三田真弥",
+      "faction": "日本維新の会刈谷市議団",
+      "topics": [
+        "市民に愛され、利用される公園づくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "上田昌哉",
+      "faction": "清風クラブ",
+      "topics": [
+        "日本の経済動向と刈谷市の経済状況について",
+        "刈谷市の社会保障について",
+        "公共施設維持保全について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "蜂須賀信明",
+      "faction": "無所属議員の会",
+      "topics": [
+        "刈谷市の水害対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "星野雅春",
+      "faction": "清風クラブ",
+      "topics": [
+        "中日ドラゴンズファーム拠点誘致について",
+        "刈谷市の教育行政について",
+        "刈谷市政全般について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "山本シモ子",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "豪雨災害等の対策について",
+        "物価高騰から暮らしを守る施策について",
+        "市役所開庁時間の変更について",
+        "安心して受けられる介護保険制度について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "中嶋祥元",
+      "faction": "市民クラブ",
+      "topics": [
+        "「日本一安心安全なまち刈谷＋にぎわい」について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "森島公祐",
+      "faction": "参政党",
+      "topics": [
+        "市の財政状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木定晴",
+      "faction": "市民クラブ",
+      "topics": [
+        "防災力の向上について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "伊藤愛恵",
+      "faction": "市民クラブ",
+      "topics": [
+        "人生100年時代を支える健康戦略について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "外山鉱一",
+      "faction": "自民クラブ",
+      "topics": [
+        "本市のBCP（事業継続計画）の現状について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "城内志津",
+      "faction": "にじいろの会",
+      "topics": [
+        "子どもの心と体を守ることについて",
+        "地域共生社会の実現に向けた伴走型支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "加藤幹樹",
+      "faction": "自民クラブ",
+      "topics": [
+        "刈谷市歴史博物館について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "武藤美智代",
+      "faction": "公明クラブ",
+      "topics": [
+        "産業イノベーションと女性の起業支援について",
+        "産後の家事・育児支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "谷口睦生",
+      "faction": "公明クラブ",
+      "topics": [
+        "災害時の受援計画と被災者支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023314.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "蜂須賀信明",
+      "faction": "無所属議員の会",
+      "topics": [
+        "子どもの権利条例の制定に向けた取組について",
+        "みずから守るプログラム地域協働事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "外山鉱一",
+      "faction": "自民クラブ",
+      "topics": [
+        "頼れる身寄りのない高齢者等の支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "伊藤愛恵",
+      "faction": "市民クラブ",
+      "topics": [
+        "選ばれる都市戦略について",
+        "首長の長期不在に備えた制度整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "城内志津",
+      "faction": "にじいろの会",
+      "topics": [
+        "障害福祉のサービスの充実について",
+        "生存権を守る刈谷市を目指すことについて",
+        "地域猫活動を支えることについて",
+        "地域活性化と文化振興のまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "佐々木隆教",
+      "faction": "市民クラブ",
+      "topics": [
+        "情報セキュリティー対策について",
+        "学校の安全対策について",
+        "公共交通バスの将来について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "森島公祐",
+      "faction": "参政党",
+      "topics": [
+        "刈谷市の人口政策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "上田昌哉",
+      "faction": "清風クラブ",
+      "topics": [
+        "刈谷市の経済動向について",
+        "刈谷城の発掘調査について",
+        "刈谷市における自死について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "大山実",
+      "faction": "自民クラブ",
+      "topics": [
+        "こども110番の家について",
+        "災害時における車の一時避難場所について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "新海真規",
+      "faction": "清風クラブ",
+      "topics": [
+        "刈谷市雨水対策マスタープランについて",
+        "市内小・中学校の避雷設備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木定晴",
+      "faction": "市民クラブ",
+      "topics": [
+        "安心・安全なまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "山本シモ子",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "刈谷城建設の断行について",
+        "暮らし応援の予算計上について",
+        "安心して受けられる介護保険制度について",
+        "市役所開庁時間の変更の市民理解について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "葛原祐季",
+      "faction": "自民クラブ",
+      "topics": [
+        "教育文化の向上について",
+        "地域で人材を育てる刈谷について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木正人",
+      "faction": "自民クラブ",
+      "topics": [
+        "安心・安全なまちづくりについて",
+        "会計年度任用職員について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "中嶋祥元",
+      "faction": "市民クラブ",
+      "topics": [
+        "「文化・芸術・知・創造・憩い」の拠点づくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "三田真弥",
+      "faction": "日本維新の会刈谷市議団",
+      "topics": [
+        "別居親の学校行事への参加及び情報提供について",
+        "公共施設における受動喫煙対策と分煙環境の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "武藤美智代",
+      "faction": "公明クラブ",
+      "topics": [
+        "災害時における帰宅困難者対策について",
+        "こどもの声を生かしたヤングケアラー支援と意見反映について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "谷口睦生",
+      "faction": "公明クラブ",
+      "topics": [
+        "持続可能な財政運営について",
+        "難聴高齢者補聴器購入費助成制度について",
+        "未来を担う人材の育成と体験学習の充実について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "星野雅春",
+      "faction": "清風クラブ",
+      "topics": [
+        "刈谷市政の課題について",
+        "子供の居場所づくりについて",
+        "公園の管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "揚張慎一",
+      "faction": "自民クラブ",
+      "topics": [
+        "敬老会について",
+        "チョイソコかりやについて",
+        "中学生の防災教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023982.html"
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "佐々木隆教",
+      "role": null,
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "武藤美智代",
+      "role": null,
+      "faction": "公明クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "伊藤愛恵",
+      "role": null,
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "三田真弥",
+      "role": null,
+      "faction": "日本維新の会刈谷市議団",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "鈴木定晴",
+      "role": null,
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "大山実",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "森島公祐",
+      "role": null,
+      "faction": "参政党",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "葛原祐季",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "城内志津",
+      "role": null,
+      "faction": "にじいろの会",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "加藤幹樹",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "近藤澄男",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "谷口睦生",
+      "role": null,
+      "faction": "公明クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "深谷英貴",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "揚張慎一",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "鈴木正人",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "加藤廣行",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 17,
+      "name": "外山鉱一",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 18,
+      "name": "中嶋祥元",
+      "role": null,
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 19,
+      "name": "松永寿",
+      "role": null,
+      "faction": "公明クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 21,
+      "name": "佐原充恭",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 22,
+      "name": "上田昌哉",
+      "role": null,
+      "faction": "清風クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 23,
+      "name": "稲垣雅弘",
+      "role": null,
+      "faction": "自民クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 24,
+      "name": "新海真規",
+      "role": null,
+      "faction": "清風クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 25,
+      "name": "鈴木絹男",
+      "role": null,
+      "faction": "無所属議員の会",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 26,
+      "name": "蜂須賀信明",
+      "role": null,
+      "faction": "無所属議員の会",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 27,
+      "name": "星野雅春",
+      "role": null,
+      "faction": "清風クラブ",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    },
+    {
+      "seat_number": 28,
+      "name": "山本シモ子",
+      "role": null,
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001343.html"
+    }
+  ]
 }
