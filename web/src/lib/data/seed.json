@@ -1,2559 +1,2015 @@
 {
-  "sessions": [
-    {
-      "id": "r8-05",
-      "name": "令和8年第2回臨時会（5月）",
-      "kind": "臨時会",
-      "starts_on": "2026-05-11",
-      "ends_on": "2026-05-11",
-      "status": "held",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/08/00708042315/00708042315.html",
-      "sort_order": 1,
-      "summary": "承認1件・同意1件。議長に髙島淳議員、副議長に冨田宗一議員を選出しました。一般質問の通告表はありません。"
-    },
-    {
-      "id": "r8-06",
-      "name": "令和8年6月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-06-25",
-      "status": "held",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "sort_order": 2,
-      "summary": "市長提出14件・同意12件・議員提出3件の計29件。議員定数を26人から24人とする条例改正が賛成22・反対3で可決し、非核三原則の堅持を求める意見書は賛成12・反対13で否決されました。一般質問13人・16項目。答弁要旨は議会だより120号に掲載済みですが目視転記待ちです。"
-    },
-    {
-      "id": "r8-09",
-      "name": "令和8年9月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-08-31",
-      "ends_on": "2026-09-25",
-      "status": "held",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "sort_order": 3,
-      "summary": "市長提出25件・認定7件・同意3件・議員提出1件・陳情2件の計38件。決算認定など8件が賛成22・反対3で分かれました。一般質問14人・21項目。答弁要旨は議会だより121号に掲載済みですが目視転記待ちです。"
-    },
-    {
-      "id": "r8-12",
-      "name": "令和8年12月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-26",
-      "ends_on": "2026-12-18",
-      "status": "held",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "sort_order": 4,
-      "summary": "市長提出25件・請願5件・諮問1件・議員提出2件・陳情1件の計34件。瀬戸市将来計画2040基本構想の策定議案は撤回され、請願4件が不採択となりました。一般質問13人・19項目は通告段階で、議会だより12月定例会号は未公表です。"
-    },
-    {
-      "id": "r9-03",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": "2027-02-15",
-      "ends_on": "2027-03-24",
-      "status": "scheduled",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/12/18/00808042933/files/R9.3yoteihyou.pdf",
-      "sort_order": 5,
-      "summary": "開催予定（2027年2月15日開会、3月24日閉会予定。公式予定表で公表済み）。議案・一般質問は未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "seto-r8-05-01",
-      "session_id": "r8-05",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認について",
-      "result": "原案承認（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/08/00708042315/00708042315.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "seto-r8-05-02",
-      "session_id": "r8-05",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "瀬戸市監査委員の選任について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/08/00708042315/00708042315.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "seto-r8-06-01",
-      "session_id": "r8-06",
-      "number_label": "第41号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市行政手続条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "seto-r8-06-02",
-      "session_id": "r8-06",
-      "number_label": "第42号議案",
-      "kind": "市長提出議案",
-      "title": "市長の退職手当の特例に関する条例の制定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "seto-r8-06-03",
-      "session_id": "r8-06",
-      "number_label": "第43号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市市税条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "seto-r8-06-04",
-      "session_id": "r8-06",
-      "number_label": "第44号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市廃棄物の処理及び清掃に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "seto-r8-06-05",
-      "session_id": "r8-06",
-      "number_label": "第45号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市介護保険条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "seto-r8-06-06",
-      "session_id": "r8-06",
-      "number_label": "第46号議案",
-      "kind": "市長提出議案",
-      "title": "市有財産（物品）の売払いについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "seto-r8-06-07",
-      "session_id": "r8-06",
-      "number_label": "第47号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸特別支援学校リニューアル（建築）工事請負契約の締結について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "seto-r8-06-08",
-      "session_id": "r8-06",
-      "number_label": "第48号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市広場公園条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "seto-r8-06-09",
-      "session_id": "r8-06",
-      "number_label": "第49号議案",
-      "kind": "市長提出議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "seto-r8-06-10",
-      "session_id": "r8-06",
-      "number_label": "第50号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市一般会計補正予算（第3号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "seto-r8-06-11",
-      "session_id": "r8-06",
-      "number_label": "第51号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "seto-r8-06-12",
-      "session_id": "r8-06",
-      "number_label": "第52号議案",
-      "kind": "市長提出議案",
-      "title": "みつば小学校屋内運動場新築（建築）工事請負契約の締結について",
-      "result": "原案可決（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "seto-r8-06-13",
-      "session_id": "r8-06",
-      "number_label": "第53号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸特別支援学校リニューアル（機械設備）工事請負契約の締結について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "seto-r8-06-14",
-      "session_id": "r8-06",
-      "number_label": "第54号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市一般会計補正予算（第4号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "seto-r8-06-15",
-      "session_id": "r8-06",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "seto-r8-06-16",
-      "session_id": "r8-06",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "seto-r8-06-17",
-      "session_id": "r8-06",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "seto-r8-06-18",
-      "session_id": "r8-06",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "seto-r8-06-19",
-      "session_id": "r8-06",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "seto-r8-06-20",
-      "session_id": "r8-06",
-      "number_label": "同意第8号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "seto-r8-06-21",
-      "session_id": "r8-06",
-      "number_label": "同意第9号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "seto-r8-06-22",
-      "session_id": "r8-06",
-      "number_label": "同意第10号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "seto-r8-06-23",
-      "session_id": "r8-06",
-      "number_label": "同意第11号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "seto-r8-06-24",
-      "session_id": "r8-06",
-      "number_label": "同意第12号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "seto-r8-06-25",
-      "session_id": "r8-06",
-      "number_label": "同意第13号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "seto-r8-06-26",
-      "session_id": "r8-06",
-      "number_label": "同意第14号",
-      "kind": "同意",
-      "title": "瀬戸市農業委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "seto-r8-06-27",
-      "session_id": "r8-06",
-      "number_label": "議員提出第2号議案",
-      "kind": "議員提出議案",
-      "title": "瀬戸市議会議員定数条例の一部改正について",
-      "result": "原案可決（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "seto-r8-06-28",
-      "session_id": "r8-06",
-      "number_label": "議員提出第3号議案",
-      "kind": "議員提出議案",
-      "title": "ドナーミルクの利用拡大を求める意見書",
-      "result": "原案可決（賛成14・反対11）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "seto-r8-06-29",
-      "session_id": "r8-06",
-      "number_label": "議員提出第4号議案",
-      "kind": "議員提出議案",
-      "title": "非核三原則の堅持を求める意見書",
-      "result": "否決（賛成12・反対13）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "seto-r8-09-01",
-      "session_id": "r8-09",
-      "number_label": "第55号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市行政手続等における情報通信の技術の利用に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "seto-r8-09-02",
-      "session_id": "r8-09",
-      "number_label": "第56号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市デジタルリサーチパークセンター条例の廃止について",
-      "result": "原案可決（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "seto-r8-09-03",
-      "session_id": "r8-09",
-      "number_label": "第57号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市の議会の議員及び長の選挙における自動車の使用及びポスターの作成の公営に関する条例及び瀬戸市の議会の議員及び長の選挙におけるビラの作成の公営に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "seto-r8-09-04",
-      "session_id": "r8-09",
-      "number_label": "第58号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市「財政事情」の作成及び公表に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "seto-r8-09-05",
-      "session_id": "r8-09",
-      "number_label": "第59号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市職員の給与に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "seto-r8-09-06",
-      "session_id": "r8-09",
-      "number_label": "第60号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市旅費条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "seto-r8-09-07",
-      "session_id": "r8-09",
-      "number_label": "第61号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市職員の退職年金等に関する条例の臨時特例の一部を改正する条例及び瀬戸市職員の退職年金等に関する条例の臨時特例等の一部を改正する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "seto-r8-09-08",
-      "session_id": "r8-09",
-      "number_label": "第62号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市消防団条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "seto-r8-09-09",
-      "session_id": "r8-09",
-      "number_label": "第63号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市家庭的保育事業等の設備及び運営に関する基準を定める条例及び瀬戸市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部改正について",
-      "result": "原案可決（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "seto-r8-09-10",
-      "session_id": "r8-09",
-      "number_label": "第64号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "seto-r8-09-11",
-      "session_id": "r8-09",
-      "number_label": "第65号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "seto-r8-09-12",
-      "session_id": "r8-09",
-      "number_label": "第66号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "seto-r8-09-13",
-      "session_id": "r8-09",
-      "number_label": "第67号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市企業立地促進条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "seto-r8-09-14",
-      "session_id": "r8-09",
-      "number_label": "第68号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市駐車場条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "seto-r8-09-15",
-      "session_id": "r8-09",
-      "number_label": "第69号議案",
-      "kind": "市長提出議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "seto-r8-09-16",
-      "session_id": "r8-09",
-      "number_label": "第70号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市水道事業の設置等に関する条例及び瀬戸市下水道事業の設置等に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "seto-r8-09-17",
-      "session_id": "r8-09",
-      "number_label": "第71号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市一般会計補正予算（第5号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "seto-r8-09-18",
-      "session_id": "r8-09",
-      "number_label": "第72号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市国民健康保険事業特別会計補正予算（第1号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "seto-r8-09-19",
-      "session_id": "r8-09",
-      "number_label": "第73号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市介護保険事業特別会計補正予算（第1号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "seto-r8-09-20",
-      "session_id": "r8-09",
-      "number_label": "第74号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市後期高齢者医療特別会計補正予算（第1号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "seto-r8-09-21",
-      "session_id": "r8-09",
-      "number_label": "第75号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市水道事業会計補正予算（第1号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "seto-r8-09-22",
-      "session_id": "r8-09",
-      "number_label": "第76号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市下水道事業会計補正予算（第1号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "seto-r8-09-23",
-      "session_id": "r8-09",
-      "number_label": "第77号議案",
-      "kind": "市長提出議案",
-      "title": "交通事故に係る損害賠償の額の決定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "seto-r8-09-24",
-      "session_id": "r8-09",
-      "number_label": "第78号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市一般会計補正予算（第6号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "seto-r8-09-25",
-      "session_id": "r8-09",
-      "number_label": "第79号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市介護保険事業特別会計補正予算（第2号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "seto-r8-09-26",
-      "session_id": "r8-09",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度瀬戸市一般会計歳入歳出決算の認定について",
-      "result": "認定（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "seto-r8-09-27",
-      "session_id": "r8-09",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度瀬戸市国民健康保険事業特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "seto-r8-09-28",
-      "session_id": "r8-09",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度瀬戸市春雨墓苑事業特別会計歳入歳出決算の認定について",
-      "result": "認定（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "seto-r8-09-29",
-      "session_id": "r8-09",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度瀬戸市介護保険事業特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "seto-r8-09-30",
-      "session_id": "r8-09",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度瀬戸市後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "seto-r8-09-31",
-      "session_id": "r8-09",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度瀬戸市水道事業会計利益の処分及び決算の認定について",
-      "result": "原案可決及び認定（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 31
-    },
-    {
-      "id": "seto-r8-09-32",
-      "session_id": "r8-09",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度瀬戸市下水道事業会計決算の認定について",
-      "result": "認定（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 32
-    },
-    {
-      "id": "seto-r8-09-33",
-      "session_id": "r8-09",
-      "number_label": "同意第15号",
-      "kind": "同意",
-      "title": "瀬戸市教育委員会委員の任命について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 33
-    },
-    {
-      "id": "seto-r8-09-34",
-      "session_id": "r8-09",
-      "number_label": "同意第16号",
-      "kind": "同意",
-      "title": "瀬戸市公平委員会委員の選任について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 34
-    },
-    {
-      "id": "seto-r8-09-35",
-      "session_id": "r8-09",
-      "number_label": "同意第17号",
-      "kind": "同意",
-      "title": "瀬戸市監査委員の選任について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 35
-    },
-    {
-      "id": "seto-r8-09-36",
-      "session_id": "r8-09",
-      "number_label": "議員提出第5号議案",
-      "kind": "議員提出議案",
-      "title": "瀬戸市議会会議規則の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html",
-      "source_is_pdf": false,
-      "sort_order": 36
-    },
-    {
-      "id": "seto-r8-09-37",
-      "session_id": "r8-09",
-      "number_label": "陳情第11号",
-      "kind": "陳情",
-      "title": "憲法尊重擁護義務の徹底と憲法改正議論を拙速に進めないよう求める意見書を提出することを求める陳情",
-      "result": "議決なし（委員会審査）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042650/00708042650.html",
-      "source_is_pdf": false,
-      "sort_order": 37
-    },
-    {
-      "id": "seto-r8-09-38",
-      "session_id": "r8-09",
-      "number_label": "陳情第12号",
-      "kind": "陳情",
-      "title": "プラスチック製品の一括収集を資源物置場の拡充を図り段階的に実施を求める陳情",
-      "result": "議決なし（委員会審査）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042650/00708042650.html",
-      "source_is_pdf": false,
-      "sort_order": 38
-    },
-    {
-      "id": "seto-r8-12-01",
-      "session_id": "r8-12",
-      "number_label": "第80号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市将来計画2040基本構想の策定について",
-      "result": "議案撤回",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "seto-r8-12-02",
-      "session_id": "r8-12",
-      "number_label": "第81号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "原案可決（賛成21・反対4）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "seto-r8-12-03",
-      "session_id": "r8-12",
-      "number_label": "第82号議案",
-      "kind": "市長提出議案",
-      "title": "特別職の職員の給与に関する条例の一部改正について",
-      "result": "原案可決（賛成21・反対4）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "seto-r8-12-04",
-      "session_id": "r8-12",
-      "number_label": "第83号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市職員の給与に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "seto-r8-12-05",
-      "session_id": "r8-12",
-      "number_label": "第84号議案",
-      "kind": "市長提出議案",
-      "title": "一般職の任期付職員の採用等に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "seto-r8-12-06",
-      "session_id": "r8-12",
-      "number_label": "第85号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "seto-r8-12-07",
-      "session_id": "r8-12",
-      "number_label": "第86号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市公民館（14館）に係る指定管理者の指定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "seto-r8-12-08",
-      "session_id": "r8-12",
-      "number_label": "第87号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市道泉地域交流センターに係る指定管理者の指定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "seto-r8-12-09",
-      "session_id": "r8-12",
-      "number_label": "第88号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市新郷地域交流センターに係る指定管理者の指定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "seto-r8-12-10",
-      "session_id": "r8-12",
-      "number_label": "第89号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市廃棄物の処理及び清掃に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "seto-r8-12-11",
-      "session_id": "r8-12",
-      "number_label": "第90号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市指定ごみ袋及び瀬戸市指定資源物袋の買入れについて",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "seto-r8-12-12",
-      "session_id": "r8-12",
-      "number_label": "第91号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市火災予防条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "seto-r8-12-13",
-      "session_id": "r8-12",
-      "number_label": "第92号議案",
-      "kind": "市長提出議案",
-      "title": "指定金融機関の指定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "seto-r8-12-14",
-      "session_id": "r8-12",
-      "number_label": "第93号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市立休日急病診療所に係る指定管理者の指定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "seto-r8-12-15",
-      "session_id": "r8-12",
-      "number_label": "第94号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸市子ども医療費助成条例等の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "seto-r8-12-16",
-      "session_id": "r8-12",
-      "number_label": "第95号議案",
-      "kind": "市長提出議案",
-      "title": "瀬戸特別支援学校リニューアル（建築）工事請負契約の変更について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "seto-r8-12-17",
-      "session_id": "r8-12",
-      "number_label": "第96号議案",
-      "kind": "市長提出議案",
-      "title": "陣屋線道路改良工事請負契約の変更について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "seto-r8-12-18",
-      "session_id": "r8-12",
-      "number_label": "第97号議案",
-      "kind": "市長提出議案",
-      "title": "倒木による物損事故に係る損害賠償の額の決定及び和解について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "seto-r8-12-19",
-      "session_id": "r8-12",
-      "number_label": "第98号議案",
-      "kind": "市長提出議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "seto-r8-12-20",
-      "session_id": "r8-12",
-      "number_label": "第99号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市一般会計補正予算（第7号）",
-      "result": "原案可決（賛成22・反対3）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "seto-r8-12-21",
-      "session_id": "r8-12",
-      "number_label": "第100号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市国民健康保険事業特別会計補正予算（第2号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "seto-r8-12-22",
-      "session_id": "r8-12",
-      "number_label": "第101号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市介護保険事業特別会計補正予算（第3号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "seto-r8-12-23",
-      "session_id": "r8-12",
-      "number_label": "第102号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市後期高齢者医療特別会計補正予算（第2号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "seto-r8-12-24",
-      "session_id": "r8-12",
-      "number_label": "第103号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市水道事業会計補正予算（第2号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "seto-r8-12-25",
-      "session_id": "r8-12",
-      "number_label": "第104号議案",
-      "kind": "市長提出議案",
-      "title": "令和8年度瀬戸市下水道事業会計補正予算（第2号）",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "seto-r8-12-26",
-      "session_id": "r8-12",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める請願",
-      "result": "不採択（賛成4・反対21）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "seto-r8-12-27",
-      "session_id": "r8-12",
-      "number_label": "請願第2号",
-      "kind": "請願",
-      "title": "にじの丘学園の安全な通学手段の確保と保護者負担金値上げの見直しを求める請願",
-      "result": "不採択（賛成5・反対20）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "seto-r8-12-28",
-      "session_id": "r8-12",
-      "number_label": "請願第3号",
-      "kind": "請願",
-      "title": "産業廃棄物最終処分場計画に係る追加説明会の開催を求める請願",
-      "result": "採択（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "seto-r8-12-29",
-      "session_id": "r8-12",
-      "number_label": "請願第4号",
-      "kind": "請願",
-      "title": "介護・福祉・医療など社会保障の施策拡充についての請願",
-      "result": "不採択（賛成3・反対22）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "seto-r8-12-30",
-      "session_id": "r8-12",
-      "number_label": "請願第5号",
-      "kind": "請願",
-      "title": "日本政府に核兵器禁止条約の参加・調印・批准を求める意見書提出を求める請願",
-      "result": "不採択（賛成7・反対18）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "seto-r8-12-31",
-      "session_id": "r8-12",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦について",
-      "result": "原案同意（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 31
-    },
-    {
-      "id": "seto-r8-12-32",
-      "session_id": "r8-12",
-      "number_label": "議員提出第6号議案",
-      "kind": "議員提出議案",
-      "title": "瀬戸市議会委員会条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 32
-    },
-    {
-      "id": "seto-r8-12-33",
-      "session_id": "r8-12",
-      "number_label": "議員提出第7号議案",
-      "kind": "議員提出議案",
-      "title": "瀬戸市議会の個人情報の保護に関する条例の一部改正について",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html",
-      "source_is_pdf": false,
-      "sort_order": 33
-    },
-    {
-      "id": "seto-r8-12-34",
-      "session_id": "r8-12",
-      "number_label": "陳情第14号",
-      "kind": "陳情",
-      "title": "道泉小学校跡地活用事業に係る事業用定期借地権設定予約の覚書及び公正証書の見直しを求める陳情",
-      "result": "議決なし（委員会審査）",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042875/00808042875.html",
-      "source_is_pdf": false,
-      "sort_order": 34
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "seto-r8-05-01",
-      "level": "normal",
-      "summary": "「専決処分の承認について」（承認第2号）は、原案承認（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「専決処分の承認について」（承認第2号）は、原案承認（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/08/00708042315/00708042315.html"
-    },
-    {
-      "bill_id": "seto-r8-05-02",
-      "level": "normal",
-      "summary": "「瀬戸市監査委員の選任について」（同意第2号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市監査委員の選任について」（同意第2号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/08/00708042315/00708042315.html"
-    },
-    {
-      "bill_id": "seto-r8-06-01",
-      "level": "normal",
-      "summary": "「瀬戸市行政手続条例の一部改正について」（第41号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市行政手続条例の一部改正について」（第41号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-02",
-      "level": "normal",
-      "summary": "「市長の退職手当の特例に関する条例の制定について」（第42号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「市長の退職手当の特例に関する条例の制定について」（第42号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-03",
-      "level": "normal",
-      "summary": "「瀬戸市市税条例の一部改正について」（第43号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市市税条例の一部改正について」（第43号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-04",
-      "level": "normal",
-      "summary": "「瀬戸市廃棄物の処理及び清掃に関する条例の一部改正について」（第44号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市廃棄物の処理及び清掃に関する条例の一部改正について」（第44号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-05",
-      "level": "normal",
-      "summary": "「瀬戸市介護保険条例の一部改正について」（第45号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市介護保険条例の一部改正について」（第45号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-06",
-      "level": "normal",
-      "summary": "「市有財産（物品）の売払いについて」（第46号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「市有財産（物品）の売払いについて」（第46号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-07",
-      "level": "normal",
-      "summary": "「瀬戸特別支援学校リニューアル（建築）工事請負契約の締結について」（第47号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸特別支援学校リニューアル（建築）工事請負契約の締結について」（第47号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-08",
-      "level": "normal",
-      "summary": "「瀬戸市広場公園条例の一部改正について」（第48号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市広場公園条例の一部改正について」（第48号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-09",
-      "level": "normal",
-      "summary": "「市道路線の認定について」（第49号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「市道路線の認定について」（第49号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-10",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市一般会計補正予算（第3号）」（第50号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市一般会計補正予算（第3号）」（第50号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-11",
-      "level": "normal",
-      "summary": "「瀬戸市消防団員等公務災害補償条例の一部改正について」（第51号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市消防団員等公務災害補償条例の一部改正について」（第51号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-12",
-      "level": "normal",
-      "summary": "「みつば小学校屋内運動場新築（建築）工事請負契約の締結について」（第52号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「みつば小学校屋内運動場新築（建築）工事請負契約の締結について」（第52号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-13",
-      "level": "normal",
-      "summary": "「瀬戸特別支援学校リニューアル（機械設備）工事請負契約の締結について」（第53号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸特別支援学校リニューアル（機械設備）工事請負契約の締結について」（第53号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-14",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市一般会計補正予算（第4号）」（第54号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市一般会計補正予算（第4号）」（第54号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-15",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第3号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第3号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-16",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第4号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第4号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-17",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第5号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第5号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-18",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第6号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第6号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-19",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第7号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第7号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-20",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第8号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第8号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-21",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第9号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第9号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-22",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第10号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第10号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-23",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第11号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第11号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-24",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第12号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第12号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-25",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第13号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第13号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-26",
-      "level": "normal",
-      "summary": "「瀬戸市農業委員会委員の任命について」（同意第14号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市農業委員会委員の任命について」（同意第14号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-27",
-      "level": "normal",
-      "summary": "「瀬戸市議会議員定数条例の一部改正について」（議員提出第2号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市議会議員定数条例の一部改正について」（議員提出第2号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-28",
-      "level": "normal",
-      "summary": "「ドナーミルクの利用拡大を求める意見書」（議員提出第3号議案）は、原案可決（賛成14・反対11）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「ドナーミルクの利用拡大を求める意見書」（議員提出第3号議案）は、原案可決（賛成14・反対11）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-06-29",
-      "level": "normal",
-      "summary": "「非核三原則の堅持を求める意見書」（議員提出第4号議案）は、否決（賛成12・反対13）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「非核三原則の堅持を求める意見書」（議員提出第4号議案）は、否決（賛成12・反対13）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/06/05/00708042424/00708042424.html"
-    },
-    {
-      "bill_id": "seto-r8-09-01",
-      "level": "normal",
-      "summary": "「瀬戸市行政手続等における情報通信の技術の利用に関する条例の一部改正について」（第55号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市行政手続等における情報通信の技術の利用に関する条例の一部改正について」（第55号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-02",
-      "level": "normal",
-      "summary": "「瀬戸市デジタルリサーチパークセンター条例の廃止について」（第56号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市デジタルリサーチパークセンター条例の廃止について」（第56号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-03",
-      "level": "normal",
-      "summary": "「瀬戸市の議会の議員及び長の選挙における自動車の使用及びポスターの作成の公営に関する条例及び瀬戸市の議会の議員及び長の選挙におけるビラの作成の公営に関する条例の一部改正について」（第57号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市の議会の議員及び長の選挙における自動車の使用及びポスターの作成の公営に関する条例及び瀬戸市の議会の議員及び長の選挙におけるビラの作成の公営に関する条例の一部改正について」（第57号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-04",
-      "level": "normal",
-      "summary": "「瀬戸市「財政事情」の作成及び公表に関する条例の一部改正について」（第58号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市「財政事情」の作成及び公表に関する条例の一部改正について」（第58号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-05",
-      "level": "normal",
-      "summary": "「瀬戸市職員の給与に関する条例の一部改正について」（第59号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市職員の給与に関する条例の一部改正について」（第59号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-06",
-      "level": "normal",
-      "summary": "「瀬戸市旅費条例の一部改正について」（第60号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市旅費条例の一部改正について」（第60号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-07",
-      "level": "normal",
-      "summary": "「瀬戸市職員の退職年金等に関する条例の臨時特例の一部を改正する条例及び瀬戸市職員の退職年金等に関する条例の臨時特例等の一部を改正する条例の一部改正について」（第61号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市職員の退職年金等に関する条例の臨時特例の一部を改正する条例及び瀬戸市職員の退職年金等に関する条例の臨時特例等の一部を改正する条例の一部改正について」（第61号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-08",
-      "level": "normal",
-      "summary": "「瀬戸市消防団条例の一部改正について」（第62号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市消防団条例の一部改正について」（第62号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-09",
-      "level": "normal",
-      "summary": "「瀬戸市家庭的保育事業等の設備及び運営に関する基準を定める条例及び瀬戸市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部改正について」（第63号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市家庭的保育事業等の設備及び運営に関する基準を定める条例及び瀬戸市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部改正について」（第63号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-10",
-      "level": "normal",
-      "summary": "「瀬戸市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第64号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第64号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-11",
-      "level": "normal",
-      "summary": "「瀬戸市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第65号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第65号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-12",
-      "level": "normal",
-      "summary": "「瀬戸市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（第66号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（第66号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-13",
-      "level": "normal",
-      "summary": "「瀬戸市企業立地促進条例の一部改正について」（第67号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市企業立地促進条例の一部改正について」（第67号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-14",
-      "level": "normal",
-      "summary": "「瀬戸市駐車場条例の一部改正について」（第68号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市駐車場条例の一部改正について」（第68号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-15",
-      "level": "normal",
-      "summary": "「市道路線の認定について」（第69号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「市道路線の認定について」（第69号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-16",
-      "level": "normal",
-      "summary": "「瀬戸市水道事業の設置等に関する条例及び瀬戸市下水道事業の設置等に関する条例の一部改正について」（第70号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市水道事業の設置等に関する条例及び瀬戸市下水道事業の設置等に関する条例の一部改正について」（第70号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-17",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市一般会計補正予算（第5号）」（第71号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市一般会計補正予算（第5号）」（第71号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-18",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市国民健康保険事業特別会計補正予算（第1号）」（第72号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市国民健康保険事業特別会計補正予算（第1号）」（第72号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-19",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市介護保険事業特別会計補正予算（第1号）」（第73号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市介護保険事業特別会計補正予算（第1号）」（第73号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-20",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市後期高齢者医療特別会計補正予算（第1号）」（第74号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市後期高齢者医療特別会計補正予算（第1号）」（第74号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-21",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市水道事業会計補正予算（第1号）」（第75号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市水道事業会計補正予算（第1号）」（第75号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-22",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市下水道事業会計補正予算（第1号）」（第76号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市下水道事業会計補正予算（第1号）」（第76号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-23",
-      "level": "normal",
-      "summary": "「交通事故に係る損害賠償の額の決定について」（第77号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「交通事故に係る損害賠償の額の決定について」（第77号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-24",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市一般会計補正予算（第6号）」（第78号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市一般会計補正予算（第6号）」（第78号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-25",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市介護保険事業特別会計補正予算（第2号）」（第79号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市介護保険事業特別会計補正予算（第2号）」（第79号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-26",
-      "level": "normal",
-      "summary": "「令和7年度瀬戸市一般会計歳入歳出決算の認定について」（認定第1号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和7年度瀬戸市一般会計歳入歳出決算の認定について」（認定第1号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-27",
-      "level": "normal",
-      "summary": "「令和7年度瀬戸市国民健康保険事業特別会計歳入歳出決算の認定について」（認定第2号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和7年度瀬戸市国民健康保険事業特別会計歳入歳出決算の認定について」（認定第2号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-28",
-      "level": "normal",
-      "summary": "「令和7年度瀬戸市春雨墓苑事業特別会計歳入歳出決算の認定について」（認定第3号）は、認定（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和7年度瀬戸市春雨墓苑事業特別会計歳入歳出決算の認定について」（認定第3号）は、認定（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-29",
-      "level": "normal",
-      "summary": "「令和7年度瀬戸市介護保険事業特別会計歳入歳出決算の認定について」（認定第4号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和7年度瀬戸市介護保険事業特別会計歳入歳出決算の認定について」（認定第4号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-30",
-      "level": "normal",
-      "summary": "「令和7年度瀬戸市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第5号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和7年度瀬戸市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第5号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-31",
-      "level": "normal",
-      "summary": "「令和7年度瀬戸市水道事業会計利益の処分及び決算の認定について」（認定第6号）は、原案可決及び認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和7年度瀬戸市水道事業会計利益の処分及び決算の認定について」（認定第6号）は、原案可決及び認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-32",
-      "level": "normal",
-      "summary": "「令和7年度瀬戸市下水道事業会計決算の認定について」（認定第7号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和7年度瀬戸市下水道事業会計決算の認定について」（認定第7号）は、認定（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-33",
-      "level": "normal",
-      "summary": "「瀬戸市教育委員会委員の任命について」（同意第15号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市教育委員会委員の任命について」（同意第15号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-34",
-      "level": "normal",
-      "summary": "「瀬戸市公平委員会委員の選任について」（同意第16号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市公平委員会委員の選任について」（同意第16号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-35",
-      "level": "normal",
-      "summary": "「瀬戸市監査委員の選任について」（同意第17号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市監査委員の選任について」（同意第17号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-36",
-      "level": "normal",
-      "summary": "「瀬戸市議会会議規則の一部改正について」（議員提出第5号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市議会会議規則の一部改正について」（議員提出第5号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042649/00708042649.html"
-    },
-    {
-      "bill_id": "seto-r8-09-37",
-      "level": "normal",
-      "summary": "「憲法尊重擁護義務の徹底と憲法改正議論を拙速に進めないよう求める意見書を提出することを求める陳情」（陳情第11号）は委員会で審査されました。本会議での議決はありません。公式資料（瀬戸市議会公式サイトの請願・陳情一覧表）に基づきます。",
-      "body": "「憲法尊重擁護義務の徹底と憲法改正議論を拙速に進めないよう求める意見書を提出することを求める陳情」（陳情第11号）は委員会で審査されました。本会議での議決はありません。公式資料（瀬戸市議会公式サイトの請願・陳情一覧表）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042650/00708042650.html"
-    },
-    {
-      "bill_id": "seto-r8-09-38",
-      "level": "normal",
-      "summary": "「プラスチック製品の一括収集を資源物置場の拡充を図り段階的に実施を求める陳情」（陳情第12号）は委員会で審査されました。本会議での議決はありません。公式資料（瀬戸市議会公式サイトの請願・陳情一覧表）に基づきます。",
-      "body": "「プラスチック製品の一括収集を資源物置場の拡充を図り段階的に実施を求める陳情」（陳情第12号）は委員会で審査されました。本会議での議決はありません。公式資料（瀬戸市議会公式サイトの請願・陳情一覧表）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/27/00708042650/00708042650.html"
-    },
-    {
-      "bill_id": "seto-r8-12-01",
-      "level": "normal",
-      "summary": "「瀬戸市将来計画2040基本構想の策定について」（第80号議案）は、議案撤回となりました。公式資料（瀬戸市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「瀬戸市将来計画2040基本構想の策定について」（第80号議案）は、議案撤回となりました。公式資料（瀬戸市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-02",
-      "level": "normal",
-      "summary": "「瀬戸市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（第81号議案）は、原案可決（賛成21・反対4）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（第81号議案）は、原案可決（賛成21・反対4）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-03",
-      "level": "normal",
-      "summary": "「特別職の職員の給与に関する条例の一部改正について」（第82号議案）は、原案可決（賛成21・反対4）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「特別職の職員の給与に関する条例の一部改正について」（第82号議案）は、原案可決（賛成21・反対4）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-04",
-      "level": "normal",
-      "summary": "「瀬戸市職員の給与に関する条例の一部改正について」（第83号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市職員の給与に関する条例の一部改正について」（第83号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-05",
-      "level": "normal",
-      "summary": "「一般職の任期付職員の採用等に関する条例の一部改正について」（第84号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「一般職の任期付職員の採用等に関する条例の一部改正について」（第84号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-06",
-      "level": "normal",
-      "summary": "「瀬戸市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第85号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第85号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-07",
-      "level": "normal",
-      "summary": "「瀬戸市公民館（14館）に係る指定管理者の指定について」（第86号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市公民館（14館）に係る指定管理者の指定について」（第86号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-08",
-      "level": "normal",
-      "summary": "「瀬戸市道泉地域交流センターに係る指定管理者の指定について」（第87号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市道泉地域交流センターに係る指定管理者の指定について」（第87号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-09",
-      "level": "normal",
-      "summary": "「瀬戸市新郷地域交流センターに係る指定管理者の指定について」（第88号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市新郷地域交流センターに係る指定管理者の指定について」（第88号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-10",
-      "level": "normal",
-      "summary": "「瀬戸市廃棄物の処理及び清掃に関する条例の一部改正について」（第89号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市廃棄物の処理及び清掃に関する条例の一部改正について」（第89号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-11",
-      "level": "normal",
-      "summary": "「瀬戸市指定ごみ袋及び瀬戸市指定資源物袋の買入れについて」（第90号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市指定ごみ袋及び瀬戸市指定資源物袋の買入れについて」（第90号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-12",
-      "level": "normal",
-      "summary": "「瀬戸市火災予防条例の一部改正について」（第91号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市火災予防条例の一部改正について」（第91号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-13",
-      "level": "normal",
-      "summary": "「指定金融機関の指定について」（第92号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「指定金融機関の指定について」（第92号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-14",
-      "level": "normal",
-      "summary": "「瀬戸市立休日急病診療所に係る指定管理者の指定について」（第93号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市立休日急病診療所に係る指定管理者の指定について」（第93号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-15",
-      "level": "normal",
-      "summary": "「瀬戸市子ども医療費助成条例等の一部改正について」（第94号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市子ども医療費助成条例等の一部改正について」（第94号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-16",
-      "level": "normal",
-      "summary": "「瀬戸特別支援学校リニューアル（建築）工事請負契約の変更について」（第95号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸特別支援学校リニューアル（建築）工事請負契約の変更について」（第95号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-17",
-      "level": "normal",
-      "summary": "「陣屋線道路改良工事請負契約の変更について」（第96号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「陣屋線道路改良工事請負契約の変更について」（第96号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-18",
-      "level": "normal",
-      "summary": "「倒木による物損事故に係る損害賠償の額の決定及び和解について」（第97号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「倒木による物損事故に係る損害賠償の額の決定及び和解について」（第97号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-19",
-      "level": "normal",
-      "summary": "「市道路線の認定について」（第98号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「市道路線の認定について」（第98号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-20",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市一般会計補正予算（第7号）」（第99号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市一般会計補正予算（第7号）」（第99号議案）は、原案可決（賛成22・反対3）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-21",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市国民健康保険事業特別会計補正予算（第2号）」（第100号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市国民健康保険事業特別会計補正予算（第2号）」（第100号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-22",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市介護保険事業特別会計補正予算（第3号）」（第101号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市介護保険事業特別会計補正予算（第3号）」（第101号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-23",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市後期高齢者医療特別会計補正予算（第2号）」（第102号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市後期高齢者医療特別会計補正予算（第2号）」（第102号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-24",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市水道事業会計補正予算（第2号）」（第103号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市水道事業会計補正予算（第2号）」（第103号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-25",
-      "level": "normal",
-      "summary": "「令和8年度瀬戸市下水道事業会計補正予算（第2号）」（第104号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「令和8年度瀬戸市下水道事業会計補正予算（第2号）」（第104号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-26",
-      "level": "normal",
-      "summary": "「安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める請願」（請願第1号）は、不採択（賛成4・反対21）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める請願」（請願第1号）は、不採択（賛成4・反対21）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-27",
-      "level": "normal",
-      "summary": "「にじの丘学園の安全な通学手段の確保と保護者負担金値上げの見直しを求める請願」（請願第2号）は、不採択（賛成5・反対20）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「にじの丘学園の安全な通学手段の確保と保護者負担金値上げの見直しを求める請願」（請願第2号）は、不採択（賛成5・反対20）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-28",
-      "level": "normal",
-      "summary": "「産業廃棄物最終処分場計画に係る追加説明会の開催を求める請願」（請願第3号）は、採択（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「産業廃棄物最終処分場計画に係る追加説明会の開催を求める請願」（請願第3号）は、採択（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-29",
-      "level": "normal",
-      "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願」（請願第4号）は、不採択（賛成3・反対22）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「介護・福祉・医療など社会保障の施策拡充についての請願」（請願第4号）は、不採択（賛成3・反対22）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-30",
-      "level": "normal",
-      "summary": "「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書提出を求める請願」（請願第5号）は、不採択（賛成7・反対18）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書提出を求める請願」（請願第5号）は、不採択（賛成7・反対18）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-31",
-      "level": "normal",
-      "summary": "「人権擁護委員の推薦について」（諮問第1号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「人権擁護委員の推薦について」（諮問第1号）は、原案同意（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-32",
-      "level": "normal",
-      "summary": "「瀬戸市議会委員会条例の一部改正について」（議員提出第6号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市議会委員会条例の一部改正について」（議員提出第6号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-33",
-      "level": "normal",
-      "summary": "「瀬戸市議会の個人情報の保護に関する条例の一部改正について」（議員提出第7号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "body": "「瀬戸市議会の個人情報の保護に関する条例の一部改正について」（議員提出第7号議案）は、原案可決（全会一致）となりました。公式資料（瀬戸市議会公式サイトの議案一覧表・各議員の議案に対する賛否の状況、議会だより）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042876/00808042876.html"
-    },
-    {
-      "bill_id": "seto-r8-12-34",
-      "level": "normal",
-      "summary": "「道泉小学校跡地活用事業に係る事業用定期借地権設定予約の覚書及び公正証書の見直しを求める陳情」（陳情第14号）は委員会で審査されました。本会議での議決はありません。公式資料（瀬戸市議会公式サイトの請願・陳情一覧表）に基づきます。",
-      "body": "「道泉小学校跡地活用事業に係る事業用定期借地権設定予約の覚書及び公正証書の見直しを求める陳情」（陳情第14号）は委員会で審査されました。本会議での議決はありません。公式資料（瀬戸市議会公式サイトの請願・陳情一覧表）に基づきます。",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/24/00808042875/00808042875.html"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-06",
-      "member_name": "池田信子",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "高齢者を中心とした市民の移動手段の確保について",
-        "ファミリーサポートセンター事業の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "長江秀幸",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "子ども・若者の声をまちづくりの力に"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "朝井賢次",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "市制施行100周年記念事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "黒柳知世",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "本市における文化芸術振興について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "三宅聡",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "災害対応力のさらなる強化について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "颯田季央",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "菱野団地再生計画から瀬戸市の未来の都市構想を考える"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "浅井寿美",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "安心して受けられる医療のため、国民健康保険制度の改善を求める"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "臼井淳",
-      "faction": "市民の声",
-      "topics": [
-        "市は(株)東立テクノクラシーに条例が定めた義務を果たさせようとしていない"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "新井亜由美",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "介護認定の訪問調査が速やかに行われ30日以内に認定結果が届くよう構造的な課題解決を"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "原誠",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "本市における人権啓発、多文化共生の取り組みと独自の人権条例制定の可能性について",
-        "産廃処分場計画を問う（その4）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "馬嶋みゆき",
-      "faction": "新風せと無所属の会",
-      "topics": [
-        "小中学校における生成AI（人口知能）の利活用について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "山内精一郎",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "持続可能な市政運営に向けた瀬戸市の財政規律と将来見通しについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-06",
-      "member_name": "松原大介",
-      "faction": "新風せと無所属の会",
-      "topics": [
-        "令和9年4月から始まるプラスチック製容器包装の週2回収集をスムーズにスタートさせるために",
-        "教育現場における安全対策・熱中症対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/05/27/00708042367/00708042367.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "柴田利勝",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "市長の4年間の総括と今後の市政運営"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "三宅聡",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "災害時における応援職員の受入れ体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "原誠",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "デジタル教科書と子どもの学ぶ権利について",
-        "通学路の安全確保と子どもの命を守るまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "浅井寿美",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "交通弱者の日常生活を守るため、公共交通の充実を",
-        "山路町産廃処分場建設計画は直ちに中止を"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "馬嶋みゆき",
-      "faction": "新風せと無所属の会",
-      "topics": [
-        "大規模災害時における在宅避難者・車中泊避難者等への支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "松原大介",
-      "faction": "新風せと無所属の会",
-      "topics": [
-        "消防広域化の決定を急ぎ、消防新庁舎建設を進めるべき",
-        "瀬戸市公益活動団体応援寄附金の正しい運用について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "山内精一郎",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "中日ドラゴンズ2軍本拠地誘致を契機とした、本市の新たなまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "池田信子",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "管理不全な民有地（空き地、空き家等）による市民生活への影響と対応について",
-        "災害時におけるペット同行避難の実効性向上と「ペット防災手帳」の導入について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "髙桑茂樹",
-      "faction": null,
-      "topics": [
-        "令和8年熊本地震を踏まえて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "長江秀幸",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "不足する民生委員・児童委員の対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "新井亜由美",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "中学生から分かる財政白書の作成で市民に「お金のこと」を分かりやすく知らせる",
-        "会計年度任用職員の休暇制度の改善について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "朝井賢次",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "学校給食施設の整備について",
-        "令和9年度2学期に中学校の部活動地域展開はどこまで進んでいるか"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "颯田季央",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "いくつになっても自宅で暮らせる地域の機能を守る"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-09",
-      "member_name": "臼井淳",
-      "faction": "市民の声",
-      "topics": [
-        "中水野駅周辺土地区画整理事業の計画がなぜ変更されたのか",
-        "市は、自治会の産廃計画の個別追加説明会の要望に対応すべきではないのか"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/08/21/00708042633/00708042633.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "朝井賢次",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "本市の自治会の今と未来について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "松原大介",
-      "faction": "新風せと無所属の会",
-      "topics": [
-        "山路町産廃処分場計画と現地で行われている林地開発行為について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "山内精一郎",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "地域の暮らしを支える公共交通の再設計について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "新井亜由美",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "民有地のがけ崩れに対する国の支援事業の活用について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "三宅聡",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "児童発達支援センターについて",
-        "豪雨によるがけ崩れを踏まえた土砂災害対策と被災者支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "馬嶋みゆき",
-      "faction": "新風せと無所属の会",
-      "topics": [
-        "子どもたちを犯罪から守るための環境づくり"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "浅井寿美",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "山路町産廃建設に係る追加説明会の評価について",
-        "要介護者への障害者控除認定書の自動送付について",
-        "5歳児健診の実施について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "黒柳知世",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "公共施設の再配置を見据えた児童館の機能充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "原誠",
-      "faction": "日本共産党瀬戸市議団",
-      "topics": [
-        "災害に強く、市民の暮らしを支える防災・水道行政について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "池田信子",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "生活道路における交通安全対策について",
-        "夏休みの子どもの居場所づくりと昼食支援の推進について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "長江秀幸",
-      "faction": "公明党瀬戸市議団",
-      "topics": [
-        "人口減少時代における取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "臼井淳",
-      "faction": "市民の声",
-      "topics": [
-        "市に提出したクリーン開発産廃処分場計画はどこまで進捗しているのか。",
-        "追加説明会で矛盾する説明を放置せず、事業者に再度の説明会開催を指示すべきである。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    },
-    {
-      "session_id": "r8-12",
-      "member_name": "颯田季央",
-      "faction": "自民新政クラブ",
-      "topics": [
-        "豪雨災害を踏まえた浸水対策の検証と、今後の排水機能の強化について",
-        "『せと未来マップ』をどう描く？～2040年を見据えた子ども・若者の居場所づくりと駅周辺の都市機能について～"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2026/11/20/00808042863/00808042863.html"
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "黒柳知世",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 2,
-      "name": "颯田季央",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 3,
-      "name": "山内精一郎",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 4,
-      "name": "松原大介",
-      "role": null,
-      "faction": "新風せと無所属の会",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 5,
-      "name": "三宅聡",
-      "role": null,
-      "faction": "公明党瀬戸市議団",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 6,
-      "name": "原誠",
-      "role": null,
-      "faction": "日本共産党瀬戸市議団",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 7,
-      "name": "朝井賢次",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 8,
-      "name": "髙島淳",
-      "role": "議長",
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 9,
-      "name": "西本潤",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "小澤勝",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 11,
-      "name": "馬嶋みゆき",
-      "role": null,
-      "faction": "新風せと無所属の会",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 12,
-      "name": "石神栄治",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 13,
-      "name": "中川昌也",
-      "role": null,
-      "faction": "市民の声",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 14,
-      "name": "髙桑茂樹",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 15,
-      "name": "池田信子",
-      "role": null,
-      "faction": "公明党瀬戸市議団",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 16,
-      "name": "新井亜由美",
-      "role": null,
-      "faction": "日本共産党瀬戸市議団",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 17,
-      "name": "宮薗伸仁",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 18,
-      "name": "冨田宗一",
-      "role": "副議長",
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 19,
-      "name": "柴田利勝",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 20,
-      "name": "戸田由久",
-      "role": null,
-      "faction": "市民の声",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 21,
-      "name": "三木雪実",
-      "role": null,
-      "faction": "自民新政クラブ",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 22,
-      "name": "臼井淳",
-      "role": null,
-      "faction": "市民の声",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 23,
-      "name": "長江公夫",
-      "role": null,
-      "faction": "新風せと無所属の会",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 24,
-      "name": "伊藤賢二",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 25,
-      "name": "長江秀幸",
-      "role": null,
-      "faction": "公明党瀬戸市議団",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    },
-    {
-      "seat_number": 26,
-      "name": "浅井寿美",
-      "role": null,
-      "faction": "日本共産党瀬戸市議団",
-      "source_url": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/files/080511koukaimeibo.pdf"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-03",
+   "name": "令和8年第3回臨時会（5月）",
+   "kind": "臨時会",
+   "starts_on": "2026-05-18",
+   "ends_on": "2026-05-19",
+   "status": "held",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "sort_order": 1,
+   "summary": "報告3件・承認2件・議案3件・人事案件等14件の計22件。議長に澤田勝議員、副議長に芳金秀展議員を選出しました。承認2・3と議案40〜42の審議結果は公式資料で未確認です。一般質問の通告表はありません。"
+  },
+  {
+   "id": "r8-04",
+   "name": "令和8年第4回定例会（6月）",
+   "kind": "定例会",
+   "starts_on": "2026-06-16",
+   "ends_on": "2026-06-26",
+   "status": "held",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/454/r806kaikinittei.pdf",
+   "sort_order": 2,
+   "summary": "報告5件・議案8件・議員提出2件等の計17件。議員定数を22人から18人とする条例改正（次の一般選挙から施行）が原案可決されました。一般質問は公式通告一覧が画像PDFのため目視転記待ちで、確認できた4人分のみ掲載しています。議員別賛否は議会だより掲載分が未確認です。"
+  },
+  {
+   "id": "r8-05",
+   "name": "令和8年第5回定例会（8月〜10月）",
+   "kind": "定例会",
+   "starts_on": "2026-08-27",
+   "ends_on": "2026-10-06",
+   "status": "held",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/454/r80820kaikinittei.pdf",
+   "sort_order": 3,
+   "summary": "議案16件・決算認定3件・意見書案1件等の計21件（初日の報告分は公式資料で未確認）。決算3件は認定されました。一般質問の通告一覧と議員別賛否は公式資料で未確認のため目視転記待ちです。"
+  },
+  {
+   "id": "r8-06",
+   "name": "令和8年第6回定例会（12月）",
+   "kind": "定例会",
+   "starts_on": "2026-12-08",
+   "ends_on": "2026-12-18",
+   "status": "held",
+   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1012701/1013123.html",
+   "sort_order": 4,
+   "summary": "報告7件・議案18件・請願1件・議員提出4件等の計32件。医療・介護報酬引き上げを求める請願は不採択となりました。一般質問8人・10項目は通告段階で、答弁要旨と議員別賛否は議会だより次号待ちです。"
+  },
+  {
+   "id": "r9-01",
+   "name": "令和9年1月臨時会",
+   "kind": "臨時会",
+   "starts_on": "2027-01-19",
+   "ends_on": "2027-01-19",
+   "status": "scheduled",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/009/906/r80113giunkekka.pdf",
+   "sort_order": 5,
+   "summary": "開催予定（2027年1月19日。議会運営委員会協議結果で公表済み）。議案は未公表です。"
+  },
+  {
+   "id": "r9-02",
+   "name": "令和9年2月〜3月定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/009/906/r80113giunkekka.pdf",
+   "sort_order": 6,
+   "summary": "開催予定。日程・議案・一般質問は公式サイトで未確認です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "handa-r8-03-01",
+   "session_id": "r8-03",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "専決処分の報告について（半田乙川中部土地区画整理事業における損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "handa-r8-03-02",
+   "session_id": "r8-03",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "handa-r8-03-03",
+   "session_id": "r8-03",
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "半田市土地開発公社の経営状況について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "handa-r8-03-04",
+   "session_id": "r8-03",
+   "number_label": "承認第2号",
+   "kind": "承認",
+   "title": "専決処分の承認について（半田市市税条例及び半田市都市計画税条例の一部改正）",
+   "result": "結果は公式サイトで未確認",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "handa-r8-03-05",
+   "session_id": "r8-03",
+   "number_label": "承認第3号",
+   "kind": "承認",
+   "title": "専決処分の承認について（半田市国民健康保険税条例等の一部改正）",
+   "result": "結果は公式サイトで未確認",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "handa-r8-03-06",
+   "session_id": "r8-03",
+   "number_label": "議案第40号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市一般会計補正予算第1号",
+   "result": "結果は公式サイトで未確認",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "handa-r8-03-07",
+   "session_id": "r8-03",
+   "number_label": "議案第41号",
+   "kind": "市長提出議案",
+   "title": "半田市行政手続条例の一部改正について",
+   "result": "結果は公式サイトで未確認",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "handa-r8-03-08",
+   "session_id": "r8-03",
+   "number_label": "議案第42号",
+   "kind": "市長提出議案",
+   "title": "半田市市税条例の一部改正について",
+   "result": "結果は公式サイトで未確認",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "handa-r8-03-09",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "報告",
+   "title": "常任委員会の中間報告について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "handa-r8-03-10",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "報告",
+   "title": "特別委員会の報告について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "handa-r8-03-11",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "議長の辞職について",
+   "result": "許可",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "handa-r8-03-12",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "議長の選挙について",
+   "result": "選挙（澤田勝議員を選出）",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "handa-r8-03-13",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "副議長の辞職について",
+   "result": "許可",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "handa-r8-03-14",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "副議長の選挙について",
+   "result": "選挙（芳金秀展議員を選出）",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "handa-r8-03-15",
+   "session_id": "r8-03",
+   "number_label": "議案第43号",
+   "kind": "同意",
+   "title": "半田市監査委員の選任について",
+   "result": "同意",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "handa-r8-03-16",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "常任委員会委員の選任について",
+   "result": "選任",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "handa-r8-03-17",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "議会運営委員会委員の選任について",
+   "result": "選任",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "handa-r8-03-18",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "政治倫理審査会委員の選任について",
+   "result": "選任",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "handa-r8-03-19",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "中部知多衛生組合議会議員の選挙について",
+   "result": "選挙",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "handa-r8-03-20",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "知多中部広域事務組合議会議員の選挙について",
+   "result": "選挙",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "handa-r8-03-21",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "半田常滑看護専門学校管理組合議会議員の選挙について",
+   "result": "選挙",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "handa-r8-03-22",
+   "session_id": "r8-03",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "知多南部広域環境組合議会議員の選挙について",
+   "result": "選挙",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "handa-r8-04-01",
+   "session_id": "r8-04",
+   "number_label": "報告第10号",
+   "kind": "報告",
+   "title": "半田市土地開発公社の経営状況について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "handa-r8-04-02",
+   "session_id": "r8-04",
+   "number_label": "報告第11号",
+   "kind": "報告",
+   "title": "令和7年度半田市一般会計繰越明許費の繰越しについて",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "handa-r8-04-03",
+   "session_id": "r8-04",
+   "number_label": "報告第12号",
+   "kind": "報告",
+   "title": "令和7年度半田市ＪＲ半田駅前土地区画整理事業特別会計繰越明許費の繰越しについて",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "handa-r8-04-04",
+   "session_id": "r8-04",
+   "number_label": "報告第13号",
+   "kind": "報告",
+   "title": "令和7年度半田市水道事業会計予算の繰越しについて",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "handa-r8-04-05",
+   "session_id": "r8-04",
+   "number_label": "報告第14号",
+   "kind": "報告",
+   "title": "令和7年度半田市下水道事業会計予算の繰越しについて",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "handa-r8-04-06",
+   "session_id": "r8-04",
+   "number_label": "議案第44号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市一般会計補正予算第2号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "handa-r8-04-07",
+   "session_id": "r8-04",
+   "number_label": "議案第45号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市水道事業会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "handa-r8-04-08",
+   "session_id": "r8-04",
+   "number_label": "議案第46号",
+   "kind": "市長提出議案",
+   "title": "半田市立公民館条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "handa-r8-04-09",
+   "session_id": "r8-04",
+   "number_label": "議案第47号",
+   "kind": "市長提出議案",
+   "title": "半田市高度先端産業立地促進条例の全部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "handa-r8-04-10",
+   "session_id": "r8-04",
+   "number_label": "議案第48号",
+   "kind": "市長提出議案",
+   "title": "半田市消防団員等公務災害補償条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "handa-r8-04-11",
+   "session_id": "r8-04",
+   "number_label": "議案第49号",
+   "kind": "市長提出議案",
+   "title": "亀崎地区無電柱化等整備工事（週休2日）請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "handa-r8-04-12",
+   "session_id": "r8-04",
+   "number_label": "議案第50号",
+   "kind": "同意",
+   "title": "半田市農業委員会の委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80616giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "handa-r8-04-13",
+   "session_id": "r8-04",
+   "number_label": "議案第51号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市一般会計補正予算第3号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "handa-r8-04-14",
+   "session_id": "r8-04",
+   "number_label": "議員提出第1号",
+   "kind": "議員提出議案",
+   "title": "半田市議会の議員の定数を定める条例の一部改正について",
+   "result": "原案可決（定数22人を18人に改め、次の一般選挙から施行）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "handa-r8-04-15",
+   "session_id": "r8-04",
+   "number_label": "議員提出第2号",
+   "kind": "議員提出議案",
+   "title": "特別委員会の設置について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "handa-r8-04-16",
+   "session_id": "r8-04",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "特別委員会委員の選任について",
+   "result": "選任",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "handa-r8-04-17",
+   "session_id": "r8-04",
+   "number_label": "番号なし",
+   "kind": "その他",
+   "title": "議員派遣について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "handa-r8-05-01",
+   "session_id": "r8-05",
+   "number_label": "議案第52号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市一般会計補正予算第4号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "handa-r8-05-02",
+   "session_id": "r8-05",
+   "number_label": "議案第53号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市国民健康保険事業特別会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "handa-r8-05-03",
+   "session_id": "r8-05",
+   "number_label": "議案第54号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市介護保険事業特別会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "handa-r8-05-04",
+   "session_id": "r8-05",
+   "number_label": "議案第55号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市後期高齢者医療事業特別会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "handa-r8-05-05",
+   "session_id": "r8-05",
+   "number_label": "議案第56号",
+   "kind": "市長提出議案",
+   "title": "半田市立認定こども園条例等の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "handa-r8-05-06",
+   "session_id": "r8-05",
+   "number_label": "議案第57号",
+   "kind": "市長提出議案",
+   "title": "半田市ふるさと景観条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "handa-r8-05-07",
+   "session_id": "r8-05",
+   "number_label": "議案第58号",
+   "kind": "市長提出議案",
+   "title": "半田市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "handa-r8-05-08",
+   "session_id": "r8-05",
+   "number_label": "議案第59号",
+   "kind": "市長提出議案",
+   "title": "半田市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "handa-r8-05-09",
+   "session_id": "r8-05",
+   "number_label": "議案第60号",
+   "kind": "市長提出議案",
+   "title": "半田市知多半田駅前再開発ビル駐車場の指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "handa-r8-05-10",
+   "session_id": "r8-05",
+   "number_label": "議案第61号",
+   "kind": "市長提出議案",
+   "title": "アイプラザ半田の指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "handa-r8-05-11",
+   "session_id": "r8-05",
+   "number_label": "議案第62号",
+   "kind": "市長提出議案",
+   "title": "半田空の科学館・半田市体育館の指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "handa-r8-05-12",
+   "session_id": "r8-05",
+   "number_label": "議案第63号",
+   "kind": "市長提出議案",
+   "title": "半田福祉ふれあいプールの指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "handa-r8-05-13",
+   "session_id": "r8-05",
+   "number_label": "議案第64号",
+   "kind": "市長提出議案",
+   "title": "青山記念武道館の指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "handa-r8-05-14",
+   "session_id": "r8-05",
+   "number_label": "議案第65号",
+   "kind": "市長提出議案",
+   "title": "半田市成岩地区総合型地域スポーツクラブハウスの指定管理者の指定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "handa-r8-05-15",
+   "session_id": "r8-05",
+   "number_label": "議案第66号",
+   "kind": "市長提出議案",
+   "title": "令和7年度半田市水道事業会計未処分利益剰余金の処分について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "handa-r8-05-16",
+   "session_id": "r8-05",
+   "number_label": "議案第67号",
+   "kind": "市長提出議案",
+   "title": "令和7年度半田市下水道事業会計未処分利益剰余金の処分について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "handa-r8-05-17",
+   "session_id": "r8-05",
+   "number_label": "認定第1号",
+   "kind": "認定",
+   "title": "令和7年度半田市一般会計等歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "handa-r8-05-18",
+   "session_id": "r8-05",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度半田市水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "handa-r8-05-19",
+   "session_id": "r8-05",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度半田市下水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "handa-r8-05-20",
+   "session_id": "r8-05",
+   "number_label": "意見書案第1号",
+   "kind": "意見書",
+   "title": "新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "handa-r8-05-21",
+   "session_id": "r8-05",
+   "number_label": "番号なし",
+   "kind": "その他",
+   "title": "議員派遣について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "handa-r8-06-01",
+   "session_id": "r8-06",
+   "number_label": "番号なし",
+   "kind": "人事",
+   "title": "中部知多衛生組合議会議員の補欠選挙について",
+   "result": "選挙（山本裕介議員が当選）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/152/r81208giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "handa-r8-06-02",
+   "session_id": "r8-06",
+   "number_label": "報告第22号",
+   "kind": "報告",
+   "title": "専決処分の報告について（除草作業中の車両損傷事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "handa-r8-06-03",
+   "session_id": "r8-06",
+   "number_label": "報告第23号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "handa-r8-06-04",
+   "session_id": "r8-06",
+   "number_label": "報告第24号",
+   "kind": "報告",
+   "title": "専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "handa-r8-06-05",
+   "session_id": "r8-06",
+   "number_label": "報告第25号",
+   "kind": "報告",
+   "title": "専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "handa-r8-06-06",
+   "session_id": "r8-06",
+   "number_label": "報告第26号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "handa-r8-06-07",
+   "session_id": "r8-06",
+   "number_label": "報告第27号",
+   "kind": "報告",
+   "title": "専決処分の報告について（工事請負契約の変更）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "handa-r8-06-08",
+   "session_id": "r8-06",
+   "number_label": "報告第28号",
+   "kind": "報告",
+   "title": "地方独立行政法人知多半島総合医療機構令和7年度の業務実績に関する評価結果報告について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "handa-r8-06-09",
+   "session_id": "r8-06",
+   "number_label": "議案第70号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市一般会計補正予算第5号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "handa-r8-06-10",
+   "session_id": "r8-06",
+   "number_label": "議案第71号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市乙川中部土地区画整理事業特別会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "handa-r8-06-11",
+   "session_id": "r8-06",
+   "number_label": "議案第72号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市JR半田駅前土地区画整理事業特別会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "handa-r8-06-12",
+   "session_id": "r8-06",
+   "number_label": "議案第73号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市モーターボート競走事業特別会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "handa-r8-06-13",
+   "session_id": "r8-06",
+   "number_label": "議案第74号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市国民健康保険事業特別会計補正予算第2号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "handa-r8-06-14",
+   "session_id": "r8-06",
+   "number_label": "議案第75号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市介護保険事業特別会計補正予算第2号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "handa-r8-06-15",
+   "session_id": "r8-06",
+   "number_label": "議案第76号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市水道事業会計補正予算第2号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "handa-r8-06-16",
+   "session_id": "r8-06",
+   "number_label": "議案第77号",
+   "kind": "市長提出議案",
+   "title": "令和8年度半田市下水道事業会計補正予算第1号",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "handa-r8-06-17",
+   "session_id": "r8-06",
+   "number_label": "議案第78号",
+   "kind": "市長提出議案",
+   "title": "半田市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "handa-r8-06-18",
+   "session_id": "r8-06",
+   "number_label": "議案第79号",
+   "kind": "市長提出議案",
+   "title": "半田市特別職員の給与に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "handa-r8-06-19",
+   "session_id": "r8-06",
+   "number_label": "議案第80号",
+   "kind": "市長提出議案",
+   "title": "半田市職員の給与に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "handa-r8-06-20",
+   "session_id": "r8-06",
+   "number_label": "議案第81号",
+   "kind": "市長提出議案",
+   "title": "半田市パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "handa-r8-06-21",
+   "session_id": "r8-06",
+   "number_label": "議案第82号",
+   "kind": "市長提出議案",
+   "title": "半田市普通財産の減額譲渡に関する条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "handa-r8-06-22",
+   "session_id": "r8-06",
+   "number_label": "議案第83号",
+   "kind": "市長提出議案",
+   "title": "半田市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "handa-r8-06-23",
+   "session_id": "r8-06",
+   "number_label": "議案第84号",
+   "kind": "市長提出議案",
+   "title": "半田市消費生活センター条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "handa-r8-06-24",
+   "session_id": "r8-06",
+   "number_label": "議案第85号",
+   "kind": "市長提出議案",
+   "title": "半田市下水道条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "handa-r8-06-25",
+   "session_id": "r8-06",
+   "number_label": "議案第86号",
+   "kind": "市長提出議案",
+   "title": "（仮称）成岩こども園建設工事（週休2日）請負変更契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "handa-r8-06-26",
+   "session_id": "r8-06",
+   "number_label": "議案第87号",
+   "kind": "市長提出議案",
+   "title": "財産の処分について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "handa-r8-06-27",
+   "session_id": "r8-06",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める請願",
+   "result": "不採択",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "handa-r8-06-28",
+   "session_id": "r8-06",
+   "number_label": "議員提出第3号",
+   "kind": "議員提出議案",
+   "title": "半田市議会委員会条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "handa-r8-06-29",
+   "session_id": "r8-06",
+   "number_label": "議員提出第4号",
+   "kind": "議員提出議案",
+   "title": "半田市議会議員の政治倫理に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "handa-r8-06-30",
+   "session_id": "r8-06",
+   "number_label": "議員提出第5号",
+   "kind": "議員提出議案",
+   "title": "半田市議会の個人情報の保護に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "handa-r8-06-31",
+   "session_id": "r8-06",
+   "number_label": "議員提出第6号",
+   "kind": "議員提出議案",
+   "title": "半田市監査委員に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "handa-r8-06-32",
+   "session_id": "r8-06",
+   "number_label": "番号なし",
+   "kind": "その他",
+   "title": "議員派遣について",
+   "result": "原案可決",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "handa-r8-03-01",
+   "level": "normal",
+   "summary": "「専決処分の報告について（半田乙川中部土地区画整理事業における損害賠償の額の決定）」（報告第7号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（半田乙川中部土地区画整理事業における損害賠償の額の決定）」（報告第7号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-02",
+   "level": "normal",
+   "summary": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第8号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第8号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-03",
+   "level": "normal",
+   "summary": "「半田市土地開発公社の経営状況について」（報告第9号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市土地開発公社の経営状況について」（報告第9号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-04",
+   "level": "normal",
+   "summary": "「専決処分の承認について（半田市市税条例及び半田市都市計画税条例の一部改正）」（承認第2号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の承認について（半田市市税条例及び半田市都市計画税条例の一部改正）」（承認第2号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-05",
+   "level": "normal",
+   "summary": "「専決処分の承認について（半田市国民健康保険税条例等の一部改正）」（承認第3号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の承認について（半田市国民健康保険税条例等の一部改正）」（承認第3号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-06",
+   "level": "normal",
+   "summary": "「令和8年度半田市一般会計補正予算第1号」（議案第40号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市一般会計補正予算第1号」（議案第40号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-07",
+   "level": "normal",
+   "summary": "「半田市行政手続条例の一部改正について」（議案第41号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市行政手続条例の一部改正について」（議案第41号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-08",
+   "level": "normal",
+   "summary": "「半田市市税条例の一部改正について」（議案第42号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市市税条例の一部改正について」（議案第42号）は、結果は公式サイトで未確認となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-09",
+   "level": "normal",
+   "summary": "「常任委員会の中間報告について」（番号なし）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「常任委員会の中間報告について」（番号なし）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-10",
+   "level": "normal",
+   "summary": "「特別委員会の報告について」（番号なし）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「特別委員会の報告について」（番号なし）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/011/993/r80518gijinittei.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-11",
+   "level": "normal",
+   "summary": "「議長の辞職について」（番号なし）は、許可となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「議長の辞職について」（番号なし）は、許可となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-12",
+   "level": "normal",
+   "summary": "「議長の選挙について」（番号なし）は、選挙（澤田勝議員を選出）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「議長の選挙について」（番号なし）は、選挙（澤田勝議員を選出）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-13",
+   "level": "normal",
+   "summary": "「副議長の辞職について」（番号なし）は、許可となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「副議長の辞職について」（番号なし）は、許可となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-14",
+   "level": "normal",
+   "summary": "「副議長の選挙について」（番号なし）は、選挙（芳金秀展議員を選出）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「副議長の選挙について」（番号なし）は、選挙（芳金秀展議員を選出）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-15",
+   "level": "normal",
+   "summary": "「半田市監査委員の選任について」（議案第43号）は、同意となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市監査委員の選任について」（議案第43号）は、同意となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-16",
+   "level": "normal",
+   "summary": "「常任委員会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「常任委員会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-17",
+   "level": "normal",
+   "summary": "「議会運営委員会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「議会運営委員会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-18",
+   "level": "normal",
+   "summary": "「政治倫理審査会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「政治倫理審査会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-19",
+   "level": "normal",
+   "summary": "「中部知多衛生組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「中部知多衛生組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-20",
+   "level": "normal",
+   "summary": "「知多中部広域事務組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「知多中部広域事務組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-21",
+   "level": "normal",
+   "summary": "「半田常滑看護専門学校管理組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田常滑看護専門学校管理組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-03-22",
+   "level": "normal",
+   "summary": "「知多南部広域環境組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「知多南部広域環境組合議会議員の選挙について」（番号なし）は、選挙となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "http://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r8051901giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-01",
+   "level": "normal",
+   "summary": "「半田市土地開発公社の経営状況について」（報告第10号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市土地開発公社の経営状況について」（報告第10号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-02",
+   "level": "normal",
+   "summary": "「令和7年度半田市一般会計繰越明許費の繰越しについて」（報告第11号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市一般会計繰越明許費の繰越しについて」（報告第11号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-03",
+   "level": "normal",
+   "summary": "「令和7年度半田市ＪＲ半田駅前土地区画整理事業特別会計繰越明許費の繰越しについて」（報告第12号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市ＪＲ半田駅前土地区画整理事業特別会計繰越明許費の繰越しについて」（報告第12号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-04",
+   "level": "normal",
+   "summary": "「令和7年度半田市水道事業会計予算の繰越しについて」（報告第13号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市水道事業会計予算の繰越しについて」（報告第13号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-05",
+   "level": "normal",
+   "summary": "「令和7年度半田市下水道事業会計予算の繰越しについて」（報告第14号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市下水道事業会計予算の繰越しについて」（報告第14号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r80616gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-06",
+   "level": "normal",
+   "summary": "「令和8年度半田市一般会計補正予算第2号」（議案第44号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市一般会計補正予算第2号」（議案第44号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-07",
+   "level": "normal",
+   "summary": "「令和8年度半田市水道事業会計補正予算第1号」（議案第45号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市水道事業会計補正予算第1号」（議案第45号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-08",
+   "level": "normal",
+   "summary": "「半田市立公民館条例の一部改正について」（議案第46号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市立公民館条例の一部改正について」（議案第46号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-09",
+   "level": "normal",
+   "summary": "「半田市高度先端産業立地促進条例の全部改正について」（議案第47号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市高度先端産業立地促進条例の全部改正について」（議案第47号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-10",
+   "level": "normal",
+   "summary": "「半田市消防団員等公務災害補償条例の一部改正について」（議案第48号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市消防団員等公務災害補償条例の一部改正について」（議案第48号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-11",
+   "level": "normal",
+   "summary": "「亀崎地区無電柱化等整備工事（週休2日）請負契約の締結について」（議案第49号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「亀崎地区無電柱化等整備工事（週休2日）請負契約の締結について」（議案第49号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-12",
+   "level": "normal",
+   "summary": "「半田市農業委員会の委員の任命について」（議案第50号）は、同意となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市農業委員会の委員の任命について」（議案第50号）は、同意となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80616giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-13",
+   "level": "normal",
+   "summary": "「令和8年度半田市一般会計補正予算第3号」（議案第51号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市一般会計補正予算第3号」（議案第51号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-14",
+   "level": "normal",
+   "summary": "「半田市議会の議員の定数を定める条例の一部改正について」（議員提出第1号）は、原案可決（定数22人を18人に改め、次の一般選挙から施行）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市議会の議員の定数を定める条例の一部改正について」（議員提出第1号）は、原案可決（定数22人を18人に改め、次の一般選挙から施行）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-15",
+   "level": "normal",
+   "summary": "「特別委員会の設置について」（議員提出第2号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「特別委員会の設置について」（議員提出第2号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-16",
+   "level": "normal",
+   "summary": "「特別委員会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「特別委員会委員の選任について」（番号なし）は、選任となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-17",
+   "level": "normal",
+   "summary": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-01",
+   "level": "normal",
+   "summary": "「令和8年度半田市一般会計補正予算第4号」（議案第52号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市一般会計補正予算第4号」（議案第52号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-02",
+   "level": "normal",
+   "summary": "「令和8年度半田市国民健康保険事業特別会計補正予算第1号」（議案第53号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市国民健康保険事業特別会計補正予算第1号」（議案第53号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-03",
+   "level": "normal",
+   "summary": "「令和8年度半田市介護保険事業特別会計補正予算第1号」（議案第54号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市介護保険事業特別会計補正予算第1号」（議案第54号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-04",
+   "level": "normal",
+   "summary": "「令和8年度半田市後期高齢者医療事業特別会計補正予算第1号」（議案第55号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市後期高齢者医療事業特別会計補正予算第1号」（議案第55号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-05",
+   "level": "normal",
+   "summary": "「半田市立認定こども園条例等の一部改正について」（議案第56号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市立認定こども園条例等の一部改正について」（議案第56号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-06",
+   "level": "normal",
+   "summary": "「半田市ふるさと景観条例の一部改正について」（議案第57号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市ふるさと景観条例の一部改正について」（議案第57号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-07",
+   "level": "normal",
+   "summary": "「半田市水道事業及び下水道事業の設置等に関する条例の一部改正について」（議案第58号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市水道事業及び下水道事業の設置等に関する条例の一部改正について」（議案第58号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-08",
+   "level": "normal",
+   "summary": "「半田市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第59号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第59号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-09",
+   "level": "normal",
+   "summary": "「半田市知多半田駅前再開発ビル駐車場の指定管理者の指定について」（議案第60号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市知多半田駅前再開発ビル駐車場の指定管理者の指定について」（議案第60号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-10",
+   "level": "normal",
+   "summary": "「アイプラザ半田の指定管理者の指定について」（議案第61号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「アイプラザ半田の指定管理者の指定について」（議案第61号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-11",
+   "level": "normal",
+   "summary": "「半田空の科学館・半田市体育館の指定管理者の指定について」（議案第62号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田空の科学館・半田市体育館の指定管理者の指定について」（議案第62号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-12",
+   "level": "normal",
+   "summary": "「半田福祉ふれあいプールの指定管理者の指定について」（議案第63号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田福祉ふれあいプールの指定管理者の指定について」（議案第63号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-13",
+   "level": "normal",
+   "summary": "「青山記念武道館の指定管理者の指定について」（議案第64号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「青山記念武道館の指定管理者の指定について」（議案第64号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-14",
+   "level": "normal",
+   "summary": "「半田市成岩地区総合型地域スポーツクラブハウスの指定管理者の指定について」（議案第65号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市成岩地区総合型地域スポーツクラブハウスの指定管理者の指定について」（議案第65号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-15",
+   "level": "normal",
+   "summary": "「令和7年度半田市水道事業会計未処分利益剰余金の処分について」（議案第66号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市水道事業会計未処分利益剰余金の処分について」（議案第66号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-16",
+   "level": "normal",
+   "summary": "「令和7年度半田市下水道事業会計未処分利益剰余金の処分について」（議案第67号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市下水道事業会計未処分利益剰余金の処分について」（議案第67号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-17",
+   "level": "normal",
+   "summary": "「令和7年度半田市一般会計等歳入歳出決算の認定について」（認定第1号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市一般会計等歳入歳出決算の認定について」（認定第1号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-18",
+   "level": "normal",
+   "summary": "「令和7年度半田市水道事業会計決算の認定について」（認定第2号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市水道事業会計決算の認定について」（認定第2号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-19",
+   "level": "normal",
+   "summary": "「令和7年度半田市下水道事業会計決算の認定について」（認定第3号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和7年度半田市下水道事業会計決算の認定について」（認定第3号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-20",
+   "level": "normal",
+   "summary": "「新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（意見書案第1号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（意見書案第1号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-21",
+   "level": "normal",
+   "summary": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-01",
+   "level": "normal",
+   "summary": "「中部知多衛生組合議会議員の補欠選挙について」（番号なし）は、選挙（山本裕介議員が当選）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「中部知多衛生組合議会議員の補欠選挙について」（番号なし）は、選挙（山本裕介議員が当選）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/152/r81208giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-02",
+   "level": "normal",
+   "summary": "「専決処分の報告について（除草作業中の車両損傷事故の和解及び損害賠償の額の決定）」（報告第22号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（除草作業中の車両損傷事故の和解及び損害賠償の額の決定）」（報告第22号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-03",
+   "level": "normal",
+   "summary": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第23号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第23号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-04",
+   "level": "normal",
+   "summary": "「専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）」（報告第24号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）」（報告第24号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-05",
+   "level": "normal",
+   "summary": "「専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）」（報告第25号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）」（報告第25号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-06",
+   "level": "normal",
+   "summary": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第26号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第26号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-07",
+   "level": "normal",
+   "summary": "「専決処分の報告について（工事請負契約の変更）」（報告第27号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「専決処分の報告について（工事請負契約の変更）」（報告第27号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-08",
+   "level": "normal",
+   "summary": "「地方独立行政法人知多半島総合医療機構令和7年度の業務実績に関する評価結果報告について」（報告第28号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「地方独立行政法人知多半島総合医療機構令和7年度の業務実績に関する評価結果報告について」（報告第28号）は、報告のみ（議決なし）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/142/r81207gijinittei1.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-09",
+   "level": "normal",
+   "summary": "「令和8年度半田市一般会計補正予算第5号」（議案第70号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市一般会計補正予算第5号」（議案第70号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-10",
+   "level": "normal",
+   "summary": "「令和8年度半田市乙川中部土地区画整理事業特別会計補正予算第1号」（議案第71号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市乙川中部土地区画整理事業特別会計補正予算第1号」（議案第71号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-11",
+   "level": "normal",
+   "summary": "「令和8年度半田市JR半田駅前土地区画整理事業特別会計補正予算第1号」（議案第72号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市JR半田駅前土地区画整理事業特別会計補正予算第1号」（議案第72号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-12",
+   "level": "normal",
+   "summary": "「令和8年度半田市モーターボート競走事業特別会計補正予算第1号」（議案第73号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市モーターボート競走事業特別会計補正予算第1号」（議案第73号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-13",
+   "level": "normal",
+   "summary": "「令和8年度半田市国民健康保険事業特別会計補正予算第2号」（議案第74号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市国民健康保険事業特別会計補正予算第2号」（議案第74号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-14",
+   "level": "normal",
+   "summary": "「令和8年度半田市介護保険事業特別会計補正予算第2号」（議案第75号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市介護保険事業特別会計補正予算第2号」（議案第75号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-15",
+   "level": "normal",
+   "summary": "「令和8年度半田市水道事業会計補正予算第2号」（議案第76号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市水道事業会計補正予算第2号」（議案第76号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-16",
+   "level": "normal",
+   "summary": "「令和8年度半田市下水道事業会計補正予算第1号」（議案第77号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「令和8年度半田市下水道事業会計補正予算第1号」（議案第77号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-17",
+   "level": "normal",
+   "summary": "「半田市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第78号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第78号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-18",
+   "level": "normal",
+   "summary": "「半田市特別職員の給与に関する条例の一部改正について」（議案第79号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市特別職員の給与に関する条例の一部改正について」（議案第79号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-19",
+   "level": "normal",
+   "summary": "「半田市職員の給与に関する条例の一部改正について」（議案第80号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市職員の給与に関する条例の一部改正について」（議案第80号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-20",
+   "level": "normal",
+   "summary": "「半田市パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第81号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第81号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-21",
+   "level": "normal",
+   "summary": "「半田市普通財産の減額譲渡に関する条例の制定について」（議案第82号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市普通財産の減額譲渡に関する条例の制定について」（議案第82号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-22",
+   "level": "normal",
+   "summary": "「半田市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第83号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第83号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-23",
+   "level": "normal",
+   "summary": "「半田市消費生活センター条例の一部改正について」（議案第84号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市消費生活センター条例の一部改正について」（議案第84号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-24",
+   "level": "normal",
+   "summary": "「半田市下水道条例の一部改正について」（議案第85号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市下水道条例の一部改正について」（議案第85号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-25",
+   "level": "normal",
+   "summary": "「（仮称）成岩こども園建設工事（週休2日）請負変更契約の締結について」（議案第86号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「（仮称）成岩こども園建設工事（週休2日）請負変更契約の締結について」（議案第86号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-26",
+   "level": "normal",
+   "summary": "「財産の処分について」（議案第87号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「財産の処分について」（議案第87号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-27",
+   "level": "normal",
+   "summary": "「安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める請願」（請願第2号）は、不採択となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める請願」（請願第2号）は、不採択となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-28",
+   "level": "normal",
+   "summary": "「半田市議会委員会条例の一部改正について」（議員提出第3号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市議会委員会条例の一部改正について」（議員提出第3号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-29",
+   "level": "normal",
+   "summary": "「半田市議会議員の政治倫理に関する条例の一部改正について」（議員提出第4号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市議会議員の政治倫理に関する条例の一部改正について」（議員提出第4号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-30",
+   "level": "normal",
+   "summary": "「半田市議会の個人情報の保護に関する条例の一部改正について」（議員提出第5号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市議会の個人情報の保護に関する条例の一部改正について」（議員提出第5号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-31",
+   "level": "normal",
+   "summary": "「半田市監査委員に関する条例の一部改正について」（議員提出第6号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「半田市監査委員に関する条例の一部改正について」（議員提出第6号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-06-32",
+   "level": "normal",
+   "summary": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "body": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-04",
+   "member_name": "中村和也",
+   "faction": "つなぐ未来",
+   "topics": [
+    "通告項目は公式PDFが画像のため目視転記待ち"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "岩田玲子",
+   "faction": "創造みらい半田",
+   "topics": [
+    "通告項目は公式PDFが画像のため目視転記待ち"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "伊藤正興",
+   "faction": "チャレンジはんだ",
+   "topics": [
+    "通告項目は公式PDFが画像のため目視転記待ち"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "麻生七海",
+   "faction": "公明党",
+   "topics": [
+    "通告項目は公式PDFが画像のため目視転記待ち"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "坂井美穂",
+   "faction": "公明党",
+   "topics": [
+    "手話施策推進法を踏まえた手話施策の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "有留麻由",
+   "faction": null,
+   "topics": [
+    "半田市介護保険事業計画について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "麻生七海",
+   "faction": "公明党",
+   "topics": [
+    "豪雨時における自動車の一時退避所の確保について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "岩田玲子",
+   "faction": "創造みらい半田",
+   "topics": [
+    "保育園の育休退園について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "中村和也",
+   "faction": null,
+   "topics": [
+    "旧半田病院と関連施設の解体及び跡地利活用について",
+    "高齢者配食サービスの充実と見守りについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "山本裕介",
+   "faction": "創造みらい半田",
+   "topics": [
+    "持続可能なごみ減量・資源化施策の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "伊藤正興",
+   "faction": "チャレンジはんだ",
+   "topics": [
+    "JR武豊線半田駅付近連続立体交差事業について問う",
+    "半田駅周辺の高架下の活用について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-06",
+   "member_name": "鈴木英華",
+   "faction": "創造みらい半田",
+   "topics": [
+    "妊娠期から産後における子育て支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/124/r812tuukokuichiran.pdf"
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "中村和也",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "有留麻由",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "伊藤正興",
+   "role": null,
+   "faction": "チャレンジはんだ",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "國弘秀之",
+   "role": null,
+   "faction": "チャレンジはんだ",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "山本裕介",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "芳金秀展",
+   "role": "副議長",
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "鈴木英華",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "田中嵩久",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "竹内功治",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "山田清一",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "坂井美穂",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "麻生七海",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "新美保博",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "加藤美幸",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 16,
+   "name": "澤田勝",
+   "role": "議長",
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 17,
+   "name": "鈴木幸彦",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 18,
+   "name": "榊原瑞輝",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 19,
+   "name": "渡邉昭司",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 20,
+   "name": "沢田清",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 21,
+   "name": "岩田玲子",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  },
+  {
+   "seat_number": 22,
+   "name": "石川英之",
+   "role": null,
+   "faction": "創造みらい半田",
+   "source_url": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+  }
+ ]
 }
