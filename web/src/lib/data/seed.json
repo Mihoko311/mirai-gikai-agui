@@ -1,903 +1,2248 @@
 {
   "sessions": [
     {
-      "id": "r8-4r",
-      "name": "令和8年第4回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-01",
-      "ends_on": "2026-05-01",
-      "status": "held",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
-      "sort_order": 1,
-      "summary": "5月1日に開催。報告1件、承認1件、議案第41〜43号の計5件を審議し、全て原案のとおり承認・可決された。新庁舎建設工事の工事請負契約（議案第42号）では、入札時点で当初の予定から1か月遅れていることへの対策や、物価上昇に伴う請負金額の増額見込みについて質疑があった（議会だより第94号）。一般質問の通告一覧は公式サイトで公表が確認できない。"
-    },
-    {
-      "id": "r8-2t",
-      "name": "令和8年第2回定例会",
+      "id": "r8-06",
+      "name": "令和8年定例会6月会議",
       "kind": "定例会",
       "starts_on": "2026-06-10",
-      "ends_on": "2026-06-12",
+      "ends_on": "2026-06-11",
       "status": "held",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
-      "sort_order": 2,
-      "summary": "6月10日から12日まで（11日は休会）。報告6件、承認2件、議案第44〜54号、議員派遣・閉会中の継続調査の計21件を審議し、全て原案のとおり承認・可決・同意された。教育委員・農業委員の任命同意は無記名投票でいずれも賛成14・反対0。一般質問は7人。答弁要旨は議会だより第94号（2026年8月1日発行）から転記した。"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "sort_order": 1,
+      "summary": "通年議会の6月会議。諮問1件・同意12件・報告10件・議案10件・議発1件・請願1件などを審議。一般会計補正予算（第2号）は賛成全員で可決。国民健康保険税条例改正は賛成9・反対3で可決、「非核三原則の堅持」を求める請願は賛成7・反対5で採択された（議会だより第226号）。一般質問は3人・16件。"
     },
     {
-      "id": "r8-5r",
-      "name": "令和8年第5回臨時会",
-      "kind": "臨時会",
+      "id": "r8-07",
+      "name": "令和8年定例会7月会議",
+      "kind": "定例会",
       "starts_on": "2026-07-24",
       "ends_on": "2026-07-24",
       "status": "held",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf",
+      "sort_order": 2,
+      "summary": "7月24日に開催され議案4件・議発1件を審議。涌谷町健康と福祉の丘設置条例等の一部を改正する条例（老人保健施設の特別養護老人ホーム転換・指定管理者制度移行）は、財政シミュレーション未実施を理由とする反対討論があり、賛成10・反対1・棄権1で可決された（議会だより第227号）。非核三原則の堅持を求める意見書も可決。一般質問の通告一覧は公式サイトで公表が確認できない。"
+    },
+    {
+      "id": "r8-09",
+      "name": "令和8年定例会9月会議",
+      "kind": "定例会",
+      "starts_on": "2026-09-10",
+      "ends_on": "2026-09-16",
+      "status": "held",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
       "sort_order": 3,
-      "summary": "7月24日に開催。議案第55号（やくらい地ビール半自動アルミ缶充填巻締機の物品購入契約）と議案第56号（一般会計補正予算第4号）の2件を審議し、いずれも原案のとおり可決された。一般質問の通告一覧は公式サイトで公表が確認できない。"
+      "summary": "9月10日〜16日に開催。令和7年度各会計歳入歳出決算は、農林系放射性廃棄物の焼却への反対討論があり、賛成10・反対2で認定された。さくらんぼこども園アリーナへの空調設備等についての陳情は起立全員で採択。一般質問は6人・33件（議会だより第227号）。"
     },
     {
-      "id": "r8-3t",
-      "name": "令和8年第3回定例会",
+      "id": "r8-12",
+      "name": "令和8年定例会12月会議",
       "kind": "定例会",
-      "starts_on": "2026-09-08",
-      "ends_on": "2026-09-18",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-04",
       "status": "held",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
       "sort_order": 4,
-      "summary": "9月8日から18日まで11日間。議会だより第95号によれば、専決処分5件、条例制定・改正3件、契約締結3件、補正予算5件、決算認定10件、その他6件の計32件を審議し、全て原案のとおり可決された。令和7年度各種会計決算10件は全会一致で認定された。ただし議案番号・全件名・審議結果の一覧は、議決結果ページ（2026年7月24日更新）にも議会だより第95号にも掲載がないため、このサイトでは個別議案を掲載していない。一般質問は10人で、答弁要旨は議会だより第95号から転記した。"
+      "summary": "12月2日〜4日に開催され議案33件・議発2件などが全て原案可決。財産の取得（追認）が7件並んだ。一般質問は5人・19件で、答弁要旨は議会だより次号待ちのため通告段階。"
     },
     {
-      "id": "r8-6r",
-      "name": "令和8年第6回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-10-08",
-      "ends_on": "2026-10-08",
-      "status": "held",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf",
-      "sort_order": 5,
-      "summary": "10月8日に開催。議会だより第95号によれば、嘉義市交流事業への補助460万円増の補正予算と、町長専決事件（旧母子寮の屋根による事故）の報告があった。議案番号・件名・審議結果の一覧は公式サイトで未公表のため、このサイトでは個別議案を掲載していない。一般質問の通告一覧も公表が確認できない。"
-    },
-    {
-      "id": "r8-4t",
-      "name": "令和8年第4回定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "held",
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/gijiroku/5468.html",
-      "sort_order": 6,
-      "summary": "議事録ページに第4回定例会の欄があるが、2026年12月22日時点で会期日程・議案一覧・審議結果・一般質問・議会だよりはいずれも公式サイトで未公表のため、内容は掲載していない。"
-    },
-    {
-      "id": "r9-1t",
-      "name": "令和9年第1回定例会",
+      "id": "r9-03",
+      "name": "令和9年定例会3月会議",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/gijiroku/5468.html",
-      "sort_order": 7,
-      "summary": "開催予定。日程・議案は公式サイトで未公表。"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/nitte.html",
+      "sort_order": 5,
+      "summary": "開催予定。日程・議案は公式サイトで未公表（2026-12-22確認）。通年議会のため3月は定例月に再開される。"
     }
   ],
   "bills": [
     {
-      "id": "kami-r8-4r-01",
-      "session_id": "r8-4r",
-      "number_label": "報告第3号",
+      "id": "wakuya-r8-06-01",
+      "session_id": "r8-06",
+      "number_label": "議決見出簿",
       "kind": "報告",
-      "title": "専決処分した事件の報告について（和解及び損害賠償の額の決定について）",
-      "result": "報告",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "title": "議員派遣の事後報告",
+      "result": "議決なし（報告1件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kami-r8-4r-02",
-      "session_id": "r8-4r",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について（令和8年度加美町一般会計補正予算（第1号））",
-      "result": "原案承認",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "id": "wakuya-r8-06-02",
+      "session_id": "r8-06",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "行政報告（出納閉鎖の報告、工事請負契約の締結6件）",
+      "result": "議決なし（行政報告7件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kami-r8-4r-03",
-      "session_id": "r8-4r",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "id": "wakuya-r8-06-03",
+      "session_id": "r8-06",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて（平茂和氏）",
+      "result": "原案答申",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kami-r8-4r-04",
-      "session_id": "r8-4r",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（令和8年度加美町新庁舎建設工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "id": "wakuya-r8-06-04",
+      "session_id": "r8-06",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（及川敏治氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kami-r8-4r-05",
-      "session_id": "r8-4r",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "令和8年度加美町一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf",
+      "id": "wakuya-r8-06-05",
+      "session_id": "r8-06",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（氏家靖裕氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kami-r8-2t-01",
-      "session_id": "r8-2t",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度株式会社加美町振興公社決算について",
-      "result": "報告",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "kami-r8-2t-02",
-      "session_id": "r8-2t",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7年度一般社団法人加美町畜産公社決算について",
-      "result": "報告",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "kami-r8-2t-03",
-      "session_id": "r8-2t",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度株式会社かみでん里山公社決算について",
-      "result": "報告",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "kami-r8-2t-04",
-      "session_id": "r8-2t",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度加美町一般会計繰越明許費繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "kami-r8-2t-05",
-      "session_id": "r8-2t",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度加美町下水道事業会計繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "kami-r8-2t-06",
-      "session_id": "r8-2t",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "令和7年度加美町水道事業会計繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-06",
+      "session_id": "r8-06",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（手嶋一郎氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kami-r8-2t-07",
-      "session_id": "r8-2t",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について（加美町税条例の一部を改正する条例）",
-      "result": "原案承認",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-07",
+      "session_id": "r8-06",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（千葉利一氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kami-r8-2t-08",
-      "session_id": "r8-2t",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分した事件の承認について（加美町国民健康保険税条例の一部を改正する条例）",
-      "result": "原案承認",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-08",
+      "session_id": "r8-06",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（大友利明氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kami-r8-2t-09",
-      "session_id": "r8-2t",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（令和7年度日照橋ほか3橋橋梁修繕工事）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-09",
+      "session_id": "r8-06",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（白幡利政氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kami-r8-2t-10",
-      "session_id": "r8-2t",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "物品購入契約の締結について（令和8年度小型動力消防ポンプ付積載車購入）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-10",
+      "session_id": "r8-06",
+      "number_label": "同意第8号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（渋谷ミホ氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kami-r8-2t-11",
-      "session_id": "r8-2t",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "物品購入契約の締結について（令和8年度加美町公用車（ダンプトラック）購入）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-11",
+      "session_id": "r8-06",
+      "number_label": "同意第9号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（遠藤和文氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kami-r8-2t-12",
-      "session_id": "r8-2t",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "物品購入契約の締結について（令和8年度宮崎支所除雪機械（0.5㎥クラス車輪式ドーザ）購入）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-12",
+      "session_id": "r8-06",
+      "number_label": "同意第10号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（湯浅輝樹氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kami-r8-2t-13",
-      "session_id": "r8-2t",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "物品購入契約の締結について（令和8年度雪寒機械（11t級車輪式ドーザ）購入）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-13",
+      "session_id": "r8-06",
+      "number_label": "同意第11号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（佐々木弘美氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kami-r8-2t-14",
-      "session_id": "r8-2t",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和8年度加美町一般会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-14",
+      "session_id": "r8-06",
+      "number_label": "同意第12号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（菅原正博氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kami-r8-2t-15",
-      "session_id": "r8-2t",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和8年度加美町国民健康保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-15",
+      "session_id": "r8-06",
+      "number_label": "同意第13号",
+      "kind": "同意",
+      "title": "農業委員会委員の選任について（冨田慶子氏）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kami-r8-2t-16",
-      "session_id": "r8-2t",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "令和8年度加美町下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-16",
+      "session_id": "r8-06",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "専決処分の報告について（涌谷町町税条例の一部を改正する条例）",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kami-r8-2t-17",
-      "session_id": "r8-2t",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "令和8年度加美町水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-17",
+      "session_id": "r8-06",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "専決処分の報告について（涌谷町地方活力向上地域等における固定資産税の不均一課税に関する条例の一部を改正する条例）",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kami-r8-2t-18",
-      "session_id": "r8-2t",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "加美町教育委員会委員の任命につき同意を求めることについて",
-      "result": "任命同意（賛成14・反対0）",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-18",
+      "session_id": "r8-06",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度涌谷町一般会計補正予算（第11号））",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kami-r8-2t-19",
-      "session_id": "r8-2t",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "加美町農業委員会委員の任命につき同意を求めることについて",
-      "result": "任命同意（賛成14・反対0）",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-19",
+      "session_id": "r8-06",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度涌谷町国民健康保険事業勘定特別会計補正予算（第7号））",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kami-r8-2t-20",
-      "session_id": "r8-2t",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "議員派遣の件について",
-      "result": "承認",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-20",
+      "session_id": "r8-06",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第4号））",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "kami-r8-2t-21",
-      "session_id": "r8-2t",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "閉会中の継続調査について",
-      "result": "承認",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf",
+      "id": "wakuya-r8-06-21",
+      "session_id": "r8-06",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度涌谷町介護保険事業勘定特別会計補正予算（第6号））",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "kami-r8-5r-01",
-      "session_id": "r8-5r",
-      "number_label": "議案第55号",
+      "id": "wakuya-r8-06-22",
+      "session_id": "r8-06",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "専決処分の報告について（令和7年度涌谷町国民健康保険病院事業会計補正予算（第5号））",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "wakuya-r8-06-23",
+      "session_id": "r8-06",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "繰越明許費繰越計算書について（令和7年度涌谷町一般会計予算）",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "wakuya-r8-06-24",
+      "session_id": "r8-06",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "繰越計算書について（令和7年度涌谷町水道事業会計予算）",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "wakuya-r8-06-25",
+      "session_id": "r8-06",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "繰越計算書について（令和7年度涌谷町下水道事業会計予算）",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "wakuya-r8-06-26",
+      "session_id": "r8-06",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "物品購入契約の締結について（令和8年度やくらい地ビール半自動アルミ缶充填巻締機購入）",
+      "title": "涌谷町議会議員及び涌谷町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "wakuya-r8-06-27",
+      "session_id": "r8-06",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "涌谷町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決（賛成9・反対3）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "wakuya-r8-06-28",
+      "session_id": "r8-06",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "涌谷町新型コロナウイルス感染症対策農畜産業支援基金条例を廃止する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "wakuya-r8-06-29",
+      "session_id": "r8-06",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "涌谷町新型コロナウイルス感染症対策中小企業等支援基金条例を廃止する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "wakuya-r8-06-30",
+      "session_id": "r8-06",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8年度涌谷町町民医療福祉センター冷温水発生機RB-1更新工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "wakuya-r8-06-31",
+      "session_id": "r8-06",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町一般会計補正予算（第2号）",
+      "result": "原案可決（賛成全員）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "wakuya-r8-06-32",
+      "session_id": "r8-06",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "wakuya-r8-06-33",
+      "session_id": "r8-06",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町介護保険事業勘定特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "wakuya-r8-06-34",
+      "session_id": "r8-06",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町国民健康保険病院事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "wakuya-r8-06-35",
+      "session_id": "r8-06",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町老人保健施設事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "wakuya-r8-06-36",
+      "session_id": "r8-06",
+      "number_label": "議発第2号",
+      "kind": "議発",
+      "title": "涌谷町議会議員の請負の状況の公表に関する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "wakuya-r8-06-37",
+      "session_id": "r8-06",
+      "number_label": "令和8年請願第1号",
+      "kind": "請願",
+      "title": "「非核三原則の堅持」を求める請願書",
+      "result": "採択（賛成7・反対5）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "wakuya-r8-06-38",
+      "session_id": "r8-06",
+      "number_label": "議決見出簿",
+      "kind": "請願・陳情",
+      "title": "請願・陳情",
+      "result": "請願・陳情文書表のとおり",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "wakuya-r8-07-01",
+      "session_id": "r8-07",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "災害時相互応援協定の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kami-r8-5r-02",
-      "session_id": "r8-5r",
-      "number_label": "議案第56号",
+      "id": "wakuya-r8-07-02",
+      "session_id": "r8-07",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "令和8年度加美町一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf",
+      "title": "涌谷町健康と福祉の丘設置条例等の一部を改正する条例",
+      "result": "原案可決（賛成10・反対1・棄権1）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 2
+    },
+    {
+      "id": "wakuya-r8-07-03",
+      "session_id": "r8-07",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "財産の取得について（令和8年度小型動力消防ポンプ付積載車購入）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "wakuya-r8-07-04",
+      "session_id": "r8-07",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "財産の取得について（令和7年度（地域未来交付金）避難所用備品購入事業）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "wakuya-r8-07-05",
+      "session_id": "r8-07",
+      "number_label": "議発第3号",
+      "kind": "議発",
+      "title": "非核三原則の堅持を求める意見書の提出について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "wakuya-r8-09-01",
+      "session_id": "r8-09",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "議員派遣の事後報告",
+      "result": "議決なし（報告5件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "wakuya-r8-09-02",
+      "session_id": "r8-09",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "議員派遣の結果報告",
+      "result": "議決なし（報告1人）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "wakuya-r8-09-03",
+      "session_id": "r8-09",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "委員派遣の結果報告",
+      "result": "議決なし（報告1人）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "wakuya-r8-09-04",
+      "session_id": "r8-09",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "常任委員会行政視察報告",
+      "result": "議決なし（報告4件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "wakuya-r8-09-05",
+      "session_id": "r8-09",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "令和7年度涌谷町教育委員会の活動状況の点検・評価について",
+      "result": "議決なし",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "wakuya-r8-09-06",
+      "session_id": "r8-09",
+      "number_label": "令和8年陳情第2号",
+      "kind": "陳情",
+      "title": "さくらんぼこども園アリーナへの空調設備等についての要望書",
+      "result": "採択（起立全員）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "wakuya-r8-09-07",
+      "session_id": "r8-09",
+      "number_label": "議決見出簿",
+      "kind": "請願・陳情",
+      "title": "請願・陳情",
+      "result": "請願・陳情文書表のとおり",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "wakuya-r8-09-08",
+      "session_id": "r8-09",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "行政報告（避難所等の安全確保等に関する協定の締結、工事請負契約の締結2件）",
+      "result": "議決なし（行政報告3件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "wakuya-r8-09-09",
+      "session_id": "r8-09",
+      "number_label": "同意第14号",
+      "kind": "同意",
+      "title": "涌谷町教育委員会委員の任命について（舘野内志麻）",
+      "result": "原案同意",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "wakuya-r8-09-10",
+      "session_id": "r8-09",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度涌谷町健全化判断比率及び公営企業における資金不足比率について",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "wakuya-r8-09-11",
+      "session_id": "r8-09",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "放棄した債権の報告について",
+      "result": "報告",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "wakuya-r8-09-12",
+      "session_id": "r8-09",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "災害時相互応援協定の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "wakuya-r8-09-13",
+      "session_id": "r8-09",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "涌谷町宿泊税基金条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "wakuya-r8-09-14",
+      "session_id": "r8-09",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "涌谷町高齢者・障害者住宅整備資金貸付条例を廃止する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "wakuya-r8-09-15",
+      "session_id": "r8-09",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "涌谷町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "wakuya-r8-09-16",
+      "session_id": "r8-09",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "涌谷町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "wakuya-r8-09-17",
+      "session_id": "r8-09",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "wakuya-r8-09-18",
+      "session_id": "r8-09",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度涌谷町各会計歳入歳出決算の認定について",
+      "result": "原案認定（賛成10・反対2）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "wakuya-r8-09-19",
+      "session_id": "r8-09",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "wakuya-r8-09-20",
+      "session_id": "r8-09",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "wakuya-r8-09-21",
+      "session_id": "r8-09",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "wakuya-r8-09-22",
+      "session_id": "r8-09",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町介護保険事業勘定特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "wakuya-r8-09-23",
+      "session_id": "r8-09",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町老人保健施設事業会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "wakuya-r8-09-24",
+      "session_id": "r8-09",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "wakuya-r8-12-01",
+      "session_id": "r8-12",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "議員派遣の事後報告",
+      "result": "議決なし（報告2件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "wakuya-r8-12-02",
+      "session_id": "r8-12",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "委員派遣の結果報告",
+      "result": "議決なし（報告1件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "wakuya-r8-12-03",
+      "session_id": "r8-12",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "常任委員会行政視察報告",
+      "result": "議決なし（報告2件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "wakuya-r8-12-04",
+      "session_id": "r8-12",
+      "number_label": "議決見出簿",
+      "kind": "報告",
+      "title": "常任委員会所管事務調査中間報告",
+      "result": "議決なし（報告3件）",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "wakuya-r8-12-05",
+      "session_id": "r8-12",
+      "number_label": "議決見出簿",
+      "kind": "請願・陳情",
+      "title": "請願・陳情",
+      "result": "請願・陳情文書表のとおり",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "wakuya-r8-12-06",
+      "session_id": "r8-12",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "涌谷町印鑑条例及び涌谷町手数料徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "wakuya-r8-12-07",
+      "session_id": "r8-12",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "涌谷町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "wakuya-r8-12-08",
+      "session_id": "r8-12",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "財産の取得について（追認）（令和5年度涌谷町道路照明灯等LED化事業）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "wakuya-r8-12-09",
+      "session_id": "r8-12",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "財産の取得について（追認）（令和6年度小中学校屋内運動場等LED照明灯賃貸借）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "wakuya-r8-12-10",
+      "session_id": "r8-12",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "財産の取得について（追認）（令和6年度涌谷町農村環境改善センター・涌谷公民館東館LED灯賃貸借）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "wakuya-r8-12-11",
+      "session_id": "r8-12",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "財産の取得について（追認）（令和6年度涌谷スタジアムLED灯賃貸借）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "wakuya-r8-12-12",
+      "session_id": "r8-12",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "財産の取得について（追認）（令和7年度さくらんぼこども園LED照明賃貸借）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "wakuya-r8-12-13",
+      "session_id": "r8-12",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "財産の取得について（追認）（令和7年度涌谷町箟岳地区町民体育館LED照明賃貸借）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "wakuya-r8-12-14",
+      "session_id": "r8-12",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "財産の取得について（追認）（令和8年度涌谷町防犯灯LED照明灯リース事業（その2））",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "wakuya-r8-12-15",
+      "session_id": "r8-12",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "財産の処分について（箟岳地区IRU設備）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "wakuya-r8-12-16",
+      "session_id": "r8-12",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "辺地に係る総合整備計画の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "wakuya-r8-12-17",
+      "session_id": "r8-12",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "訴えの提起について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "wakuya-r8-12-18",
+      "session_id": "r8-12",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "訴えの提起について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "wakuya-r8-12-19",
+      "session_id": "r8-12",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "wakuya-r8-12-20",
+      "session_id": "r8-12",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "wakuya-r8-12-21",
+      "session_id": "r8-12",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "wakuya-r8-12-22",
+      "session_id": "r8-12",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町介護保険事業勘定特別会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "wakuya-r8-12-23",
+      "session_id": "r8-12",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町国民健康保険病院事業会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "wakuya-r8-12-24",
+      "session_id": "r8-12",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町老人保健施設事業会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "wakuya-r8-12-25",
+      "session_id": "r8-12",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町訪問看護ステーション事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "wakuya-r8-12-26",
+      "session_id": "r8-12",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "定住自立圏の形成に関する協定の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "wakuya-r8-12-27",
+      "session_id": "r8-12",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "涌谷町議会議員の報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "wakuya-r8-12-28",
+      "session_id": "r8-12",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "町長等の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "wakuya-r8-12-29",
+      "session_id": "r8-12",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "涌谷町職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "wakuya-r8-12-30",
+      "session_id": "r8-12",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（令和8年度涌谷町立さくらんぼこども園アリーナ空調設備整備工事）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "wakuya-r8-12-31",
+      "session_id": "r8-12",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "財産の取得について（庁舎空調設備賃貸借）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "wakuya-r8-12-32",
+      "session_id": "r8-12",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町一般会計補正予算（第6号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "wakuya-r8-12-33",
+      "session_id": "r8-12",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "wakuya-r8-12-34",
+      "session_id": "r8-12",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町介護保険事業勘定特別会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "wakuya-r8-12-35",
+      "session_id": "r8-12",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "wakuya-r8-12-36",
+      "session_id": "r8-12",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町国民健康保険病院事業会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "wakuya-r8-12-37",
+      "session_id": "r8-12",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町老人保健施設事業会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 37
+    },
+    {
+      "id": "wakuya-r8-12-38",
+      "session_id": "r8-12",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "令和8年度涌谷町訪問看護ステーション事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 38
+    },
+    {
+      "id": "wakuya-r8-12-39",
+      "session_id": "r8-12",
+      "number_label": "議発第4号",
+      "kind": "議発",
+      "title": "涌谷町議会の議員報酬等の特例に関する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 39
+    },
+    {
+      "id": "wakuya-r8-12-40",
+      "session_id": "r8-12",
+      "number_label": "議発第5号",
+      "kind": "議発",
+      "title": "涌谷町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 40
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kami-r8-4r-01",
+      "bill_id": "wakuya-r8-06-01",
       "level": "normal",
-      "summary": "報告第3号「専決処分した事件の報告について（和解及び損害賠償の額の決定について）」は、報告となりました。",
-      "body": "報告第3号「専決処分した事件の報告について（和解及び損害賠償の額の決定について）」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+      "summary": "「議員派遣の事後報告」は、議決なし（報告1件）となりました。",
+      "body": "「議員派遣の事後報告」は、議決なし（報告1件）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-4r-02",
+      "bill_id": "wakuya-r8-06-02",
       "level": "normal",
-      "summary": "承認第2号「専決処分した事件の承認について（令和8年度加美町一般会計補正予算（第1号））」は、原案承認となりました。",
-      "body": "承認第2号「専決処分した事件の承認について（令和8年度加美町一般会計補正予算（第1号））」は、原案承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+      "summary": "「行政報告（出納閉鎖の報告、工事請負契約の締結6件）」は、議決なし（行政報告7件）となりました。",
+      "body": "「行政報告（出納閉鎖の報告、工事請負契約の締結6件）」は、議決なし（行政報告7件）となりました。令和7年度一般会計及び特別会計並びに企業会計出納閉鎖の報告、玉崎山地内配水管布設替工事、掃部沖名橋橋梁補修工事、泥目木線道路改良工事、涌谷橋耐震補強工事、八雲住宅4号棟外壁改修工事、健康文化複合温泉施設屋上防水改修工事の契約締結が報告された。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-4r-03",
+      "bill_id": "wakuya-r8-06-03",
       "level": "normal",
-      "summary": "議案第41号「外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例の制定について」は、原案可決となりました。",
-      "body": "議案第41号「外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例の制定について」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+      "summary": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて（平茂和氏）」は、原案答申となりました。",
+      "body": "諮問第1号「人権擁護委員の推薦につき意見を求めることについて（平茂和氏）」は、原案答申となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-4r-04",
+      "bill_id": "wakuya-r8-06-04",
       "level": "normal",
-      "summary": "議案第42号「工事請負契約の締結について（令和8年度加美町新庁舎建設工事）」は、原案可決となりました。",
-      "body": "議案第42号「工事請負契約の締結について（令和8年度加美町新庁舎建設工事）」は、原案可決となりました。議会だより第94号によれば、入札時点で当初の予定から1か月遅れていることへの対策や、物価上昇に伴う請負金額の増額変更の最大見込みについて質疑があった。答弁では、工事を早く進めるよう促すことは事故につながる恐れがあるためできず、進捗を見て工期延長が必要かどうか事業者と協議しながら進めること、物価変動が生じた場合は契約書に基づき請負金額を変更し、その都度事業費を精査して変更をかけていくことが示された。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+      "summary": "同意第2号「農業委員会委員の選任について（及川敏治氏）」は、原案同意となりました。",
+      "body": "同意第2号「農業委員会委員の選任について（及川敏治氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-4r-05",
+      "bill_id": "wakuya-r8-06-05",
       "level": "normal",
-      "summary": "議案第43号「令和8年度加美町一般会計補正予算（第2号）」は、原案可決となりました。",
-      "body": "議案第43号「令和8年度加美町一般会計補正予算（第2号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_4r.pdf"
+      "summary": "同意第3号「農業委員会委員の選任について（氏家靖裕氏）」は、原案同意となりました。",
+      "body": "同意第3号「農業委員会委員の選任について（氏家靖裕氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-01",
+      "bill_id": "wakuya-r8-06-06",
       "level": "normal",
-      "summary": "報告第4号「令和7年度株式会社加美町振興公社決算について」は、報告となりました。",
-      "body": "報告第4号「令和7年度株式会社加美町振興公社決算について」は、報告となりました。議会だより第94号によれば、振興公社の純利益は2,322万円で、町は過去最大の指定管理料2億9,482万円（税込）を拠出した。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第4号「農業委員会委員の選任について（手嶋一郎氏）」は、原案同意となりました。",
+      "body": "同意第4号「農業委員会委員の選任について（手嶋一郎氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-02",
+      "bill_id": "wakuya-r8-06-07",
       "level": "normal",
-      "summary": "報告第5号「令和7年度一般社団法人加美町畜産公社決算について」は、報告となりました。",
-      "body": "報告第5号「令和7年度一般社団法人加美町畜産公社決算について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第5号「農業委員会委員の選任について（千葉利一氏）」は、原案同意となりました。",
+      "body": "同意第5号「農業委員会委員の選任について（千葉利一氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-03",
+      "bill_id": "wakuya-r8-06-08",
       "level": "normal",
-      "summary": "報告第6号「令和7年度株式会社かみでん里山公社決算について」は、報告となりました。",
-      "body": "報告第6号「令和7年度株式会社かみでん里山公社決算について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第6号「農業委員会委員の選任について（大友利明氏）」は、原案同意となりました。",
+      "body": "同意第6号「農業委員会委員の選任について（大友利明氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-04",
+      "bill_id": "wakuya-r8-06-09",
       "level": "normal",
-      "summary": "報告第7号「令和7年度加美町一般会計繰越明許費繰越計算書について」は、報告となりました。",
-      "body": "報告第7号「令和7年度加美町一般会計繰越明許費繰越計算書について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第7号「農業委員会委員の選任について（白幡利政氏）」は、原案同意となりました。",
+      "body": "同意第7号「農業委員会委員の選任について（白幡利政氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-05",
+      "bill_id": "wakuya-r8-06-10",
       "level": "normal",
-      "summary": "報告第8号「令和7年度加美町下水道事業会計繰越計算書について」は、報告となりました。",
-      "body": "報告第8号「令和7年度加美町下水道事業会計繰越計算書について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第8号「農業委員会委員の選任について（渋谷ミホ氏）」は、原案同意となりました。",
+      "body": "同意第8号「農業委員会委員の選任について（渋谷ミホ氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-06",
+      "bill_id": "wakuya-r8-06-11",
       "level": "normal",
-      "summary": "報告第9号「令和7年度加美町水道事業会計繰越計算書について」は、報告となりました。",
-      "body": "報告第9号「令和7年度加美町水道事業会計繰越計算書について」は、報告となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第9号「農業委員会委員の選任について（遠藤和文氏）」は、原案同意となりました。",
+      "body": "同意第9号「農業委員会委員の選任について（遠藤和文氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-07",
+      "bill_id": "wakuya-r8-06-12",
       "level": "normal",
-      "summary": "承認第3号「専決処分した事件の承認について（加美町税条例の一部を改正する条例）」は、原案承認となりました。",
-      "body": "承認第3号「専決処分した事件の承認について（加美町税条例の一部を改正する条例）」は、原案承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第10号「農業委員会委員の選任について（湯浅輝樹氏）」は、原案同意となりました。",
+      "body": "同意第10号「農業委員会委員の選任について（湯浅輝樹氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-08",
+      "bill_id": "wakuya-r8-06-13",
       "level": "normal",
-      "summary": "承認第4号「専決処分した事件の承認について（加美町国民健康保険税条例の一部を改正する条例）」は、原案承認となりました。",
-      "body": "承認第4号「専決処分した事件の承認について（加美町国民健康保険税条例の一部を改正する条例）」は、原案承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第11号「農業委員会委員の選任について（佐々木弘美氏）」は、原案同意となりました。",
+      "body": "同意第11号「農業委員会委員の選任について（佐々木弘美氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-09",
+      "bill_id": "wakuya-r8-06-14",
       "level": "normal",
-      "summary": "議案第44号「工事請負変更契約の締結について（令和7年度日照橋ほか3橋橋梁修繕工事）」は、原案可決となりました。",
-      "body": "議案第44号「工事請負変更契約の締結について（令和7年度日照橋ほか3橋橋梁修繕工事）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第12号「農業委員会委員の選任について（菅原正博氏）」は、原案同意となりました。",
+      "body": "同意第12号「農業委員会委員の選任について（菅原正博氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-10",
+      "bill_id": "wakuya-r8-06-15",
       "level": "normal",
-      "summary": "議案第45号「物品購入契約の締結について（令和8年度小型動力消防ポンプ付積載車購入）」は、原案可決となりました。",
-      "body": "議案第45号「物品購入契約の締結について（令和8年度小型動力消防ポンプ付積載車購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "同意第13号「農業委員会委員の選任について（冨田慶子氏）」は、原案同意となりました。",
+      "body": "同意第13号「農業委員会委員の選任について（冨田慶子氏）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-11",
+      "bill_id": "wakuya-r8-06-16",
       "level": "normal",
-      "summary": "議案第46号「物品購入契約の締結について（令和8年度加美町公用車（ダンプトラック）購入）」は、原案可決となりました。",
-      "body": "議案第46号「物品購入契約の締結について（令和8年度加美町公用車（ダンプトラック）購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第1号「専決処分の報告について（涌谷町町税条例の一部を改正する条例）」は、報告となりました。",
+      "body": "報告第1号「専決処分の報告について（涌谷町町税条例の一部を改正する条例）」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-12",
+      "bill_id": "wakuya-r8-06-17",
       "level": "normal",
-      "summary": "議案第47号「物品購入契約の締結について（令和8年度宮崎支所除雪機械（0.5㎥クラス車輪式ドーザ）購入）」は、原案可決となりました。",
-      "body": "議案第47号「物品購入契約の締結について（令和8年度宮崎支所除雪機械（0.5㎥クラス車輪式ドーザ）購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第2号「専決処分の報告について（涌谷町地方活力向上地域等における固定資産税の不均一課税に関する条例の一部を改正する条例）」は、報告となりました。",
+      "body": "報告第2号「専決処分の報告について（涌谷町地方活力向上地域等における固定資産税の不均一課税に関する条例の一部を改正する条例）」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-13",
+      "bill_id": "wakuya-r8-06-18",
       "level": "normal",
-      "summary": "議案第48号「物品購入契約の締結について（令和8年度雪寒機械（11t級車輪式ドーザ）購入）」は、原案可決となりました。",
-      "body": "議案第48号「物品購入契約の締結について（令和8年度雪寒機械（11t級車輪式ドーザ）購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第3号「専決処分の報告について（令和7年度涌谷町一般会計補正予算（第11号））」は、報告となりました。",
+      "body": "報告第3号「専決処分の報告について（令和7年度涌谷町一般会計補正予算（第11号））」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-14",
+      "bill_id": "wakuya-r8-06-19",
       "level": "normal",
-      "summary": "議案第49号「令和8年度加美町一般会計補正予算（第3号）」は、原案可決となりました。",
-      "body": "議案第49号「令和8年度加美町一般会計補正予算（第3号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第4号「専決処分の報告について（令和7年度涌谷町国民健康保険事業勘定特別会計補正予算（第7号））」は、報告となりました。",
+      "body": "報告第4号「専決処分の報告について（令和7年度涌谷町国民健康保険事業勘定特別会計補正予算（第7号））」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-15",
+      "bill_id": "wakuya-r8-06-20",
       "level": "normal",
-      "summary": "議案第50号「令和8年度加美町国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。",
-      "body": "議案第50号「令和8年度加美町国民健康保険事業特別会計補正予算（第1号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第5号「専決処分の報告について（令和7年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第4号））」は、報告となりました。",
+      "body": "報告第5号「専決処分の報告について（令和7年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第4号））」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-16",
+      "bill_id": "wakuya-r8-06-21",
       "level": "normal",
-      "summary": "議案第51号「令和8年度加美町下水道事業会計補正予算（第1号）」は、原案可決となりました。",
-      "body": "議案第51号「令和8年度加美町下水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第6号「専決処分の報告について（令和7年度涌谷町介護保険事業勘定特別会計補正予算（第6号））」は、報告となりました。",
+      "body": "報告第6号「専決処分の報告について（令和7年度涌谷町介護保険事業勘定特別会計補正予算（第6号））」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-17",
+      "bill_id": "wakuya-r8-06-22",
       "level": "normal",
-      "summary": "議案第52号「令和8年度加美町水道事業会計補正予算（第1号）」は、原案可決となりました。",
-      "body": "議案第52号「令和8年度加美町水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第7号「専決処分の報告について（令和7年度涌谷町国民健康保険病院事業会計補正予算（第5号））」は、報告となりました。",
+      "body": "報告第7号「専決処分の報告について（令和7年度涌谷町国民健康保険病院事業会計補正予算（第5号））」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-18",
+      "bill_id": "wakuya-r8-06-23",
       "level": "normal",
-      "summary": "議案第53号「加美町教育委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。",
-      "body": "議案第53号「加美町教育委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。議会だより第94号によれば、教育委員に天野大真さん（任期 令和8年6月29日〜令和12年6月28日）の任命に同意した。無記名投票で賛成14・反対0。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第8号「繰越明許費繰越計算書について（令和7年度涌谷町一般会計予算）」は、報告となりました。",
+      "body": "報告第8号「繰越明許費繰越計算書について（令和7年度涌谷町一般会計予算）」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-19",
+      "bill_id": "wakuya-r8-06-24",
       "level": "normal",
-      "summary": "議案第54号「加美町農業委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。",
-      "body": "議案第54号「加美町農業委員会委員の任命につき同意を求めることについて」は、任命同意（賛成14・反対0）となりました。議会だより第94号によれば、農業委員に米川功さん（任期 令和8年6月25日〜令和10年3月31日）の任命に同意した。無記名投票で賛成14・反対0。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第9号「繰越計算書について（令和7年度涌谷町水道事業会計予算）」は、報告となりました。",
+      "body": "報告第9号「繰越計算書について（令和7年度涌谷町水道事業会計予算）」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-20",
+      "bill_id": "wakuya-r8-06-25",
       "level": "normal",
-      "summary": "「議員派遣の件について」は、承認となりました。",
-      "body": "「議員派遣の件について」は、承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "報告第10号「繰越計算書について（令和7年度涌谷町下水道事業会計予算）」は、報告となりました。",
+      "body": "報告第10号「繰越計算書について（令和7年度涌谷町下水道事業会計予算）」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-2t-21",
+      "bill_id": "wakuya-r8-06-26",
       "level": "normal",
-      "summary": "「閉会中の継続調査について」は、承認となりました。",
-      "body": "「閉会中の継続調査について」は、承認となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/R8-2t.pdf"
+      "summary": "議案第37号「涌谷町議会議員及び涌谷町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第37号「涌谷町議会議員及び涌谷町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-5r-01",
+      "bill_id": "wakuya-r8-06-27",
       "level": "normal",
-      "summary": "議案第55号「物品購入契約の締結について（令和8年度やくらい地ビール半自動アルミ缶充填巻締機購入）」は、原案可決となりました。",
-      "body": "議案第55号「物品購入契約の締結について（令和8年度やくらい地ビール半自動アルミ缶充填巻締機購入）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf"
+      "summary": "議案第38号「涌谷町国民健康保険税条例の一部を改正する条例」は、原案可決（賛成9・反対3）となりました。",
+      "body": "議案第38号「涌谷町国民健康保険税条例の一部を改正する条例」は、原案可決（賛成9・反対3）となりました。子ども・子育て支援金分の負担をめぐり反対討論（杉浦謙一議員）があった。反対は二上光子・後藤洋一・杉浦謙一の3議員。不足約133万円は財政調整基金で負担する（議会だより第226号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
     },
     {
-      "bill_id": "kami-r8-5r-02",
+      "bill_id": "wakuya-r8-06-28",
       "level": "normal",
-      "summary": "議案第56号「令和8年度加美町一般会計補正予算（第4号）」は、原案可決となりました。",
-      "body": "議案第56号「令和8年度加美町一般会計補正予算（第4号）」は、原案可決となりました。公式資料（加美町公式サイトの議決結果）に基づきます。",
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8_5r.pdf"
+      "summary": "議案第39号「涌谷町新型コロナウイルス感染症対策農畜産業支援基金条例を廃止する条例」は、原案可決となりました。",
+      "body": "議案第39号「涌谷町新型コロナウイルス感染症対策農畜産業支援基金条例を廃止する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-29",
+      "level": "normal",
+      "summary": "議案第40号「涌谷町新型コロナウイルス感染症対策中小企業等支援基金条例を廃止する条例」は、原案可決となりました。",
+      "body": "議案第40号「涌谷町新型コロナウイルス感染症対策中小企業等支援基金条例を廃止する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-30",
+      "level": "normal",
+      "summary": "議案第41号「工事請負契約の締結について（令和8年度涌谷町町民医療福祉センター冷温水発生機RB-1更新工事）」は、原案可決となりました。",
+      "body": "議案第41号「工事請負契約の締結について（令和8年度涌谷町町民医療福祉センター冷温水発生機RB-1更新工事）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-31",
+      "level": "normal",
+      "summary": "議案第42号「令和8年度涌谷町一般会計補正予算（第2号）」は、原案可決（賛成全員）となりました。",
+      "body": "議案第42号「令和8年度涌谷町一般会計補正予算（第2号）」は、原案可決（賛成全員）となりました。3,039万円増額。赤ちゃんおむつ等クーポン券支給費340万円、地域農業構造転換支援事業補助金3,532万円など。賛成討論は一條裕太郎議員（議会だより第226号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-32",
+      "level": "normal",
+      "summary": "議案第43号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第43号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第2号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-33",
+      "level": "normal",
+      "summary": "議案第44号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第44号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第1号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-34",
+      "level": "normal",
+      "summary": "議案第45号「令和8年度涌谷町国民健康保険病院事業会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第45号「令和8年度涌谷町国民健康保険病院事業会計補正予算（第2号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-35",
+      "level": "normal",
+      "summary": "議案第46号「令和8年度涌谷町老人保健施設事業会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第46号「令和8年度涌谷町老人保健施設事業会計補正予算（第2号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-36",
+      "level": "normal",
+      "summary": "議発第2号「涌谷町議会議員の請負の状況の公表に関する条例」は、原案可決となりました。",
+      "body": "議発第2号「涌谷町議会議員の請負の状況の公表に関する条例」は、原案可決となりました。議員が町と請負契約を行った場合に契約内容や支払額を毎年議長へ報告し公表する条例（議会だより第226号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-37",
+      "level": "normal",
+      "summary": "令和8年請願第1号「「非核三原則の堅持」を求める請願書」は、採択（賛成7・反対5）となりました。",
+      "body": "令和8年請願第1号「「非核三原則の堅持」を求める請願書」は、採択（賛成7・反対5）となりました。総務産業建設常任委員会は不採択とすべきとしたが、本会議では起立多数で採択。反対討論は竹中弘光議員、賛成討論は佐々木敏雄・杉浦謙一議員。反対は黒澤朗・佐々木みさ子・後藤洋一・門田善則・竹中弘光の5議員（議会だより第226号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-06-38",
+      "level": "normal",
+      "summary": "「請願・陳情」は、請願・陳情文書表のとおりとなりました。",
+      "body": "「請願・陳情」は、請願・陳情文書表のとおりとなりました。陳情第2号は教育厚生常任委員会付託、陳情第3〜8号は6月会議で配布（議会だより第226号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r806giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-07-01",
+      "level": "normal",
+      "summary": "議案第47号「災害時相互応援協定の締結について」は、原案可決となりました。",
+      "body": "議案第47号「災害時相互応援協定の締結について」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-07-02",
+      "level": "normal",
+      "summary": "議案第48号「涌谷町健康と福祉の丘設置条例等の一部を改正する条例」は、原案可決（賛成10・反対1・棄権1）となりました。",
+      "body": "議案第48号「涌谷町健康と福祉の丘設置条例等の一部を改正する条例」は、原案可決（賛成10・反対1・棄権1）となりました。老人保健施設の特別養護老人ホーム転換・指定管理者制度移行。反対討論は一條裕太郎議員（長期収支シミュレーション未実施）、賛成討論は門田善則議員。反対は一條裕太郎議員、棄権は稲葉定議員（議会だより第227号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-07-03",
+      "level": "normal",
+      "summary": "議案第49号「財産の取得について（令和8年度小型動力消防ポンプ付積載車購入）」は、原案可決となりました。",
+      "body": "議案第49号「財産の取得について（令和8年度小型動力消防ポンプ付積載車購入）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-07-04",
+      "level": "normal",
+      "summary": "議案第50号「財産の取得について（令和7年度（地域未来交付金）避難所用備品購入事業）」は、原案可決となりました。",
+      "body": "議案第50号「財産の取得について（令和7年度（地域未来交付金）避難所用備品購入事業）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-07-05",
+      "level": "normal",
+      "summary": "議発第3号「非核三原則の堅持を求める意見書の提出について」は、原案可決となりました。",
+      "body": "議発第3号「非核三原則の堅持を求める意見書の提出について」は、原案可決となりました。6月会議で採択された請願を受けた意見書。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r807giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-01",
+      "level": "normal",
+      "summary": "「議員派遣の事後報告」は、議決なし（報告5件）となりました。",
+      "body": "「議員派遣の事後報告」は、議決なし（報告5件）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-02",
+      "level": "normal",
+      "summary": "「議員派遣の結果報告」は、議決なし（報告1人）となりました。",
+      "body": "「議員派遣の結果報告」は、議決なし（報告1人）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-03",
+      "level": "normal",
+      "summary": "「委員派遣の結果報告」は、議決なし（報告1人）となりました。",
+      "body": "「委員派遣の結果報告」は、議決なし（報告1人）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-04",
+      "level": "normal",
+      "summary": "「常任委員会行政視察報告」は、議決なし（報告4件）となりました。",
+      "body": "「常任委員会行政視察報告」は、議決なし（報告4件）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-05",
+      "level": "normal",
+      "summary": "「令和7年度涌谷町教育委員会の活動状況の点検・評価について」は、議決なしとなりました。",
+      "body": "「令和7年度涌谷町教育委員会の活動状況の点検・評価について」は、議決なしとなりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-06",
+      "level": "normal",
+      "summary": "令和8年陳情第2号「さくらんぼこども園アリーナへの空調設備等についての要望書」は、採択（起立全員）となりました。",
+      "body": "令和8年陳情第2号「さくらんぼこども園アリーナへの空調設備等についての要望書」は、採択（起立全員）となりました。教育厚生常任委員会は採択すべきとし、賛成討論は黒澤朗議員。12月会議でアリーナ空調設備整備工事の契約が可決された（議会だより第227号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-07",
+      "level": "normal",
+      "summary": "「請願・陳情」は、請願・陳情文書表のとおりとなりました。",
+      "body": "「請願・陳情」は、請願・陳情文書表のとおりとなりました。陳情第9号（涌谷国保病院の老健から特養への転換計画の見直し、および介護医療院への転換を求める陳情書）は配布（議会だより第227号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-08",
+      "level": "normal",
+      "summary": "「行政報告（避難所等の安全確保等に関する協定の締結、工事請負契約の締結2件）」は、議決なし（行政報告3件）となりました。",
+      "body": "「行政報告（避難所等の安全確保等に関する協定の締結、工事請負契約の締結2件）」は、議決なし（行政報告3件）となりました。災害時における避難所等の安全確保等に関する協定の締結、町民医療福祉センター療養棟・診療棟屋上防水改修工事、江合川第3排水区雨水排水路整備工事の契約締結が報告された。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-09",
+      "level": "normal",
+      "summary": "同意第14号「涌谷町教育委員会委員の任命について（舘野内志麻）」は、原案同意となりました。",
+      "body": "同意第14号「涌谷町教育委員会委員の任命について（舘野内志麻）」は、原案同意となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-10",
+      "level": "normal",
+      "summary": "報告第11号「令和7年度涌谷町健全化判断比率及び公営企業における資金不足比率について」は、報告となりました。",
+      "body": "報告第11号「令和7年度涌谷町健全化判断比率及び公営企業における資金不足比率について」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-11",
+      "level": "normal",
+      "summary": "報告第12号「放棄した債権の報告について」は、報告となりました。",
+      "body": "報告第12号「放棄した債権の報告について」は、報告となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-12",
+      "level": "normal",
+      "summary": "議案第51号「災害時相互応援協定の変更について」は、原案可決となりました。",
+      "body": "議案第51号「災害時相互応援協定の変更について」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-13",
+      "level": "normal",
+      "summary": "議案第52号「涌谷町宿泊税基金条例」は、原案可決となりました。",
+      "body": "議案第52号「涌谷町宿泊税基金条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-14",
+      "level": "normal",
+      "summary": "議案第53号「涌谷町高齢者・障害者住宅整備資金貸付条例を廃止する条例」は、原案可決となりました。",
+      "body": "議案第53号「涌谷町高齢者・障害者住宅整備資金貸付条例を廃止する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-15",
+      "level": "normal",
+      "summary": "議案第54号「涌谷町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第54号「涌谷町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-16",
+      "level": "normal",
+      "summary": "議案第55号「涌谷町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第55号「涌谷町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-17",
+      "level": "normal",
+      "summary": "議案第56号「指定管理者の指定について」は、原案可決となりました。",
+      "body": "議案第56号「指定管理者の指定について」は、原案可決となりました。特別養護老人ホームの指定管理者選定をめぐり、非公募の明示や指定管理料の算定基準開示について質疑があった（議会だより第227号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-18",
+      "level": "normal",
+      "summary": "認定第1号「令和7年度涌谷町各会計歳入歳出決算の認定について」は、原案認定（賛成10・反対2）となりました。",
+      "body": "認定第1号「令和7年度涌谷町各会計歳入歳出決算の認定について」は、原案認定（賛成10・反対2）となりました。反対討論は稲葉定議員（農林系放射性廃棄物の焼却）、賛成討論は黒澤朗・一條裕太郎議員。反対は稲葉定・伊藤雅一の2議員。歳入90億1,290万円、歳出88億2,466万円（議会だより第227号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-19",
+      "level": "normal",
+      "summary": "議案第57号「令和8年度涌谷町一般会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第57号「令和8年度涌谷町一般会計補正予算（第3号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-20",
+      "level": "normal",
+      "summary": "議案第58号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第58号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第3号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-21",
+      "level": "normal",
+      "summary": "議案第59号「令和8年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第59号「令和8年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第1号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-22",
+      "level": "normal",
+      "summary": "議案第60号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第60号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第2号）」は、原案可決となりました。特別徴収の処理誤り（1,317名、約1,586万円に影響）について質疑があった（議会だより第227号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-23",
+      "level": "normal",
+      "summary": "議案第61号「令和8年度涌谷町老人保健施設事業会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第61号「令和8年度涌谷町老人保健施設事業会計補正予算（第3号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-09-24",
+      "level": "normal",
+      "summary": "議案第62号「令和8年度涌谷町一般会計補正予算（第4号）」は、原案可決となりました。",
+      "body": "議案第62号「令和8年度涌谷町一般会計補正予算（第4号）」は、原案可決となりました。さくらんぼこども園アリーナ空調整備工事6,000万円など（議会だより第227号）。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r809giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-01",
+      "level": "normal",
+      "summary": "「議員派遣の事後報告」は、議決なし（報告2件）となりました。",
+      "body": "「議員派遣の事後報告」は、議決なし（報告2件）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-02",
+      "level": "normal",
+      "summary": "「委員派遣の結果報告」は、議決なし（報告1件）となりました。",
+      "body": "「委員派遣の結果報告」は、議決なし（報告1件）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-03",
+      "level": "normal",
+      "summary": "「常任委員会行政視察報告」は、議決なし（報告2件）となりました。",
+      "body": "「常任委員会行政視察報告」は、議決なし（報告2件）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-04",
+      "level": "normal",
+      "summary": "「常任委員会所管事務調査中間報告」は、議決なし（報告3件）となりました。",
+      "body": "「常任委員会所管事務調査中間報告」は、議決なし（報告3件）となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-05",
+      "level": "normal",
+      "summary": "「請願・陳情」は、請願・陳情文書表のとおりとなりました。",
+      "body": "「請願・陳情」は、請願・陳情文書表のとおりとなりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-06",
+      "level": "normal",
+      "summary": "議案第63号「涌谷町印鑑条例及び涌谷町手数料徴収条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第63号「涌谷町印鑑条例及び涌谷町手数料徴収条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-07",
+      "level": "normal",
+      "summary": "議案第64号「涌谷町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第64号「涌谷町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-08",
+      "level": "normal",
+      "summary": "議案第65号「財産の取得について（追認）（令和5年度涌谷町道路照明灯等LED化事業）」は、原案可決となりました。",
+      "body": "議案第65号「財産の取得について（追認）（令和5年度涌谷町道路照明灯等LED化事業）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-09",
+      "level": "normal",
+      "summary": "議案第66号「財産の取得について（追認）（令和6年度小中学校屋内運動場等LED照明灯賃貸借）」は、原案可決となりました。",
+      "body": "議案第66号「財産の取得について（追認）（令和6年度小中学校屋内運動場等LED照明灯賃貸借）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-10",
+      "level": "normal",
+      "summary": "議案第67号「財産の取得について（追認）（令和6年度涌谷町農村環境改善センター・涌谷公民館東館LED灯賃貸借）」は、原案可決となりました。",
+      "body": "議案第67号「財産の取得について（追認）（令和6年度涌谷町農村環境改善センター・涌谷公民館東館LED灯賃貸借）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-11",
+      "level": "normal",
+      "summary": "議案第68号「財産の取得について（追認）（令和6年度涌谷スタジアムLED灯賃貸借）」は、原案可決となりました。",
+      "body": "議案第68号「財産の取得について（追認）（令和6年度涌谷スタジアムLED灯賃貸借）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-12",
+      "level": "normal",
+      "summary": "議案第69号「財産の取得について（追認）（令和7年度さくらんぼこども園LED照明賃貸借）」は、原案可決となりました。",
+      "body": "議案第69号「財産の取得について（追認）（令和7年度さくらんぼこども園LED照明賃貸借）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-13",
+      "level": "normal",
+      "summary": "議案第70号「財産の取得について（追認）（令和7年度涌谷町箟岳地区町民体育館LED照明賃貸借）」は、原案可決となりました。",
+      "body": "議案第70号「財産の取得について（追認）（令和7年度涌谷町箟岳地区町民体育館LED照明賃貸借）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-14",
+      "level": "normal",
+      "summary": "議案第71号「財産の取得について（追認）（令和8年度涌谷町防犯灯LED照明灯リース事業（その2））」は、原案可決となりました。",
+      "body": "議案第71号「財産の取得について（追認）（令和8年度涌谷町防犯灯LED照明灯リース事業（その2））」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-15",
+      "level": "normal",
+      "summary": "議案第72号「財産の処分について（箟岳地区IRU設備）」は、原案可決となりました。",
+      "body": "議案第72号「財産の処分について（箟岳地区IRU設備）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-16",
+      "level": "normal",
+      "summary": "議案第73号「辺地に係る総合整備計画の変更について」は、原案可決となりました。",
+      "body": "議案第73号「辺地に係る総合整備計画の変更について」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-17",
+      "level": "normal",
+      "summary": "議案第74号「訴えの提起について」は、原案可決となりました。",
+      "body": "議案第74号「訴えの提起について」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-18",
+      "level": "normal",
+      "summary": "議案第75号「訴えの提起について」は、原案可決となりました。",
+      "body": "議案第75号「訴えの提起について」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-19",
+      "level": "normal",
+      "summary": "議案第76号「令和8年度涌谷町一般会計補正予算（第5号）」は、原案可決となりました。",
+      "body": "議案第76号「令和8年度涌谷町一般会計補正予算（第5号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-20",
+      "level": "normal",
+      "summary": "議案第77号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第4号）」は、原案可決となりました。",
+      "body": "議案第77号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第4号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-21",
+      "level": "normal",
+      "summary": "議案第78号「令和8年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第78号「令和8年度涌谷町後期高齢者医療保険事業勘定特別会計補正予算（第2号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-22",
+      "level": "normal",
+      "summary": "議案第79号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第79号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第3号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-23",
+      "level": "normal",
+      "summary": "議案第80号「令和8年度涌谷町国民健康保険病院事業会計補正予算（第3号）」は、原案可決となりました。",
+      "body": "議案第80号「令和8年度涌谷町国民健康保険病院事業会計補正予算（第3号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-24",
+      "level": "normal",
+      "summary": "議案第81号「令和8年度涌谷町老人保健施設事業会計補正予算（第4号）」は、原案可決となりました。",
+      "body": "議案第81号「令和8年度涌谷町老人保健施設事業会計補正予算（第4号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-25",
+      "level": "normal",
+      "summary": "議案第82号「令和8年度涌谷町訪問看護ステーション事業会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第82号「令和8年度涌谷町訪問看護ステーション事業会計補正予算（第1号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-26",
+      "level": "normal",
+      "summary": "議案第83号「定住自立圏の形成に関する協定の変更について」は、原案可決となりました。",
+      "body": "議案第83号「定住自立圏の形成に関する協定の変更について」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-27",
+      "level": "normal",
+      "summary": "議案第84号「涌谷町議会議員の報酬及び費用弁償等に関する条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第84号「涌谷町議会議員の報酬及び費用弁償等に関する条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-28",
+      "level": "normal",
+      "summary": "議案第85号「町長等の給与及び旅費に関する条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第85号「町長等の給与及び旅費に関する条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-29",
+      "level": "normal",
+      "summary": "議案第86号「涌谷町職員の給与に関する条例等の一部を改正する条例」は、原案可決となりました。",
+      "body": "議案第86号「涌谷町職員の給与に関する条例等の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-30",
+      "level": "normal",
+      "summary": "議案第87号「工事請負契約の締結について（令和8年度涌谷町立さくらんぼこども園アリーナ空調設備整備工事）」は、原案可決となりました。",
+      "body": "議案第87号「工事請負契約の締結について（令和8年度涌谷町立さくらんぼこども園アリーナ空調設備整備工事）」は、原案可決となりました。9月会議で採択された陳情を受けた空調設備整備。 公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-31",
+      "level": "normal",
+      "summary": "議案第88号「財産の取得について（庁舎空調設備賃貸借）」は、原案可決となりました。",
+      "body": "議案第88号「財産の取得について（庁舎空調設備賃貸借）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-32",
+      "level": "normal",
+      "summary": "議案第89号「令和8年度涌谷町一般会計補正予算（第6号）」は、原案可決となりました。",
+      "body": "議案第89号「令和8年度涌谷町一般会計補正予算（第6号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-33",
+      "level": "normal",
+      "summary": "議案第90号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第5号）」は、原案可決となりました。",
+      "body": "議案第90号「令和8年度涌谷町国民健康保険事業勘定特別会計補正予算（第5号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-34",
+      "level": "normal",
+      "summary": "議案第91号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第4号）」は、原案可決となりました。",
+      "body": "議案第91号「令和8年度涌谷町介護保険事業勘定特別会計補正予算（第4号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-35",
+      "level": "normal",
+      "summary": "議案第92号「令和8年度涌谷町水道事業会計補正予算（第1号）」は、原案可決となりました。",
+      "body": "議案第92号「令和8年度涌谷町水道事業会計補正予算（第1号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-36",
+      "level": "normal",
+      "summary": "議案第93号「令和8年度涌谷町国民健康保険病院事業会計補正予算（第4号）」は、原案可決となりました。",
+      "body": "議案第93号「令和8年度涌谷町国民健康保険病院事業会計補正予算（第4号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-37",
+      "level": "normal",
+      "summary": "議案第94号「令和8年度涌谷町老人保健施設事業会計補正予算（第5号）」は、原案可決となりました。",
+      "body": "議案第94号「令和8年度涌谷町老人保健施設事業会計補正予算（第5号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-38",
+      "level": "normal",
+      "summary": "議案第95号「令和8年度涌谷町訪問看護ステーション事業会計補正予算（第2号）」は、原案可決となりました。",
+      "body": "議案第95号「令和8年度涌谷町訪問看護ステーション事業会計補正予算（第2号）」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-39",
+      "level": "normal",
+      "summary": "議発第4号「涌谷町議会の議員報酬等の特例に関する条例」は、原案可決となりました。",
+      "body": "議発第4号「涌谷町議会の議員報酬等の特例に関する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
+    },
+    {
+      "bill_id": "wakuya-r8-12-40",
+      "level": "normal",
+      "summary": "議発第5号「涌谷町議会の個人情報の保護に関する条例の一部を改正する条例」は、原案可決となりました。",
+      "body": "議発第5号「涌谷町議会の個人情報の保護に関する条例の一部を改正する条例」は、原案可決となりました。公式資料（涌谷町公式サイトの議案等の審議結果）に基づきます。",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
     }
   ],
   "general_questions": [
     {
-      "session_id": "r8-2t",
-      "member_name": "伊藤由子",
+      "session_id": "r8-06",
+      "member_name": "佐々木敏雄",
       "faction": null,
       "topics": [
-        "庁舎建設について（合併特例債の返済額は44億円）",
-        "漆沢集落の生活・文化の保護、保全"
+        "再生エネルギーふるさと納税でんきプロジェクト三者業務提携協定内容と発電機器の管理について"
       ],
-      "answer_summary": "新庁舎の維持管理費について、行政経営推進課長は想定では3,000万円くらいはかかると試算し、令和9年度当初予算には見込みを提示できると答えた。合併特例債35億1,000万円に利子9億6,000万円を合わせた44億7,000万円の返済について、町長は償還は15年間で計画しており、借入金利が上昇傾向にある中で償還金額の抑制につながる償還方法を検討中だと答えた。人口が2万人を割ったことの地方交付税への影響については、企画財政課長が大幅に減ることはないと答えた（議会だより第94号）。",
+      "answer_summary": "賃借料は設備利用を含めた土地賃借料として徴収し、算定は土地代のみで年額25万9千円。設置・維持管理費は日本エコテックが負担し売電収益で賄う。町は発電事業を行う考えはなく売電リスクも想定していなかった。手続きにはっきりしないところがあったのは確かで今後改善したい。寄附財産は年度末までに登録し寄附金額を備考欄に記載した。庁内連携や議会への説明が十分でなかったことを認め、透明性の高い事業運営に努めたい（議会だより第226号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no226.pdf"
     },
     {
-      "session_id": "r8-2t",
-      "member_name": "高橋聡輔",
-      "faction": null,
+      "session_id": "r8-06",
+      "member_name": "二上光子",
+      "faction": "公明党",
       "topics": [
-        "観光振興について（各種イベントで経済効果を）",
-        "教育環境について"
+        "命を守る事前防災と行動変容の普及啓発について",
+        "人権教育となる「生命の安全教育」について"
       ],
-      "answer_summary": "若い世代誘客のための「ヘルス＆キッズ」について町長は、概念的なものが共有されている状況で、今後青写真を描いていく段階にあると答えた。台湾・嘉義市との連携については農林課長が、パイナップルジュースを仕入れてジェラートの試作などを行っており、友好協定などのストーリーと共に販売すべく加工品なども検討していくと答えた。イベント費用に見合う経済的メリットが見られないとの指摘に対し、町長は課題と認識しているとし、統一的なパッケージのお土産の企画や、イベント会場と商店街をつなぐ誘導策も検討していくと述べた（議会だより第94号）。",
+      "answer_summary": "家具の固定は避難経路確保に有効だが費用や施工方法への不安もあり、情報提供や相談体制に努める。要配慮者の福祉避難は関係部署と連携し安心で実効性のある避難環境とする。耐震シェルターなどは広報や避難訓練で展示し周知し、助成は必要に応じ検討する。生命の安全教育は小学校で道徳・生活科・体育等、中学校でデートDV防止教室等により指導し、養護教諭やスクールカウンセラー、チャット相談を実施している（議会だより第226号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no226.pdf"
     },
     {
-      "session_id": "r8-2t",
-      "member_name": "早坂忠幸",
-      "faction": null,
+      "session_id": "r8-06",
+      "member_name": "杉浦謙一",
+      "faction": "日本共産党",
       "topics": [
-        "旧鹿原・西小野田小学校の利活用について",
-        "鳴瀬川の管理に係る要望について",
-        "イノシシの被害について"
+        "町民への国保税の負担軽減策は",
+        "涌谷町での空き家対策はどのようなものか"
       ],
-      "answer_summary": "統合により教育財産から普通財産となる場合の地方交付税への影響について、企画財政課長は令和10年度までは減少せず、令和11年度から段階的に減少し、令和14年度に2,500万円の減少となると答えた。両地域のコミュニティ推進協議会と利活用を話し合うよう求めたのに対し、町長は地域の考え方・要望を聞き、話し合いを始めると答えた。公民館・防雪センター・体育館と一体的な利活用の提案には、現時点での利活用方針は未定だが、地域の意見や民間事業者を募る手法なども視野に入れて進めると答えた（議会だより第94号）。",
+      "answer_summary": "国保税は県の示した税率より低く設定し、不足約133万円は財政調整基金を取り崩して確保する。胃がん検診等の自己負担軽減は他の保健福祉事業とのバランスを見ながら慎重に検討する。空家等対策協議会では空家等対策計画、空家バンク、空家相談会、苦情対策等を議論している。県営住宅の用途廃止に伴う町営住宅希望者は、県からの空き状況の問い合わせに応じ個別に対応する（議会だより第226号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no226.pdf"
     },
     {
-      "session_id": "r8-2t",
-      "member_name": "田中草太",
+      "session_id": "r8-09",
+      "member_name": "後藤洋一",
       "faction": null,
       "topics": [
-        "通学バスについて（子どものため、柔軟な運用を）",
-        "AIの活用について"
+        "一級河川出来川下流左岸堤防の早期改修工事について問う",
+        "江合川堤防の液状化に対する対策について問う"
       ],
-      "answer_summary": "バス利用者の割合について教育長は、小野田小50％、宮崎小8％、賀美石小26％、広原小5％、鳴峰中69％で、徒歩で通学している児童生徒は全体の約20％だと答えた。通学バス利用基準は教育総務課長が、中新田地区は小学校で4km以上・中学校で6km以上、豪雪地帯の小野田・宮崎地区は小学校で2km以上・中学校で3km以上が対象だと説明した。酷暑やクマなど画一的なルールでは対応できない事態への柔軟な運用については、教育長が制度上は可能であり、教育委員会や学校運営協議会などで協議・検討していきたいと答えた（議会だより第94号）。",
+      "answer_summary": "8月24日に副知事らへ要望し、堤防の嵩上げとJR石巻線鉄橋付近の工事は必要な予算を確保し重点的に対応するとの回答だった。越流堤のサイホンは今回の雨では作動する水位まで至らず、災害復旧事業に併せて堤防機能強化を進める。江合川では7月29日から8月30日にかけてパイピング現象が発生し遮水矢板を設置して工事中。大きな事故につながる危険性は低く、住民説明は工事のお知らせとチラシ配布で行う（議会だより第227号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no227-1.pdf"
     },
     {
-      "session_id": "r8-2t",
-      "member_name": "早坂潔",
+      "session_id": "r8-09",
+      "member_name": "佐々木敏雄",
       "faction": null,
       "topics": [
-        "災害対応について（災害に備える行動の変容を）",
-        "ワクチン接種の支援について"
+        "出来川の氾濫について",
+        "災害時における広域連携について",
+        "令和9年度の予算編成について"
       ],
-      "answer_summary": "総合防災訓練で住民に期待する行動変容について町長は、災害リスクに対する正確な知識の習得、自助の行動力の向上、共助の絆を深めコミュニティの連携強化に努めてもらいたいと答えた。各行政区の防災組織や職員への期待については危機対策課長が、危険と思われる地域で早めの避難行動ができるよう心がけてもらい、職員には初動対応について改めて訓練を行うと述べた。感震ブレーカーなど防災用品の購入・設置支援の検討については、町長が安価だからこそ効率性を考えて検討したいと述べた（議会だより第94号）。",
+      "answer_summary": "名鰭越流堤のサイホンは8月2日の大雨では作動しなかった。作動実績は昭和61年8・5豪雨と平成14年7月の大雨で、令和5年の県の作動実験では作動を確認している。8月24日に県庁を訪問し緊急要望した。広域避難については広域的な調整が円滑に進むよう準備を進めている。令和9年度予算は骨格予算で指示する（議会だより第227号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no227-1.pdf"
     },
     {
-      "session_id": "r8-2t",
-      "member_name": "今野清人",
+      "session_id": "r8-09",
+      "member_name": "稲葉定",
       "faction": null,
       "topics": [
-        "旧宮崎中学校の利活用について",
-        "庁舎建設に係る支所機能の見直しについて"
+        "この国の農業（コメ）はどこに向かうのか、そしてわが町は",
+        "若者に政治参加の機会を"
       ],
-      "answer_summary": "施設の現状について教育長は、校庭は年2回の草刈りと除草剤の散布を行い、校舎は破損箇所がなく閉校時の状態が維持され、電気・水道はいつでも利用可能で、貸出しは学校開放に関する規則に準じて可能だと答えた。これまでの検討経緯については総務課長が、民間業者の視察やダム建設工事の事務所・宿舎への利用、スポーツ合宿への活用などの意見、サウンディング型市場調査の実施を説明した。具体的な活用方針については町長が、現時点で決まっているものはなく、最善策は恒常的に利用する事業者を見つけることだと述べた（議会だより第94号）。",
+      "answer_summary": "「コメを守ることは涌谷の農地と暮らしを守ること」であり、米価に一喜一憂しない農業に取り組み、各農業団体と連携し農地保全に努める。概算金への相談対応や県の相談窓口と連携した施策を講じる。各種審議会等への若い人の参加を進め、子ども議会は民主主義を学ぶ実体験場として機能すると考える（議会だより第227号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no227-1.pdf"
     },
     {
-      "session_id": "r8-2t",
-      "member_name": "木村哲夫",
+      "session_id": "r8-09",
+      "member_name": "一條裕太郎",
       "faction": null,
       "topics": [
-        "防災力向上について（危機管理監を講師に研修会を）"
+        "災害に強いまちづくりと避難所環境の充実について",
+        "地域資源と官民連携による「稼ぐ地域」の創出について"
       ],
-      "answer_summary": "防災アプリ「ハザードン」の登録者数について町長は、6月1日現在2,665人で今年度は5,000人を目指したいとし、災害情報のほかクマの出没などの情報発信に活用していると答えた。危機管理監を講師に自主防災組織の研修会を開催する提案については、危機対策課長が要請があれば各行政区へ出向きたいと考えていると答え、副町長はぜひ進めていきたいと述べた。ため池管理については農林課長が、大雨予報時には事前に放流して低水位管理をしてもらうよう土地改良区と話をしており、来年度以降に監視カメラの設置も考えていると答えた（議会だより第94号）。",
+      "answer_summary": "各課の意見を集約し課題を共有して今後の災害対応に生かす。避難所の設備・備蓄を棚卸しし優先順位を踏まえて整備し、屋内テントや簡易ベッド等、福祉避難所との連携や保健師等の支援体制も強化する。実動的な避難訓練や防災士等の育成を進める。森どりを活用した新商品・新メニュー開発、農商工・金融機関・商工会等との連携、ふるさと納税による魅力発信と地域産業の活性化を図る（議会だより第227号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori94.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no227-1.pdf"
     },
     {
-      "session_id": "r8-3t",
-      "member_name": "早坂伊佐雄",
-      "faction": null,
+      "session_id": "r8-09",
+      "member_name": "二上光子",
+      "faction": "公明党",
       "topics": [
-        "農地保全について（多面的機能支払交付金の補助金返還への町の対応策は）",
-        "公共施設の修繕について",
-        "小中学校の授業でのウォーターパーク利用状況について"
+        "災害時における人的支援の体制整備について"
       ],
-      "answer_summary": "多面的機能支払交付金について、会計検査院の指摘により返還金が生じる状況を問うと、町長は事業継続のため当該年度返還金の町負担相当分（25％）を事業継続支援費として交付し活用してもらいたいと答えた。対象地確認の連携については農林課長が、農業再生協議会や農業委員会のデータを活用し現地確認の負担を減らしていきたいとし、高齢化・後継者不足対策として親元就農支援を問うと、国の新規就農者支援対策を活用して新規就農者の確保に努めたいと答えた（議会だより第95号）。",
+      "answer_summary": "令和5年3月に受援計画と業務継続計画を策定し、災害対策本部の運営支援、避難所運営、罹災証明等事務など21業務を位置づけている。担当課への受援計画の周知と検証を行い、住民サービスを止めない体制を強化する。近年の大災害を受けて受援計画を見直し改善していきたい（議会だより第227号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no227-1.pdf"
     },
     {
-      "session_id": "r8-3t",
-      "member_name": "沼田雄哉",
-      "faction": null,
+      "session_id": "r8-09",
+      "member_name": "杉浦謙一",
+      "faction": "日本共産党",
       "topics": [
-        "中新田小学校の校舎整備について（改善・整備を）",
-        "ネーミングライツの推進状況について"
+        "学童保育に改善は必要か",
+        "涌谷町としての平和のとりくみを"
       ],
-      "answer_summary": "中新田小学校の校舎・体育館の雨漏りや外壁の亀裂への早急な対応を求めると、教育長は校舎は建築から50年以上が経過し老朽化への対応は避けて通れない最優先課題で、広範囲で修繕が必要な状況だと答えた。雨漏りの状況を知った時期については、今年5月中旬の学校訪問の際に校長から説明を受け深刻な状態であることを知ったが、これまで学校から改修の要望は出ていなかったとされた。新校舎建設については教育長が待ったなしで着手する必要があると答え、町長は庁内で建て替えを前提に議論を始めるよう指示しており位置については慎重に考えていくと答えた（議会だより第95号）。",
+      "answer_summary": "育児休業を取得した場合でも、定員や待機児童の有無、公平性を図りながら、個別に配慮が必要な場合は放課後児童クラブを継続利用できるよう入所基準の見直しを含め柔軟に対応する。子どもの居場所づくりは公民館等の生涯学習施設と地域おこし協力隊員やボランティア団体等の資源活用から検討する。非核三原則の意見書には町民の平和を求める声が反映されており、平和の大切さを伝える取り組みを着実に進める（議会だより第227号）。",
       "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/gikaidayori_no227-1.pdf"
     },
     {
-      "session_id": "r8-3t",
-      "member_name": "伊藤由子",
+      "session_id": "r8-12",
+      "member_name": "門田善則",
       "faction": null,
       "topics": [
-        "支所機能について（防災の観点から職員数は維持すべき）",
-        "グリーンツーリズムの現状と今後の方向性について"
+        "箟岳地区にパークゴルフ場を"
       ],
-      "answer_summary": "窓口・住民生活・産業建設・福祉センター・公民館機能など6つの検討部会に共通する地域課題を問うと、町長は人口減少・少子高齢化の中で限られた職員数による運営や公共施設をどう残し地域機能をどう維持していくかが課題だとし、行政経営推進課長は支所は初動対応や相談業務を行うため通常業務職員・その他の職員は減らさず現体制を維持していくと答えた。地域コミュニティについては、地区公民館が最後の砦として機能している現状にあり、支所の相談・対応機能を強化していけないか検討中とされた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812gikai.pdf"
     },
     {
-      "session_id": "r8-3t",
-      "member_name": "高橋聡輔",
+      "session_id": "r8-12",
+      "member_name": "一條裕太郎",
       "faction": null,
       "topics": [
-        "中新田小学校の校舎建設について（統廃合を含めた政治的判断は）",
-        "加美町と学生の連携について"
+        "部活動の地域展開について",
+        "災害に強いまちづくりと危機管理体制の強化について"
       ],
-      "answer_summary": "中新田小学校は耐用年数も迫り大規模修繕に踏み切れない状況だとして現状を問うと、教育長は令和12年で耐用年数の60年を迎え機能的な耐用年数は限界に近づいていると答えた。建て替えの場合については、令和14年4月の児童数は300人を割り込むことが予測され、地域コミュニティとの複合化を検討しつつ、場所は地域住民や保護者の意見を聞きながら基本構想・基本計画の策定に向けて検討するとされた。統廃合も含めた政治的判断を問うと町長は、統廃合ありきで物事を進めたいとは思っておらず、特色のある質の高い教育を第一義的に検討していくと答えた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812gikai.pdf"
     },
     {
-      "session_id": "r8-3t",
-      "member_name": "早坂潔",
+      "session_id": "r8-12",
+      "member_name": "黒澤朗",
       "faction": null,
       "topics": [
-        "観光振興について（町ゆかりの作品で観光誘致を）",
-        "関係人口の創出について",
-        "今秋のクマ対策について"
+        "町内の子供達に向けての教育について",
+        "教育環境と今後の教育について"
       ],
-      "answer_summary": "「ぼのぼの館」開設からの利用状況や取り組みの成果を問うと、町長はアンケート調査から仙台圏などを中心に全国からファンが訪れ商店街との周遊に一定の成果を見出していると答えた。スタンプラリー企画を問うと商工観光課長は、山形県との連携イベントを企画しており内容がスタンプラリーなので検討したいと答えた。聖地巡礼の戦略の研究・検討を求めると町長は、「ぼのぼの」に「かみ〜ご」が登場した単行本が刊行されるタイミングが一つのチャンスで、映画の撮影などで加美町が舞台になっていることを看板設置などでPRを行いたいと答えた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812gikai.pdf"
     },
     {
-      "session_id": "r8-3t",
-      "member_name": "伊藤淳",
-      "faction": null,
+      "session_id": "r8-12",
+      "member_name": "二上光子",
+      "faction": "公明党",
       "topics": [
-        "環境美化について（無くならない不法投棄の根絶を）",
-        "インクルーシブ事業について"
+        "一般質問（質問項目は公式案内PDFに未掲載）"
       ],
-      "answer_summary": "最近発生した不法投棄の具体例を問うと、町長は昨年末にヤギの頭部および内臓などの投棄があったが警察の捜査により原因者が特定され適正な措置が講じられたと答えた。今後の対策については、通報を受けた際の迅速な初動対応と警察をはじめとする関係機関との緊密な連携により抑止に努めていきたいとされた。自然環境保全監視員については町民課長が、小野田地区5人、宮崎地区1人、中新田と宮崎地区を兼ねる方が1人で、監視内容が多岐にわたるため増員について検討していると答えた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
     },
     {
-      "session_id": "r8-3t",
-      "member_name": "田中草太",
-      "faction": null,
+      "session_id": "r8-12",
+      "member_name": "杉浦謙一",
+      "faction": "日本共産党",
       "topics": [
-        "振興公社について（政策目標重視の指定管理を）",
-        "町内小学生へのプール利用助成事業について"
+        "一般質問（質問項目は公式案内PDFに未掲載）"
       ],
-      "answer_summary": "プールやパークゴルフは町民の健康のために指定管理で支える必要がある一方、ぶな林は指定管理料を受けても赤字が続くとして対応を問うと、町長は商工観光課から必要な指示を出し経営改善に取り組んでもらっていると答え、ぶな林の改善の期限についてはうまくいけば今年度中にめどが立つ可能性があるとされた。レストラン部分の民間業務委託を問うと総務課長は、その方法はあるが公社の意向確認が必要だと答えた。町は公社の株主でもあり経営を見直せないかと問うと町長は、健康増進施設と宿泊・飲食事業は分けて考えるべきで、公社と協議し町の財政負担を減らす方向に進めたいと答えた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
-    },
-    {
-      "session_id": "r8-3t",
-      "member_name": "佐藤圭介",
-      "faction": null,
-      "topics": [
-        "外国人増加について（増える行政課題にどう備えるか）"
-      ],
-      "answer_summary": "外国人住民数の推移と技能実習・特定技能の人数、受入事業者数を問うと、町長は令和4年度162人から令和8年度270人に増加し、技能実習92人・特定技能46人、調査で雇用事業者19社を把握していると答えた。長期定住や家族帯同で行政需要の増加が見込まれる中での考えを問うと、ダムの本体工事による増加も見据え孤立を防ぐ意味でもコミュニティを含む受入れ体制の構築が重要だとされた。日本語指導が必要な外国人児童生徒への対応については、現段階では県の教員配置事業に頼っており、町で確実に対応できるかは県と協議していく必要があるとされた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
-    },
-    {
-      "session_id": "r8-3t",
-      "member_name": "木村哲夫",
-      "faction": null,
-      "topics": [
-        "学校連絡ツールについて（要望のある学校専用アプリの導入は）",
-        "中小企業振興基本計画について"
-      ],
-      "answer_summary": "学校から保護者への連絡ツールは現在メール配信システムを使用しているが、保護者から専用アプリを導入してほしいとの要望があるとして問うと、教育長は昨年度はクマの目撃情報が頻繁に配信され重要なメールが紛れてしまうことがあり、改善を求める意見も踏まえアプリ導入を検討していたところだと答えた。町内企業のバナー広告掲載で財政負担を軽減する考えを問うと、町と事業者の双方にメリットがあると考え、導入している自治体などを参考にしながら検討していきたいとされた。検討している要件については教育総務課長が、カテゴリーごとに分けられる機能や欠席連絡、校務支援システムとの連携が可能であることなどを挙げた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
-    },
-    {
-      "session_id": "r8-3t",
-      "member_name": "今野清人",
-      "faction": null,
-      "topics": [
-        "証明書交付について（住民満足度向上の取り組みを）",
-        "加美町西部（宮崎・小野田）の農業振興について"
-      ],
-      "answer_summary": "年間どのくらい証明書が交付されているか問うと、町長は令和7年度は住民票・印鑑証明・戸籍関係・税証明など合計25,682件を交付していると答えた。コンビニ交付導入のメリットと費用については町民課長が、住民の利便性向上が一番大きく、費用は6,000〜7,000万円を見込んでおり国から補助率2分の1の交付金を受けられると答えた。導入されていない理由を問うと町長は、基幹システムの標準化に合わせて導入することで初期費用を抑える方向で検討していたが標準化が令和10年度にずれ込む予定となり影響していると答え、システム標準化を待たずに令和9年度中の導入を目指しているとされた（議会だより第95号）。",
-      "notice_only": false,
-      "source_url": "https://www.town.kami.miyagi.jp/material/files/group/42/gikaidayori95.pdf"
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/documents/r812giketu.pdf"
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "田中草太",
+      "name": "一條裕太郎",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 2,
-      "name": "早坂潔",
+      "name": "二上光子",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "faction": "公明党",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 3,
-      "name": "今野清人",
+      "name": "黒澤朗",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 4,
-      "name": "佐藤圭介",
+      "name": "佐々木敏雄",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 5,
-      "name": "早坂伊佐雄",
+      "name": "佐々木みさ子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 6,
-      "name": "早坂忠幸",
+      "name": "稲葉定",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 7,
-      "name": "三浦又英",
+      "name": "只野順",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 8,
-      "name": "伊藤由子",
+      "name": "後藤洋一",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 9,
-      "name": "木村哲夫",
+      "name": "伊藤雅一",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 10,
-      "name": "三浦英典",
+      "name": "杉浦謙一",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "faction": "日本共産党",
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 11,
-      "name": "沼田雄哉",
+      "name": "門田善則",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 12,
-      "name": "伊藤淳",
-      "role": null,
+      "name": "竹中弘光",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     },
     {
       "seat_number": 13,
-      "name": "米木正二",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "高橋聡輔",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "味上庄一郎",
+      "name": "大泉治",
       "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/1556.html"
+      "source_url": "https://www.town.wakuya.miyagi.jp/gyose/gikai/gin.html"
     }
   ]
 }
