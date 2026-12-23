@@ -1,2136 +1,1684 @@
 {
  "sessions": [
   {
-   "id": "r8-april",
-   "name": "令和8年第3回4月臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-04-24",
-   "ends_on": "2026-04-24",
-   "status": "held",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.4.pdf",
-   "sort_order": 1,
-   "summary": "2026年4月24日に開催され、議案等3件を原案可決しました。"
-  },
-  {
-   "id": "r8-may",
-   "name": "令和8年第4回5月臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-05-15",
-   "ends_on": "2026-05-15",
-   "status": "held",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.5.pdf",
-   "sort_order": 2,
-   "summary": "2026年5月15日に開催され、議案等3件を審議しました。"
-  },
-  {
    "id": "r8-june",
    "name": "令和8年6月定例会",
    "kind": "定例会",
-   "starts_on": "2026-06-01",
-   "ends_on": "2026-06-18",
+   "starts_on": "2026-06-03",
+   "ends_on": "2026-06-19",
    "status": "held",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "sort_order": 1,
+   "summary": "2026年6月3日に開会し17日間の会期で、議案等22件を審議しました。一般質問は7人が行いました。"
+  },
+  {
+   "id": "r8-july13",
+   "name": "令和8年7月臨時会（7月13日）",
+   "kind": "臨時会",
+   "starts_on": "2026-07-13",
+   "ends_on": "2026-07-13",
+   "status": "held",
+   "source_url": "https://www.town.oharu.aichi.jp/6024.htm",
+   "sort_order": 2,
+   "summary": "2026年7月13日に開催され、令和8年度大治町一般会計補正予算（第3号）1件が可決されました。"
+  },
+  {
+   "id": "r8-july28",
+   "name": "令和8年7月臨時会（7月28日）",
+   "kind": "臨時会",
+   "starts_on": "2026-07-28",
+   "ends_on": "2026-07-28",
+   "status": "held",
+   "source_url": "https://www.town.oharu.aichi.jp/6032.htm",
    "sort_order": 3,
-   "summary": "2026年6月1日に同意案を議決し、一般質問は6月5日・8日、6月18日に議案を原案可決しました。議案等30件、一般質問11人分を収録しています。答弁要旨は議会だより第269号掲載・目視転記待ちです。"
+   "summary": "2026年7月28日に開催され、令和8年度大治町一般会計補正予算（第4号）と町長に対する辞職勧告決議の2件が可決されました。"
+  },
+  {
+   "id": "r8-august",
+   "name": "令和8年8月臨時会（8月10日）",
+   "kind": "臨時会",
+   "starts_on": "2026-08-10",
+   "ends_on": "2026-08-10",
+   "status": "held",
+   "source_url": "https://www.town.oharu.aichi.jp/6046.htm",
+   "sort_order": 4,
+   "summary": "2026年8月10日に開催され、町長の法定期日前の退職期日に関する同意が同意されました。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年第6回9月定例会",
+   "name": "令和8年9月定例会",
    "kind": "定例会",
-   "starts_on": "2026-09-01",
-   "ends_on": "2026-09-25",
+   "starts_on": "2026-09-07",
+   "ends_on": "2026-09-16",
    "status": "held",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "sort_order": 4,
-   "summary": "2026年9月1日から9月25日まで開催され、議案等29件、一般質問12人分を収録しています。答弁要旨は議会だより第270号掲載・目視転記待ちです。"
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "sort_order": 5,
+   "summary": "2026年9月7日に開会し10日間の会期で、令和7年度決算認定を含む議案等23件を審議しました。一般質問は9人が行いました。"
   },
   {
    "id": "r8-december",
-   "name": "令和8年第7回12月定例会",
+   "name": "令和8年12月定例会",
    "kind": "定例会",
-   "starts_on": "2026-11-30",
-   "ends_on": "2026-12-17",
+   "starts_on": "2026-12-02",
+   "ends_on": "2026-12-18",
    "status": "held",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "sort_order": 5,
-   "summary": "2026年11月30日から12月17日まで開催され、審議結果は公表済みです。議案等21件、一般質問8人分を収録しています。答弁要旨は未公表のため通告段階です。"
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "sort_order": 6,
+   "summary": "2026年12月2日に開会し、議案等18件がすべて可決されました。一般質問は8人が行い、答弁要旨は未公表です。"
   },
   {
    "id": "r9-march",
-   "name": "令和9年第1回3月定例会",
+   "name": "令和9年3月議会",
    "kind": "定例会",
-   "starts_on": "2027-02-24",
+   "starts_on": "2027-03-03",
    "ends_on": "2027-03-18",
    "status": "scheduled",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/224/r9.3.pdf",
-   "sort_order": 6,
-   "summary": "2027年2月24日から3月18日まで開催予定です。議案・質問者は未公表です。"
+   "source_url": "https://www.town.oharu.aichi.jp/2658.htm",
+   "sort_order": 7,
+   "summary": "2027年3月3日開会予定の日程案が公表されています。議案・一般質問者は未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "fuso-r8-april-01",
-   "session_id": "r8-april",
-   "number_label": "議案第35号",
+   "id": "oharu-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "議案第21号",
    "kind": "議案",
-   "title": "扶桑町税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.4.pdf",
-   "source_is_pdf": true,
+   "title": "専決処分の承認を求めることについて（町税条例の一部改正）",
+   "result": "承認",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "fuso-r8-april-02",
-   "session_id": "r8-april",
-   "number_label": "議案第36号",
+   "id": "oharu-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議案第22号",
    "kind": "議案",
-   "title": "扶桑町国民健康保険税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.4.pdf",
-   "source_is_pdf": true,
+   "title": "専決処分の承認を求めることについて（国民健康保険税条例の一部改正）",
+   "result": "承認",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "fuso-r8-april-03",
-   "session_id": "r8-april",
-   "number_label": "議案第37号",
+   "id": "oharu-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案第23号",
    "kind": "議案",
-   "title": "令和8年度扶桑町一般会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.4.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町一般会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "fuso-r8-may-01",
-   "session_id": "r8-may",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.5.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "fuso-r8-may-02",
-   "session_id": "r8-may",
-   "number_label": "同意案第1号",
-   "kind": "同意案",
-   "title": "扶桑町監査委員の選任について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.5.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "fuso-r8-may-03",
-   "session_id": "r8-may",
-   "number_label": "議会提出",
-   "kind": "議会提出",
-   "title": "議会閉会中の継続調査申出書について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.5.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "fuso-r8-june-01",
+   "id": "oharu-r8-june-04",
    "session_id": "r8-june",
-   "number_label": "議案第39号",
+   "number_label": "議案第24号",
    "kind": "議案",
-   "title": "扶桑町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "fuso-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "扶桑町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "fuso-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "扶桑町税条例等の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "fuso-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "扶桑町都市計画税条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "title": "教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 4
   },
   {
-   "id": "fuso-r8-june-05",
+   "id": "oharu-r8-june-05",
    "session_id": "r8-june",
-   "number_label": "議案第43号",
+   "number_label": "議案第25号",
    "kind": "議案",
-   "title": "扶桑町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "title": "大治町職員の給与に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 5
   },
   {
-   "id": "fuso-r8-june-06",
+   "id": "oharu-r8-june-06",
    "session_id": "r8-june",
-   "number_label": "議案第44号",
+   "number_label": "議案第26号",
    "kind": "議案",
-   "title": "扶桑町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "title": "大治町税条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 6
   },
   {
-   "id": "fuso-r8-june-07",
+   "id": "oharu-r8-june-07",
    "session_id": "r8-june",
-   "number_label": "議案第45号",
+   "number_label": "議案第27号",
    "kind": "議案",
-   "title": "扶桑町下水道事業の設置等に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "title": "大治町介護保険条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 7
   },
   {
-   "id": "fuso-r8-june-08",
+   "id": "oharu-r8-june-08",
    "session_id": "r8-june",
-   "number_label": "議案第46号",
+   "number_label": "議案第28号",
    "kind": "議案",
-   "title": "扶桑町消防団員等公務災害補償条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "title": "大治町道路線の廃止について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "fuso-r8-june-09",
+   "id": "oharu-r8-june-09",
    "session_id": "r8-june",
-   "number_label": "議案第47号",
+   "number_label": "議案第29号",
    "kind": "議案",
-   "title": "令和8年度扶桑町一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町一般会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "fuso-r8-june-10",
+   "id": "oharu-r8-june-10",
    "session_id": "r8-june",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意議案第1号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（前田 幹雄氏）",
+   "result": "同意",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "fuso-r8-june-11",
+   "id": "oharu-r8-june-11",
    "session_id": "r8-june",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町介護保険特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意議案第2号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（服部 峰治氏）",
+   "result": "同意",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "fuso-r8-june-12",
+   "id": "oharu-r8-june-12",
    "session_id": "r8-june",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意議案第3号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（吉田 篤義氏）",
+   "result": "同意",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "fuso-r8-june-13",
+   "id": "oharu-r8-june-13",
    "session_id": "r8-june",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "物品購入契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意議案第4号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（立松 稔氏）",
+   "result": "同意",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "fuso-r8-june-14",
+   "id": "oharu-r8-june-14",
    "session_id": "r8-june",
-   "number_label": "同意案第2号",
-   "kind": "同意案",
-   "title": "扶桑町固定資産評価審査委員会委員の選任について",
+   "number_label": "同意議案第5号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（安井 義徳氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "fuso-r8-june-15",
+   "id": "oharu-r8-june-15",
    "session_id": "r8-june",
-   "number_label": "同意案第3号",
-   "kind": "同意案",
-   "title": "扶桑町固定資産評価審査委員会委員の選任について",
+   "number_label": "同意議案第6号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（山田 京子氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 15
   },
   {
-   "id": "fuso-r8-june-16",
+   "id": "oharu-r8-june-16",
    "session_id": "r8-june",
-   "number_label": "同意案第4号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
+   "number_label": "同意議案第7号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（安井 公明氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 16
   },
   {
-   "id": "fuso-r8-june-17",
+   "id": "oharu-r8-june-17",
    "session_id": "r8-june",
-   "number_label": "同意案第5号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
+   "number_label": "同意議案第8号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（成田 照幸氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 17
   },
   {
-   "id": "fuso-r8-june-18",
+   "id": "oharu-r8-june-18",
    "session_id": "r8-june",
-   "number_label": "同意案第6号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
+   "number_label": "同意議案第9号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（若山 善之氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 18
   },
   {
-   "id": "fuso-r8-june-19",
+   "id": "oharu-r8-june-19",
    "session_id": "r8-june",
-   "number_label": "同意案第7号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
+   "number_label": "同意議案第10号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（鈴木 夕子氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 19
   },
   {
-   "id": "fuso-r8-june-20",
+   "id": "oharu-r8-june-20",
    "session_id": "r8-june",
-   "number_label": "同意案第8号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
+   "number_label": "同意議案第11号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（浅井 博氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 20
   },
   {
-   "id": "fuso-r8-june-21",
+   "id": "oharu-r8-june-21",
    "session_id": "r8-june",
-   "number_label": "同意案第9号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
+   "number_label": "同意議案第12号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について（丹羽 眞弓氏）",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 21
   },
   {
-   "id": "fuso-r8-june-22",
+   "id": "oharu-r8-june-22",
    "session_id": "r8-june",
-   "number_label": "同意案第10号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
+   "number_label": "発議第1号",
+   "kind": "発議",
+   "title": "日本政府に核兵器禁止条約の参加・調印・批准を求める意見書の提出について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_is_pdf": false,
    "sort_order": 22
   },
   {
-   "id": "fuso-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "同意案第11号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
+   "id": "oharu-r8-july13-01",
+   "session_id": "r8-july13",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "令和8年度大治町一般会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6024.htm",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "oharu-r8-july28-01",
+   "session_id": "r8-july28",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "令和8年度大治町一般会計補正予算（第4号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6032.htm",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "oharu-r8-july28-02",
+   "session_id": "r8-july28",
+   "number_label": "発議第2号",
+   "kind": "発議",
+   "title": "大治町長鈴木康友君に対する辞職勧告決議",
+   "result": "可決（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6032.htm",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "oharu-r8-august-01",
+   "session_id": "r8-august",
+   "number_label": "付議事件",
+   "kind": "同意",
+   "title": "大治町長の法定期日前の退職期日に関する同意について",
    "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
+   "source_url": "https://www.town.oharu.aichi.jp/6046.htm",
+   "source_is_pdf": false,
+   "sort_order": 1
   },
   {
-   "id": "fuso-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "同意案第12号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
+   "id": "oharu-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて",
+   "result": "承認",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 1
   },
   {
-   "id": "fuso-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "同意案第13号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
+   "id": "oharu-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "令和7年度大治町一般会計歳入歳出決算の認定について",
+   "result": "認定（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 2
   },
   {
-   "id": "fuso-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "同意案第14号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
+   "id": "oharu-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "令和7年度大治町国民健康保険特別会計歳入歳出決算の認定について",
+   "result": "認定（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 3
   },
   {
-   "id": "fuso-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "同意案第15号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
+   "id": "oharu-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "令和7年度大治町土地取得特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 4
   },
   {
-   "id": "fuso-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "同意案第16号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
+   "id": "oharu-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "令和7年度大治町介護保険特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 5
   },
   {
-   "id": "fuso-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "同意案第17号",
-   "kind": "同意案",
-   "title": "扶桑町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
+   "id": "oharu-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "令和7年度大治町後期高齢者医療特別会計歳入歳出決算の認定について",
+   "result": "認定（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 6
   },
   {
-   "id": "fuso-r8-june-30",
-   "session_id": "r8-june",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "令和7年度扶桑町一般会計繰越明許費繰越計算書について",
-   "result": "報告済",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
+   "id": "oharu-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "令和7年度大治町下水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 7
   },
   {
-   "id": "fuso-r8-september-01",
+   "id": "oharu-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "令和8年度大治町一般会計補正予算（第6号）",
+   "result": "可決（反対2）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "oharu-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "令和8年度大治町国民健康保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "oharu-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "令和8年度大治町介護保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "oharu-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "令和8年度大治町介護保険特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "oharu-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "令和8年度大治町後期高齢者医療特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "oharu-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "令和8年度大治町下水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "oharu-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "大治町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+   "result": "可決（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "oharu-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "大治町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について",
+   "result": "可決（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "oharu-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "大治町乳児等通園支援事業の設備及び運営に関する基準を定める条例の全部改正について",
+   "result": "可決（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "oharu-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "大治町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について",
+   "result": "可決（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "oharu-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "大治町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "oharu-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "大治町球技場等設置条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "oharu-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "大治町消防団員等公務災害補償条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "oharu-r8-september-21",
    "session_id": "r8-september",
    "number_label": "議案第52号",
    "kind": "議案",
-   "title": "扶桑町手数料条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "fuso-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "扶桑町印鑑の登録及び証明に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "fuso-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "扶桑町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "fuso-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "扶桑町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "fuso-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "扶桑町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "fuso-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "扶桑町児童遊園の設置及び管理に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "fuso-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "扶桑町消防団条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "fuso-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "fuso-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町国民健康保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "fuso-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町介護保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "fuso-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "fuso-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町下水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "fuso-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "町道路線の認定及び廃止について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "fuso-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "物品購入契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "fuso-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "物品購入契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "fuso-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "認定案第1号",
-   "kind": "認定案",
-   "title": "令和7年度扶桑町一般会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "fuso-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "認定案第2号",
-   "kind": "認定案",
-   "title": "令和7年度扶桑町土地取得特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "fuso-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "認定案第3号",
-   "kind": "認定案",
-   "title": "令和7年度扶桑町国民健康保険特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "fuso-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "認定案第4号",
-   "kind": "認定案",
-   "title": "令和7年度扶桑町介護保険特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "fuso-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "認定案第5号",
-   "kind": "認定案",
-   "title": "令和7年度扶桑町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "fuso-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "認定案第6号",
-   "kind": "認定案",
-   "title": "令和7年度扶桑町下水道事業会計利益の処分及び決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
+   "title": "大治町長の給与の特例に関する条例を廃止する条例について",
+   "result": "可決（反対1）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
    "sort_order": 21
   },
   {
-   "id": "fuso-r8-september-22",
+   "id": "oharu-r8-september-22",
    "session_id": "r8-september",
-   "number_label": "同意案第18号",
-   "kind": "同意案",
-   "title": "扶桑町教育委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意議案第13号",
+   "kind": "同意",
+   "title": "教育委員会委員の任命について（礒野 道則 氏）",
+   "result": "同意（反対2）",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
    "sort_order": 22
   },
   {
-   "id": "fuso-r8-september-23",
+   "id": "oharu-r8-september-23",
    "session_id": "r8-september",
-   "number_label": "承認案第1号",
-   "kind": "承認案",
-   "title": "専決処分の承認を求めることについて",
-   "result": "承認",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
+   "number_label": "発議第3号",
+   "kind": "発議",
+   "title": "義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
+   "source_is_pdf": false,
    "sort_order": 23
   },
   {
-   "id": "fuso-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度扶桑町健全化判断比率等報告書について",
-   "result": "報告済",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "fuso-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告済",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "fuso-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告済",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "fuso-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書",
-   "result": "採択",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "fuso-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "意見書案第1号",
-   "kind": "意見書案",
-   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "fuso-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "議会提出",
-   "kind": "議会提出",
-   "title": "議会閉会中常任委員会調査申出事項",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "fuso-r8-december-01",
+   "id": "oharu-r8-december-01",
    "session_id": "r8-december",
-   "number_label": "議案第67号",
+   "number_label": "議案第53号",
    "kind": "議案",
-   "title": "扶桑町学習等供用施設設置及び管理に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町一般会計補正予算（第7号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "fuso-r8-december-02",
+   "id": "oharu-r8-december-02",
    "session_id": "r8-december",
-   "number_label": "議案第68号",
+   "number_label": "議案第54号",
    "kind": "議案",
-   "title": "扶桑町在宅ねたきり老人等介護手当支給条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町一般会計補正予算（第8号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "fuso-r8-december-03",
+   "id": "oharu-r8-december-03",
    "session_id": "r8-december",
-   "number_label": "議案第69号",
+   "number_label": "議案第55号",
    "kind": "議案",
-   "title": "扶桑町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町土地取得特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "fuso-r8-december-04",
+   "id": "oharu-r8-december-04",
    "session_id": "r8-december",
-   "number_label": "議案第70号",
+   "number_label": "議案第56号",
    "kind": "議案",
-   "title": "令和8年度扶桑町一般会計補正予算（第6号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町介護保険特別会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 4
   },
   {
-   "id": "fuso-r8-december-05",
+   "id": "oharu-r8-december-05",
    "session_id": "r8-december",
-   "number_label": "議案第71号",
+   "number_label": "議案第57号",
    "kind": "議案",
-   "title": "令和8年度扶桑町介護保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町立公園条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 5
   },
   {
-   "id": "fuso-r8-december-06",
+   "id": "oharu-r8-december-06",
    "session_id": "r8-december",
-   "number_label": "議案第72号",
+   "number_label": "議案第58号",
    "kind": "議案",
-   "title": "扶桑町サングリーンハウスに係る指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 6
   },
   {
-   "id": "fuso-r8-december-07",
+   "id": "oharu-r8-december-07",
    "session_id": "r8-december",
-   "number_label": "議案第73号",
+   "number_label": "議案第59号",
    "kind": "議案",
-   "title": "扶桑町総合福祉センターに係る指定管理者の指定について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町使用料及び手数料条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 7
   },
   {
-   "id": "fuso-r8-december-08",
+   "id": "oharu-r8-december-08",
    "session_id": "r8-december",
-   "number_label": "議案第74号",
+   "number_label": "議案第60号",
    "kind": "議案",
-   "title": "物品購入契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "fuso-r8-december-09",
+   "id": "oharu-r8-december-09",
    "session_id": "r8-december",
-   "number_label": "議案第75号",
+   "number_label": "議案第61号",
    "kind": "議案",
-   "title": "扶桑町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町下水道条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "fuso-r8-december-10",
+   "id": "oharu-r8-december-10",
    "session_id": "r8-december",
-   "number_label": "議案第76号",
+   "number_label": "議案第62号",
    "kind": "議案",
-   "title": "扶桑町特別職の職員の給与及び旅費に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "工事請負契約の変更について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "fuso-r8-december-11",
+   "id": "oharu-r8-december-11",
    "session_id": "r8-december",
-   "number_label": "議案第77号",
+   "number_label": "議案第63号",
    "kind": "議案",
-   "title": "扶桑町職員の給与に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町一般会計補正予算（第9号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "fuso-r8-december-12",
+   "id": "oharu-r8-december-12",
    "session_id": "r8-december",
-   "number_label": "議案第78号",
+   "number_label": "議案第64号",
    "kind": "議案",
-   "title": "扶桑町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町国民健康保険特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "fuso-r8-december-13",
+   "id": "oharu-r8-december-13",
    "session_id": "r8-december",
-   "number_label": "議案第79号",
+   "number_label": "議案第65号",
    "kind": "議案",
-   "title": "扶桑町フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大治町下水道事業会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "fuso-r8-december-14",
+   "id": "oharu-r8-december-14",
    "session_id": "r8-december",
-   "number_label": "議案第80号",
+   "number_label": "議案第66号",
    "kind": "議案",
-   "title": "令和8年度扶桑町一般会計補正予算（第7号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町特別職の職員で常勤のものの給与及び旅費に関する条例及び教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "fuso-r8-december-15",
+   "id": "oharu-r8-december-15",
    "session_id": "r8-december",
-   "number_label": "議案第81号",
+   "number_label": "議案第67号",
    "kind": "議案",
-   "title": "令和8年度扶桑町国民健康保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町職員の給与に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 15
   },
   {
-   "id": "fuso-r8-december-16",
+   "id": "oharu-r8-december-16",
    "session_id": "r8-december",
-   "number_label": "議案第82号",
+   "number_label": "議案第68号",
    "kind": "議案",
-   "title": "令和8年度扶桑町介護保険特別会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "title": "大治町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 16
   },
   {
-   "id": "fuso-r8-december-17",
+   "id": "oharu-r8-december-17",
    "session_id": "r8-december",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "令和8年度扶桑町下水道事業会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "number_label": "発委1号",
+   "kind": "発委",
+   "title": "大治町議会の個人情報の保護に関する条例の一部を改正する条例について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 17
   },
   {
-   "id": "fuso-r8-december-18",
+   "id": "oharu-r8-december-18",
    "session_id": "r8-december",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "報告済",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
+   "number_label": "発議第4号",
+   "kind": "発議",
+   "title": "非核三原則の堅持を求める意見書の提出について",
+   "result": "可決",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_is_pdf": false,
    "sort_order": 18
-  },
-  {
-   "id": "fuso-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "陳情",
-   "kind": "陳情",
-   "title": "「地元自治体との連携による商工会支援体制の強化と地域商工業振興に対する施策の拡充」に関する陳情書",
-   "result": "採択",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "fuso-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議員提出議案第1号",
-   "kind": "議員提出議案",
-   "title": "扶桑町議会の個人情報の保護に関する条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "fuso-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "議員提出議案第2号",
-   "kind": "議員提出議案",
-   "title": "扶桑町議会の議決すべき事件を定める条例の一部を改正する条例について",
-   "result": "原案可決",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "fuso-r8-april-01",
+   "bill_id": "oharu-r8-june-01",
    "level": "normal",
-   "summary": "「扶桑町税条例の一部を改正する条例について」（議案第35号）は、令和8年第3回4月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町税条例の一部を改正する条例について」（議案第35号）は、令和8年第3回4月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.4.pdf"
+   "summary": "「専決処分の承認を求めることについて（町税条例の一部改正）」（議案第21号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（町税条例の一部改正）」（議案第21号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-april-02",
+   "bill_id": "oharu-r8-june-02",
    "level": "normal",
-   "summary": "「扶桑町国民健康保険税条例の一部を改正する条例について」（議案第36号）は、令和8年第3回4月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町国民健康保険税条例の一部を改正する条例について」（議案第36号）は、令和8年第3回4月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.4.pdf"
+   "summary": "「専決処分の承認を求めることについて（国民健康保険税条例の一部改正）」（議案第22号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（国民健康保険税条例の一部改正）」（議案第22号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-april-03",
+   "bill_id": "oharu-r8-june-03",
    "level": "normal",
-   "summary": "「令和8年度扶桑町一般会計補正予算（第1号）」（議案第37号）は、令和8年第3回4月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町一般会計補正予算（第1号）」（議案第37号）は、令和8年第3回4月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.4.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第1号）」（議案第23号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第1号）」（議案第23号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-may-01",
+   "bill_id": "oharu-r8-june-04",
    "level": "normal",
-   "summary": "「令和8年度扶桑町一般会計補正予算（第2号）」（議案第38号）は、令和8年第4回5月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町一般会計補正予算（第2号）」（議案第38号）は、令和8年第4回5月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.5.pdf"
+   "summary": "「教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第24号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第24号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-may-02",
+   "bill_id": "oharu-r8-june-05",
    "level": "normal",
-   "summary": "「扶桑町監査委員の選任について」（同意案第1号）は、令和8年第4回5月臨時会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町監査委員の選任について」（同意案第1号）は、令和8年第4回5月臨時会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.5.pdf"
+   "summary": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第25号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第25号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-may-03",
+   "bill_id": "oharu-r8-june-06",
    "level": "normal",
-   "summary": "「議会閉会中の継続調査申出書について」（議会提出）は、令和8年第4回5月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「議会閉会中の継続調査申出書について」（議会提出）は、令和8年第4回5月臨時会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.5.pdf"
+   "summary": "「大治町税条例の一部を改正する条例について」（議案第26号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町税条例の一部を改正する条例について」（議案第26号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-01",
+   "bill_id": "oharu-r8-june-07",
    "level": "normal",
-   "summary": "「扶桑町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第39号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第39号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「大治町介護保険条例の一部を改正する条例について」（議案第27号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町介護保険条例の一部を改正する条例について」（議案第27号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-02",
+   "bill_id": "oharu-r8-june-08",
    "level": "normal",
-   "summary": "「扶桑町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」（議案第40号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について」（議案第40号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「大治町道路線の廃止について」（議案第28号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町道路線の廃止について」（議案第28号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-03",
+   "bill_id": "oharu-r8-june-09",
    "level": "normal",
-   "summary": "「扶桑町税条例等の一部を改正する条例について」（議案第41号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町税条例等の一部を改正する条例について」（議案第41号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第2号）」（議案第29号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第2号）」（議案第29号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-04",
+   "bill_id": "oharu-r8-june-10",
    "level": "normal",
-   "summary": "「扶桑町都市計画税条例の一部を改正する条例について」（議案第42号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町都市計画税条例の一部を改正する条例について」（議案第42号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（前田 幹雄氏）」（同意議案第1号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（前田 幹雄氏）」（同意議案第1号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-05",
+   "bill_id": "oharu-r8-june-11",
    "level": "normal",
-   "summary": "「扶桑町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第43号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第43号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（服部 峰治氏）」（同意議案第2号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（服部 峰治氏）」（同意議案第2号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-06",
+   "bill_id": "oharu-r8-june-12",
    "level": "normal",
-   "summary": "「扶桑町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第44号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第44号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（吉田 篤義氏）」（同意議案第3号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（吉田 篤義氏）」（同意議案第3号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-07",
+   "bill_id": "oharu-r8-june-13",
    "level": "normal",
-   "summary": "「扶桑町下水道事業の設置等に関する条例の一部を改正する条例について」（議案第45号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町下水道事業の設置等に関する条例の一部を改正する条例について」（議案第45号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（立松 稔氏）」（同意議案第4号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（立松 稔氏）」（同意議案第4号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-08",
+   "bill_id": "oharu-r8-june-14",
    "level": "normal",
-   "summary": "「扶桑町消防団員等公務災害補償条例の一部を改正する条例について」（議案第46号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町消防団員等公務災害補償条例の一部を改正する条例について」（議案第46号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（安井 義徳氏）」（同意議案第5号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（安井 義徳氏）」（同意議案第5号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-09",
+   "bill_id": "oharu-r8-june-15",
    "level": "normal",
-   "summary": "「令和8年度扶桑町一般会計補正予算（第3号）」（議案第47号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町一般会計補正予算（第3号）」（議案第47号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（山田 京子氏）」（同意議案第6号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（山田 京子氏）」（同意議案第6号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-10",
+   "bill_id": "oharu-r8-june-16",
    "level": "normal",
-   "summary": "「令和8年度扶桑町国民健康保険特別会計補正予算（第1号）」（議案第48号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町国民健康保険特別会計補正予算（第1号）」（議案第48号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（安井 公明氏）」（同意議案第7号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（安井 公明氏）」（同意議案第7号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-11",
+   "bill_id": "oharu-r8-june-17",
    "level": "normal",
-   "summary": "「令和8年度扶桑町介護保険特別会計補正予算（第1号）」（議案第49号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町介護保険特別会計補正予算（第1号）」（議案第49号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（成田 照幸氏）」（同意議案第8号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（成田 照幸氏）」（同意議案第8号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-12",
+   "bill_id": "oharu-r8-june-18",
    "level": "normal",
-   "summary": "「令和8年度扶桑町下水道事業会計補正予算（第1号）」（議案第50号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町下水道事業会計補正予算（第1号）」（議案第50号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（若山 善之氏）」（同意議案第9号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（若山 善之氏）」（同意議案第9号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-13",
+   "bill_id": "oharu-r8-june-19",
    "level": "normal",
-   "summary": "「物品購入契約の締結について」（議案第51号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「物品購入契約の締結について」（議案第51号）は、令和8年6月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（鈴木 夕子氏）」（同意議案第10号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（鈴木 夕子氏）」（同意議案第10号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-14",
+   "bill_id": "oharu-r8-june-20",
    "level": "normal",
-   "summary": "「扶桑町固定資産評価審査委員会委員の選任について」（同意案第2号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町固定資産評価審査委員会委員の選任について」（同意案第2号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（浅井 博氏）」（同意議案第11号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（浅井 博氏）」（同意議案第11号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-15",
+   "bill_id": "oharu-r8-june-21",
    "level": "normal",
-   "summary": "「扶桑町固定資産評価審査委員会委員の選任について」（同意案第3号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町固定資産評価審査委員会委員の選任について」（同意案第3号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「農業委員会委員の任命について（丹羽 眞弓氏）」（同意議案第12号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について（丹羽 眞弓氏）」（同意議案第12号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-16",
+   "bill_id": "oharu-r8-june-22",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第4号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第4号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書の提出について」（発議第1号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書の提出について」（発議第1号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
   },
   {
-   "bill_id": "fuso-r8-june-17",
+   "bill_id": "oharu-r8-july13-01",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第5号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第5号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第3号）」（議案第30号）は、令和8年7月臨時会（7月13日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第3号）」（議案第30号）は、令和8年7月臨時会（7月13日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6024.htm"
   },
   {
-   "bill_id": "fuso-r8-june-18",
+   "bill_id": "oharu-r8-july28-01",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第6号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第6号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第4号）」（議案第31号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第4号）」（議案第31号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6032.htm"
   },
   {
-   "bill_id": "fuso-r8-june-19",
+   "bill_id": "oharu-r8-july28-02",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第7号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第7号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「大治町長鈴木康友君に対する辞職勧告決議」（発議第2号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町長鈴木康友君に対する辞職勧告決議」（発議第2号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6032.htm"
   },
   {
-   "bill_id": "fuso-r8-june-20",
+   "bill_id": "oharu-r8-august-01",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第8号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第8号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「大治町長の法定期日前の退職期日に関する同意について」（付議事件）は、令和8年8月臨時会（8月10日）で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町長の法定期日前の退職期日に関する同意について」（付議事件）は、令和8年8月臨時会（8月10日）で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6046.htm"
   },
   {
-   "bill_id": "fuso-r8-june-21",
+   "bill_id": "oharu-r8-september-01",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第9号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第9号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「専決処分の承認を求めることについて」（議案第32号）は、令和8年9月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて」（議案第32号）は、令和8年9月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-22",
+   "bill_id": "oharu-r8-september-02",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第10号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第10号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和7年度大治町一般会計歳入歳出決算の認定について」（議案第33号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和7年度大治町一般会計歳入歳出決算の認定について」（議案第33号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-23",
+   "bill_id": "oharu-r8-september-03",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第11号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第11号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和7年度大治町国民健康保険特別会計歳入歳出決算の認定について」（議案第34号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和7年度大治町国民健康保険特別会計歳入歳出決算の認定について」（議案第34号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-24",
+   "bill_id": "oharu-r8-september-04",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第12号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第12号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和7年度大治町土地取得特別会計歳入歳出決算の認定について」（議案第35号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和7年度大治町土地取得特別会計歳入歳出決算の認定について」（議案第35号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-25",
+   "bill_id": "oharu-r8-september-05",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第13号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第13号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和7年度大治町介護保険特別会計歳入歳出決算の認定について」（議案第36号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和7年度大治町介護保険特別会計歳入歳出決算の認定について」（議案第36号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-26",
+   "bill_id": "oharu-r8-september-06",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第14号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第14号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和7年度大治町後期高齢者医療特別会計歳入歳出決算の認定について」（議案第37号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和7年度大治町後期高齢者医療特別会計歳入歳出決算の認定について」（議案第37号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-27",
+   "bill_id": "oharu-r8-september-07",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第15号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第15号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和7年度大治町下水道事業会計決算の認定について」（議案第38号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和7年度大治町下水道事業会計決算の認定について」（議案第38号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-28",
+   "bill_id": "oharu-r8-september-08",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第16号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第16号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第6号）」（議案第39号）は、令和8年9月定例会で審議され、結果は可決（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第6号）」（議案第39号）は、令和8年9月定例会で審議され、結果は可決（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-29",
+   "bill_id": "oharu-r8-september-09",
    "level": "normal",
-   "summary": "「扶桑町農業委員会委員の任命について」（同意案第17号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町農業委員会委員の任命について」（同意案第17号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和8年度大治町国民健康保険特別会計補正予算（第1号）」（議案第40号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町国民健康保険特別会計補正予算（第1号）」（議案第40号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-june-30",
+   "bill_id": "oharu-r8-september-10",
    "level": "normal",
-   "summary": "「令和7年度扶桑町一般会計繰越明許費繰越計算書について」（報告第1号）は、令和8年6月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町一般会計繰越明許費繰越計算書について」（報告第1号）は、令和8年6月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.6.pdf"
+   "summary": "「令和8年度大治町介護保険特別会計補正予算（第1号）」（議案第41号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町介護保険特別会計補正予算（第1号）」（議案第41号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-01",
+   "bill_id": "oharu-r8-september-11",
    "level": "normal",
-   "summary": "「扶桑町手数料条例の一部を改正する条例について」（議案第52号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町手数料条例の一部を改正する条例について」（議案第52号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町介護保険特別会計補正予算（第2号）」（議案第42号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町介護保険特別会計補正予算（第2号）」（議案第42号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-02",
+   "bill_id": "oharu-r8-september-12",
    "level": "normal",
-   "summary": "「扶桑町印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第53号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第53号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町後期高齢者医療特別会計補正予算（第1号）」（議案第43号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町後期高齢者医療特別会計補正予算（第1号）」（議案第43号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-03",
+   "bill_id": "oharu-r8-september-13",
    "level": "normal",
-   "summary": "「扶桑町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第54号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第54号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町下水道事業会計補正予算（第1号）」（議案第44号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町下水道事業会計補正予算（第1号）」（議案第44号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-04",
+   "bill_id": "oharu-r8-september-14",
    "level": "normal",
-   "summary": "「扶桑町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第55号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第55号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第45号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第45号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-05",
+   "bill_id": "oharu-r8-september-15",
    "level": "normal",
-   "summary": "「扶桑町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第56号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第56号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第46号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第46号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-06",
+   "bill_id": "oharu-r8-september-16",
    "level": "normal",
-   "summary": "「扶桑町児童遊園の設置及び管理に関する条例の一部を改正する条例について」（議案第57号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町児童遊園の設置及び管理に関する条例の一部を改正する条例について」（議案第57号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町乳児等通園支援事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第47号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町乳児等通園支援事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第47号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-07",
+   "bill_id": "oharu-r8-september-17",
    "level": "normal",
-   "summary": "「扶桑町消防団条例の一部を改正する条例について」（議案第58号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町消防団条例の一部を改正する条例について」（議案第58号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第48号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第48号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-08",
+   "bill_id": "oharu-r8-september-18",
    "level": "normal",
-   "summary": "「令和8年度扶桑町一般会計補正予算（第5号）」（議案第59号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町一般会計補正予算（第5号）」（議案第59号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第49号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第49号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-09",
+   "bill_id": "oharu-r8-september-19",
    "level": "normal",
-   "summary": "「令和8年度扶桑町国民健康保険特別会計補正予算（第2号）」（議案第60号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町国民健康保険特別会計補正予算（第2号）」（議案第60号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町球技場等設置条例の一部を改正する条例について」（議案第50号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町球技場等設置条例の一部を改正する条例について」（議案第50号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-10",
+   "bill_id": "oharu-r8-september-20",
    "level": "normal",
-   "summary": "「令和8年度扶桑町介護保険特別会計補正予算（第2号）」（議案第61号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町介護保険特別会計補正予算（第2号）」（議案第61号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町消防団員等公務災害補償条例の一部を改正する条例について」（議案第51号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町消防団員等公務災害補償条例の一部を改正する条例について」（議案第51号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-11",
+   "bill_id": "oharu-r8-september-21",
    "level": "normal",
-   "summary": "「令和8年度扶桑町後期高齢者医療特別会計補正予算（第1号）」（議案第62号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町後期高齢者医療特別会計補正予算（第1号）」（議案第62号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町長の給与の特例に関する条例を廃止する条例について」（議案第52号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町長の給与の特例に関する条例を廃止する条例について」（議案第52号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-12",
+   "bill_id": "oharu-r8-september-22",
    "level": "normal",
-   "summary": "「令和8年度扶桑町下水道事業会計補正予算（第2号）」（議案第63号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町下水道事業会計補正予算（第2号）」（議案第63号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「教育委員会委員の任命について（礒野 道則 氏）」（同意議案第13号）は、令和8年9月定例会で審議され、結果は同意（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「教育委員会委員の任命について（礒野 道則 氏）」（同意議案第13号）は、令和8年9月定例会で審議され、結果は同意（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-13",
+   "bill_id": "oharu-r8-september-23",
    "level": "normal",
-   "summary": "「町道路線の認定及び廃止について」（議案第64号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「町道路線の認定及び廃止について」（議案第64号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第3号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第3号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
   },
   {
-   "bill_id": "fuso-r8-september-14",
+   "bill_id": "oharu-r8-december-01",
    "level": "normal",
-   "summary": "「物品購入契約の締結について」（議案第65号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「物品購入契約の締結について」（議案第65号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第7号）」（議案第53号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第7号）」（議案第53号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-15",
+   "bill_id": "oharu-r8-december-02",
    "level": "normal",
-   "summary": "「物品購入契約の締結について」（議案第66号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「物品購入契約の締結について」（議案第66号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第8号）」（議案第54号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第8号）」（議案第54号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-16",
+   "bill_id": "oharu-r8-december-03",
    "level": "normal",
-   "summary": "「令和7年度扶桑町一般会計歳入歳出決算認定について」（認定案第1号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町一般会計歳入歳出決算認定について」（認定案第1号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町土地取得特別会計補正予算（第1号）」（議案第55号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町土地取得特別会計補正予算（第1号）」（議案第55号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-17",
+   "bill_id": "oharu-r8-december-04",
    "level": "normal",
-   "summary": "「令和7年度扶桑町土地取得特別会計歳入歳出決算認定について」（認定案第2号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町土地取得特別会計歳入歳出決算認定について」（認定案第2号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町介護保険特別会計補正予算（第3号）」（議案第56号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町介護保険特別会計補正予算（第3号）」（議案第56号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-18",
+   "bill_id": "oharu-r8-december-05",
    "level": "normal",
-   "summary": "「令和7年度扶桑町国民健康保険特別会計歳入歳出決算認定について」（認定案第3号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町国民健康保険特別会計歳入歳出決算認定について」（認定案第3号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町立公園条例の制定について」（議案第57号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町立公園条例の制定について」（議案第57号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-19",
+   "bill_id": "oharu-r8-december-06",
    "level": "normal",
-   "summary": "「令和7年度扶桑町介護保険特別会計歳入歳出決算認定について」（認定案第4号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町介護保険特別会計歳入歳出決算認定について」（認定案第4号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第58号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第58号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-20",
+   "bill_id": "oharu-r8-december-07",
    "level": "normal",
-   "summary": "「令和7年度扶桑町後期高齢者医療特別会計歳入歳出決算認定について」（認定案第5号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町後期高齢者医療特別会計歳入歳出決算認定について」（認定案第5号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町使用料及び手数料条例の一部を改正する条例について」（議案第59号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町使用料及び手数料条例の一部を改正する条例について」（議案第59号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-21",
+   "bill_id": "oharu-r8-december-08",
    "level": "normal",
-   "summary": "「令和7年度扶桑町下水道事業会計利益の処分及び決算認定について」（認定案第6号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町下水道事業会計利益の処分及び決算認定について」（認定案第6号）は、令和8年第6回9月定例会で審議され、結果は認定となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第60号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第60号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-22",
+   "bill_id": "oharu-r8-december-09",
    "level": "normal",
-   "summary": "「扶桑町教育委員会委員の任命について」（同意案第18号）は、令和8年第6回9月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町教育委員会委員の任命について」（同意案第18号）は、令和8年第6回9月定例会で審議され、結果は同意となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町下水道条例の一部を改正する条例について」（議案第61号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町下水道条例の一部を改正する条例について」（議案第61号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-23",
+   "bill_id": "oharu-r8-december-10",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて」（承認案第1号）は、令和8年第6回9月定例会で審議され、結果は承認となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて」（承認案第1号）は、令和8年第6回9月定例会で審議され、結果は承認となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「工事請負契約の変更について」（議案第62号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「工事請負契約の変更について」（議案第62号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-24",
+   "bill_id": "oharu-r8-december-11",
    "level": "normal",
-   "summary": "「令和7年度扶桑町健全化判断比率等報告書について」（報告第2号）は、令和8年第6回9月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和7年度扶桑町健全化判断比率等報告書について」（報告第2号）は、令和8年第6回9月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町一般会計補正予算（第9号）」（議案第63号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町一般会計補正予算（第9号）」（議案第63号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-25",
+   "bill_id": "oharu-r8-december-12",
    "level": "normal",
-   "summary": "「専決処分の報告について」（報告第3号）は、令和8年第6回9月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「専決処分の報告について」（報告第3号）は、令和8年第6回9月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-26",
+   "bill_id": "oharu-r8-december-13",
    "level": "normal",
-   "summary": "「専決処分の報告について」（報告第4号）は、令和8年第6回9月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「専決処分の報告について」（報告第4号）は、令和8年第6回9月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「令和8年度大治町下水道事業会計補正予算（第2号）」（議案第65号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「令和8年度大治町下水道事業会計補正予算（第2号）」（議案第65号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-27",
+   "bill_id": "oharu-r8-december-14",
    "level": "normal",
-   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」（請願第1号）は、令和8年第6回9月定例会で審議され、結果は採択となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」（請願第1号）は、令和8年第6回9月定例会で審議され、結果は採択となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町特別職の職員で常勤のものの給与及び旅費に関する条例及び教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第66号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町特別職の職員で常勤のものの給与及び旅費に関する条例及び教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第66号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-28",
+   "bill_id": "oharu-r8-december-15",
    "level": "normal",
-   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について」（意見書案第1号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について」（意見書案第1号）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第67号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第67号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-september-29",
+   "bill_id": "oharu-r8-december-16",
    "level": "normal",
-   "summary": "「議会閉会中常任委員会調査申出事項」（議会提出）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「議会閉会中常任委員会調査申出事項」（議会提出）は、令和8年第6回9月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.9.pdf"
+   "summary": "「大治町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第68号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第68号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-december-01",
+   "bill_id": "oharu-r8-december-17",
    "level": "normal",
-   "summary": "「扶桑町学習等供用施設設置及び管理に関する条例の一部を改正する条例について」（議案第67号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町学習等供用施設設置及び管理に関する条例の一部を改正する条例について」（議案第67号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
+   "summary": "「大治町議会の個人情報の保護に関する条例の一部を改正する条例について」（発委1号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「大治町議会の個人情報の保護に関する条例の一部を改正する条例について」（発委1号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   },
   {
-   "bill_id": "fuso-r8-december-02",
+   "bill_id": "oharu-r8-december-18",
    "level": "normal",
-   "summary": "「扶桑町在宅ねたきり老人等介護手当支給条例の一部を改正する条例について」（議案第68号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町在宅ねたきり老人等介護手当支給条例の一部を改正する条例について」（議案第68号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-03",
-   "level": "normal",
-   "summary": "「扶桑町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第69号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第69号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-04",
-   "level": "normal",
-   "summary": "「令和8年度扶桑町一般会計補正予算（第6号）」（議案第70号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町一般会計補正予算（第6号）」（議案第70号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-05",
-   "level": "normal",
-   "summary": "「令和8年度扶桑町介護保険特別会計補正予算（第3号）」（議案第71号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町介護保険特別会計補正予算（第3号）」（議案第71号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-06",
-   "level": "normal",
-   "summary": "「扶桑町サングリーンハウスに係る指定管理者の指定について」（議案第72号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町サングリーンハウスに係る指定管理者の指定について」（議案第72号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-07",
-   "level": "normal",
-   "summary": "「扶桑町総合福祉センターに係る指定管理者の指定について」（議案第73号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町総合福祉センターに係る指定管理者の指定について」（議案第73号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-08",
-   "level": "normal",
-   "summary": "「物品購入契約の締結について」（議案第74号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「物品購入契約の締結について」（議案第74号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-09",
-   "level": "normal",
-   "summary": "「扶桑町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第75号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第75号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-10",
-   "level": "normal",
-   "summary": "「扶桑町特別職の職員の給与及び旅費に関する条例の一部を改正する条例について」（議案第76号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町特別職の職員の給与及び旅費に関する条例の一部を改正する条例について」（議案第76号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-11",
-   "level": "normal",
-   "summary": "「扶桑町職員の給与に関する条例の一部を改正する条例について」（議案第77号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町職員の給与に関する条例の一部を改正する条例について」（議案第77号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-12",
-   "level": "normal",
-   "summary": "「扶桑町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第78号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第78号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-13",
-   "level": "normal",
-   "summary": "「扶桑町フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について」（議案第79号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について」（議案第79号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-14",
-   "level": "normal",
-   "summary": "「令和8年度扶桑町一般会計補正予算（第7号）」（議案第80号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町一般会計補正予算（第7号）」（議案第80号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-15",
-   "level": "normal",
-   "summary": "「令和8年度扶桑町国民健康保険特別会計補正予算（第3号）」（議案第81号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町国民健康保険特別会計補正予算（第3号）」（議案第81号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-16",
-   "level": "normal",
-   "summary": "「令和8年度扶桑町介護保険特別会計補正予算（第4号）」（議案第82号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町介護保険特別会計補正予算（第4号）」（議案第82号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-17",
-   "level": "normal",
-   "summary": "「令和8年度扶桑町下水道事業会計補正予算（第3号）」（議案第83号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「令和8年度扶桑町下水道事業会計補正予算（第3号）」（議案第83号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-18",
-   "level": "normal",
-   "summary": "「専決処分の報告について」（報告第5号）は、令和8年第7回12月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「専決処分の報告について」（報告第5号）は、令和8年第7回12月定例会で審議され、結果は報告済となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-19",
-   "level": "normal",
-   "summary": "「「地元自治体との連携による商工会支援体制の強化と地域商工業振興に対する施策の拡充」に関する陳情書」（陳情）は、令和8年第7回12月定例会で審議され、結果は採択となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「「地元自治体との連携による商工会支援体制の強化と地域商工業振興に対する施策の拡充」に関する陳情書」（陳情）は、令和8年第7回12月定例会で審議され、結果は採択となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-20",
-   "level": "normal",
-   "summary": "「扶桑町議会の個人情報の保護に関する条例の一部を改正する条例について」（議員提出議案第1号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町議会の個人情報の保護に関する条例の一部を改正する条例について」（議員提出議案第1号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
-  },
-  {
-   "bill_id": "fuso-r8-december-21",
-   "level": "normal",
-   "summary": "「扶桑町議会の議決すべき事件を定める条例の一部を改正する条例について」（議員提出議案第2号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "body": "「扶桑町議会の議決すべき事件を定める条例の一部を改正する条例について」（議員提出議案第2号）は、令和8年第7回12月定例会で審議され、結果は原案可決となりました。公式資料（扶桑町公式サイト）に基づきます。",
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.12.pdf"
+   "summary": "「非核三原則の堅持を求める意見書の提出について」（発議第4号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "body": "「非核三原則の堅持を求める意見書の提出について」（発議第4号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "大河原光雄",
-   "faction": "ふそう立志会",
+   "member_name": "八神太紀",
+   "faction": "無所属",
    "topics": [
-    "自転車の青切符制度への対応について",
-    "小中学生の健康と体力低下について"
+    "スポーツセンターキッズエリアをより良くしていくための今後の運営について",
+    "スポーツセンターカフェエリアの現状と今後の方向性について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "片野泰雅",
-   "faction": "新政クラブ",
-   "topics": [
-    "扶桑町として取り組むべきサイバーセキュリティ強化策について",
-    "扶桑町の大規模障害に備える危機管理強化について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "市橋英男",
-   "faction": "桑政クラブ",
-   "topics": [
-    "町の文化財の保護と支援等について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "伊藤猛",
-   "faction": "桑政クラブ",
-   "topics": [
-    "資源ごみ回収拠点について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "佐藤智恵子",
-   "faction": "公明党",
-   "topics": [
-    "空家の適正管理強化と生活環境保全",
-    "誰もが安心して搾乳できる環境整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "山田惇起",
-   "faction": "無所属",
-   "topics": [
-    "選挙について",
-    "進級時の提出書類について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "杉浦敏男",
-   "faction": "桑政クラブ",
-   "topics": [
-    "地域協働と地域コミュニティ活動について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "高橋怜央",
-   "faction": "新政クラブ",
-   "topics": [
-    "扶桑町こども計画について",
-    "小中学校における特別活動について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "間宮幹男",
-   "faction": "桑政クラブ",
-   "topics": [
-    "町道の整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "荒木孝三",
+   "member_name": "吉原経夫",
    "faction": "日本共産党",
    "topics": [
-    "自衛官・自衛隊学校の募集事務に関わる情報提供について",
-    "学童・高齢者の交通安全対策について",
-    "ごみ袋について",
-    "扶桑町の公衆トイレの設置について"
+    "砂子土地区画整理事業について、あらためて聞く。事業を進める意義は何なのか。",
+    "総合福祉センター希望の家の指定管理者であり、また町から多くの委託事業を受けている町社会福祉協議会の事業内容に問題や課題はないのか。",
+    "物価高対応子育て応援手当対象外世帯に誤支給した件があった。どれくらい返金されたのか。",
+    "食料品等物価高騰支援事業のプリペイド型ギフトカードがまだ届かないとの声を聞いた。配布状況はどうなっているのか。"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "兼松伸行",
-   "faction": "桑政クラブ",
-   "topics": [
-    "子ども子育て支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.6.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "大河原光雄",
-   "faction": "ふそう立志会",
-   "topics": [
-    "第6次総合計画の策定方針について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "山田惇起",
-   "faction": "無所属",
-   "topics": [
-    "看取りについて",
-    "指定可燃ごみ袋について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
    "sort_order": 2
   },
   {
-   "session_id": "r8-september",
-   "member_name": "高橋怜央",
-   "faction": "新政クラブ",
+   "session_id": "r8-june",
+   "member_name": "池田耕介",
+   "faction": "無所属",
    "topics": [
-    "AI時代の学校教育",
-    "高齢者のフレイル予防について",
-    "キャラクターを活用した地域活性化とプロモーションについて"
+    "本町の選挙の投票率をどう考えているか",
+    "学校の卒業式や運動会のあり方を問う"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
    "sort_order": 3
   },
   {
-   "session_id": "r8-september",
-   "member_name": "近藤裕",
-   "faction": "ふそう立志会",
+   "session_id": "r8-june",
+   "member_name": "鈴木満",
+   "faction": "無所属",
    "topics": [
-    "地震時におけるLPガスの安全性について",
-    "小中学校のプールのあり方について",
-    "グリーンベルト設置計画について"
+    "改正道路交通法が施行された。町の安全対策と現状を問う。",
+    "住民票・印鑑証明などのコンビニ交付サービスに対する町の考えは。"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
    "sort_order": 4
   },
   {
-   "session_id": "r8-september",
-   "member_name": "片野泰雅",
-   "faction": "新政クラブ",
+   "session_id": "r8-june",
+   "member_name": "手嶋いずみ",
+   "faction": "公明党",
    "topics": [
-    "保育園及び小中学校の猛暑対策について",
-    "予算編成に関する考察",
-    "都市計画マスタープランについて"
+    "自治体公式LINEの機能充実及び災害時活用について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
    "sort_order": 5
   },
   {
-   "session_id": "r8-september",
-   "member_name": "市橋英男",
-   "faction": "桑政クラブ",
+   "session_id": "r8-june",
+   "member_name": "松本英隆",
+   "faction": "無所属",
    "topics": [
-    "介護保険と要介護認定について"
+    "行財政持続化プランの取組内容について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
    "sort_order": 6
   },
   {
-   "session_id": "r8-september",
-   "member_name": "佐藤智恵子",
+   "session_id": "r8-june",
+   "member_name": "後藤田麻美子",
    "faction": "公明党",
    "topics": [
-    "放課後児童クラブの支援体制と利用環境の充実について",
-    "扶桑町社会福祉協議会の訪問看護・訪問介護事業の廃止について"
+    "子どもの熱中症対策冷却グッズ用冷凍庫の設置を"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
    "sort_order": 7
   },
   {
    "session_id": "r8-september",
-   "member_name": "間宮幹男",
-   "faction": "桑政クラブ",
+   "member_name": "八神太紀",
+   "faction": "無所属",
    "topics": [
-    "高齢者の現状と課題"
+    "AIを活用した行政運営について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "鈴木満",
+   "faction": "無所属",
+   "topics": [
+    "町の財政再建と持続可能な町政運営をどのように実現していくのか。"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "吉原経夫",
+   "faction": "日本共産党",
+   "topics": [
+    "今、新町長や行政にとって、真摯に法令遵守に努めることが、町政に対する町民の信頼回復にとって、不可欠であると考えるがどうか。",
+    "豪雨災害を減らすため、排水能力や貯水能力向上の対策など、防災・減災について聞く。",
+    "子育て支援、教育と若者支援などの施策には、きめ細かい配慮が必要だと思う。改善を求める。",
+    "大治町に、交通空白地域（交通空白区）はあるのか、ないのか。",
+    "現横井町長は、副町長任期中に突然辞職した。そのことによって、職員が職務代理者になる可能性があるが、そこまで考えて辞職したのか。また、副町長を辞職した理由は何なのか。"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "林哲秀",
+   "faction": "無所属",
+   "topics": [
+    "災害時の避難アシストは"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "手嶋いずみ",
+   "faction": "公明党",
+   "topics": [
+    "自治体集団がん検診の申し込みの電子化を",
+    "コスメバンクプロジェクトを活用した女性・ひとり親家庭等への支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "池田耕介",
+   "faction": "無所属",
+   "topics": [
+    "持続可能な財政運営と行政経営を"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "五島枢",
+   "faction": "無所属",
+   "topics": [
+    "流域治水の推進及び排水機能の強化について",
+    "町長の報酬改定について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "松本英隆",
+   "faction": "無所属",
+   "topics": [
+    "地下鉄延伸の考えは",
+    "通学路の安全確保の考えは"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
    "sort_order": 8
   },
   {
    "session_id": "r8-september",
-   "member_name": "和田佳活",
-   "faction": "新政クラブ",
+   "member_name": "後藤田麻美子",
+   "faction": "公明党",
    "topics": [
-    "公共施設再編計画に向けて、地方債・町債から見る中長期的展望について",
-    "自治組織（自治会・地域コミュニティ・子ども会・PTA・老人会等）の現状と今後について"
+    "町民に対する災害対応について。"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
    "sort_order": 9
   },
   {
-   "session_id": "r8-september",
-   "member_name": "丹羽友樹",
-   "faction": "ふそう立志会",
-   "topics": [
-    "生成AIを活用したデータ分析による持続可能なまちづくりについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "荒木孝三",
-   "faction": "日本共産党",
-   "topics": [
-    "防災対策について",
-    "物価高騰対策について",
-    "児童遊園について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "兼松伸行",
-   "faction": "桑政クラブ",
-   "topics": [
-    "シティープロモーションについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.9.pdf",
-   "sort_order": 12
-  },
-  {
    "session_id": "r8-december",
-   "member_name": "杉浦敏男",
-   "faction": "桑政クラブ",
+   "member_name": "八神太紀",
+   "faction": "無所属",
    "topics": [
-    "令和9年度予算編成について"
+    "スポーツセンターキッズエリアとカフェエリアの現状と今後の展望について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 1
   },
   {
    "session_id": "r8-december",
-   "member_name": "大河原光雄",
-   "faction": "ふそう立志会",
+   "member_name": "吉原経夫",
+   "faction": "日本共産党",
    "topics": [
-    "職員の人材確保への取り組みについて",
-    "学校施設の危機管理対応について"
+    "今後の町の行財政運営について聞く。",
+    "行政の信頼回復のためにも、町民への丁寧な情報発信に努めるべきではないか。",
+    "地域公共交通の充実を求めて、質問する。",
+    "保護者が購入している小中学生の補助教材などを、学校の備品として整備して、保護者の負担を軽減すべきではないか。"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 2
   },
   {
    "session_id": "r8-december",
-   "member_name": "伊藤猛",
-   "faction": "桑政クラブ",
+   "member_name": "池田耕介",
+   "faction": "無所属",
    "topics": [
-    "扶桑町の農業施策について"
+    "避難者支援と避難所運営を問う",
+    "本町の部活動地域展開の今後は"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 3
   },
   {
    "session_id": "r8-december",
-   "member_name": "佐藤智恵子",
-   "faction": "公明党",
+   "member_name": "松本英隆",
+   "faction": "無所属",
    "topics": [
-    "ごみ行政DXの推進について",
-    "防災について",
-    "専門性の高い人材確保と適正な職員配置について"
+    "豪雨への対応を強化するために、町民に災害協力の体制を"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 4
   },
   {
    "session_id": "r8-december",
-   "member_name": "山田惇起",
+   "member_name": "五島枢",
    "faction": "無所属",
    "topics": [
-    "DXの推進について",
-    "水泳授業の民間委託について"
+    "飼い主のいない猫の繁殖抑制及び公衆衛生対策について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 5
   },
   {
    "session_id": "r8-december",
-   "member_name": "片野泰雅",
-   "faction": "新政クラブ",
+   "member_name": "後藤田麻美子",
+   "faction": "公明党",
    "topics": [
-    "若者の孤独対策について",
-    "電子投票の採用による選挙事務効率化について",
-    "稼げるまちについて"
+    "50周年記念曲の活用について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 6
   },
   {
    "session_id": "r8-december",
-   "member_name": "荒木孝三",
-   "faction": "日本共産党",
+   "member_name": "伊藤克樹",
+   "faction": "無所属",
    "topics": [
-    "タクシー券について",
-    "チョイソコふそうについて"
+    "未就学児が安心して遊べるちびっこ広場の環境整備について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 7
   },
   {
    "session_id": "r8-december",
-   "member_name": "兼松伸行",
-   "faction": "桑政クラブ",
+   "member_name": "手嶋いずみ",
+   "faction": "公明党",
    "topics": [
-    "本町のセキュリティーについて"
+    "長期休暇中の子どもの生活支援を！"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/002/222/r8.12.pdf",
+   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
    "sort_order": 8
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "荒木孝三",
+   "name": "五島枢",
    "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "faction": "無所属",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 2,
-   "name": "市橋英男",
+   "name": "伊藤克樹",
    "role": null,
-   "faction": "桑政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "faction": "無所属",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 3,
-   "name": "伊藤猛",
+   "name": "手嶋いずみ",
    "role": null,
-   "faction": "桑政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "faction": "公明党",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 4,
-   "name": "大河原光雄",
+   "name": "後藤田麻美子",
    "role": null,
-   "faction": "ふそう立志会",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "faction": "公明党",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 5,
-   "name": "片野泰雅",
+   "name": "池田耕介",
    "role": null,
-   "faction": "新政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "faction": "無所属",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 6,
-   "name": "兼松伸行",
+   "name": "八神太紀",
    "role": null,
-   "faction": "桑政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "faction": "無所属",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 7,
-   "name": "近藤裕",
-   "role": null,
-   "faction": "ふそう立志会",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "name": "鈴木満",
+   "role": "副議長",
+   "faction": "無所属",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 8,
-   "name": "佐藤智恵子",
+   "name": "三輪明広",
    "role": null,
-   "faction": "公明党",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "faction": null,
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 9,
-   "name": "澤田憲宏",
-   "role": null,
-   "faction": "桑政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "name": "若山照洋",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 10,
-   "name": "杉浦敏男",
-   "role": "副議長",
-   "faction": "桑政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "name": "松本英隆",
+   "role": null,
+   "faction": "無所属",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 11,
-   "name": "千田勝文",
-   "role": "議長",
-   "faction": "新政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "name": "吉原経夫",
+   "role": null,
+   "faction": "日本共産党",
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   },
   {
    "seat_number": 12,
-   "name": "高橋怜央",
-   "role": null,
-   "faction": "新政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "丹羽友樹",
-   "role": null,
-   "faction": "ふそう立志会",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "間宮幹男",
-   "role": null,
-   "faction": "桑政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
-  },
-  {
-   "seat_number": 15,
-   "name": "山田惇起",
+   "name": "林哲秀",
    "role": null,
    "faction": "無所属",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
-  },
-  {
-   "seat_number": 16,
-   "name": "和田佳活",
-   "role": null,
-   "faction": "新政クラブ",
-   "source_url": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
   }
  ]
 }
