@@ -1,4 +1,4 @@
--- みらい議会＠安城市 Neon (Postgres, Singapore) schema
+-- みらい議会＠西尾市 Neon (Postgres, Singapore) schema
 -- 接続文字列はVercel環境変数 DATABASE_URL のみに置く。コードに書かない。
 create table if not exists sessions (
   id text primary key,
