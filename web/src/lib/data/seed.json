@@ -1,2318 +1,2511 @@
 {
-  "sessions": [
-    {
-      "id": "r8-rinji1",
-      "name": "令和8年第1回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-18",
-      "ends_on": "2026-05-18",
-      "status": "held",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html",
-      "sort_order": 1,
-      "summary": "2026年5月18日開催。議案5件を審議し、すべて原案可決。一般質問はありません。"
-    },
-    {
-      "id": "r8-teirei2",
-      "name": "令和8年第2回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-07-01",
-      "status": "held",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "sort_order": 2,
-      "summary": "2026年6月8日から7月1日まで開催（会期24日間）。議案21件・請願1件を審議し、請願第1号（核兵器禁止条約への署名・批准を求める請願書）は賛成8・反対11で不採択。一般質問は15人で、答弁要旨はにっしん市議会だより123号に掲載されています。"
-    },
-    {
-      "id": "r8-rinji2",
-      "name": "令和8年第2回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-07-31",
-      "ends_on": "2026-07-31",
-      "status": "held",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18874.html",
-      "sort_order": 3,
-      "summary": "2026年7月31日開催。議案1件（一般会計補正予算）を審議し原案可決。一般質問はありません。"
-    },
-    {
-      "id": "r8-teirei3",
-      "name": "令和8年第3回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-08-26",
-      "ends_on": "2026-10-05",
-      "status": "held",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "sort_order": 4,
-      "summary": "2026年8月26日から10月5日まで開催（会期41日間）。議案26件を審議し、令和7年度決算の認定などすべて原案可決・原案同意。一般会計決算認定は賛成11・反対8でした。一般質問は16人で、答弁要旨はにっしん市議会だより124号に掲載されています。"
-    },
-    {
-      "id": "r8-teirei4",
-      "name": "令和8年第4回定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-30",
-      "ends_on": "2026-12-23",
-      "status": "held",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "sort_order": 5,
-      "summary": "2026年11月30日から12月23日まで開催（会期24日間）。議案22件・議員提出議案1件・決議案1件を収録。審議結果は2026年12月23日時点で公式サイトで未公表です。一般質問は17人で通告段階です。"
-    },
-    {
-      "id": "r9-teirei1",
-      "name": "令和9年第1回定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/4963.html",
-      "sort_order": 6,
-      "summary": "開催予定。日程・議案は公式サイトで未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "nisshin-r8-rinji1-01",
-      "session_id": "r8-rinji1",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "専決処分事項の承認を求めることについて（日進市税条例の一部を改正する条例）",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "nisshin-r8-rinji1-02",
-      "session_id": "r8-rinji1",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "専決処分事項の承認を求めることについて（日進市都市計画税条例の一部を改正する条例）",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "nisshin-r8-rinji1-03",
-      "session_id": "r8-rinji1",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "専決処分事項の承認を求めることについて（日進市国民健康保険税条例及び日進市国民健康保険税条例の一部を改正する条例の一部を改正する条例）",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "nisshin-r8-rinji1-04",
-      "session_id": "r8-rinji1",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（東小学校始め11校体育館及び武道場/空調設備設置工事）",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "nisshin-r8-rinji1-05",
-      "session_id": "r8-rinji1",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "工事請負変更契約の締結について（赤池小学校/校舎増築工事（債務負担行為））",
-      "result": "原案可決（賛成18・反対1）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "nisshin-r8-teirei2-01",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "日進市犯罪等被害に対する支援に関する条例の制定について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "nisshin-r8-teirei2-02",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "日進市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "nisshin-r8-teirei2-03",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和8年度日進市一般会計補正予算（第2号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "nisshin-r8-teirei2-04",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和8年度日進市介護保険特別会計補正予算（第1号）について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "nisshin-r8-teirei2-05",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和8年度日進市三ケ峯台団地汚水処理事業特別会計補正予算（第1号）について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "nisshin-r8-teirei2-06",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "令和8年度日進市南山エピック団地汚水処理事業特別会計補正予算（第1号）について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "nisshin-r8-teirei2-07",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "令和8年度日進市五色園団地汚水処理事業特別会計補正予算（第1号）について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "nisshin-r8-teirei2-08",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "令和8年度日進市下水道事業会計補正予算（第1号）について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "nisshin-r8-teirei2-09",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "nisshin-r8-teirei2-10",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "nisshin-r8-teirei2-11",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "nisshin-r8-teirei2-12",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "nisshin-r8-teirei2-13",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "nisshin-r8-teirei2-14",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "nisshin-r8-teirei2-15",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "nisshin-r8-teirei2-16",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "nisshin-r8-teirei2-17",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "nisshin-r8-teirei2-18",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "nisshin-r8-teirei2-19",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "日進市農業委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "nisshin-r8-teirei2-20",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "人権擁護委員の候補者の推薦について",
-      "result": "適任（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "nisshin-r8-teirei2-21",
-      "session_id": "r8-teirei2",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和8年度日進市一般会計補正予算（第3号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "nisshin-r8-teirei2-22",
-      "session_id": "r8-teirei2",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "日本政府に核兵器禁止条約に署名・批准することを求める請願書",
-      "result": "不採択（賛成8・反対11）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "nisshin-r8-rinji2-01",
-      "session_id": "r8-rinji2",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "令和8年度日進市一般会計補正予算（第4号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18874.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "nisshin-r8-teirei3-01",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "令和7年度日進市一般会計歳入歳出決算の認定について",
-      "result": "原案可決（賛成11・反対8）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "nisshin-r8-teirei3-02",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "令和7年度日進市国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "原案可決（賛成14・反対5）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "nisshin-r8-teirei3-03",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "令和7年度日進市後期高齢者医療特別会計歳入歳出決算の認定について",
-      "result": "原案可決（賛成14・反対5）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "nisshin-r8-teirei3-04",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "令和7年度日進市介護保険特別会計歳入歳出決算の認定について",
-      "result": "原案可決（賛成14・反対5）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "nisshin-r8-teirei3-05",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "令和7年度日進市三ケ峯台団地汚水処理事業特別会計歳入歳出決算の認定について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "nisshin-r8-teirei3-06",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "令和7年度日進市南山エピック団地汚水処理事業特別会計歳入歳出決算の認定について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "nisshin-r8-teirei3-07",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和7年度日進市五色園団地汚水処理事業特別会計歳入歳出決算の認定について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "nisshin-r8-teirei3-08",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "令和7年度日進市下水道事業会計の利益の処分及び決算の認定について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "nisshin-r8-teirei3-09",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "日進市行政手続等における情報通信の技術の利用に関する条例の全部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "nisshin-r8-teirei3-10",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "日進市家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "nisshin-r8-teirei3-11",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "日進市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "nisshin-r8-teirei3-12",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "日進市職員の特殊勤務手当に関する条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "nisshin-r8-teirei3-13",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "日進市税条例の一部改正について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "nisshin-r8-teirei3-14",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "日進市印鑑条例の一部改正について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "nisshin-r8-teirei3-15",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "日進市障害者福祉センター条例の一部改正について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "nisshin-r8-teirei3-16",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "令和8年度日進市一般会計補正予算（第5号）について",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "nisshin-r8-teirei3-17",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "令和8年度日進市国民健康保険特別会計補正予算（第1号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "nisshin-r8-teirei3-18",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "令和8年度日進市後期高齢者医療特別会計補正予算（第1号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "nisshin-r8-teirei3-19",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "令和8年度日進市介護保険特別会計補正予算（第2号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "nisshin-r8-teirei3-20",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "令和8年度日進市三ケ峯台団地汚水処理事業特別会計補正予算（第2号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "nisshin-r8-teirei3-21",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "令和8年度日進市南山エピック団地汚水処理事業特別会計補正予算（第2号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "nisshin-r8-teirei3-22",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "令和8年度日進市五色園団地汚水処理事業特別会計補正予算（第2号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "nisshin-r8-teirei3-23",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（（仮称）次世代交流センター建設工事（設計・施工一括発注方式））",
-      "result": "原案可決（賛成17・反対2）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "nisshin-r8-teirei3-24",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "日進市固定資産評価審査委員会委員の選任について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "nisshin-r8-teirei3-25",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "日進市教育委員会委員の任命について",
-      "result": "原案同意（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "nisshin-r8-teirei3-26",
-      "session_id": "r8-teirei3",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "令和8年度日進市一般会計補正予算（第6号）について",
-      "result": "原案可決（賛成19・反対0）",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "nisshin-r8-teirei4-01",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第85号",
-      "kind": "議案",
-      "title": "日進市職員の分限に関する手続及び効果に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "nisshin-r8-teirei4-02",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第86号",
-      "kind": "議案",
-      "title": "日進市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "nisshin-r8-teirei4-03",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第87号",
-      "kind": "議案",
-      "title": "日進市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "nisshin-r8-teirei4-04",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第88号",
-      "kind": "議案",
-      "title": "日進市職員の給与に関する条例等の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "nisshin-r8-teirei4-05",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第89号",
-      "kind": "議案",
-      "title": "日進市財政状況の公表に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "nisshin-r8-teirei4-06",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第90号",
-      "kind": "議案",
-      "title": "日進市廃棄物の処理及び清掃に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "nisshin-r8-teirei4-07",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第91号",
-      "kind": "議案",
-      "title": "日進市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "nisshin-r8-teirei4-08",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第92号",
-      "kind": "議案",
-      "title": "日進市立保育園条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "nisshin-r8-teirei4-09",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第93号",
-      "kind": "議案",
-      "title": "日進市市民農園条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "nisshin-r8-teirei4-10",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第94号",
-      "kind": "議案",
-      "title": "日進市移動等円滑化のために必要な特定公園施設の設置に関する基準を定める条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "nisshin-r8-teirei4-11",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第95号",
-      "kind": "議案",
-      "title": "日進市下水道事業の設置等に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "nisshin-r8-teirei4-12",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第96号",
-      "kind": "議案",
-      "title": "令和8年度日進市一般会計補正予算（第7号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "nisshin-r8-teirei4-13",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第97号",
-      "kind": "議案",
-      "title": "令和8年度日進市国民健康保険特別会計補正予算（第2号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "nisshin-r8-teirei4-14",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第98号",
-      "kind": "議案",
-      "title": "令和8年度日進市介護保険特別会計補正予算（第3号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "nisshin-r8-teirei4-15",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第99号",
-      "kind": "議案",
-      "title": "令和8年度日進市下水道事業会計補正予算（第2号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "nisshin-r8-teirei4-16",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第100号",
-      "kind": "議案",
-      "title": "財産の買入れについて（（仮称）東郷スマートインターチェンジ事業用地）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "nisshin-r8-teirei4-17",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第101号",
-      "kind": "議案",
-      "title": "日進市高齢者生きがい活動センターの指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "nisshin-r8-teirei4-18",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第102号",
-      "kind": "議案",
-      "title": "日進市障害者福祉センターの指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "nisshin-r8-teirei4-19",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第103号",
-      "kind": "議案",
-      "title": "にっしん子育て総合支援センターの指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "nisshin-r8-teirei4-20",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第104号",
-      "kind": "議案",
-      "title": "日進市生涯学習プラザの指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "nisshin-r8-teirei4-21",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第105号",
-      "kind": "議案",
-      "title": "日進市スポーツセンターの指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "nisshin-r8-teirei4-22",
-      "session_id": "r8-teirei4",
-      "number_label": "議案第106号",
-      "kind": "議案",
-      "title": "日進市総合運動公園、上納池スポーツ公園、市営テニスコート・グランドの指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "nisshin-r8-teirei4-23",
-      "session_id": "r8-teirei4",
-      "number_label": "議員提出議案第3号",
-      "kind": "議員提出議案",
-      "title": "日進市議会の個人情報の保護に関する条例の一部を改正する条例",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "nisshin-r8-teirei4-24",
-      "session_id": "r8-teirei4",
-      "number_label": "決議案第1号",
-      "kind": "決議案",
-      "title": "選挙運動時の配慮事項の周知を求める決議",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "nisshin-r8-rinji1-01",
-      "level": "normal",
-      "summary": "「専決処分事項の承認を求めることについて（日進市税条例の一部を改正する条例）」（議案第32号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「専決処分事項の承認を求めることについて（日進市税条例の一部を改正する条例）」（議案第32号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html"
-    },
-    {
-      "bill_id": "nisshin-r8-rinji1-02",
-      "level": "normal",
-      "summary": "「専決処分事項の承認を求めることについて（日進市都市計画税条例の一部を改正する条例）」（議案第33号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「専決処分事項の承認を求めることについて（日進市都市計画税条例の一部を改正する条例）」（議案第33号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html"
-    },
-    {
-      "bill_id": "nisshin-r8-rinji1-03",
-      "level": "normal",
-      "summary": "「専決処分事項の承認を求めることについて（日進市国民健康保険税条例及び日進市国民健康保険税条例の一部を改正する条例の一部を改正する条例）」（議案第34号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「専決処分事項の承認を求めることについて（日進市国民健康保険税条例及び日進市国民健康保険税条例の一部を改正する条例の一部を改正する条例）」（議案第34号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html"
-    },
-    {
-      "bill_id": "nisshin-r8-rinji1-04",
-      "level": "normal",
-      "summary": "「工事請負契約の締結について（東小学校始め11校体育館及び武道場/空調設備設置工事）」（議案第35号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「工事請負契約の締結について（東小学校始め11校体育館及び武道場/空調設備設置工事）」（議案第35号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html"
-    },
-    {
-      "bill_id": "nisshin-r8-rinji1-05",
-      "level": "normal",
-      "summary": "「工事請負変更契約の締結について（赤池小学校/校舎増築工事（債務負担行為））」（議案第36号）は、原案可決（賛成18・反対1）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「工事請負変更契約の締結について（赤池小学校/校舎増築工事（債務負担行為））」（議案第36号）は、原案可決（賛成18・反対1）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18592.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-01",
-      "level": "normal",
-      "summary": "「日進市犯罪等被害に対する支援に関する条例の制定について」（議案第37号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市犯罪等被害に対する支援に関する条例の制定について」（議案第37号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-02",
-      "level": "normal",
-      "summary": "「日進市消防団員等公務災害補償条例の一部改正について」（議案第38号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市消防団員等公務災害補償条例の一部改正について」（議案第38号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-03",
-      "level": "normal",
-      "summary": "「令和8年度日進市一般会計補正予算（第2号）について」（議案第39号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市一般会計補正予算（第2号）について」（議案第39号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-04",
-      "level": "normal",
-      "summary": "「令和8年度日進市介護保険特別会計補正予算（第1号）について」（議案第40号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市介護保険特別会計補正予算（第1号）について」（議案第40号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-05",
-      "level": "normal",
-      "summary": "「令和8年度日進市三ケ峯台団地汚水処理事業特別会計補正予算（第1号）について」（議案第41号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市三ケ峯台団地汚水処理事業特別会計補正予算（第1号）について」（議案第41号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-06",
-      "level": "normal",
-      "summary": "「令和8年度日進市南山エピック団地汚水処理事業特別会計補正予算（第1号）について」（議案第42号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市南山エピック団地汚水処理事業特別会計補正予算（第1号）について」（議案第42号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-07",
-      "level": "normal",
-      "summary": "「令和8年度日進市五色園団地汚水処理事業特別会計補正予算（第1号）について」（議案第43号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市五色園団地汚水処理事業特別会計補正予算（第1号）について」（議案第43号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-08",
-      "level": "normal",
-      "summary": "「令和8年度日進市下水道事業会計補正予算（第1号）について」（議案第44号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市下水道事業会計補正予算（第1号）について」（議案第44号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-09",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第45号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第45号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-10",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第46号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第46号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-11",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第47号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第47号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-12",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第48号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第48号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-13",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第49号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第49号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-14",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第50号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第50号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-15",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第51号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第51号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-16",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第52号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第52号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-17",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第53号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第53号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-18",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第54号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第54号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-19",
-      "level": "normal",
-      "summary": "「日進市農業委員会委員の任命について」（議案第55号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市農業委員会委員の任命について」（議案第55号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-20",
-      "level": "normal",
-      "summary": "「人権擁護委員の候補者の推薦について」（議案第56号）は、適任（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「人権擁護委員の候補者の推薦について」（議案第56号）は、適任（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-21",
-      "level": "normal",
-      "summary": "「令和8年度日進市一般会計補正予算（第3号）について」（議案第57号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市一般会計補正予算（第3号）について」（議案第57号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei2-22",
-      "level": "normal",
-      "summary": "「日本政府に核兵器禁止条約に署名・批准することを求める請願書」（請願第1号）は、不採択（賛成8・反対11）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日本政府に核兵器禁止条約に署名・批准することを求める請願書」（請願第1号）は、不採択（賛成8・反対11）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18703.html"
-    },
-    {
-      "bill_id": "nisshin-r8-rinji2-01",
-      "level": "normal",
-      "summary": "「令和8年度日進市一般会計補正予算（第4号）について」（議案第58号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市一般会計補正予算（第4号）について」（議案第58号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18874.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-01",
-      "level": "normal",
-      "summary": "「令和7年度日進市一般会計歳入歳出決算の認定について」（議案第59号）は、原案可決（賛成11・反対8）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市一般会計歳入歳出決算の認定について」（議案第59号）は、原案可決（賛成11・反対8）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-02",
-      "level": "normal",
-      "summary": "「令和7年度日進市国民健康保険特別会計歳入歳出決算の認定について」（議案第60号）は、原案可決（賛成14・反対5）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市国民健康保険特別会計歳入歳出決算の認定について」（議案第60号）は、原案可決（賛成14・反対5）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-03",
-      "level": "normal",
-      "summary": "「令和7年度日進市後期高齢者医療特別会計歳入歳出決算の認定について」（議案第61号）は、原案可決（賛成14・反対5）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市後期高齢者医療特別会計歳入歳出決算の認定について」（議案第61号）は、原案可決（賛成14・反対5）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-04",
-      "level": "normal",
-      "summary": "「令和7年度日進市介護保険特別会計歳入歳出決算の認定について」（議案第62号）は、原案可決（賛成14・反対5）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市介護保険特別会計歳入歳出決算の認定について」（議案第62号）は、原案可決（賛成14・反対5）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-05",
-      "level": "normal",
-      "summary": "「令和7年度日進市三ケ峯台団地汚水処理事業特別会計歳入歳出決算の認定について」（議案第63号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市三ケ峯台団地汚水処理事業特別会計歳入歳出決算の認定について」（議案第63号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-06",
-      "level": "normal",
-      "summary": "「令和7年度日進市南山エピック団地汚水処理事業特別会計歳入歳出決算の認定について」（議案第64号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市南山エピック団地汚水処理事業特別会計歳入歳出決算の認定について」（議案第64号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-07",
-      "level": "normal",
-      "summary": "「令和7年度日進市五色園団地汚水処理事業特別会計歳入歳出決算の認定について」（議案第65号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市五色園団地汚水処理事業特別会計歳入歳出決算の認定について」（議案第65号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-08",
-      "level": "normal",
-      "summary": "「令和7年度日進市下水道事業会計の利益の処分及び決算の認定について」（議案第66号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和7年度日進市下水道事業会計の利益の処分及び決算の認定について」（議案第66号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-09",
-      "level": "normal",
-      "summary": "「日進市行政手続等における情報通信の技術の利用に関する条例の全部改正について」（議案第67号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市行政手続等における情報通信の技術の利用に関する条例の全部改正について」（議案第67号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-10",
-      "level": "normal",
-      "summary": "「日進市家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第68号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第68号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-11",
-      "level": "normal",
-      "summary": "「日進市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第69号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第69号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-12",
-      "level": "normal",
-      "summary": "「日進市職員の特殊勤務手当に関する条例の一部改正について」（議案第70号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市職員の特殊勤務手当に関する条例の一部改正について」（議案第70号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-13",
-      "level": "normal",
-      "summary": "「日進市税条例の一部改正について」（議案第71号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市税条例の一部改正について」（議案第71号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-14",
-      "level": "normal",
-      "summary": "「日進市印鑑条例の一部改正について」（議案第72号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市印鑑条例の一部改正について」（議案第72号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-15",
-      "level": "normal",
-      "summary": "「日進市障害者福祉センター条例の一部改正について」（議案第73号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市障害者福祉センター条例の一部改正について」（議案第73号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-16",
-      "level": "normal",
-      "summary": "「令和8年度日進市一般会計補正予算（第5号）について」（議案第74号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市一般会計補正予算（第5号）について」（議案第74号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-17",
-      "level": "normal",
-      "summary": "「令和8年度日進市国民健康保険特別会計補正予算（第1号）について」（議案第75号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市国民健康保険特別会計補正予算（第1号）について」（議案第75号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-18",
-      "level": "normal",
-      "summary": "「令和8年度日進市後期高齢者医療特別会計補正予算（第1号）について」（議案第76号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市後期高齢者医療特別会計補正予算（第1号）について」（議案第76号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-19",
-      "level": "normal",
-      "summary": "「令和8年度日進市介護保険特別会計補正予算（第2号）について」（議案第77号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市介護保険特別会計補正予算（第2号）について」（議案第77号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-20",
-      "level": "normal",
-      "summary": "「令和8年度日進市三ケ峯台団地汚水処理事業特別会計補正予算（第2号）について」（議案第78号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市三ケ峯台団地汚水処理事業特別会計補正予算（第2号）について」（議案第78号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-21",
-      "level": "normal",
-      "summary": "「令和8年度日進市南山エピック団地汚水処理事業特別会計補正予算（第2号）について」（議案第79号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市南山エピック団地汚水処理事業特別会計補正予算（第2号）について」（議案第79号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-22",
-      "level": "normal",
-      "summary": "「令和8年度日進市五色園団地汚水処理事業特別会計補正予算（第2号）について」（議案第80号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市五色園団地汚水処理事業特別会計補正予算（第2号）について」（議案第80号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-23",
-      "level": "normal",
-      "summary": "「工事請負契約の締結について（（仮称）次世代交流センター建設工事（設計・施工一括発注方式））」（議案第81号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「工事請負契約の締結について（（仮称）次世代交流センター建設工事（設計・施工一括発注方式））」（議案第81号）は、原案可決（賛成17・反対2）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-24",
-      "level": "normal",
-      "summary": "「日進市固定資産評価審査委員会委員の選任について」（議案第82号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市固定資産評価審査委員会委員の選任について」（議案第82号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-25",
-      "level": "normal",
-      "summary": "「日進市教育委員会委員の任命について」（議案第83号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「日進市教育委員会委員の任命について」（議案第83号）は、原案同意（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei3-26",
-      "level": "normal",
-      "summary": "「令和8年度日進市一般会計補正予算（第6号）について」（議案第84号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "body": "「令和8年度日進市一般会計補正予算（第6号）について」（議案第84号）は、原案可決（賛成19・反対0）となりました。公式資料（日進市議会公式サイトの議案一覧表・議案表決態度一覧）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/18969.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-01",
-      "level": "normal",
-      "summary": "「日進市職員の分限に関する手続及び効果に関する条例の一部改正について」（議案第85号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市職員の分限に関する手続及び効果に関する条例の一部改正について」（議案第85号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-02",
-      "level": "normal",
-      "summary": "「日進市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第86号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第86号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-03",
-      "level": "normal",
-      "summary": "「日進市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第87号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第87号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-04",
-      "level": "normal",
-      "summary": "「日進市職員の給与に関する条例等の一部改正について」（議案第88号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市職員の給与に関する条例等の一部改正について」（議案第88号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-05",
-      "level": "normal",
-      "summary": "「日進市財政状況の公表に関する条例の一部改正について」（議案第89号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市財政状況の公表に関する条例の一部改正について」（議案第89号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-06",
-      "level": "normal",
-      "summary": "「日進市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第90号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第90号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-07",
-      "level": "normal",
-      "summary": "「日進市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第91号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第91号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-08",
-      "level": "normal",
-      "summary": "「日進市立保育園条例の一部改正について」（議案第92号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市立保育園条例の一部改正について」（議案第92号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-09",
-      "level": "normal",
-      "summary": "「日進市市民農園条例の一部改正について」（議案第93号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市市民農園条例の一部改正について」（議案第93号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-10",
-      "level": "normal",
-      "summary": "「日進市移動等円滑化のために必要な特定公園施設の設置に関する基準を定める条例の一部改正について」（議案第94号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市移動等円滑化のために必要な特定公園施設の設置に関する基準を定める条例の一部改正について」（議案第94号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-11",
-      "level": "normal",
-      "summary": "「日進市下水道事業の設置等に関する条例の一部改正について」（議案第95号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市下水道事業の設置等に関する条例の一部改正について」（議案第95号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-12",
-      "level": "normal",
-      "summary": "「令和8年度日進市一般会計補正予算（第7号）について」（議案第96号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「令和8年度日進市一般会計補正予算（第7号）について」（議案第96号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-13",
-      "level": "normal",
-      "summary": "「令和8年度日進市国民健康保険特別会計補正予算（第2号）について」（議案第97号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「令和8年度日進市国民健康保険特別会計補正予算（第2号）について」（議案第97号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-14",
-      "level": "normal",
-      "summary": "「令和8年度日進市介護保険特別会計補正予算（第3号）について」（議案第98号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「令和8年度日進市介護保険特別会計補正予算（第3号）について」（議案第98号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-15",
-      "level": "normal",
-      "summary": "「令和8年度日進市下水道事業会計補正予算（第2号）について」（議案第99号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「令和8年度日進市下水道事業会計補正予算（第2号）について」（議案第99号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-16",
-      "level": "normal",
-      "summary": "「財産の買入れについて（（仮称）東郷スマートインターチェンジ事業用地）」（議案第100号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「財産の買入れについて（（仮称）東郷スマートインターチェンジ事業用地）」（議案第100号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-17",
-      "level": "normal",
-      "summary": "「日進市高齢者生きがい活動センターの指定管理者の指定について」（議案第101号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市高齢者生きがい活動センターの指定管理者の指定について」（議案第101号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-18",
-      "level": "normal",
-      "summary": "「日進市障害者福祉センターの指定管理者の指定について」（議案第102号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市障害者福祉センターの指定管理者の指定について」（議案第102号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-19",
-      "level": "normal",
-      "summary": "「にっしん子育て総合支援センターの指定管理者の指定について」（議案第103号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「にっしん子育て総合支援センターの指定管理者の指定について」（議案第103号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-20",
-      "level": "normal",
-      "summary": "「日進市生涯学習プラザの指定管理者の指定について」（議案第104号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市生涯学習プラザの指定管理者の指定について」（議案第104号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-21",
-      "level": "normal",
-      "summary": "「日進市スポーツセンターの指定管理者の指定について」（議案第105号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市スポーツセンターの指定管理者の指定について」（議案第105号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-22",
-      "level": "normal",
-      "summary": "「日進市総合運動公園、上納池スポーツ公園、市営テニスコート・グランドの指定管理者の指定について」（議案第106号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市総合運動公園、上納池スポーツ公園、市営テニスコート・グランドの指定管理者の指定について」（議案第106号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-23",
-      "level": "normal",
-      "summary": "「日進市議会の個人情報の保護に関する条例の一部を改正する条例」（議員提出議案第3号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「日進市議会の個人情報の保護に関する条例の一部を改正する条例」（議員提出議案第3号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    },
-    {
-      "bill_id": "nisshin-r8-teirei4-24",
-      "level": "normal",
-      "summary": "「選挙運動時の配慮事項の周知を求める決議」（決議案第1号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "body": "「選挙運動時の配慮事項の周知を求める決議」（決議案第1号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（日進市議会公式サイトの議案一覧表）に基づきます。",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/7/gian/19395.html"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "白井えり子",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "夏の暑さから子ども、高齢者の命を守る施策について",
-        "公共施設、学校施設のトイレの在り方について",
-        "包括的性教育の本市の在り方について",
-        "有機農業を進める取り組みについて"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「包括的性教育の本市の在り方について」 保育園、小中学校における包括的性教育の取組はどのようか。／答: 包括的性教育の授業はないが、保健体育時に「ヘルピータイム」とし全小中学校で実施している。 いわゆる歯止め規定についてはどのような考えか。／答: 学習指導要領の見直しが進められている。動向を注視していく。 国の女性トイレ等の設置基準が変わる。新設西小等にも適用か。／答: 新ガイドラインに留意する。 赤ちゃんの使用済みおむつのサニタリーボックスを置けないか。／答: 市役所、西部、北部福祉会館に試験的に置いた状況を見ていく。 下校時の暑さ対策はいかがか。／答: くるりんばすの利用も可能だ。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "加納やすこ",
-      "faction": "新政クラブ",
-      "topics": [
-        "市の資金運用及び財務マネジメントの向上について",
-        "ごみ収集体制の安定確保と市民生活の安心について",
-        "産後家庭への切れ目のない支援について"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「将来を見据えた財政運営と安心な暮らし施策」 市の基金運用の考え方を問う。／答: 基金約103億円のうち債券は約5億円、満期保有を原則に安全性を重視して運用している。 全国的にごみ袋不足が話題だが、日進市の状況を問う。／答: ごみ袋の製造や納品に支障はなく、本市は、ごみ排出量から必要数量を見込み、計画的に発注しているため供給は確保できる。 産後家庭への支援を問う。／答: 産後ケアや訪問支援等を行い、切れ目ない支援につなげている。 産後家庭の家事負担軽減に向けた支援はあるか問う。／答: 市独自の家事支援ギフトを用意し、家事代行サービス等を選択利用できる。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "ゆきむらともこ",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "道の駅の収支と事業の評価はどうなるのか",
-        "林野火災を防ぐために市ができることは何か",
-        "民生委員制度に頼る地域福祉は持続可能か",
-        "地域コミュニティの存続のために再編成を始めるべき"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「消防団は市の組織　お金と責任のあり方を問う」 消防団は、市の消防機関であり、管理・運営の責任は、市長にあるとの認識でまちがいないか。／答: まちがいない。 詰所が、民間所有の公民館等に併設、無償貸与されているが、根拠となる契約などはあるのか。／答: 地域との密着性の観点から、長年の慣行に基づく使用関係だ。 法により、消防に必要な費用は、市が負担しなければならない。しかし、区を通じて住民からも活動費を受け取っているのはなぜか。／答: 市で答えるべきことではない。 会計管理はどうしているのか。／答: 区から受け取った活動費は、各分団で自主的に管理しており、市の会計管理の対象としていない。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "舟橋よしえ",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "本市の防災の取り組みについて問う",
-        "子どもたちの生成AIの利用と市行政の関わりについて問う",
-        "サウンディング調査と土地利用のあり方について問う",
-        "市民の暮らしに寄り添い誰も取り残さないための施策について問う"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「市内里山の火災予防対策を周縁道路にも」 林野火災防止対策は、市内東部地区を対象に尾三消防予防課において実施されているが、市内には緑地も多く、住宅地に隣接する里山である北高上緑地の火災防止対策はどのようになっているか。／答: 現地入口の看板やパンフレットに火気使用禁止を掲示し、利用者の周知を図っている。また、里山リーダー会が定期巡回を行うなど、火災発生防止を含め適正な維持管理に努めている。 緑地内だけでなく、周縁道路通行者に向けての対策はいかがか。／答: 日常の巡回業務を引き続き実施するとともに、たばこのポイ捨て禁止の看板設置による啓発など、火災予防対策に努める。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "中島まなみ",
-      "faction": "公明党",
-      "topics": [
-        "地域チャレンジ創出に向けた創業支援について",
-        "聞こえ支援を通じた健康寿命延伸について",
-        "誰もが利用しやすい資源回収環境について"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「挑戦と安心を支えるまちづくり」 創業希望者が相談しやすい体制整備と情報発信の強化について問う。／答: 公式LINEを活用した創業支援情報の発信拡充を行う。 補聴器購入支援を含めた聞こえ支援の充実について問う。／答: 補聴器購入費助成制度導入に向けた県内事例の調査検討を行う。 誰もが徒歩圏内で利用しやすい資源回収環境の整備について問う。／答: 回収拠点の増設と回収品目の充実に向けた具体的な検討を行う。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "坂林たくみ",
-      "faction": "日本共産党日進市議団",
-      "topics": [
-        "物価高、原油不足から暮らしを守るために",
-        "西小移転・改築について"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「デジタル商品券は取り残される人なく実施を」 「一人暮らしでスマホは使えない」との声を聞く。支援策の検討状況はどうか。／答: デジタル機器を利用しない方法など検討中だが、具体的に示せる段階にない。 支援策は9月25日以後との市の想定はもっと早くならないか。／答: デジタル商品券との二重交付防止のため整理の必要がある。 みよし市は当初から紙の商品券も選べる。実施できないか。／答: 制度設計など一概に比較は難しい。支援策の検討を進める。 西小移転・改築について　水害時の避難所や楠の保全などにつき住民の意見聴取は行うか。／答: 意見聴取の有無を検討する。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "川嶋恵美",
-      "faction": "公明党",
-      "topics": [
-        "内水ハザードマップについて",
-        "避難所チェックインシステム等について",
-        "自転車の安全運転について"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「安心を育てる、防災と安全のまちづくり」 内水氾濫の可能性の周知と防災対策にどのように活用するのか。／答: 周知と排水施設の強化を進め、日頃の側溝清掃など、備えを促す。 LINE登録者が増えた今、避難所のデジタルチェックイン導入を検討すべきではないか。／答: デジタルチェックインを導入することで、受付の効率化・混雑回避・負担軽減につながる手段として検討する。 高校生を含む市民への安全啓発をどう強化していくのか。／答: 実効性ある啓発に取り組む。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "山田久美",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "チーム担任制について問う。",
-        "西小学校移転建設の状況と跡地利用について問う。",
-        "だれでも通園制度について問う。",
-        "リサイクルメダルプロジェクトについて問う。"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「アジア・アジパラ　リサイクルでメダルを！」 こども誰でも通園制度を問う　進捗状況はどのようか。／答: 中部保育園で月曜から金曜午前9時から11時まで一日3名の定員で事業を開始した。生後6か月から満3歳未満の保育所等利用していない等の確認で認定した。認定者は63人、利用人数は39人だ。 利用時間を拡大してはどうか。／答: 国の制度の上限が月10時間だ。職員配置等、安全な保育体制の確保が必要なため、見直しはしない。 リサイクルメダルプロジェクト　パソコン等小型家電の金属でメダルを作成している。本市も回収してはどうか。／答: 市役所、エコドーム、図書館で7月末までボックスを設置した。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "小野田利信",
-      "faction": "新政クラブ",
-      "topics": [
-        "竹の山小学校・日進北中学校　開け！“西の通用門”"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「開け！“西の通用門”」 竹の山小・日進北中の西の通用門は設置されているにも関わらず未だに閉じたままでいいのか　現在の登校が本当に「通学上安全」と評価しているのか。／答: 総合的評価で安全と評価をしており、一部に横断歩道の設置や路面標示などのハード面の充実に課題があると認識している。 現在の西の通用門は利用する時期だと思うがどうか。／答: 弁天池西の交差点付近の歩道が開校当時と比較して混雑するようになり、交通安全上対策が必要な状況と認識をしている。教育委員会としても、学校現場の意見を考慮しつつ働きかけを進めている。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "吉野ゆうと",
-      "faction": "新政ひまわり",
-      "topics": [
-        "子育て最先端都市・日進",
-        "税外収入の確保について",
-        "未来と非常時を配慮したまちづくり"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「小さな改善の積み重ねで、より良い日進市へ」 義務教育終了後の若者に向けて「子ども若者総合支援相談センター」を設置してはどうか。／答: 他自治体の設置状況や対応状況を含め、今後の研究課題とする。 保育園での現金扱いがあるが、現場負担軽減のために、キャッシュレス決済を導入してはどうか。／答: 一定の効果があると認識している。今後の研究課題とする。 公用車に民間企業の広告を掲載することで、税外収入を増やすことを提案したが進捗はどうか。／答: R8年4月から開始し、10台に掲載中だ。歳入確保に繋げる。 市ホームページに「やさしい日本語」を導入してはどうか。／答: 総合的に調査研究を進める。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "島村きよみ",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "（仮称）次世代交流センターはどのような施設となるのか。",
-        "市民がよりスポーツに親しむための具体的な方策はあるか。",
-        "要介護にならないための支援を充実させよう。",
-        "再度、困難な問題を抱える女性への支援体制の強化を求める。"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「新庁舎はどのような施設となるのか」 新庁舎はどのような理由から本庁舎の南側に建てることになったのか。／答: くるりんばすの停車場、待機場として本庁舎北側の利便性が高いことや、隣接するJAあいち尾東とのつながりなど総合的に判断した結果、南側に決定した。 新庁舎は二階建てで、ワンフロアに市役所機能と保健センター機能が入るが、健診を待つ親子のためのキッズスペースの予定面積がわずか5㎡となっている。市民や職員からも拡充が期待されており、再考を求めるがいかがか。／答: 子どもと一緒に安心して手続き等ができる施設となるよう、詳細については今後検討する。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "大屋よしお",
-      "faction": "新政ひまわり",
-      "topics": [
-        "公民連携による地域活性化の推進状況について",
-        "道の駅「マチテラス日進」の運営状況と指定管理者における地域への貢献について",
-        "障害児支援における『切れ目のない支援』の実現について"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「未来のための公民連携、療育について」 中日ドラゴンズ二軍球場誘致は、公民連携を掲げる本市の考えと相性がいいと思うがどうか。／答: 本市の公民連携の強みを活かせる事と関心を持っており応募に向け条件や概要を確認し、市民の期待を受け止め丁寧に検討する。 道の駅物産品について、生産者協議会との連携体制はどうか。／答: 利用者の声や購入データを共有し意見交換、売場改善や商品開発に取り組む予定である。 障がい児支援充実及び受け皿確保にどう取り組んでいくか。／答: 福祉計画見直しのもとアンケート調査を行い、実態に即した受け皿確保と提供体制の充実した施策に取り組み支援充実を図る。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "田中とおる",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "デジタル商品券の現状と今後の対応について",
-        "トショップ実証実験の結果と今後について",
-        "自動運転バス「アルマ」の処理についての進展について",
-        "指定ごみ袋の供給状況と今後の見通しについて"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「「誰一人取り残さない」は本当か」 デジタル商品券事業の救済措置はいつから検討していたのか。／答: 開始当初から検討している。 紙の商品券と同時進行できなかった理由はなぜか。／答: デジタル商品券のみを前提に、マイナンバーカードを活用した制度設計としているためである。 救済措置はいつからか。／答: 具体的な時期は示せない。 誰一人取り残さないという理念と整合しているのか。／答: 必要な支援策を講じている。 指定ごみ袋について　当市指定のごみ袋が品薄にならない理由は何か。／答: 市が直接発注し、在庫・流通を管理しているためである。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "小出あさこ",
-      "faction": "新政ひまわり",
-      "topics": [
-        "持続的なデマンド交通実現について",
-        "地域資源を活かした観光振興と観光協会の在り方について"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「移動を支える交通政策と地域の付加価値創出」 5年目となるくるりんタクシー事業の成果はいかがか。／答: 通年実施になったR7年度利用回数4616回。約半数が医療機関への移動利用となっていた。 4月からの改正はどのようか。／答: 16時までに延長、試行的に往復利用が可能になった。 デマンド交通とのハイブリッド化実現への可能性や課題は何か。／答: 役割を補完し合い、効率的なサービスや乗合方式も検討する。 観光協会の役割を市に問う。／答: 利益追求でなく市の価値向上や税収基盤強化推進が役割である。 観光協会会員増の意義を問う。／答: 地域経済活性化に重要な役割を担う活動の充実に期待している。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-teirei2",
-      "member_name": "ごとうみき",
-      "faction": "日本共産党日進市議団",
-      "topics": [
-        "保育園、幼稚園給食等の負担軽減を",
-        "障害児の支援体制について",
-        "くるりんばすの台数を増やして1時間1本の双方向の実現を",
-        "北新町の次世代基幹物流施設計画、スマートインター、日進ジャンクション接続のインター、市内3つのインター計画について",
-        "庁舎建替とにぎわい交流館について"
-      ],
-      "answer_summary": "にっしん市議会だより123号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「停留所102増　くるりんばす台数増が必要」 くるりんばすバス停は161から263カ所に増えたがバスの台数を増やす検討はされたのか。／答: H29年度以降、台数を増やす前提での検討はしていない。 市長は「くるりんばす倍増」と言っていた。台数を増やす計画はないのか。／答: 限りある資源を有効活用する。地域公共交通会議の議論を経て決定する。 平針北バス停の復活はどうか。／答: （議会だよりの当該問への答は上記「限りある資源を有効活用する…」に続く形で掲載。個別の答として分離できないため推定で分けない） 次世代物流施設（北新町）　危険物の取扱いはどのようか。／答: 把握していない。 住民への事前説明はされるのか。／答: 2030年度前半の予定だ。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R806ippan.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "中島まなみ",
-      "faction": "公明党",
-      "topics": [
-        "誰一人取り残さない情報アクセシビリティの向上について",
-        "誰もが安心して学べる環境づくりについて"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「誰もが安心できる情報と学びの環境整備を」 誰一人取り残さない情報発信を　避難所におけるヘルプシールの活用について問う。／答: 有効な手段と認識。福祉部局と連携し、運用方法を検討する。 「耳で聴くハザードマップ」の認識と周知・活用について問う。／答: 市ホームページや広報、支援団体などを通じて周知する。 音声コード導入について問う。／答: 効果的な伝え方を調査・研究する。 香りに配慮した学校環境を　香りによる体調不良と給食用白衣の対応を問う。／答: 香りに特化した調査は行っていない。給食用白衣は個別の相談に応じて対応する。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "大屋よしお",
-      "faction": "新政ひまわり",
-      "topics": [
-        "大規模災害発生時における被災者生活再建支援のための迅速な罹災証明書の発行について",
-        "本市におけるアジア競技大会・パラ競技大会への取り組みと今後について",
-        "部活動の地域展開の進捗について",
-        "持続可能な都市近郊型農業の実現について",
-        "にっしんシニアパス75を高齢者の外出促進につなげるために"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「本市の多様な課題について問う」 発災後の罹災証明書の発行を電子申請化してはどうか。／答: 国の手続対象の位置づけであり具体的に電子化を進めていく。 部活動地域展開における生活困窮世帯の支援はどのようか。／答: 国の制度等を活用し対象者や経費、支給額、申請方法等について支援制度の構築を進めていく。 就農者の農地探索や様々な補助金活用の支援体制はどうか。／答: 県と連携し情報提供、補助金制度活用方法等支援を丁寧に行い、包括的サポートを行う。 にっしんシニアパス75の今後の公共交通への反映はどのようか。／答: 分析し、路線や運行内容等交通施策検討の基礎資料としたい。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "坂林たくみ",
-      "faction": "日本共産党日進市議団",
-      "topics": [
-        "希望通りに保育園に入れるように",
-        "避難所環境の充実を",
-        "市内全域でくるりんタクシーを利用可能に"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「公立保育園を増やし希望通りに入れるように」 「近くの保育園に入れない」など入園できない人数が年々増えている。直近では何人か。／答: 育休延長希望含め387人だ。 公立保育園の新設を求めるがどうか。／答: 小規模保育事業所を整備する。公立保育園新設の予定はない。 国・県と協力し避難所環境充実を　避難所床面積、トイレ、ベッドなどの環境整備状況はどうか。／答: 避難所床面積は1人当たり3㎡、トイレは約40人に1基、ベッドは約9人に1台である。段階的に強化していきたい。 くるりんタクシーを市内全域で全域で実施してはどうか。／答: 困難だが事業者と協議する。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "小出あさこ",
-      "faction": "新政ひまわり",
-      "topics": [
-        "避難所開設訓練と防災拠点機能について",
-        "学力では測れない人間力を育む教育について",
-        "地域全体で子どもを育てる「日進モデル」について"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「災害に強く人を育て地域で支える日進の未来」 道の駅の防災機能周知のため、実際に設備の訓練をしてはどうか。／答: マンホールトイレやかまどベンチなどの訓練を今後検討する。 R8年熊本地震を教訓に生活用水確保についての考えを問う。／答: 飲料水は必要数を確保している。耐震性貯水槽や、小中学校のプール、市内で使用可能な井戸水の活用などを組み合わせる。 インクルーシブ教育推進についての本市の現状はどうか。／答: 特別支援学級と、通常学級の交流及び共同学習を実施している。 生成AI時代における人間力を育む教育の推進について問う。／答: アイデアの効率化、議論の深掘りなどで、人間力育成に繋げる。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "田中とおる",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "私たちの「水」について",
-        "災害時の避難生活について",
-        "災害時の情報発信について",
-        "デジタル商品券事業の支援策について"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「市のデジタル施策　その考え方は」 紙の商品券の申込みはいつか。／答: 9月9日から30日までだ。 期間内に申込みができなかった場合の救済措置はあるか。／答: 期間終了後の追加手続きは予定していない。 申込期間は延長できないのか。／答: 交付金の執行スケジュールや発送準備等を踏まえ、困難である。 市がデジタル施策で大切にしていることはなにか。／答: 「誰一人取り残さない」という理念である。 今後、非デジタルの代替手段はどう判断するのか。／答: 一律の指針は設けず、事業の目的や対象者、緊急性などを踏まえて判断する。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "ごとうみき",
-      "faction": "日本共産党日進市議団",
-      "topics": [
-        "公立保育園の役割について",
-        "くるりんばすの果たしてきた役割と今後について",
-        "日進市未来をつくる子ども条例における市の責務について",
-        "道の駅マチテラス日進について"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「公立保育園を無くさないで！」 災害時の公立保育園の役割はどのようか。／答: 福祉避難所として、乳幼児や妊婦などの受入先となる。 公立保育園と民間保育園について障害児の受入、保育士の勤続年数はどのようか。／答: 障害福祉サービス利用者等の在園児は、公立10園で77人、民間8園で43人。公立の正規保育士の勤続年数は平均16年、民間の保育士含む常勤職員の平均は約10年だ。 道の駅1400万円赤字　市は6887万円の黒字と試算していたが、収支はどのようか。／答: マイナス約1400万円だが、収支面のみならず市が期待する役割を果たしている。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "舟橋よしえ",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "災害弱者の市民に対する取り組みについて問う",
-        "本年9月施行の道路交通法改正に伴う本市への影響について問う",
-        "来年4月の統一地方選挙に向けての取り組みを問う",
-        "物価高に苦しむ市民への食料支援について問う"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「市道梅森香久山線は時速30kmの生活道路」 9月からの道路交通法改正に伴い、香久山西部土地区画整理地内の12m道路（市道梅森香久山線）に、生活道路の法定速度である時速30kmは適用されるのか。／答: 中央線の施工予定がないため、適用されるものと認識している。 市道梅森香久山線の開通はいつ頃か。／答: 現時点において具体的な開通時期は決まっていない。 市道梅森香久山線は、香久山二丁目の橋梁で株山環状線に繋がるが、こちらの制限速度は時速40kmである。同じ時速30kmにすべきではないか。／答: 公安委員会等との協議を踏まえ、適否を判断する必要がある。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "川嶋恵美",
-      "faction": "公明党",
-      "topics": [
-        "大規模災害時の人的受援計画の実効性と必要人員の把握について",
-        "保育園・学校における歯磨き指導およびフッ化物洗口の実施について"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「市民の命と子どもの健康を守る市政を」 災害時の人的受援計画の実効性　応援要請は誰がどのような基準で判断するのか。／答: 市長が判断する。基準は明文化されておらず今後の課題だ。 大学施設など地域資源を活用し協力体制を構築してはどうか。／答: 本市の実情に即した提案だ。 健康格差の縮小にフッ化物洗口を　実施校はどう実施しているか。／答: 朝の授業前に担任が薬剤を配付し、実施後はスクールサポートスタッフが回収する。 国・県が推進する理由をどう認識しているか。／答: 歯の健康維持に有効な方法の一つと認識している。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "島村きよみ",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "「日進らしさ」とは何か。",
-        "災害に対する準備は万全か。",
-        "教職員がより働きやすい環境づくりを求める。",
-        "「香害」への対策が必要ではないか。"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「災害時の生活用水確保は万全か」 公共施設の2か所の井戸だけでなく、市内の大学や企業の敷地内に井戸水があれば、災害時の協力をお願いできないか。／答: 大学や企業の敷地内の井戸については今後調査していきたい。 市内にある耐震性貯水槽の容量は、震災時に対応可能な量か。／答: 市内4か所の耐震性貯水槽は初動期の飲料水及び生活用水の確保に活用する。 防災拠点である「マチテラス日進」に耐震性貯水槽を設置しなかったのは非常に問題だ。今からでも他の道の駅同様、地上に耐震性貯水槽の設置を求めるがどうか。／答: 地上設置型の貯水槽も有用な手法の一つと考える。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "ゆきむらともこ",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "市長に問う　道の駅「開駅1年の結果と今後」",
-        "2週間で160本！平成展望台の煙草の吸殻ポイ捨て問題",
-        "市道に張り出す樹木問題",
-        "福祉会館を地域拠点の核とするプロジェクト　今年度の取組みは",
-        "家族のケアをする人を市はどう支えるのか",
-        "国の動きに合わせ早急に取組みを求める！",
-        "制度の狭間を考え埋めるのは誰か",
-        "消防団は市の機関　慣行に頼る運営からの転換を求める！"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「道の駅R7年度収支　約1400万円の赤字」 計画はいくらの利益だったか。／答: 575万8000円だった。 収支決算額はいくらだったか。／答: マイナス約1400万円だ。 （赤字の要因）／答: 開駅準備に係る人件費、減価償却費や開業費償却などが原因である。 R9年度以降の指定管理料は、支払わない方針に変更はないか。／答: 変更はない。 市内産農産物の売上はどうか。／答: 農産物全体の約18％の売上だ。 障害者雇用の状況、施設外就労の受入について進展はあったか。／答: 雇用や受入には至っていない。 特設での福祉事業所製品販売、福祉マルシェの開催、障害のある中学生の職場体験の受入はどうか。／答: 指定管理者と協議を願いたい。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "山田久美",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "熊本地震をふまえて一斉防災訓練での取組みをどのように進めていくのか。",
-        "くるりんタクシー利用を望む市民の声をどのように受け止めるのか。",
-        "民生委員について伺う。",
-        "外国籍の児童や保護者に対しての通訳について伺う。"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「災害に備えて地域力を高める！」 市内一斉防災訓練を全市民に！　前回の訓練での課題は何か。／答: 参加者への説明不足・指揮系統と役割分担が不明確、各避難所での備蓄管理不備だ。 市民に対し、参加をどのように呼びかけるのか。／答: ポスターを作成し、公共施設に掲示している。 くるりんタクシーは行政区で！　くるりんタクシーの走行地域の重点的考えはどのようか。／答: 高齢者人口と率・地形的要素・既存公共交通の利用状況等だ。 各行政区単位にしてはどうか。／答: 利用者の増加に伴い必要な車両確保ができず、現在のサービス水準を維持することが困難になる。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "吉野ゆうと",
-      "faction": "新政ひまわり",
-      "topics": [
-        "子育て最先端都市・日進",
-        "誰にとっても過ごしやすい街へ",
-        "税外収入の確保について",
-        "全員がより力を発揮しやすい市役所へ"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「小さな改善の積み重ね　住みやすい日進へ」 今年度より開始の子育て応援企業の認定の状況はどのようか。／答: 3社から申請があり、他にも問い合わせがある。認定企業は総合評価落札方式の評価で加点する。 アジア・アジアパラ大会の児童生徒の観戦機会確保はどうか。／答: 親子観戦招待で600名以上の児童生徒が観戦する。学校観戦では4校が卓球等の観戦に行く。 暑い季節だが、新設のウォーターサーバーの利用状況はどうか。／答: スポーツセンターでは約2か月で5000ℓの利用があった。 市職員の異動希望の聞き取りを単年から複数年にしてはどうか。／答: 記載項目を見直し、長期的なキャリア支援を充実させる。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "白井えり子",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "次年度予算編成に向けて市長のまちづくりの方針はどのようか",
-        "令和8年熊本地震、令和8年8月千葉豪雨に学ぶ",
-        "在宅介護の支援の現状についてはいかがか"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「熊本地震・千葉豪雨に学ぶ」 1週間たっても避難所の雑魚寝状態が続いた。本市での段ボールベッド、屋内パーティションの手配はどのような段取りか。／答: ベッド600台、パーティション700を直後に3か所の倉庫から運び高齢者などから配置する。 在宅避難のガイドライン、ガイドブック作成は進んだか。／答: 国の手引きを参考に作成について検討を進める。 平常時にこそアンダーパス等の調査をすべきではないか。／答: 確認、リスト化し、大雨時の監視体制を強化する。 災害時の火災対策の感震ブレーカーの設置は進んでいるか。／答: 年々減っており、周知する。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "武田治敏",
-      "faction": "新政ひまわり",
-      "topics": [
-        "児童生徒の通学環境について",
-        "ごみ集積所について",
-        "鳥獣害被害対策について"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「子どもの通学環境と鳥獣被害への対策」 児童生徒の通学環境　三ケ峯地区に居住する児童が利用する丸山バス停に屋根（シェルター）を設置出来ないか。／答: 今後、地域の協力を得ながら設置に向けた取り組みを検討していく。 鳥獣被害対策　市内に設置している捕獲用箱罠には成獣のイノシシを効果的に捕獲できる個体判別センサーが設置してあるが、まだ未設置の部分があると聞いている。早期に設置する考えはあるか。／答: 個体判別センサーは重要な機器であると認識している。未設置の箱罠については、来年度のセンサー設置に向けて調整していく。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "加納やすこ",
-      "faction": "新政クラブ",
-      "topics": [
-        "物価上昇局面における持続可能な財政運営について",
-        "保育行政における官民連携の推進について",
-        "地域における多文化共生と安心して暮らせる環境づくりについて"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「変化する社会に対応する市政のあり方を問う」 予算について枠配分方式の導入で、必要な市民サービスが削られないか問う。／答: 必要なサービスを確保し、各部が事業を見直し、限られた財源を効果的に活用していく。 東部保育園の施設更新に伴う0歳児受け入れについて問う。／答: 0歳児保育や1歳児の受入れ拡充を、公募要項の策定において検討していく。 市内の外国籍市民の増加状況と、生活ルール周知について問う。／答: 令和7年6月末で2447人、2年間で360人、17.25％増加している。生活ルールは多言語で情報発信し、今後も効果的な対応策を検討していく。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-teirei3",
-      "member_name": "福安淳也",
-      "faction": "新政ひまわり",
-      "topics": [
-        "地域の区・自治会の現状について。",
-        "LINEの有効活用について"
-      ],
-      "answer_summary": "にっしん市議会だより124号掲載の答弁要旨（質問の一部抜粋）: 議会だより見出し「加入者の減る自治会とLINEの拡大利用」 加入促進のための区・自治会のデジタル化に行政は何ができるか。／答: 導入に係る費用について補助金の対象としている。デジタル回覧板を先進事例として全区に紹介し、普及に努めている。 茨城県水戸市の町内会・自治会会員にカードを発行し、地元店舗で割引やサービスが受けられるというシステムを導入してみてはどうか。／答: 今後の参考にする。 LINEを利用した行政サービスの熊本市災害時リアルタイム情報収集システムと同等のシステムを導入してみてはどうか。／答: 先進事例として研究する。",
-      "notice_only": false,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/R809ippansitumonmatome.pdf",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "坂林たくみ",
-      "faction": "日本共産党日進市議団",
-      "topics": [
-        "大雨災害への備えをどう進めるか",
-        "地震発生時の対応について",
-        "医療・介護の保険料等負担軽減を"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "大橋ゆうすけ",
-      "faction": "新政ひまわり",
-      "topics": [
-        "持続可能な市政運営に向けた自治体経営と広域連携、今後の市政運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "加納やすこ",
-      "faction": "新政クラブ",
-      "topics": [
-        "高齢者が安心して暮らし続けられる地域づくりについて",
-        "介護人材の確保と介護サービス提供体制の維持について",
-        "子どもの主体的な学びを支える教育環境の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "岩渕晃久",
-      "faction": null,
-      "topics": [
-        "地域の食料自給力向上と食育推進計画について",
-        "自動車盗の防止と防犯設備の充実について",
-        "インターネット取引における新たな消費者被害の未然防止について",
-        "東部丘陵西部地区について",
-        "五色園多目的広場について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "白井えり子",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "市長の目指す日進の教育はどのようか。教育大綱にはどう書かれたか。",
-        "日進市のインクルーシブ教育は進んできているのか問う。",
-        "不登校対策について問う。",
-        "子ども、青少年の居場所づくりについて問う。",
-        "子ども達を性被害から守るために、日本版DBSの準備状況はいかがか。",
-        "社会福祉法等の一部改正による本市の介護保険への影響はいかがか。",
-        "市内3駅のトイレ問題について問う。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "中島まなみ",
-      "faction": "公明党",
-      "topics": [
-        "子どもの健やかな発達を支える就学前支援の充実について",
-        "豪雨災害を教訓とした施設運営と安全確保について",
-        "市民に寄り添った行政サービスの充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "ゆきむらともこ",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "確かな支援がつくる「人にやさしいまち」",
-        "人へのやさしさがつくる「災害に強いまち」",
-        "交通安全対策における行政の主体性と「区長要望」のあり方を問う",
-        "地域拠点の核となる福祉会館に求められることは何か"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "田中とおる",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "デジタル商品券事業の最終実績と検証について",
-        "個人情報の適正管理について",
-        "福祉会館の利用予約について",
-        "ひとり親家庭等への手当の認定について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "小出あさこ",
-      "faction": "新政ひまわり",
-      "topics": [
-        "ひとり親家庭の自立に向けた就労支援の充実について",
-        "産休・育休明けの円滑な職場復帰を支える保育環境について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "大屋よしお",
-      "faction": "新政ひまわり",
-      "topics": [
-        "本市における農地の適正管理と有効活用について",
-        "中学校部活動の地域展開に向けた実施体制と今後の課題について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "舟橋よしえ",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "日進市一般廃棄物処理基本計画について問う。",
-        "これからの下水道事業について問う。",
-        "中期財政計画は市民が見て分かりやすいものにすべきではないか。",
-        "日進市行政改革推進方針に基づく行動指針について問う。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "島村きよみ",
-      "faction": "政策研究会「あした」",
-      "topics": [
-        "市内建物の断熱化推進を求める。",
-        "新ごみ処理施設をコンパクトにするために、市ができることはないか。",
-        "ひとりひとりの子どもたちが、自信を持って学べる環境づくりを求める。",
-        "高齢者にやさしい政策が必要だ。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "ごとうみき",
-      "faction": "日本共産党日進市議団",
-      "topics": [
-        "物価高が続く中、住民のくらしを守る施策の拡充を",
-        "必要な方がもれなく使える福祉制度へ",
-        "公立保育園の民営化について",
-        "スマートインターチェンジに対する市民の疑問や懸念にこたえる姿勢はあるのか"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "川嶋恵美",
-      "faction": "公明党",
-      "topics": [
-        "全国大会等に挑戦する市民へのスポーツ振興支援について",
-        "障害のある子どもたちの可能性を伸ばす取組について",
-        "民間力を活用したひとり親家庭等への支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "吉野ゆうと",
-      "faction": "新政ひまわり",
-      "topics": [
-        "子育て最先端都市・日進",
-        "誰にとっても過ごしやすい日進市へ",
-        "災害に備えた強い市へ",
-        "税外収入の確保について",
-        "市内で開催されたアジア大会の成果",
-        "全員がより力を発揮しやすく！市役所アップデート"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "山田久美",
-      "faction": "政策研究グループ「未来ネット」",
-      "topics": [
-        "日進市の道路環境について問う。",
-        "本市の給食について問う。",
-        "保育園や学校での避難訓練について問う。",
-        "西小学校の移転建て替えの進捗状況について問う。",
-        "集中豪雨に対しての備えについて問う。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-teirei4",
-      "member_name": "小野田利信",
-      "faction": "新政クラブ",
-      "topics": [
-        "これは楽だわ！～各種手続きのオンライン化と今後の展望について～"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.nisshin.lg.jp/material/files/group/80/ippansitumon12.pdf",
-      "sort_order": 17
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "田中とおる",
-      "role": null,
-      "faction": "政策研究会「あした」",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "ゆきむらともこ",
-      "role": null,
-      "faction": "政策研究会「あした」",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "島村きよみ",
-      "role": null,
-      "faction": "政策研究会「あした」",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "加納やすこ",
-      "role": null,
-      "faction": "新政クラブ",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "吉野ゆうと",
-      "role": null,
-      "faction": "新政ひまわり",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "小出あさこ",
-      "role": null,
-      "faction": "新政ひまわり",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "白井えり子",
-      "role": null,
-      "faction": "政策研究グループ「未来ネット」",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "舟橋よしえ",
-      "role": null,
-      "faction": "政策研究グループ「未来ネット」",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "山田久美",
-      "role": null,
-      "faction": "政策研究グループ「未来ネット」",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "大屋よしお",
-      "role": null,
-      "faction": "新政ひまわり",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 11,
-      "name": "福安淳也",
-      "role": null,
-      "faction": "新政ひまわり",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "岩渕晃久",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "ごとうみき",
-      "role": null,
-      "faction": "日本共産党日進市議団",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "坂林たくみ",
-      "role": null,
-      "faction": "日本共産党日進市議団",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "川嶋恵美",
-      "role": "副議長",
-      "faction": "公明党",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "中島まなみ",
-      "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 17,
-      "name": "水野たかはる",
-      "role": "議長",
-      "faction": "新政クラブ",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 18,
-      "name": "小野田利信",
-      "role": null,
-      "faction": "新政クラブ",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 19,
-      "name": "大橋ゆうすけ",
-      "role": null,
-      "faction": "新政ひまわり",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    },
-    {
-      "seat_number": 20,
-      "name": "武田治敏",
-      "role": null,
-      "faction": "新政ひまわり",
-      "source_url": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-teirei2",
+   "name": "令和8年第2回定例会",
+   "kind": "定例会",
+   "starts_on": "2026-06-11",
+   "ends_on": "2026-06-29",
+   "status": "held",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "sort_order": 1,
+   "summary": "2026年6月11日〜29日開催（6月議会）。議案等59件を審議。決議案第1号「小川貴夫議員に対する問責決議」は賛成11・反対4で原案可決、陳情8件はすべて不採択。一般質問は12人。答弁要旨は議会だより第103号に公表済みで目視転記待ちです。"
+  },
+  {
+   "id": "r8-teirei3",
+   "name": "令和8年第3回定例会",
+   "kind": "定例会",
+   "starts_on": "2026-08-28",
+   "ends_on": "2026-09-18",
+   "status": "held",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/index.html",
+   "sort_order": 2,
+   "summary": "2026年8月28日〜9月18日開催（9月議会）。議案等20件を審議し、決算認定を含む市長提出議案15件は原案のとおり同意・可決・認定、意見書1件可決、陳情1件採択。賛否が分かれた議案はありません。一般質問は委員会代表質問2人と個人質問7人。答弁要旨は議会だより第104号に公表済みで目視転記待ちです。"
+  },
+  {
+   "id": "r8-teirei4",
+   "name": "令和8年第4回定例会",
+   "kind": "定例会",
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-17",
+   "status": "held",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "sort_order": 3,
+   "summary": "2026年12月3日〜17日開催（12月議会）。議案等28件を審議し全件全会一致で同意・異議ない・原案可決。審議結果は公式サイトに公表済みです。一般質問は12人で、答弁要旨は未公表のため通告段階です。"
+  },
+  {
+   "id": "r9-teirei1",
+   "name": "令和9年第1回定例会",
+   "kind": "定例会",
+   "starts_on": "2027-03-04",
+   "ends_on": "2027-03-24",
+   "status": "scheduled",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/09_1kaikiyotei.pdf",
+   "sort_order": 4,
+   "summary": "2027年3月4日〜24日開催予定（3月議会）。議案等一覧は公式サイトに未掲載です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "tahara-r8-teirei2-01",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "異議ない（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "tahara-r8-teirei2-02",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "tahara-r8-teirei2-03",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "tahara-r8-teirei2-04",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "tahara-r8-teirei2-05",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "tahara-r8-teirei2-06",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "tahara-r8-teirei2-07",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "tahara-r8-teirei2-08",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "tahara-r8-teirei2-09",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "tahara-r8-teirei2-10",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "tahara-r8-teirei2-11",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "tahara-r8-teirei2-12",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "tahara-r8-teirei2-13",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "tahara-r8-teirei2-14",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "tahara-r8-teirei2-15",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "tahara-r8-teirei2-16",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "tahara-r8-teirei2-17",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "tahara-r8-teirei2-18",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "tahara-r8-teirei2-19",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "tahara-r8-teirei2-20",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "tahara-r8-teirei2-21",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "tahara-r8-teirei2-22",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "tahara-r8-teirei2-23",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "tahara-r8-teirei2-24",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "tahara-r8-teirei2-25",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて",
+   "result": "承認（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "tahara-r8-teirei2-26",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて",
+   "result": "承認（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "tahara-r8-teirei2-27",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "田原市職員の給与に関する条例及び田原市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "tahara-r8-teirei2-28",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "田原市市税条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "tahara-r8-teirei2-29",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "田原市市営住宅の設置及び管理に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "tahara-r8-teirei2-30",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "田原市市民館の設置及び管理に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "tahara-r8-teirei2-31",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "田原市産業会館の指定管理者の指定について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "tahara-r8-teirei2-32",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "屋内運動場等空調設備整備工事 田原中学校（週休2日）請負契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "tahara-r8-teirei2-33",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第67号",
+   "kind": "議案",
+   "title": "校舎棟等解体工事 旧泉中学校（週休2日）請負契約の変更について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 33
+  },
+  {
+   "id": "tahara-r8-teirei2-34",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第68号",
+   "kind": "議案",
+   "title": "水槽車購入契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 34
+  },
+  {
+   "id": "tahara-r8-teirei2-35",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第69号",
+   "kind": "議案",
+   "title": "小型動力ポンプ付積載車（B2級）購入契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 35
+  },
+  {
+   "id": "tahara-r8-teirei2-36",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第70号",
+   "kind": "議案",
+   "title": "令和8年度田原市一般会計補正予算（第1号）",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 36
+  },
+  {
+   "id": "tahara-r8-teirei2-37",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第71号",
+   "kind": "議案",
+   "title": "空調設備改修工事 田原文化ホール（週休2日）請負契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 37
+  },
+  {
+   "id": "tahara-r8-teirei2-38",
+   "session_id": "r8-teirei2",
+   "number_label": "議案第72号",
+   "kind": "議案",
+   "title": "施設整備工事 田原市多世代交流施設（市民プール等）（週休2日）請負契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 38
+  },
+  {
+   "id": "tahara-r8-teirei2-39",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和7年度田原市一般会計継続費の逓次繰越しについて",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 39
+  },
+  {
+   "id": "tahara-r8-teirei2-40",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "令和7年度田原市一般会計繰越明許費について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 40
+  },
+  {
+   "id": "tahara-r8-teirei2-41",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "令和7年度田原市水道事業会計予算繰越しについて",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 41
+  },
+  {
+   "id": "tahara-r8-teirei2-42",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第10号",
+   "kind": "報告",
+   "title": "童浦小学校校舎長寿命化改修工事（週休2日）請負契約の変更について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 42
+  },
+  {
+   "id": "tahara-r8-teirei2-43",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第11号",
+   "kind": "報告",
+   "title": "童浦小学校校舎長寿命化改修工事に伴う機械設備工事（週休2日）請負契約の変更について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 43
+  },
+  {
+   "id": "tahara-r8-teirei2-44",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第12号",
+   "kind": "報告",
+   "title": "童浦小学校校舎長寿命化改修工事に伴う電気設備工事（週休2日）請負契約の変更について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 44
+  },
+  {
+   "id": "tahara-r8-teirei2-45",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第13号",
+   "kind": "報告",
+   "title": "損害賠償の額の決定について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 45
+  },
+  {
+   "id": "tahara-r8-teirei2-46",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第14号",
+   "kind": "報告",
+   "title": "損害賠償の額の決定及び和解について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 46
+  },
+  {
+   "id": "tahara-r8-teirei2-47",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第15号",
+   "kind": "報告",
+   "title": "田原市土地開発公社の経営状況について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 47
+  },
+  {
+   "id": "tahara-r8-teirei2-48",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第16号",
+   "kind": "報告",
+   "title": "株式会社グリーンエナジーたはらの経営状況について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 48
+  },
+  {
+   "id": "tahara-r8-teirei2-49",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第17号",
+   "kind": "報告",
+   "title": "株式会社あつまるタウン田原の経営状況について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 49
+  },
+  {
+   "id": "tahara-r8-teirei2-50",
+   "session_id": "r8-teirei2",
+   "number_label": "報告第18号",
+   "kind": "報告",
+   "title": "公益財団法人崋山会の経営状況について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 50
+  },
+  {
+   "id": "tahara-r8-teirei2-51",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第1号",
+   "kind": "陳情",
+   "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 51
+  },
+  {
+   "id": "tahara-r8-teirei2-52",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第2号",
+   "kind": "陳情",
+   "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 52
+  },
+  {
+   "id": "tahara-r8-teirei2-53",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第3号",
+   "kind": "陳情",
+   "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 53
+  },
+  {
+   "id": "tahara-r8-teirei2-54",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第4号",
+   "kind": "陳情",
+   "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 54
+  },
+  {
+   "id": "tahara-r8-teirei2-55",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第5号",
+   "kind": "陳情",
+   "title": "地方財政の拡充を求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 55
+  },
+  {
+   "id": "tahara-r8-teirei2-56",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第6号",
+   "kind": "陳情",
+   "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 56
+  },
+  {
+   "id": "tahara-r8-teirei2-57",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第7号",
+   "kind": "陳情",
+   "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 57
+  },
+  {
+   "id": "tahara-r8-teirei2-58",
+   "session_id": "r8-teirei2",
+   "number_label": "陳情第8号",
+   "kind": "陳情",
+   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
+   "result": "不採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 58
+  },
+  {
+   "id": "tahara-r8-teirei2-59",
+   "session_id": "r8-teirei2",
+   "number_label": "決議案第1号",
+   "kind": "決議",
+   "title": "小川貴夫議員に対する問責決議",
+   "result": "原案可決（賛成多数、賛成11・反対4）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 59
+  },
+  {
+   "id": "tahara-r8-teirei3-01",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第73号",
+   "kind": "議案",
+   "title": "教育委員会委員の任命について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "tahara-r8-teirei3-02",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第74号",
+   "kind": "議案",
+   "title": "田原市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "tahara-r8-teirei3-03",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第75号",
+   "kind": "議案",
+   "title": "田原市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "tahara-r8-teirei3-04",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第76号",
+   "kind": "議案",
+   "title": "田原市火災予防条例の一部を改正する条例について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "tahara-r8-teirei3-05",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第77号",
+   "kind": "議案",
+   "title": "多目的ホール建設工事 田原南部市民館（週休2日）請負契約について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "tahara-r8-teirei3-06",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第78号",
+   "kind": "議案",
+   "title": "多目的ホール建設工事 和地市民館（週休2日）請負契約について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "tahara-r8-teirei3-07",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第79号",
+   "kind": "議案",
+   "title": "新たに土地が生じたことの確認について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "tahara-r8-teirei3-08",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第80号",
+   "kind": "議案",
+   "title": "公有水面の埋立てに伴う字の区域の変更について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "tahara-r8-teirei3-09",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第81号",
+   "kind": "議案",
+   "title": "令和8年度田原市一般会計補正予算（第2号）",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "tahara-r8-teirei3-10",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第82号",
+   "kind": "議案",
+   "title": "令和7年度田原市一般会計歳入歳出決算認定について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "tahara-r8-teirei3-11",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第83号",
+   "kind": "議案",
+   "title": "令和7年度田原市国民健康保険特別会計歳入歳出決算認定について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "tahara-r8-teirei3-12",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第84号",
+   "kind": "議案",
+   "title": "令和7年度田原市後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "tahara-r8-teirei3-13",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第85号",
+   "kind": "議案",
+   "title": "令和7年度田原市水道事業会計利益の処分及び決算認定について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "tahara-r8-teirei3-14",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第86号",
+   "kind": "議案",
+   "title": "令和7年度田原市下水道事業会計決算認定について",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "tahara-r8-teirei3-15",
+   "session_id": "r8-teirei3",
+   "number_label": "議案第87号",
+   "kind": "議案",
+   "title": "令和8年度田原市一般会計補正予算（第3号）",
+   "result": "原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "tahara-r8-teirei3-16",
+   "session_id": "r8-teirei3",
+   "number_label": "報告第19号",
+   "kind": "報告",
+   "title": "令和7年度田原市一般会計継続費の精算について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "tahara-r8-teirei3-17",
+   "session_id": "r8-teirei3",
+   "number_label": "報告第20号",
+   "kind": "報告",
+   "title": "地方公共団体の財政の健全化に関する法律に基づく健全化判断比率について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "tahara-r8-teirei3-18",
+   "session_id": "r8-teirei3",
+   "number_label": "報告第21号",
+   "kind": "報告",
+   "title": "地方公共団体の財政の健全化に関する法律に基づく資金不足比率について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "tahara-r8-teirei3-19",
+   "session_id": "r8-teirei3",
+   "number_label": "陳情第10号",
+   "kind": "陳情",
+   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情",
+   "result": "採択",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "tahara-r8-teirei3-20",
+   "session_id": "r8-teirei3",
+   "number_label": "意見書案第1号",
+   "kind": "意見書",
+   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+   "result": "可決（賛否が分かれた議案なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "tahara-r8-teirei4-01",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第88号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "異議ない（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "tahara-r8-teirei4-02",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第89号",
+   "kind": "議案",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "異議ない（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "tahara-r8-teirei4-03",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第90号",
+   "kind": "議案",
+   "title": "農業委員会委員の任命について",
+   "result": "同意（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "tahara-r8-teirei4-04",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第91号",
+   "kind": "議案",
+   "title": "田原市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "tahara-r8-teirei4-05",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第92号",
+   "kind": "議案",
+   "title": "田原市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "tahara-r8-teirei4-06",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第93号",
+   "kind": "議案",
+   "title": "田原市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "tahara-r8-teirei4-07",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第94号",
+   "kind": "議案",
+   "title": "田原市教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "tahara-r8-teirei4-08",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第95号",
+   "kind": "議案",
+   "title": "田原市職員の給与に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "tahara-r8-teirei4-09",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第96号",
+   "kind": "議案",
+   "title": "田原市市民館の設置及び管理に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "tahara-r8-teirei4-10",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第97号",
+   "kind": "議案",
+   "title": "田原市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "tahara-r8-teirei4-11",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第98号",
+   "kind": "議案",
+   "title": "田原市家庭的保育事業等の設備及び運営に関する基準を定める条例及び田原市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "tahara-r8-teirei4-12",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第99号",
+   "kind": "議案",
+   "title": "田原市乳児等通園支援事業の設備及び運営に関する基準を定める条例及び田原市特定乳児等通園支援事業の運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "tahara-r8-teirei4-13",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第100号",
+   "kind": "議案",
+   "title": "田原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "tahara-r8-teirei4-14",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第101号",
+   "kind": "議案",
+   "title": "田原市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例及び田原市廃棄物の処理及び再利用に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "tahara-r8-teirei4-15",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第102号",
+   "kind": "議案",
+   "title": "田原市消防団条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "tahara-r8-teirei4-16",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第103号",
+   "kind": "議案",
+   "title": "財産の取得について（追認）",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "tahara-r8-teirei4-17",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第104号",
+   "kind": "議案",
+   "title": "令和8年度田原市一般会計補正予算（第4号）",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "tahara-r8-teirei4-18",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第105号",
+   "kind": "議案",
+   "title": "令和8年度田原市後期高齢者医療特別会計補正予算（第1号）",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "tahara-r8-teirei4-19",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第106号",
+   "kind": "議案",
+   "title": "令和8年度田原市水道事業会計補正予算（第1号）",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "tahara-r8-teirei4-20",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第107号",
+   "kind": "議案",
+   "title": "令和8年度田原市下水道事業会計補正予算（第1号）",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "tahara-r8-teirei4-21",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第108号",
+   "kind": "議案",
+   "title": "田原市総合体育館空調設備（アリーナ、ロビー）賃貸借契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "tahara-r8-teirei4-22",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第109号",
+   "kind": "議案",
+   "title": "田原市コミュニティバス車両購入契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "tahara-r8-teirei4-23",
+   "session_id": "r8-teirei4",
+   "number_label": "議案第110号",
+   "kind": "議案",
+   "title": "田原市公共施設LED照明賃貸借（その1）契約について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "tahara-r8-teirei4-24",
+   "session_id": "r8-teirei4",
+   "number_label": "報告第22号",
+   "kind": "報告",
+   "title": "校舎棟等解体工事 旧泉中学校（週休2日）請負契約の変更について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "tahara-r8-teirei4-25",
+   "session_id": "r8-teirei4",
+   "number_label": "報告第23号",
+   "kind": "報告",
+   "title": "野田市民館建設工事（週休2日）請負契約の変更について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "tahara-r8-teirei4-26",
+   "session_id": "r8-teirei4",
+   "number_label": "報告第24号",
+   "kind": "報告",
+   "title": "損害賠償の額の決定及び和解について",
+   "result": "報告（議決なし）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "tahara-r8-teirei4-27",
+   "session_id": "r8-teirei4",
+   "number_label": "議発第1号",
+   "kind": "議案",
+   "title": "田原市議会の個人情報の保護に関する条例の一部を改正する条例について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "tahara-r8-teirei4-28",
+   "session_id": "r8-teirei4",
+   "number_label": "議発第2号",
+   "kind": "議案",
+   "title": "田原市議会会議規則の一部を改正する規則について",
+   "result": "原案可決（全会一致）",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "tahara-r8-teirei2-01",
+   "level": "normal",
+   "summary": "「人権擁護委員候補者の推薦について」（議案第35号）は、異議ない（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」（議案第35号）は、異議ない（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-02",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第36号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第36号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-03",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第37号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第37号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-04",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第38号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第38号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-05",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第39号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第39号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-06",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第40号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第40号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-07",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第41号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第41号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-08",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第42号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第42号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-09",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第43号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第43号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-10",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第44号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第44号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-11",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第45号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第45号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-12",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第46号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第46号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-13",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第47号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第47号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-14",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第48号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第48号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-15",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第49号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第49号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-16",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第50号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第50号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-17",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第51号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第51号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-18",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第52号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第52号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-19",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第53号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第53号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-20",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第54号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第54号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-21",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第55号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第55号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-22",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第56号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第56号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-23",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第57号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第57号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-24",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第58号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第58号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-25",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて」（議案第59号）は、承認（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「専決処分の承認を求めることについて」（議案第59号）は、承認（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-26",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて」（議案第60号）は、承認（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「専決処分の承認を求めることについて」（議案第60号）は、承認（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-27",
+   "level": "normal",
+   "summary": "「田原市職員の給与に関する条例及び田原市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第61号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市職員の給与に関する条例及び田原市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第61号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-28",
+   "level": "normal",
+   "summary": "「田原市市税条例の一部を改正する条例について」（議案第62号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市市税条例の一部を改正する条例について」（議案第62号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-29",
+   "level": "normal",
+   "summary": "「田原市市営住宅の設置及び管理に関する条例の一部を改正する条例について」（議案第63号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市市営住宅の設置及び管理に関する条例の一部を改正する条例について」（議案第63号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-30",
+   "level": "normal",
+   "summary": "「田原市市民館の設置及び管理に関する条例の一部を改正する条例について」（議案第64号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市市民館の設置及び管理に関する条例の一部を改正する条例について」（議案第64号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-31",
+   "level": "normal",
+   "summary": "「田原市産業会館の指定管理者の指定について」（議案第65号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市産業会館の指定管理者の指定について」（議案第65号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-32",
+   "level": "normal",
+   "summary": "「屋内運動場等空調設備整備工事 田原中学校（週休2日）請負契約について」（議案第66号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「屋内運動場等空調設備整備工事 田原中学校（週休2日）請負契約について」（議案第66号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-33",
+   "level": "normal",
+   "summary": "「校舎棟等解体工事 旧泉中学校（週休2日）請負契約の変更について」（議案第67号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「校舎棟等解体工事 旧泉中学校（週休2日）請負契約の変更について」（議案第67号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-34",
+   "level": "normal",
+   "summary": "「水槽車購入契約について」（議案第68号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「水槽車購入契約について」（議案第68号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-35",
+   "level": "normal",
+   "summary": "「小型動力ポンプ付積載車（B2級）購入契約について」（議案第69号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「小型動力ポンプ付積載車（B2級）購入契約について」（議案第69号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-36",
+   "level": "normal",
+   "summary": "「令和8年度田原市一般会計補正予算（第1号）」（議案第70号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和8年度田原市一般会計補正予算（第1号）」（議案第70号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-37",
+   "level": "normal",
+   "summary": "「空調設備改修工事 田原文化ホール（週休2日）請負契約について」（議案第71号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「空調設備改修工事 田原文化ホール（週休2日）請負契約について」（議案第71号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-38",
+   "level": "normal",
+   "summary": "「施設整備工事 田原市多世代交流施設（市民プール等）（週休2日）請負契約について」（議案第72号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「施設整備工事 田原市多世代交流施設（市民プール等）（週休2日）請負契約について」（議案第72号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-39",
+   "level": "normal",
+   "summary": "「令和7年度田原市一般会計継続費の逓次繰越しについて」（報告第7号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「令和7年度田原市一般会計継続費の逓次繰越しについて」（報告第7号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-40",
+   "level": "normal",
+   "summary": "「令和7年度田原市一般会計繰越明許費について」（報告第8号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「令和7年度田原市一般会計繰越明許費について」（報告第8号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-41",
+   "level": "normal",
+   "summary": "「令和7年度田原市水道事業会計予算繰越しについて」（報告第9号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「令和7年度田原市水道事業会計予算繰越しについて」（報告第9号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-42",
+   "level": "normal",
+   "summary": "「童浦小学校校舎長寿命化改修工事（週休2日）請負契約の変更について」（報告第10号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「童浦小学校校舎長寿命化改修工事（週休2日）請負契約の変更について」（報告第10号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-43",
+   "level": "normal",
+   "summary": "「童浦小学校校舎長寿命化改修工事に伴う機械設備工事（週休2日）請負契約の変更について」（報告第11号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「童浦小学校校舎長寿命化改修工事に伴う機械設備工事（週休2日）請負契約の変更について」（報告第11号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-44",
+   "level": "normal",
+   "summary": "「童浦小学校校舎長寿命化改修工事に伴う電気設備工事（週休2日）請負契約の変更について」（報告第12号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「童浦小学校校舎長寿命化改修工事に伴う電気設備工事（週休2日）請負契約の変更について」（報告第12号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-45",
+   "level": "normal",
+   "summary": "「損害賠償の額の決定について」（報告第13号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「損害賠償の額の決定について」（報告第13号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-46",
+   "level": "normal",
+   "summary": "「損害賠償の額の決定及び和解について」（報告第14号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「損害賠償の額の決定及び和解について」（報告第14号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-47",
+   "level": "normal",
+   "summary": "「田原市土地開発公社の経営状況について」（報告第15号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「田原市土地開発公社の経営状況について」（報告第15号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-48",
+   "level": "normal",
+   "summary": "「株式会社グリーンエナジーたはらの経営状況について」（報告第16号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「株式会社グリーンエナジーたはらの経営状況について」（報告第16号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-49",
+   "level": "normal",
+   "summary": "「株式会社あつまるタウン田原の経営状況について」（報告第17号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「株式会社あつまるタウン田原の経営状況について」（報告第17号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-50",
+   "level": "normal",
+   "summary": "「公益財団法人崋山会の経営状況について」（報告第18号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「公益財団法人崋山会の経営状況について」（報告第18号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-51",
+   "level": "normal",
+   "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第1号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第1号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-52",
+   "level": "normal",
+   "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第2号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第2号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-53",
+   "level": "normal",
+   "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第3号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第3号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-54",
+   "level": "normal",
+   "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第4号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第4号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-55",
+   "level": "normal",
+   "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第5号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第5号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-56",
+   "level": "normal",
+   "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第6号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第6号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-57",
+   "level": "normal",
+   "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第7号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第7号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-58",
+   "level": "normal",
+   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第8号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第8号）は、不採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei2-59",
+   "level": "normal",
+   "summary": "「小川貴夫議員に対する問責決議」（決議案第1号）は、原案可決（賛成多数、賛成11・反対4）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「小川貴夫議員に対する問責決議」（決議案第1号）は、原案可決（賛成多数、賛成11・反対4）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_080629_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-01",
+   "level": "normal",
+   "summary": "「教育委員会委員の任命について」（議案第73号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「教育委員会委員の任命について」（議案第73号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-02",
+   "level": "normal",
+   "summary": "「田原市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例について」（議案第74号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例について」（議案第74号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-03",
+   "level": "normal",
+   "summary": "「田原市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第75号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第75号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-04",
+   "level": "normal",
+   "summary": "「田原市火災予防条例の一部を改正する条例について」（議案第76号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市火災予防条例の一部を改正する条例について」（議案第76号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-05",
+   "level": "normal",
+   "summary": "「多目的ホール建設工事 田原南部市民館（週休2日）請負契約について」（議案第77号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「多目的ホール建設工事 田原南部市民館（週休2日）請負契約について」（議案第77号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-06",
+   "level": "normal",
+   "summary": "「多目的ホール建設工事 和地市民館（週休2日）請負契約について」（議案第78号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「多目的ホール建設工事 和地市民館（週休2日）請負契約について」（議案第78号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-07",
+   "level": "normal",
+   "summary": "「新たに土地が生じたことの確認について」（議案第79号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「新たに土地が生じたことの確認について」（議案第79号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-08",
+   "level": "normal",
+   "summary": "「公有水面の埋立てに伴う字の区域の変更について」（議案第80号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「公有水面の埋立てに伴う字の区域の変更について」（議案第80号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-09",
+   "level": "normal",
+   "summary": "「令和8年度田原市一般会計補正予算（第2号）」（議案第81号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和8年度田原市一般会計補正予算（第2号）」（議案第81号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-10",
+   "level": "normal",
+   "summary": "「令和7年度田原市一般会計歳入歳出決算認定について」（議案第82号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和7年度田原市一般会計歳入歳出決算認定について」（議案第82号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-11",
+   "level": "normal",
+   "summary": "「令和7年度田原市国民健康保険特別会計歳入歳出決算認定について」（議案第83号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和7年度田原市国民健康保険特別会計歳入歳出決算認定について」（議案第83号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-12",
+   "level": "normal",
+   "summary": "「令和7年度田原市後期高齢者医療特別会計歳入歳出決算認定について」（議案第84号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和7年度田原市後期高齢者医療特別会計歳入歳出決算認定について」（議案第84号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-13",
+   "level": "normal",
+   "summary": "「令和7年度田原市水道事業会計利益の処分及び決算認定について」（議案第85号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和7年度田原市水道事業会計利益の処分及び決算認定について」（議案第85号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-14",
+   "level": "normal",
+   "summary": "「令和7年度田原市下水道事業会計決算認定について」（議案第86号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和7年度田原市下水道事業会計決算認定について」（議案第86号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-15",
+   "level": "normal",
+   "summary": "「令和8年度田原市一般会計補正予算（第3号）」（議案第87号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和8年度田原市一般会計補正予算（第3号）」（議案第87号）は、原案のとおり同意・可決・認定（個別の区分は公式結果PDFが取得できず未確認）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-16",
+   "level": "normal",
+   "summary": "「令和7年度田原市一般会計継続費の精算について」（報告第19号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「令和7年度田原市一般会計継続費の精算について」（報告第19号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-17",
+   "level": "normal",
+   "summary": "「地方公共団体の財政の健全化に関する法律に基づく健全化判断比率について」（報告第20号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「地方公共団体の財政の健全化に関する法律に基づく健全化判断比率について」（報告第20号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-18",
+   "level": "normal",
+   "summary": "「地方公共団体の財政の健全化に関する法律に基づく資金不足比率について」（報告第21号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「地方公共団体の財政の健全化に関する法律に基づく資金不足比率について」（報告第21号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-19",
+   "level": "normal",
+   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第10号）は、採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第10号）は、採択となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/3/index.html"
+  },
+  {
+   "bill_id": "tahara-r8-teirei3-20",
+   "level": "normal",
+   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、可決（賛否が分かれた議案なし）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、可決（賛否が分かれた議案なし）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/douzo/4/pdf/104/gikai104_Part2.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-01",
+   "level": "normal",
+   "summary": "「人権擁護委員候補者の推薦について」（議案第88号）は、異議ない（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」（議案第88号）は、異議ない（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-02",
+   "level": "normal",
+   "summary": "「人権擁護委員候補者の推薦について」（議案第89号）は、異議ない（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」（議案第89号）は、異議ない（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-03",
+   "level": "normal",
+   "summary": "「農業委員会委員の任命について」（議案第90号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「農業委員会委員の任命について」（議案第90号）は、同意（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-04",
+   "level": "normal",
+   "summary": "「田原市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第91号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第91号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-05",
+   "level": "normal",
+   "summary": "「田原市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第92号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第92号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-06",
+   "level": "normal",
+   "summary": "「田原市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第93号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第93号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-07",
+   "level": "normal",
+   "summary": "「田原市教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第94号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第94号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-08",
+   "level": "normal",
+   "summary": "「田原市職員の給与に関する条例の一部を改正する条例について」（議案第95号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市職員の給与に関する条例の一部を改正する条例について」（議案第95号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-09",
+   "level": "normal",
+   "summary": "「田原市市民館の設置及び管理に関する条例の一部を改正する条例について」（議案第96号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市市民館の設置及び管理に関する条例の一部を改正する条例について」（議案第96号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-10",
+   "level": "normal",
+   "summary": "「田原市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第97号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第97号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-11",
+   "level": "normal",
+   "summary": "「田原市家庭的保育事業等の設備及び運営に関する基準を定める条例及び田原市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例について」（議案第98号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市家庭的保育事業等の設備及び運営に関する基準を定める条例及び田原市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例について」（議案第98号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-12",
+   "level": "normal",
+   "summary": "「田原市乳児等通園支援事業の設備及び運営に関する基準を定める条例及び田原市特定乳児等通園支援事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第99号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市乳児等通園支援事業の設備及び運営に関する基準を定める条例及び田原市特定乳児等通園支援事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第99号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-13",
+   "level": "normal",
+   "summary": "「田原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第100号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第100号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-14",
+   "level": "normal",
+   "summary": "「田原市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例及び田原市廃棄物の処理及び再利用に関する条例の一部を改正する条例について」（議案第101号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例及び田原市廃棄物の処理及び再利用に関する条例の一部を改正する条例について」（議案第101号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-15",
+   "level": "normal",
+   "summary": "「田原市消防団条例の一部を改正する条例について」（議案第102号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市消防団条例の一部を改正する条例について」（議案第102号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-16",
+   "level": "normal",
+   "summary": "「財産の取得について（追認）」（議案第103号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「財産の取得について（追認）」（議案第103号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-17",
+   "level": "normal",
+   "summary": "「令和8年度田原市一般会計補正予算（第4号）」（議案第104号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和8年度田原市一般会計補正予算（第4号）」（議案第104号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-18",
+   "level": "normal",
+   "summary": "「令和8年度田原市後期高齢者医療特別会計補正予算（第1号）」（議案第105号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和8年度田原市後期高齢者医療特別会計補正予算（第1号）」（議案第105号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-19",
+   "level": "normal",
+   "summary": "「令和8年度田原市水道事業会計補正予算（第1号）」（議案第106号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和8年度田原市水道事業会計補正予算（第1号）」（議案第106号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-20",
+   "level": "normal",
+   "summary": "「令和8年度田原市下水道事業会計補正予算（第1号）」（議案第107号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「令和8年度田原市下水道事業会計補正予算（第1号）」（議案第107号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-21",
+   "level": "normal",
+   "summary": "「田原市総合体育館空調設備（アリーナ、ロビー）賃貸借契約について」（議案第108号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市総合体育館空調設備（アリーナ、ロビー）賃貸借契約について」（議案第108号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-22",
+   "level": "normal",
+   "summary": "「田原市コミュニティバス車両購入契約について」（議案第109号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市コミュニティバス車両購入契約について」（議案第109号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-23",
+   "level": "normal",
+   "summary": "「田原市公共施設LED照明賃貸借（その1）契約について」（議案第110号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市公共施設LED照明賃貸借（その1）契約について」（議案第110号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-24",
+   "level": "normal",
+   "summary": "「校舎棟等解体工事 旧泉中学校（週休2日）請負契約の変更について」（報告第22号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「校舎棟等解体工事 旧泉中学校（週休2日）請負契約の変更について」（報告第22号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-25",
+   "level": "normal",
+   "summary": "「野田市民館建設工事（週休2日）請負契約の変更について」（報告第23号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「野田市民館建設工事（週休2日）請負契約の変更について」（報告第23号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-26",
+   "level": "normal",
+   "summary": "「損害賠償の額の決定及び和解について」（報告第24号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "body": "「損害賠償の額の決定及び和解について」（報告第24号）は報告案件で、議決はありません。公式資料（田原市議会公式サイトの会議の結果）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-27",
+   "level": "normal",
+   "summary": "「田原市議会の個人情報の保護に関する条例の一部を改正する条例について」（議発第1号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市議会の個人情報の保護に関する条例の一部を改正する条例について」（議発第1号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  },
+  {
+   "bill_id": "tahara-r8-teirei4-28",
+   "level": "normal",
+   "summary": "「田原市議会会議規則の一部を改正する規則について」（議発第2号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "body": "「田原市議会会議規則の一部を改正する規則について」（議発第2号）は、原案可決（全会一致）となりました。公式資料（田原市議会公式サイトの会議の結果・議会だより）に基づきます。",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/2/pdf/R08_081217_kekka.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "辻史子",
+   "faction": "公明党田原市議団",
+   "topics": [
+    "5歳児健康診査について",
+    "妊産婦・乳幼児の専用避難所について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "真野尚功",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "空き家対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "古川幸宏",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "観光施策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "内藤喜久枝",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "地域包括ケアシステムの更なる推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "内藤浩",
+   "faction": "新政田原自民クラブ",
+   "topics": [
+    "異常渇水を踏まえての上水道の今後の取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "中野哲伸",
+   "faction": "空のひばり会",
+   "topics": [
+    "生命や安全を守るための防災情報について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "山上勝由",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "農業の持続的な発展について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "中村健太郎",
+   "faction": "国民民主党田原市議団",
+   "topics": [
+    "自治体DX推進について",
+    "地域経済の担い手創出について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "鈴木和基",
+   "faction": "新政田原自民クラブ",
+   "topics": [
+    "新たな防災気象情報について",
+    "消防吏員の充足について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "小川貴夫",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "結婚支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "小川金一",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "今後の給食センターの在り方と食育推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-teirei2",
+   "member_name": "岡本重明",
+   "faction": "青嵐会",
+   "topics": [
+    "市の特性を活かしたまちづくりについて",
+    "人口減少・少子高齢化を踏まえたまちづくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_2_ippansitumon.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "小川貴夫",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "委員会代表質問（文教厚生委員長）: 上下水道の持続可能な事業運営について",
+    "ひきこもり支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "岡本重明",
+   "faction": "青嵐会",
+   "topics": [
+    "委員会代表質問（総務産業委員長）: 地域特性を活かしたまちづくり"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "真野尚功",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "地域社会における学校の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "古川幸宏",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "渥美半島の防災力強化等に向けた一般道整備について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "辻史子",
+   "faction": "公明党田原市議団",
+   "topics": [
+    "「手話リンク」について",
+    "頼れる身寄りがいない高齢者等への支援について",
+    "高齢者の肺炎球菌感染症予防接種の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "内藤喜久枝",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "市民の命を守る熱中症対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "中村健太郎",
+   "faction": "国民民主党田原市議団",
+   "topics": [
+    "将来を見据えた地域環境づくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "小川金一",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "情報化推進による行政・産業基盤の強化について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-teirei3",
+   "member_name": "中神靖典",
+   "faction": "田原自民クラブ",
+   "topics": [
+    "これまでの市政運営の総括と今後の進退について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_3_ippansitumon-3.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "真野尚功",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "飼い主のいない猫問題の解決に向けた取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "辻史子",
+   "faction": "公明党田原市議団",
+   "topics": [
+    "防災力の向上について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "鈴木和基",
+   "faction": "田原自民クラブ",
+   "topics": [
+    "令和9年度予算編成方針について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "山上勝由",
+   "faction": "進政会",
+   "topics": [
+    "農業を通じた子どもたちの学びと未来を切り拓く力の育成について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "内藤浩",
+   "faction": "田原自民クラブ",
+   "topics": [
+    "地球温暖化による異常気象を踏まえた防災対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "古川幸宏",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "地域の農地を守る保安林の保全と維持管理について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "中野哲伸",
+   "faction": "田原自民クラブ",
+   "topics": [
+    "ふるさと納税制度について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "中村健太郎",
+   "faction": "国民民主党田原市議団",
+   "topics": [
+    "市民の政治参画の促進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "小川金一",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "個人情報の管理と情報セキュリティについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "内藤喜久枝",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "令和9年度予算編成方針について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "小川貴夫",
+   "faction": "自由民主党田原市議団",
+   "topics": [
+    "人口増加施策について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-teirei4",
+   "member_name": "岡本重明",
+   "faction": "青嵐会",
+   "topics": [
+    "国の施策によって増加する外国人への対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/katsudou/nittei/kaikiyotei/08_4_ippansitumon2.pdf",
+   "sort_order": 12
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "小川金一",
+   "role": null,
+   "faction": "自由民主党田原市議団",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "内藤浩",
+   "role": null,
+   "faction": "田原自民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "村上誠",
+   "role": null,
+   "faction": "田原自民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "辻史子",
+   "role": null,
+   "faction": "公明党田原市議団",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "柳元浩幸",
+   "role": null,
+   "faction": "市民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "山上勝由",
+   "role": null,
+   "faction": "進政会",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "真野尚功",
+   "role": null,
+   "faction": "自由民主党田原市議団",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "古川美栄",
+   "role": "副議長",
+   "faction": "田原自民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "中神靖典",
+   "role": null,
+   "faction": "田原自民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "鈴木和基",
+   "role": null,
+   "faction": "田原自民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "小川貴夫",
+   "role": null,
+   "faction": "自由民主党田原市議団",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "中村健太郎",
+   "role": null,
+   "faction": "国民民主党田原市議団",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "岡本重明",
+   "role": null,
+   "faction": "青嵐会",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "古川幸宏",
+   "role": null,
+   "faction": "自由民主党田原市議団",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "中野哲伸",
+   "role": null,
+   "faction": "田原自民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 16,
+   "name": "平松昭徳",
+   "role": null,
+   "faction": "市民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 17,
+   "name": "内藤喜久枝",
+   "role": null,
+   "faction": "自由民主党田原市議団",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  },
+  {
+   "seat_number": 18,
+   "name": "岡本禎稔",
+   "role": "議長",
+   "faction": "田原自民クラブ",
+   "source_url": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+  }
+ ]
 }
