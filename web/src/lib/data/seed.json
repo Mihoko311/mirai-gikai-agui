@@ -2,1683 +2,1566 @@
  "sessions": [
   {
    "id": "r8-june",
-   "name": "令和8年6月定例会",
+   "name": "令和8年第2回定例会（6月）",
    "kind": "定例会",
-   "starts_on": "2026-06-03",
-   "ends_on": "2026-06-19",
+   "starts_on": "2026-06-02",
+   "ends_on": "2026-06-23",
    "status": "held",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/8-2-teireikai.html",
    "sort_order": 1,
-   "summary": "2026年6月3日に開会し17日間の会期で、議案等22件を審議しました。一般質問は7人が行いました。"
+   "summary": "2026年6月2日に開会し22日間の会期で、議案等29件を審議しました。一般質問は9人が行いました。議案第29号・第34号は賛成多数で可決しました。"
   },
   {
-   "id": "r8-july13",
-   "name": "令和8年7月臨時会（7月13日）",
-   "kind": "臨時会",
-   "starts_on": "2026-07-13",
-   "ends_on": "2026-07-13",
-   "status": "held",
-   "source_url": "https://www.town.oharu.aichi.jp/6024.htm",
-   "sort_order": 2,
-   "summary": "2026年7月13日に開催され、令和8年度大治町一般会計補正予算（第3号）1件が可決されました。"
-  },
-  {
-   "id": "r8-july28",
-   "name": "令和8年7月臨時会（7月28日）",
-   "kind": "臨時会",
-   "starts_on": "2026-07-28",
-   "ends_on": "2026-07-28",
-   "status": "held",
-   "source_url": "https://www.town.oharu.aichi.jp/6032.htm",
-   "sort_order": 3,
-   "summary": "2026年7月28日に開催され、令和8年度大治町一般会計補正予算（第4号）と町長に対する辞職勧告決議の2件が可決されました。"
-  },
-  {
-   "id": "r8-august",
-   "name": "令和8年8月臨時会（8月10日）",
-   "kind": "臨時会",
-   "starts_on": "2026-08-10",
-   "ends_on": "2026-08-10",
-   "status": "held",
-   "source_url": "https://www.town.oharu.aichi.jp/6046.htm",
-   "sort_order": 4,
-   "summary": "2026年8月10日に開催され、町長の法定期日前の退職期日に関する同意が同意されました。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年9月定例会",
+   "id": "r8-sept",
+   "name": "令和8年第3回定例会（9月）",
    "kind": "定例会",
-   "starts_on": "2026-09-07",
-   "ends_on": "2026-09-16",
+   "starts_on": "2026-09-02",
+   "ends_on": "2026-09-25",
    "status": "held",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "sort_order": 5,
-   "summary": "2026年9月7日に開会し10日間の会期で、令和7年度決算認定を含む議案等23件を審議しました。一般質問は9人が行いました。"
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/8-3-teireikai.html",
+   "sort_order": 2,
+   "summary": "2026年9月2日に開会し24日間の会期で、議案等27件を審議しました。一般質問は10人が行いました。令和7年度決算認定8件はすべて認定され、うち5件は賛成多数でした。"
   },
   {
-   "id": "r8-december",
-   "name": "令和8年12月定例会",
+   "id": "r8-dec",
+   "name": "令和8年第4回定例会（12月）",
    "kind": "定例会",
    "starts_on": "2026-12-02",
    "ends_on": "2026-12-18",
    "status": "held",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "sort_order": 6,
-   "summary": "2026年12月2日に開会し、議案等18件がすべて可決されました。一般質問は8人が行い、答弁要旨は未公表です。"
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/8-4-teireikai.html",
+   "sort_order": 3,
+   "summary": "2026年12月2日に開会し12月18日に閉会しました。一般質問は8人が行いました。全議案・議決結果一覧は公式サイトで未公表で、議案第64号以外の議案や請願・陳情・意見書・発議の有無は未公表のため不明です。公式に確認できた補正予算4件（議案第64〜67号、12月2日提出・12月18日可決）のみ収録しています（収録済み件数）。"
   },
   {
    "id": "r9-march",
-   "name": "令和9年3月議会",
+   "name": "令和9年第1回定例会（3月）",
    "kind": "定例会",
-   "starts_on": "2027-03-03",
+   "starts_on": "2027-03-02",
    "ends_on": "2027-03-18",
    "status": "scheduled",
-   "source_url": "https://www.town.oharu.aichi.jp/2658.htm",
-   "sort_order": 7,
-   "summary": "2027年3月3日開会予定の日程案が公表されています。議案・一般質問者は未公表です。"
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/9-1-teireikai.html",
+   "sort_order": 4,
+   "summary": "2027年3月2日開会、3月18日閉会の予定です。議案・質問者は公式サイトで未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "oharu-r8-june-01",
+   "id": "kanie-r8-june-01",
    "session_id": "r8-june",
-   "number_label": "議案第21号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて（町税条例の一部改正）",
-   "result": "承認",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
+   "number_label": "同意第2号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "oharu-r8-june-02",
+   "id": "kanie-r8-june-02",
    "session_id": "r8-june",
-   "number_label": "議案第22号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて（国民健康保険税条例の一部改正）",
-   "result": "承認",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
+   "number_label": "同意第3号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "oharu-r8-june-03",
+   "id": "kanie-r8-june-03",
    "session_id": "r8-june",
-   "number_label": "議案第23号",
-   "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
+   "number_label": "同意第4号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "oharu-r8-june-04",
+   "id": "kanie-r8-june-04",
    "session_id": "r8-june",
-   "number_label": "議案第24号",
-   "kind": "議案",
-   "title": "教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
+   "number_label": "同意第5号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "oharu-r8-june-05",
+   "id": "kanie-r8-june-05",
    "session_id": "r8-june",
-   "number_label": "議案第25号",
-   "kind": "議案",
-   "title": "大治町職員の給与に関する条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
+   "number_label": "同意第6号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "oharu-r8-june-06",
+   "id": "kanie-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "同意第7号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kanie-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "同意第8号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kanie-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "同意第9号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kanie-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "同意第10号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kanie-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "同意第11号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kanie-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "同意第12号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kanie-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "同意第13号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kanie-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "承認第2号",
+   "kind": "承認",
+   "title": "蟹江町税条例の一部を改正する条例の専決処分の承認を求めることについて",
+   "result": "承認",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kanie-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "報告第1号",
+   "kind": "報告",
+   "title": "令和7年度蟹江町一般会計繰越明許費繰越計算書について",
+   "result": "報告済（議決なし）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "kanie-r8-june-15",
    "session_id": "r8-june",
    "number_label": "議案第26号",
    "kind": "議案",
-   "title": "大治町税条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 6
+   "title": "蟹江町職員の特殊勤務手当に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
   },
   {
-   "id": "oharu-r8-june-07",
+   "id": "kanie-r8-june-16",
    "session_id": "r8-june",
    "number_label": "議案第27号",
    "kind": "議案",
-   "title": "大治町介護保険条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 7
+   "title": "蟹江町税条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
   },
   {
-   "id": "oharu-r8-june-08",
+   "id": "kanie-r8-june-17",
    "session_id": "r8-june",
    "number_label": "議案第28号",
    "kind": "議案",
-   "title": "大治町道路線の廃止について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 8
+   "title": "蟹江町都市計画税条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
   },
   {
-   "id": "oharu-r8-june-09",
+   "id": "kanie-r8-june-18",
    "session_id": "r8-june",
    "number_label": "議案第29号",
    "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "oharu-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "同意議案第1号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（前田 幹雄氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "oharu-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "同意議案第2号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（服部 峰治氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "oharu-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "同意議案第3号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（吉田 篤義氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "oharu-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "同意議案第4号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（立松 稔氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "oharu-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "同意議案第5号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（安井 義徳氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "oharu-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "同意議案第6号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（山田 京子氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "oharu-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "同意議案第7号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（安井 公明氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "oharu-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "同意議案第8号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（成田 照幸氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "oharu-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "同意議案第9号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（若山 善之氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
+   "title": "蟹江町国民健康保険税条例の一部改正について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 18
   },
   {
-   "id": "oharu-r8-june-19",
+   "id": "kanie-r8-june-19",
    "session_id": "r8-june",
-   "number_label": "同意議案第10号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（鈴木 夕子氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "oharu-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "同意議案第11号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（浅井 博氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 20
-  },
-  {
-   "id": "oharu-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "同意議案第12号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について（丹羽 眞弓氏）",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "oharu-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "発議第1号",
-   "kind": "発議",
-   "title": "日本政府に核兵器禁止条約の参加・調印・批准を求める意見書の提出について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "oharu-r8-july13-01",
-   "session_id": "r8-july13",
    "number_label": "議案第30号",
    "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6024.htm",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "oharu-r8-july28-01",
-   "session_id": "r8-july28",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第4号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6032.htm",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "oharu-r8-july28-02",
-   "session_id": "r8-july28",
-   "number_label": "発議第2号",
-   "kind": "発議",
-   "title": "大治町長鈴木康友君に対する辞職勧告決議",
-   "result": "可決（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6032.htm",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "oharu-r8-august-01",
-   "session_id": "r8-august",
-   "number_label": "付議事件",
-   "kind": "同意",
-   "title": "大治町長の法定期日前の退職期日に関する同意について",
-   "result": "同意",
-   "source_url": "https://www.town.oharu.aichi.jp/6046.htm",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "oharu-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて",
-   "result": "承認",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "oharu-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "令和7年度大治町一般会計歳入歳出決算の認定について",
-   "result": "認定（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "oharu-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "令和7年度大治町国民健康保険特別会計歳入歳出決算の認定について",
-   "result": "認定（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "oharu-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "令和7年度大治町土地取得特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "oharu-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "令和7年度大治町介護保険特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "oharu-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和7年度大治町後期高齢者医療特別会計歳入歳出決算の認定について",
-   "result": "認定（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "oharu-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和7年度大治町下水道事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "oharu-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第6号）",
-   "result": "可決（反対2）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "oharu-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "令和8年度大治町国民健康保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "oharu-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "令和8年度大治町介護保険特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "oharu-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "令和8年度大治町介護保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "oharu-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "令和8年度大治町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "oharu-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "令和8年度大治町下水道事業会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "oharu-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "大治町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-   "result": "可決（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "oharu-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "大治町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について",
-   "result": "可決（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "oharu-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "大治町乳児等通園支援事業の設備及び運営に関する基準を定める条例の全部改正について",
-   "result": "可決（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "oharu-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "大治町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について",
-   "result": "可決（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "oharu-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "大治町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "oharu-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "大治町球技場等設置条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
+   "title": "蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 19
   },
   {
-   "id": "oharu-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議案第51号",
+   "id": "kanie-r8-june-20",
+   "session_id": "r8-june",
+   "number_label": "議案第31号",
    "kind": "議案",
-   "title": "大治町消防団員等公務災害補償条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
+   "title": "蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 20
   },
   {
-   "id": "oharu-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議案第52号",
+   "id": "kanie-r8-june-21",
+   "session_id": "r8-june",
+   "number_label": "議案第32号",
    "kind": "議案",
-   "title": "大治町長の給与の特例に関する条例を廃止する条例について",
-   "result": "可決（反対1）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
+   "title": "蟹江町介護保険条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 21
   },
   {
-   "id": "oharu-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "同意議案第13号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について（礒野 道則 氏）",
-   "result": "同意（反対2）",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
+   "id": "kanie-r8-june-22",
+   "session_id": "r8-june",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "蟹江町下水道事業の設置等に関する条例及び蟹江町水道事業の設置等に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 22
   },
   {
-   "id": "oharu-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "発議第3号",
-   "kind": "発議",
-   "title": "義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm",
-   "source_is_pdf": false,
+   "id": "kanie-r8-june-23",
+   "session_id": "r8-june",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "蟹江町水道事業給水条例の一部改正について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
    "sort_order": 23
   },
   {
-   "id": "oharu-r8-december-01",
-   "session_id": "r8-december",
+   "id": "kanie-r8-june-24",
+   "session_id": "r8-june",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "マイクロバス購入契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "kanie-r8-june-25",
+   "session_id": "r8-june",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "蟹江保育所改修工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "kanie-r8-june-26",
+   "session_id": "r8-june",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町一般会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "kanie-r8-june-27",
+   "session_id": "r8-june",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町介護保険管理特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "kanie-r8-june-28",
+   "session_id": "r8-june",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "蟹江町消防団員等公務災害補償条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "kanie-r8-june-29",
+   "session_id": "r8-june",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町一般会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "kanie-r8-sept-01",
+   "session_id": "r8-sept",
+   "number_label": "報告（議員派遣）",
+   "kind": "報告",
+   "title": "蟹江町議会議員派遣について（報告）",
+   "result": "報告済（議決なし）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kanie-r8-sept-02",
+   "session_id": "r8-sept",
+   "number_label": "同意第14号",
+   "kind": "同意",
+   "title": "蟹江町農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kanie-r8-sept-03",
+   "session_id": "r8-sept",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "損害賠償の額の決定及び和解に関する専決処分の報告について",
+   "result": "報告済（議決なし）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kanie-r8-sept-04",
+   "session_id": "r8-sept",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "表彰について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kanie-r8-sept-05",
+   "session_id": "r8-sept",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kanie-r8-sept-06",
+   "session_id": "r8-sept",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kanie-r8-sept-07",
+   "session_id": "r8-sept",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "蟹江町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kanie-r8-sept-08",
+   "session_id": "r8-sept",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "蟹江町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kanie-r8-sept-09",
+   "session_id": "r8-sept",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "蟹江町廃棄物の処理及び清掃に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kanie-r8-sept-10",
+   "session_id": "r8-sept",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "蟹江町空き缶等ごみ散乱防止条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kanie-r8-sept-11",
+   "session_id": "r8-sept",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "小型動力ポンプ付積載車購入契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kanie-r8-sept-12",
+   "session_id": "r8-sept",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "公の施設の区域外設置について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kanie-r8-sept-13",
+   "session_id": "r8-sept",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町一般会計補正予算（第4号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kanie-r8-sept-14",
+   "session_id": "r8-sept",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町国民健康保険事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "kanie-r8-sept-15",
+   "session_id": "r8-sept",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町介護保険管理特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "kanie-r8-sept-16",
+   "session_id": "r8-sept",
    "number_label": "議案第53号",
    "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第7号）",
+   "title": "令和8年度蟹江町コミュニティ・プラント事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "kanie-r8-sept-17",
+   "session_id": "r8-sept",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "kanie-r8-sept-18",
+   "session_id": "r8-sept",
+   "number_label": "認定第1号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町一般会計歳入歳出決算認定について",
+   "result": "認定（賛成多数）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "kanie-r8-sept-19",
+   "session_id": "r8-sept",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町国民健康保険事業特別会計歳入歳出決算認定について",
+   "result": "認定（賛成多数）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "kanie-r8-sept-20",
+   "session_id": "r8-sept",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町土地取得特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "kanie-r8-sept-21",
+   "session_id": "r8-sept",
+   "number_label": "認定第4号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町介護保険管理特別会計歳入歳出決算認定について",
+   "result": "認定（賛成多数）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "kanie-r8-sept-22",
+   "session_id": "r8-sept",
+   "number_label": "認定第5号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町コミュニティ・プラント事業特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "kanie-r8-sept-23",
+   "session_id": "r8-sept",
+   "number_label": "認定第6号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町後期高齢者医療保険事業特別会計歳入歳出決算認定について",
+   "result": "認定（賛成多数）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "kanie-r8-sept-24",
+   "session_id": "r8-sept",
+   "number_label": "認定第7号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町水道事業会計の利益処分及び決算認定について",
+   "result": "原案可決及び認定（賛成多数）",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "kanie-r8-sept-25",
+   "session_id": "r8-sept",
+   "number_label": "認定第8号",
+   "kind": "認定",
+   "title": "令和7年度蟹江町下水道事業会計の利益処分及び決算認定について",
+   "result": "原案可決及び認定",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "kanie-r8-sept-26",
+   "session_id": "r8-sept",
+   "number_label": "発議第1号",
+   "kind": "発議",
+   "title": "義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "kanie-r8-sept-27",
+   "session_id": "r8-sept",
+   "number_label": "発議第2号",
+   "kind": "発議",
+   "title": "非核三原則の堅持を求める意見書の提出について",
+   "result": "原案可決",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "kanie-r8-dec-01",
+   "session_id": "r8-dec",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "令和8年度蟹江町一般会計補正予算（第5号）",
    "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
    "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "oharu-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議案第54号",
+   "id": "kanie-r8-dec-02",
+   "session_id": "r8-dec",
+   "number_label": "議案第65号",
    "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第8号）",
+   "title": "令和8年度蟹江町国民健康保険事業特別会計補正予算（第2号）",
    "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
    "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "oharu-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議案第55号",
+   "id": "kanie-r8-dec-03",
+   "session_id": "r8-dec",
+   "number_label": "議案第66号",
    "kind": "議案",
-   "title": "令和8年度大治町土地取得特別会計補正予算（第1号）",
+   "title": "令和8年度蟹江町介護保険管理特別会計補正予算（第3号）",
    "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
    "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "oharu-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "令和8年度大治町介護保険特別会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "oharu-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "大治町立公園条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "oharu-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "大治町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "oharu-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "大治町使用料及び手数料条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "oharu-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "大治町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "oharu-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "大治町下水道条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "oharu-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "oharu-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "令和8年度大治町一般会計補正予算（第9号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "oharu-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "令和8年度大治町国民健康保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "oharu-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "令和8年度大治町下水道事業会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "oharu-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "大治町特別職の職員で常勤のものの給与及び旅費に関する条例及び教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "oharu-r8-december-15",
-   "session_id": "r8-december",
+   "id": "kanie-r8-dec-04",
+   "session_id": "r8-dec",
    "number_label": "議案第67号",
    "kind": "議案",
-   "title": "大治町職員の給与に関する条例の一部を改正する条例について",
+   "title": "令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第2号）",
    "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
    "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "oharu-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議案第68号",
-   "kind": "議案",
-   "title": "大治町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "oharu-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "発委1号",
-   "kind": "発委",
-   "title": "大治町議会の個人情報の保護に関する条例の一部を改正する条例について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "oharu-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "発議第4号",
-   "kind": "発議",
-   "title": "非核三原則の堅持を求める意見書の提出について",
-   "result": "可決",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm",
-   "source_is_pdf": false,
-   "sort_order": 18
+   "sort_order": 4
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "oharu-r8-june-01",
+   "bill_id": "kanie-r8-june-01",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（町税条例の一部改正）」（議案第21号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（町税条例の一部改正）」（議案第21号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第2号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第2号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-02",
+   "bill_id": "kanie-r8-june-02",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（国民健康保険税条例の一部改正）」（議案第22号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（国民健康保険税条例の一部改正）」（議案第22号）は、令和8年6月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第3号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第3号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-03",
+   "bill_id": "kanie-r8-june-03",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第1号）」（議案第23号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第1号）」（議案第23号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-04",
+   "bill_id": "kanie-r8-june-04",
    "level": "normal",
-   "summary": "「教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第24号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第24号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-05",
+   "bill_id": "kanie-r8-june-05",
    "level": "normal",
-   "summary": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第25号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第25号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-06",
+   "bill_id": "kanie-r8-june-06",
    "level": "normal",
-   "summary": "「大治町税条例の一部を改正する条例について」（議案第26号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町税条例の一部を改正する条例について」（議案第26号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-07",
+   "bill_id": "kanie-r8-june-07",
    "level": "normal",
-   "summary": "「大治町介護保険条例の一部を改正する条例について」（議案第27号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町介護保険条例の一部を改正する条例について」（議案第27号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-08",
+   "bill_id": "kanie-r8-june-08",
    "level": "normal",
-   "summary": "「大治町道路線の廃止について」（議案第28号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町道路線の廃止について」（議案第28号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-09",
+   "bill_id": "kanie-r8-june-09",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第2号）」（議案第29号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第2号）」（議案第29号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-10",
+   "bill_id": "kanie-r8-june-10",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（前田 幹雄氏）」（同意議案第1号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（前田 幹雄氏）」（同意議案第1号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-11",
+   "bill_id": "kanie-r8-june-11",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（服部 峰治氏）」（同意議案第2号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（服部 峰治氏）」（同意議案第2号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第12号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第12号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-12",
+   "bill_id": "kanie-r8-june-12",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（吉田 篤義氏）」（同意議案第3号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（吉田 篤義氏）」（同意議案第3号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第13号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第13号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-13",
+   "bill_id": "kanie-r8-june-13",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（立松 稔氏）」（同意議案第4号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（立松 稔氏）」（同意議案第4号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、令和8年第2回定例会（6月）で審議され、結果は承認となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、令和8年第2回定例会（6月）で審議され、結果は承認となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-14",
+   "bill_id": "kanie-r8-june-14",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（安井 義徳氏）」（同意議案第5号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（安井 義徳氏）」（同意議案第5号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「令和7年度蟹江町一般会計繰越明許費繰越計算書について」（報告第1号）は、令和8年第2回定例会（6月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町一般会計繰越明許費繰越計算書について」（報告第1号）は、令和8年第2回定例会（6月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-15",
+   "bill_id": "kanie-r8-june-15",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（山田 京子氏）」（同意議案第6号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（山田 京子氏）」（同意議案第6号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町職員の特殊勤務手当に関する条例の一部改正について」（議案第26号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町職員の特殊勤務手当に関する条例の一部改正について」（議案第26号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-16",
+   "bill_id": "kanie-r8-june-16",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（安井 公明氏）」（同意議案第7号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（安井 公明氏）」（同意議案第7号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町税条例の一部改正について」（議案第27号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町税条例の一部改正について」（議案第27号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-17",
+   "bill_id": "kanie-r8-june-17",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（成田 照幸氏）」（同意議案第8号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（成田 照幸氏）」（同意議案第8号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町都市計画税条例の一部改正について」（議案第28号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町都市計画税条例の一部改正について」（議案第28号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-18",
+   "bill_id": "kanie-r8-june-18",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（若山 善之氏）」（同意議案第9号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（若山 善之氏）」（同意議案第9号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町国民健康保険税条例の一部改正について」（議案第29号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町国民健康保険税条例の一部改正について」（議案第29号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-19",
+   "bill_id": "kanie-r8-june-19",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（鈴木 夕子氏）」（同意議案第10号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（鈴木 夕子氏）」（同意議案第10号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第30号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第30号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-20",
+   "bill_id": "kanie-r8-june-20",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（浅井 博氏）」（同意議案第11号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（浅井 博氏）」（同意議案第11号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（議案第31号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（議案第31号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-21",
+   "bill_id": "kanie-r8-june-21",
    "level": "normal",
-   "summary": "「農業委員会委員の任命について（丹羽 眞弓氏）」（同意議案第12号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「農業委員会委員の任命について（丹羽 眞弓氏）」（同意議案第12号）は、令和8年6月定例会で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町介護保険条例の一部改正について」（議案第32号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町介護保険条例の一部改正について」（議案第32号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-june-22",
+   "bill_id": "kanie-r8-june-22",
    "level": "normal",
-   "summary": "「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書の提出について」（発議第1号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「日本政府に核兵器禁止条約の参加・調印・批准を求める意見書の提出について」（発議第1号）は、令和8年6月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/5984.htm"
+   "summary": "「蟹江町下水道事業の設置等に関する条例及び蟹江町水道事業の設置等に関する条例の一部改正について」（議案第33号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町下水道事業の設置等に関する条例及び蟹江町水道事業の設置等に関する条例の一部改正について」（議案第33号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-july13-01",
+   "bill_id": "kanie-r8-june-23",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第3号）」（議案第30号）は、令和8年7月臨時会（7月13日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第3号）」（議案第30号）は、令和8年7月臨時会（7月13日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6024.htm"
+   "summary": "「蟹江町水道事業給水条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町水道事業給水条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-july28-01",
+   "bill_id": "kanie-r8-june-24",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第4号）」（議案第31号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第4号）」（議案第31号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6032.htm"
+   "summary": "「マイクロバス購入契約の締結について」（議案第35号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「マイクロバス購入契約の締結について」（議案第35号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-july28-02",
+   "bill_id": "kanie-r8-june-25",
    "level": "normal",
-   "summary": "「大治町長鈴木康友君に対する辞職勧告決議」（発議第2号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町長鈴木康友君に対する辞職勧告決議」（発議第2号）は、令和8年7月臨時会（7月28日）で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6032.htm"
+   "summary": "「蟹江保育所改修工事請負契約の締結について」（議案第36号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江保育所改修工事請負契約の締結について」（議案第36号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-august-01",
+   "bill_id": "kanie-r8-june-26",
    "level": "normal",
-   "summary": "「大治町長の法定期日前の退職期日に関する同意について」（付議事件）は、令和8年8月臨時会（8月10日）で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町長の法定期日前の退職期日に関する同意について」（付議事件）は、令和8年8月臨時会（8月10日）で審議され、結果は同意となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6046.htm"
+   "summary": "「令和8年度蟹江町一般会計補正予算（第2号）」（議案第37号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町一般会計補正予算（第2号）」（議案第37号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-01",
+   "bill_id": "kanie-r8-june-27",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて」（議案第32号）は、令和8年9月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて」（議案第32号）は、令和8年9月定例会で審議され、結果は承認となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和8年度蟹江町介護保険管理特別会計補正予算（第1号）」（議案第38号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町介護保険管理特別会計補正予算（第1号）」（議案第38号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-02",
+   "bill_id": "kanie-r8-june-28",
    "level": "normal",
-   "summary": "「令和7年度大治町一般会計歳入歳出決算の認定について」（議案第33号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和7年度大治町一般会計歳入歳出決算の認定について」（議案第33号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町消防団員等公務災害補償条例の一部改正について」（議案第39号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町消防団員等公務災害補償条例の一部改正について」（議案第39号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-03",
+   "bill_id": "kanie-r8-june-29",
    "level": "normal",
-   "summary": "「令和7年度大治町国民健康保険特別会計歳入歳出決算の認定について」（議案第34号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和7年度大治町国民健康保険特別会計歳入歳出決算の認定について」（議案第34号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和8年度蟹江町一般会計補正予算（第3号）」（議案第40号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町一般会計補正予算（第3号）」（議案第40号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-04",
+   "bill_id": "kanie-r8-sept-01",
    "level": "normal",
-   "summary": "「令和7年度大治町土地取得特別会計歳入歳出決算の認定について」（議案第35号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和7年度大治町土地取得特別会計歳入歳出決算の認定について」（議案第35号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町議会議員派遣について（報告）」（報告（議員派遣））は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町議会議員派遣について（報告）」（報告（議員派遣））は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-05",
+   "bill_id": "kanie-r8-sept-02",
    "level": "normal",
-   "summary": "「令和7年度大治町介護保険特別会計歳入歳出決算の認定について」（議案第36号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和7年度大治町介護保険特別会計歳入歳出決算の認定について」（議案第36号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町農業委員会委員の任命について」（同意第14号）は、令和8年第3回定例会（9月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町農業委員会委員の任命について」（同意第14号）は、令和8年第3回定例会（9月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-06",
+   "bill_id": "kanie-r8-sept-03",
    "level": "normal",
-   "summary": "「令和7年度大治町後期高齢者医療特別会計歳入歳出決算の認定について」（議案第37号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和7年度大治町後期高齢者医療特別会計歳入歳出決算の認定について」（議案第37号）は、令和8年9月定例会で審議され、結果は認定（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「損害賠償の額の決定及び和解に関する専決処分の報告について」（報告第2号）は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「損害賠償の額の決定及び和解に関する専決処分の報告について」（報告第2号）は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-07",
+   "bill_id": "kanie-r8-sept-04",
    "level": "normal",
-   "summary": "「令和7年度大治町下水道事業会計決算の認定について」（議案第38号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和7年度大治町下水道事業会計決算の認定について」（議案第38号）は、令和8年9月定例会で審議され、結果は認定となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「表彰について」（議案第41号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「表彰について」（議案第41号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-08",
+   "bill_id": "kanie-r8-sept-05",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第6号）」（議案第39号）は、令和8年9月定例会で審議され、結果は可決（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第6号）」（議案第39号）は、令和8年9月定例会で審議され、結果は可決（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第42号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第42号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-09",
+   "bill_id": "kanie-r8-sept-06",
    "level": "normal",
-   "summary": "「令和8年度大治町国民健康保険特別会計補正予算（第1号）」（議案第40号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町国民健康保険特別会計補正予算（第1号）」（議案第40号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第43号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第43号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-10",
+   "bill_id": "kanie-r8-sept-07",
    "level": "normal",
-   "summary": "「令和8年度大治町介護保険特別会計補正予算（第1号）」（議案第41号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町介護保険特別会計補正予算（第1号）」（議案第41号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第44号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第44号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-11",
+   "bill_id": "kanie-r8-sept-08",
    "level": "normal",
-   "summary": "「令和8年度大治町介護保険特別会計補正予算（第2号）」（議案第42号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町介護保険特別会計補正予算（第2号）」（議案第42号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第45号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第45号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-12",
+   "bill_id": "kanie-r8-sept-09",
    "level": "normal",
-   "summary": "「令和8年度大治町後期高齢者医療特別会計補正予算（第1号）」（議案第43号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町後期高齢者医療特別会計補正予算（第1号）」（議案第43号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第46号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第46号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-13",
+   "bill_id": "kanie-r8-sept-10",
    "level": "normal",
-   "summary": "「令和8年度大治町下水道事業会計補正予算（第1号）」（議案第44号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町下水道事業会計補正予算（第1号）」（議案第44号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「蟹江町空き缶等ごみ散乱防止条例の一部改正について」（議案第47号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「蟹江町空き缶等ごみ散乱防止条例の一部改正について」（議案第47号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-14",
+   "bill_id": "kanie-r8-sept-11",
    "level": "normal",
-   "summary": "「大治町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第45号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第45号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「小型動力ポンプ付積載車購入契約の締結について」（議案第48号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「小型動力ポンプ付積載車購入契約の締結について」（議案第48号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-15",
+   "bill_id": "kanie-r8-sept-12",
    "level": "normal",
-   "summary": "「大治町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第46号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第46号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「公の施設の区域外設置について」（議案第49号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「公の施設の区域外設置について」（議案第49号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-16",
+   "bill_id": "kanie-r8-sept-13",
    "level": "normal",
-   "summary": "「大治町乳児等通園支援事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第47号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町乳児等通園支援事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第47号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和8年度蟹江町一般会計補正予算（第4号）」（議案第50号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町一般会計補正予算（第4号）」（議案第50号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-17",
+   "bill_id": "kanie-r8-sept-14",
    "level": "normal",
-   "summary": "「大治町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第48号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第48号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-18",
+   "bill_id": "kanie-r8-sept-15",
    "level": "normal",
-   "summary": "「大治町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第49号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第49号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和8年度蟹江町介護保険管理特別会計補正予算（第2号）」（議案第52号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町介護保険管理特別会計補正予算（第2号）」（議案第52号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-19",
+   "bill_id": "kanie-r8-sept-16",
    "level": "normal",
-   "summary": "「大治町球技場等設置条例の一部を改正する条例について」（議案第50号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町球技場等設置条例の一部を改正する条例について」（議案第50号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和8年度蟹江町コミュニティ・プラント事業特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町コミュニティ・プラント事業特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-20",
+   "bill_id": "kanie-r8-sept-17",
    "level": "normal",
-   "summary": "「大治町消防団員等公務災害補償条例の一部を改正する条例について」（議案第51号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町消防団員等公務災害補償条例の一部を改正する条例について」（議案第51号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-21",
+   "bill_id": "kanie-r8-sept-18",
    "level": "normal",
-   "summary": "「大治町長の給与の特例に関する条例を廃止する条例について」（議案第52号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町長の給与の特例に関する条例を廃止する条例について」（議案第52号）は、令和8年9月定例会で審議され、結果は可決（反対1）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和7年度蟹江町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-22",
+   "bill_id": "kanie-r8-sept-19",
    "level": "normal",
-   "summary": "「教育委員会委員の任命について（礒野 道則 氏）」（同意議案第13号）は、令和8年9月定例会で審議され、結果は同意（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「教育委員会委員の任命について（礒野 道則 氏）」（同意議案第13号）は、令和8年9月定例会で審議され、結果は同意（反対2）となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和7年度蟹江町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-september-23",
+   "bill_id": "kanie-r8-sept-20",
    "level": "normal",
-   "summary": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第3号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第3号）は、令和8年9月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/6090.htm"
+   "summary": "「令和7年度蟹江町土地取得特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町土地取得特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-01",
+   "bill_id": "kanie-r8-sept-21",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第7号）」（議案第53号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第7号）」（議案第53号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和7年度蟹江町介護保険管理特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町介護保険管理特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-02",
+   "bill_id": "kanie-r8-sept-22",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第8号）」（議案第54号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第8号）」（議案第54号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和7年度蟹江町コミュニティ・プラント事業特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町コミュニティ・プラント事業特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-03",
+   "bill_id": "kanie-r8-sept-23",
    "level": "normal",
-   "summary": "「令和8年度大治町土地取得特別会計補正予算（第1号）」（議案第55号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町土地取得特別会計補正予算（第1号）」（議案第55号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和7年度蟹江町後期高齢者医療保険事業特別会計歳入歳出決算認定について」（認定第6号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町後期高齢者医療保険事業特別会計歳入歳出決算認定について」（認定第6号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-04",
+   "bill_id": "kanie-r8-sept-24",
    "level": "normal",
-   "summary": "「令和8年度大治町介護保険特別会計補正予算（第3号）」（議案第56号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町介護保険特別会計補正予算（第3号）」（議案第56号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和7年度蟹江町水道事業会計の利益処分及び決算認定について」（認定第7号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町水道事業会計の利益処分及び決算認定について」（認定第7号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-05",
+   "bill_id": "kanie-r8-sept-25",
    "level": "normal",
-   "summary": "「大治町立公園条例の制定について」（議案第57号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町立公園条例の制定について」（議案第57号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和7年度蟹江町下水道事業会計の利益処分及び決算認定について」（認定第8号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和7年度蟹江町下水道事業会計の利益処分及び決算認定について」（認定第8号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-06",
+   "bill_id": "kanie-r8-sept-26",
    "level": "normal",
-   "summary": "「大治町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第58号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第58号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第1号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第1号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-07",
+   "bill_id": "kanie-r8-sept-27",
    "level": "normal",
-   "summary": "「大治町使用料及び手数料条例の一部を改正する条例について」（議案第59号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町使用料及び手数料条例の一部を改正する条例について」（議案第59号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「非核三原則の堅持を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「非核三原則の堅持を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
   },
   {
-   "bill_id": "oharu-r8-december-08",
+   "bill_id": "kanie-r8-dec-01",
    "level": "normal",
-   "summary": "「大治町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第60号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第60号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和8年度蟹江町一般会計補正予算（第5号）」（議案第64号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町一般会計補正予算（第5号）」（議案第64号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
   },
   {
-   "bill_id": "oharu-r8-december-09",
+   "bill_id": "kanie-r8-dec-02",
    "level": "normal",
-   "summary": "「大治町下水道条例の一部を改正する条例について」（議案第61号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町下水道条例の一部を改正する条例について」（議案第61号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第2号）」（議案第65号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第2号）」（議案第65号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
   },
   {
-   "bill_id": "oharu-r8-december-10",
+   "bill_id": "kanie-r8-dec-03",
    "level": "normal",
-   "summary": "「工事請負契約の変更について」（議案第62号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「工事請負契約の変更について」（議案第62号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和8年度蟹江町介護保険管理特別会計補正予算（第3号）」（議案第66号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町介護保険管理特別会計補正予算（第3号）」（議案第66号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
   },
   {
-   "bill_id": "oharu-r8-december-11",
+   "bill_id": "kanie-r8-dec-04",
    "level": "normal",
-   "summary": "「令和8年度大治町一般会計補正予算（第9号）」（議案第63号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町一般会計補正予算（第9号）」（議案第63号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
-  },
-  {
-   "bill_id": "oharu-r8-december-12",
-   "level": "normal",
-   "summary": "「令和8年度大治町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
-  },
-  {
-   "bill_id": "oharu-r8-december-13",
-   "level": "normal",
-   "summary": "「令和8年度大治町下水道事業会計補正予算（第2号）」（議案第65号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「令和8年度大治町下水道事業会計補正予算（第2号）」（議案第65号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
-  },
-  {
-   "bill_id": "oharu-r8-december-14",
-   "level": "normal",
-   "summary": "「大治町特別職の職員で常勤のものの給与及び旅費に関する条例及び教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第66号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町特別職の職員で常勤のものの給与及び旅費に関する条例及び教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について」（議案第66号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
-  },
-  {
-   "bill_id": "oharu-r8-december-15",
-   "level": "normal",
-   "summary": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第67号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町職員の給与に関する条例の一部を改正する条例について」（議案第67号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
-  },
-  {
-   "bill_id": "oharu-r8-december-16",
-   "level": "normal",
-   "summary": "「大治町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第68号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第68号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
-  },
-  {
-   "bill_id": "oharu-r8-december-17",
-   "level": "normal",
-   "summary": "「大治町議会の個人情報の保護に関する条例の一部を改正する条例について」（発委1号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「大治町議会の個人情報の保護に関する条例の一部を改正する条例について」（発委1号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
-  },
-  {
-   "bill_id": "oharu-r8-december-18",
-   "level": "normal",
-   "summary": "「非核三原則の堅持を求める意見書の提出について」（発議第4号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "body": "「非核三原則の堅持を求める意見書の提出について」（発議第4号）は、令和8年12月定例会で審議され、結果は可決となりました。公式資料（大治町公式サイト）に基づきます。",
-   "source_url": "https://www.town.oharu.aichi.jp/item/6429.htm"
+   "summary": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "body": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "八神太紀",
-   "faction": "無所属",
+   "member_name": "志治市義",
+   "faction": "新風",
    "topics": [
-    "スポーツセンターキッズエリアをより良くしていくための今後の運営について",
-    "スポーツセンターカフェエリアの現状と今後の方向性について"
+    "20年後の町行政の展望と課題について"
    ],
-   "answer_summary": null,
+   "answer_summary": "副町長は、人材不足・DX・外国人との共生が課題となり、魅力ある職場づくりが必要と答えました。総務部長は柔軟な財政運営の重要性を、教育課長は児童生徒数が20年後に2,000人前後まで減少する見通しと学校施設の計画的改修を、教育長は学校規模・統廃合の検討の進め方を答えました（議会だより第197号）。",
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "吉原経夫",
-   "faction": "日本共産党",
+   "member_name": "水野智見",
+   "faction": "無会派",
    "topics": [
-    "砂子土地区画整理事業について、あらためて聞く。事業を進める意義は何なのか。",
-    "総合福祉センター希望の家の指定管理者であり、また町から多くの委託事業を受けている町社会福祉協議会の事業内容に問題や課題はないのか。",
-    "物価高対応子育て応援手当対象外世帯に誤支給した件があった。どれくらい返金されたのか。",
-    "食料品等物価高騰支援事業のプリペイド型ギフトカードがまだ届かないとの声を聞いた。配布状況はどうなっているのか。"
+    "企業誘致について問う",
+    "インフラ整備の整え方について問う"
    ],
-   "answer_summary": null,
+   "answer_summary": "ふるさと振興課長は、大規模企業誘致は難しく、商工会等と連携した中小企業の起業支援を検討すると答えました。政策推進課長は県と連携した情報収集を、土木農政課長は長寿命化計画に基づく町道・水路の計画的修繕を答えました（議会だより第197号）。",
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 2
   },
   {
    "session_id": "r8-june",
-   "member_name": "池田耕介",
-   "faction": "無所属",
+   "member_name": "山岸美登利",
+   "faction": "公明党",
    "topics": [
-    "本町の選挙の投票率をどう考えているか",
-    "学校の卒業式や運動会のあり方を問う"
+    "重層的支援体制整備事業の本格実施について"
    ],
-   "answer_summary": null,
+   "answer_summary": "介護福祉課長は、どの相談窓口でも各分野が連携する包括的支援を行い、CSWが支援調整し月1回の重層的支援会議で情報共有すると答えました。今年度から社会福祉士を配置し連携を強化したとしています（議会だより第197号）。",
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 3
   },
   {
    "session_id": "r8-june",
-   "member_name": "鈴木満",
-   "faction": "無所属",
-   "topics": [
-    "改正道路交通法が施行された。町の安全対策と現状を問う。",
-    "住民票・印鑑証明などのコンビニ交付サービスに対する町の考えは。"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "手嶋いずみ",
-   "faction": "公明党",
-   "topics": [
-    "自治体公式LINEの機能充実及び災害時活用について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "松本英隆",
-   "faction": "無所属",
-   "topics": [
-    "行財政持続化プランの取組内容について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "後藤田麻美子",
-   "faction": "公明党",
-   "topics": [
-    "子どもの熱中症対策冷却グッズ用冷凍庫の設置を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/5970.htm",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "八神太紀",
-   "faction": "無所属",
-   "topics": [
-    "AIを活用した行政運営について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "鈴木満",
-   "faction": "無所属",
-   "topics": [
-    "町の財政再建と持続可能な町政運営をどのように実現していくのか。"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "吉原経夫",
+   "member_name": "板倉浩幸",
    "faction": "日本共産党",
    "topics": [
-    "今、新町長や行政にとって、真摯に法令遵守に努めることが、町政に対する町民の信頼回復にとって、不可欠であると考えるがどうか。",
-    "豪雨災害を減らすため、排水能力や貯水能力向上の対策など、防災・減災について聞く。",
-    "子育て支援、教育と若者支援などの施策には、きめ細かい配慮が必要だと思う。改善を求める。",
-    "大治町に、交通空白地域（交通空白区）はあるのか、ないのか。",
-    "現横井町長は、副町長任期中に突然辞職した。そのことによって、職員が職務代理者になる可能性があるが、そこまで考えて辞職したのか。また、副町長を辞職した理由は何なのか。"
+    "イラン情勢、その影響について",
+    "蟹江町水道事業、料金改定について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "林哲秀",
-   "faction": "無所属",
-   "topics": [
-    "災害時の避難アシストは"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 4
   },
   {
-   "session_id": "r8-september",
-   "member_name": "手嶋いずみ",
-   "faction": "公明党",
+   "session_id": "r8-june",
+   "member_name": "三浦知将",
+   "faction": "新政会",
    "topics": [
-    "自治体集団がん検診の申し込みの電子化を",
-    "コスメバンクプロジェクトを活用した女性・ひとり親家庭等への支援について"
+    "住民意見の収集と政策反映のあり方について"
    ],
-   "answer_summary": null,
+   "answer_summary": "政策推進課長は、パブリックコメントやアンケート、まちづくりミーティング等の収集方法と、反映できない場合も理由を示すよう努めていると答えました。副町長は住民意見の最大公約数を意識して行政運営を行っていると答えました（議会だより第197号）。",
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 5
   },
   {
-   "session_id": "r8-september",
-   "member_name": "池田耕介",
-   "faction": "無所属",
+   "session_id": "r8-june",
+   "member_name": "安藤洋一",
+   "faction": "新風",
    "topics": [
-    "持続可能な財政運営と行政経営を"
+    "電子投票への取り組み状況を問う"
    ],
-   "answer_summary": null,
+   "answer_summary": "総務課長は、法上の制約・財政負担・執行体制など課題が多く慎重に研究を重ねると答え、現行制度の範囲内で投票しやすい環境づくりに取り組むとしました（議会だより第197号）。",
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 6
   },
   {
-   "session_id": "r8-september",
-   "member_name": "五島枢",
-   "faction": "無所属",
+   "session_id": "r8-june",
+   "member_name": "飯田雅広",
+   "faction": "立憲民主党",
    "topics": [
-    "流域治水の推進及び排水機能の強化について",
-    "町長の報酬改定について"
+    "CO2を食べる自販機の推進とゼロカーボンシティ宣言の表明について",
+    "公立小中学校への自動販売機設置による熱中症対策について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 7
   },
   {
-   "session_id": "r8-september",
-   "member_name": "松本英隆",
-   "faction": "無所属",
+   "session_id": "r8-june",
+   "member_name": "冨田さとみ",
+   "faction": "新生クラブ",
    "topics": [
-    "地下鉄延伸の考えは",
-    "通学路の安全確保の考えは"
+    "救急キットと災害時避難行動支援者登録"
    ],
-   "answer_summary": null,
+   "answer_summary": "介護福祉課長は、救急医療情報キットの登録が2026年4月1日現在893人であること、災害時避難行動支援者登録の対象と周知の進め方を答えました。消防署長はキット内情報の活用状況を答えました（議会だより第197号）。",
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 8
   },
   {
-   "session_id": "r8-september",
-   "member_name": "後藤田麻美子",
-   "faction": "公明党",
+   "session_id": "r8-june",
+   "member_name": "多田陽子",
+   "faction": "無会派",
    "topics": [
-    "町民に対する災害対応について。"
+    "学校給食について"
    ],
-   "answer_summary": null,
+   "answer_summary": "教育課長は、香害対策の個別対応と、始業式・終業式の給食提供は暑さ対策等で困難と答えました。給食センター所長は町外特別支援学校への給食費補助の検討と、未開封牛乳の扱いの困難さを答えました（議会だより第197号）。",
    "notice_only": false,
-   "source_url": "https://www.town.oharu.aichi.jp/6091.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
    "sort_order": 9
   },
   {
-   "session_id": "r8-december",
-   "member_name": "八神太紀",
-   "faction": "無所属",
+   "session_id": "r8-sept",
+   "member_name": "山岸美登利",
+   "faction": "公明党",
    "topics": [
-    "スポーツセンターキッズエリアとカフェエリアの現状と今後の展望について"
+    "大規模災害における町の対応について"
    ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "answer_summary": "次長兼安心安全課長は、受援マニュアルを2025年12月に策定したこと、庁舎内での受援訓練は未実施で今後研究すること、「耳で聴くハザードマップ」の周知や避難者受付アプリの研究を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
    "sort_order": 1
   },
   {
-   "session_id": "r8-december",
-   "member_name": "吉原経夫",
-   "faction": "日本共産党",
+   "session_id": "r8-sept",
+   "member_name": "安藤洋一",
+   "faction": "新風",
    "topics": [
-    "今後の町の行財政運営について聞く。",
-    "行政の信頼回復のためにも、町民への丁寧な情報発信に努めるべきではないか。",
-    "地域公共交通の充実を求めて、質問する。",
-    "保護者が購入している小中学生の補助教材などを、学校の備品として整備して、保護者の負担を軽減すべきではないか。"
+    "防災訓練を考える",
+    "危険！学戸エコステーション"
    ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "answer_summary": "次長兼安心安全課長は、防災訓練の中止基準や夜間訓練・広域避難の考え方を答えました。環境課長は学戸エコステーション周辺の交通安全上の認識と対策を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
    "sort_order": 2
   },
   {
-   "session_id": "r8-december",
-   "member_name": "池田耕介",
-   "faction": "無所属",
+   "session_id": "r8-sept",
+   "member_name": "板倉浩幸",
+   "faction": "日本共産党",
    "topics": [
-    "避難者支援と避難所運営を問う",
-    "本町の部活動地域展開の今後は"
+    "第10期介護保険事業計画に向けて"
    ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "answer_summary": "介護福祉課長は、第10期計画の策定スケジュール、審議会の公開の検討、パブリックコメントの予定、介護給付費準備基金の取り崩しの考え方を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
    "sort_order": 3
   },
   {
-   "session_id": "r8-december",
-   "member_name": "松本英隆",
-   "faction": "無所属",
+   "session_id": "r8-sept",
+   "member_name": "多田陽子",
+   "faction": "無会派",
    "topics": [
-    "豪雨への対応を強化するために、町民に災害協力の体制を"
+    "教育職員に関する業務量管理・健康確保措置実施計画について"
    ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "answer_summary": "教育課長は、計画の進捗確認の方法や公開・説明の状況、校舎昇降口の電子キー導入への慎重な検討を答えました。教育長は教員の働き方改革の先にある学校像を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
    "sort_order": 4
   },
   {
-   "session_id": "r8-december",
-   "member_name": "五島枢",
-   "faction": "無所属",
+   "session_id": "r8-sept",
+   "member_name": "冨田さとみ",
+   "faction": "新生クラブ",
    "topics": [
-    "飼い主のいない猫の繁殖抑制及び公衆衛生対策について"
+    "災害時ライフライン遮断後の対応は",
+    "避難所の環境を整える為に"
    ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "answer_summary": "次長兼安心安全課長は、ライフライン遮断時の啓発、避難所のプライバシー備品、在宅・車中泊避難者への対応、線状降水帯予測時の即応態勢を答えました。水道課長は断水時の応急給水を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
    "sort_order": 5
   },
   {
-   "session_id": "r8-december",
-   "member_name": "後藤田麻美子",
-   "faction": "公明党",
+   "session_id": "r8-sept",
+   "member_name": "武藤くるみ",
+   "faction": "無会派",
    "topics": [
-    "50周年記念曲の活用について"
+    "障がい者支援について問う"
    ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "answer_summary": "生涯学習課長・教育課長はパラスポーツや福祉実践教室の取り組みを、保険医療課長は障害認定の期間や地域で支える仕組みの勉強を、民生部長は相談窓口の広報掲載の充実を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
    "sort_order": 6
   },
   {
-   "session_id": "r8-december",
-   "member_name": "伊藤克樹",
-   "faction": "無所属",
+   "session_id": "r8-sept",
+   "member_name": "三浦知将",
+   "faction": "新政会",
    "topics": [
-    "未就学児が安心して遊べるちびっこ広場の環境整備について"
+    "食育について"
    ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "answer_summary": "給食センター所長は、各学校の食に関する指導の全体計画や給食レシピの発信、家庭・地域との連携を答えました。副町長は現在の体制で食育を進めると答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
    "sort_order": 7
   },
   {
-   "session_id": "r8-december",
-   "member_name": "手嶋いずみ",
-   "faction": "公明党",
+   "session_id": "r8-sept",
+   "member_name": "石原裕介",
+   "faction": "新風",
    "topics": [
-    "長期休暇中の子どもの生活支援を！"
+    "猛暑での対応を問う"
+   ],
+   "answer_summary": "環境課長はクーリングシェルターを、教育課長は小中学校へのマイボトル給水機設置と中学校プール授業の民間委託の検討を、生涯学習課長・教育長は小学校体育館空調使用料の検討を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "吉田正昭",
+   "faction": "新政会",
+   "topics": [
+    "勉学を取り巻く環境について",
+    "小学校の入学式の告辞について"
+   ],
+   "answer_summary": "教育課長は、スクールサポーター等の配置、不登校の状況（2025年度小中計123名）と校内教育支援センターの開設などを答えました（会議録）。教育長は、教育委員会告辞を紙媒体配付とした経緯を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "飯田雅広",
+   "faction": "立憲民主党",
+   "topics": [
+    "働きながら安心して子育てができる蟹江町へ～病児保育事業の新たな挑戦と今後の実効性向上を問う～"
+   ],
+   "answer_summary": "こども福祉課長は、ファミリー・サポート・センターの病児・緊急対応型預かりを2027年1月開始予定であることと、名古屋市との病後児保育相互利用の条件を答えました（議会だより第198号）。",
+   "notice_only": false,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "武藤くるみ",
+   "faction": "無会派",
+   "topics": [
+    "高齢者が住み慣れた地域で、安心して暮らし続けるための支援について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.oharu.aichi.jp/item/6430.htm",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "板倉浩幸",
+   "faction": "日本共産党",
+   "topics": [
+    "国民健康保険（国保）について",
+    "加齢性難聴者への補聴器購入の助成を"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "山岸美登利",
+   "faction": "公明党",
+   "topics": [
+    "豪雨水害対策の強化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "多田陽子",
+   "faction": "無会派",
+   "topics": [
+    "保育所の民営化について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "志治市義",
+   "faction": "新風",
+   "topics": [
+    "冠水浸水対策をより万全に",
+    "本町斎苑は今後どうしていくか"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "冨田さとみ",
+   "faction": "新生クラブ",
+   "topics": [
+    "防災庁発足、蟹江町の備えに変化は"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "飯田雅広",
+   "faction": "立憲民主党",
+   "topics": [
+    "成年後見制度の推進と市民後見人が拓く地域共生の未来図"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "安藤洋一",
+   "faction": "新風",
+   "topics": [
+    "あえて問う 学校行事の簡素化",
+    "蟹江城址を有効活用しよう"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
    "sort_order": 8
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "五島枢",
+   "name": "武藤くるみ",
    "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "無会派",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 2,
-   "name": "伊藤克樹",
+   "name": "多田陽子",
    "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "無会派",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 3,
-   "name": "手嶋いずみ",
+   "name": "志治市義",
    "role": null,
-   "faction": "公明党",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "新風",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 4,
-   "name": "後藤田麻美子",
+   "name": "石原裕介",
    "role": null,
-   "faction": "公明党",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "新風",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 5,
-   "name": "池田耕介",
+   "name": "山岸美登利",
    "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "公明党",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 6,
-   "name": "八神太紀",
+   "name": "飯田雅広",
    "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "立憲民主党",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 7,
-   "name": "鈴木満",
-   "role": "副議長",
-   "faction": "無所属",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "name": "板倉浩幸",
+   "role": null,
+   "faction": "日本共産党",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 8,
-   "name": "三輪明広",
+   "name": "水野智見",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "無会派",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 9,
-   "name": "若山照洋",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "name": "三浦知将",
+   "role": null,
+   "faction": "新政会",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 10,
-   "name": "松本英隆",
+   "name": "吉田正昭",
    "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "新政会",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 11,
-   "name": "吉原経夫",
+   "name": "冨田さとみ",
    "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "新生クラブ",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   },
   {
    "seat_number": 12,
-   "name": "林哲秀",
+   "name": "伊藤俊一",
+   "role": "議長",
+   "faction": "新生クラブ",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "安藤洋一",
    "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.town.oharu.aichi.jp/4100.htm"
+   "faction": "新風",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "佐藤 茂",
+   "role": "副議長",
+   "faction": "新風",
+   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
   }
  ]
 }
