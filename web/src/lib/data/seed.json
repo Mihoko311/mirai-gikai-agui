@@ -2,2332 +2,2161 @@
   "sessions": [
     {
       "id": "r8-may-extra",
-      "name": "令和8年第3回（5月）臨時会",
+      "name": "令和8年第2回（5月）臨時会",
       "kind": "臨時会",
-      "starts_on": "2026-05-19",
-      "ends_on": "2026-05-19",
+      "starts_on": "2026-05-22",
+      "ends_on": "2026-05-22",
       "status": "held",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/54774.html",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38278.html",
       "sort_order": 1,
-      "summary": "2026年5月19日開催。承認2件・同意1件・市長報告1件の計4件を収録。一般質問はありませんでした。副議長に大島もえ議員が選出されました。"
+      "summary": "2026年5月22日開催。同意1件・承認1件・報告2件の計4件を収録。一般質問はありません（一般質問は定例会のみと公式明記）。"
     },
     {
       "id": "r8-jun",
-      "name": "令和8年第4回（6月）定例会",
+      "name": "令和8年6月定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-08",
-      "ends_on": "2026-06-29",
+      "starts_on": "2026-06-11",
+      "ends_on": "2026-07-01",
       "status": "held",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38478.html",
       "sort_order": 2,
-      "summary": "2026年6月8日〜29日開催。議案等28件（同意11件含む）、一般質問16人・37項目。請願1件と陳情9件は不採択でした。答弁要旨は市議会だより第253号に掲載されています。"
+      "summary": "2026年6月11日〜7月1日開催。議案等33件、一般質問10人を収録。意見案第1号（公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書）は原案否決となりました。答弁要旨は議会だよりNo.124に公表済みですが目視転記待ちです。"
     },
     {
       "id": "r8-sep",
-      "name": "令和8年第5回（9月）定例会",
+      "name": "令和8年9月定例会",
       "kind": "定例会",
-      "starts_on": "2026-08-25",
-      "ends_on": "2026-09-17",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-10-06",
       "status": "held",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39534.html",
       "sort_order": 3,
-      "summary": "2026年8月25日〜9月17日開催。議案等21件（市長報告・配付陳情含む）、一般質問15人・40項目。決算認定8件は全て認定、請願1件は採択されました。答弁要旨は市議会だより第254号に掲載されています。"
+      "summary": "2026年9月3日〜10月6日開催。議案等28件、一般質問7人を収録。請願第2号（高校生世代までの通院医療費の全額助成を求める請願）は不採択、決議案第1号（高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議）は原案可決。認定第1〜8号はすべて原案認定。答弁要旨は議会だよりNo.125に公表済みですが目視転記待ちです。"
     },
     {
       "id": "r8-dec",
-      "name": "令和8年第6回（12月）定例会",
+      "name": "令和8年12月定例会",
       "kind": "定例会",
-      "starts_on": "2026-11-26",
-      "ends_on": "2026-12-18",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-23",
       "status": "held",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
       "sort_order": 4,
-      "summary": "2026年11月26日〜12月18日開催。議案等30件（配付陳情含む）、一般質問16人・38項目。審議結果は公式公表済みで、請願3件は不採択でした。議員別賛否と答弁要旨は公式サイトで未公表です。"
+      "summary": "2026年12月2日〜23日開催。議案等27件、一般質問10人（通告のみ）を収録。審議結果は公式サイトで未公表です（2026年12月23日確認時点。公式日程ページに「会議結果につきましては、定例会終了後にお知らせします」と明記）。"
     },
     {
       "id": "r9-mar",
       "name": "令和9年3月定例会",
       "kind": "定例会",
-      "starts_on": "2027-03-02",
-      "ends_on": "2027-03-24",
+      "starts_on": "2027-02-24",
+      "ends_on": "2027-03-25",
       "status": "scheduled",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3480.html",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26283.html",
       "sort_order": 5,
-      "summary": "2027年3月2日〜24日に開催予定（一般質問は3月8日〜10日予定）。議案は公式サイトで未公表です。"
+      "summary": "開催予定（2027年2月24日〜3月25日、会期及び会議日程（案）として公式公表）。議案等は未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "owariasahi-r8-may-extra-01",
+      "id": "takahama-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "監査委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "takahama-r8-may-extra-02",
       "session_id": "r8-may-extra",
       "number_label": "承認第2号",
       "kind": "承認",
-      "title": "尾張旭市市税条例等の一部を改正する条例の専決処分の承認を求めることについて",
-      "result": "承認（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/54774.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "owariasahi-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "尾張旭市国民健康保険税条例等の一部を改正する条例の専決処分の承認を求めることについて",
-      "result": "承認（賛成17・反対2。反対：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/54774.html",
+      "title": "専決処分の承認を求めることについて",
+      "result": "原案承認",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "owariasahi-r8-may-extra-03",
+      "id": "takahama-r8-may-extra-03",
       "session_id": "r8-may-extra",
-      "number_label": "同意案第2号",
-      "kind": "同意",
-      "title": "監査委員の選任について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/54774.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "owariasahi-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "市長報告",
+      "number_label": "報告第4号",
       "kind": "報告",
-      "title": "専決処分の報告について（霞ケ丘ふれあい会館における物損事故の損害賠償）",
-      "result": "議決なし（報告）",
-      "source_url": "http://www.city.owariasahi.lg.jp/uploaded/attachment/39975.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "owariasahi-r8-jun-01",
-      "session_id": "r8-jun",
-      "number_label": "第32号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市一般会計補正予算（第1号）",
-      "result": "原案可決（賛成17・反対2。反対：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "owariasahi-r8-jun-02",
-      "session_id": "r8-jun",
-      "number_label": "第33号議案",
-      "kind": "議案",
-      "title": "尾張旭市平子町北地内市有地利活用事業者審査会条例の制定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "owariasahi-r8-jun-03",
-      "session_id": "r8-jun",
-      "number_label": "第34号議案",
-      "kind": "議案",
-      "title": "尾張旭市職員の特殊勤務手当に関する条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "owariasahi-r8-jun-04",
-      "session_id": "r8-jun",
-      "number_label": "第35号議案",
-      "kind": "議案",
-      "title": "尾張旭市市税条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
+      "id": "takahama-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "owariasahi-r8-jun-05",
-      "session_id": "r8-jun",
-      "number_label": "第36号議案",
-      "kind": "議案",
-      "title": "救助工作車の取得について",
-      "result": "原案可決（賛成18・反対1。反対：山下幹雄）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "owariasahi-r8-jun-06",
-      "session_id": "r8-jun",
-      "number_label": "同意案第3号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "owariasahi-r8-jun-07",
-      "session_id": "r8-jun",
-      "number_label": "同意案第4号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "owariasahi-r8-jun-08",
-      "session_id": "r8-jun",
-      "number_label": "同意案第5号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "owariasahi-r8-jun-09",
-      "session_id": "r8-jun",
-      "number_label": "同意案第6号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "owariasahi-r8-jun-10",
-      "session_id": "r8-jun",
-      "number_label": "同意案第7号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "owariasahi-r8-jun-11",
-      "session_id": "r8-jun",
-      "number_label": "同意案第8号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "owariasahi-r8-jun-12",
-      "session_id": "r8-jun",
-      "number_label": "同意案第9号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "owariasahi-r8-jun-13",
-      "session_id": "r8-jun",
-      "number_label": "同意案第10号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "owariasahi-r8-jun-14",
-      "session_id": "r8-jun",
-      "number_label": "同意案第11号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "owariasahi-r8-jun-15",
-      "session_id": "r8-jun",
-      "number_label": "同意案第12号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "owariasahi-r8-jun-16",
-      "session_id": "r8-jun",
-      "number_label": "同意案第13号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "owariasahi-r8-jun-17",
+      "id": "takahama-r8-jun-01",
       "session_id": "r8-jun",
       "number_label": "諮問第1号",
       "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（水野茂氏の再推薦）",
-      "result": "適任（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "owariasahi-r8-jun-18",
-      "session_id": "r8-jun",
-      "number_label": "意見書案第1号",
-      "kind": "意見書案",
-      "title": "ドナーミルクの利用拡大を求める意見書（番号は議会運営委員会資料では意見書案第3号と記載され、公式資料間で相違があります）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "owariasahi-r8-jun-19",
-      "session_id": "r8-jun",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "憲法尊重擁護義務の徹底と慎重な憲法改正議論を求める意見書提出を求める請願",
-      "result": "不採択（賛成3・反対16。賛成：大島もえ、川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "owariasahi-r8-jun-20",
-      "session_id": "r8-jun",
-      "number_label": "陳情第2号",
-      "kind": "陳情",
-      "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "owariasahi-r8-jun-21",
-      "session_id": "r8-jun",
-      "number_label": "陳情第3号",
-      "kind": "陳情",
-      "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "owariasahi-r8-jun-22",
-      "session_id": "r8-jun",
-      "number_label": "陳情第4号",
-      "kind": "陳情",
-      "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "owariasahi-r8-jun-23",
-      "session_id": "r8-jun",
-      "number_label": "陳情第5号",
-      "kind": "陳情",
-      "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "owariasahi-r8-jun-24",
-      "session_id": "r8-jun",
-      "number_label": "陳情第6号",
-      "kind": "陳情",
-      "title": "地方財政の拡充を求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "owariasahi-r8-jun-25",
-      "session_id": "r8-jun",
-      "number_label": "陳情第7号",
-      "kind": "陳情",
-      "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "owariasahi-r8-jun-26",
-      "session_id": "r8-jun",
-      "number_label": "陳情第8号",
-      "kind": "陳情",
-      "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "owariasahi-r8-jun-27",
-      "session_id": "r8-jun",
-      "number_label": "陳情第9号",
-      "kind": "陳情",
-      "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "owariasahi-r8-jun-28",
-      "session_id": "r8-jun",
-      "number_label": "陳情第10号",
-      "kind": "陳情",
-      "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
-      "result": "不採択（賛成2・反対17。賛成：勝股修二、山下幹雄）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "owariasahi-r8-sep-01",
-      "session_id": "r8-sep",
-      "number_label": "第37号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市一般会計補正予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
+      "title": "人権擁護委員の推薦について",
+      "result": "異議ない旨 答申",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "owariasahi-r8-sep-02",
-      "session_id": "r8-sep",
-      "number_label": "第38号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "owariasahi-r8-sep-03",
-      "session_id": "r8-sep",
-      "number_label": "第39号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市介護保険特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "owariasahi-r8-sep-04",
-      "session_id": "r8-sep",
-      "number_label": "第40号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市後期高齢者医療特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "owariasahi-r8-sep-05",
-      "session_id": "r8-sep",
-      "number_label": "第41号議案",
-      "kind": "議案",
-      "title": "尾張旭市印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "owariasahi-r8-sep-06",
-      "session_id": "r8-sep",
-      "number_label": "第42号議案",
-      "kind": "議案",
-      "title": "尾張旭市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "owariasahi-r8-sep-07",
-      "session_id": "r8-sep",
-      "number_label": "第43号議案",
-      "kind": "議案",
-      "title": "尾張旭市保養センター尾張あさひ苑の指定管理者の指定期間の変更について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "owariasahi-r8-sep-08",
-      "session_id": "r8-sep",
-      "number_label": "第44号議案",
-      "kind": "議案",
-      "title": "和解及び損害賠償の額の決定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "owariasahi-r8-sep-09",
-      "session_id": "r8-sep",
-      "number_label": "同意案第14号",
+      "id": "takahama-r8-jun-02",
+      "session_id": "r8-jun",
+      "number_label": "同意第5号",
       "kind": "同意",
-      "title": "教育委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "owariasahi-r8-sep-10",
-      "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市一般会計歳入歳出決算認定について",
-      "result": "認定（賛成17・反対2。反対：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "owariasahi-r8-sep-11",
-      "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市国民健康保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成17・反対2。反対：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "owariasahi-r8-sep-12",
-      "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市土地取得特別会計歳入歳出決算認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "owariasahi-r8-sep-13",
-      "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市旭平和墓園事業特別会計歳入歳出決算認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "owariasahi-r8-sep-14",
-      "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市介護保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成17・反対2。反対：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "owariasahi-r8-sep-15",
-      "session_id": "r8-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定（賛成17・反対2。反対：川村つよし、榊原利宏）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "owariasahi-r8-sep-16",
-      "session_id": "r8-sep",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市水道事業会計利益の処分及び決算認定について",
-      "result": "原案可決及び認定（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "owariasahi-r8-sep-17",
-      "session_id": "r8-sep",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度尾張旭市公共下水道事業会計利益の処分及び決算認定について",
-      "result": "原案可決及び認定（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "owariasahi-r8-sep-18",
-      "session_id": "r8-sep",
-      "number_label": "意見書案第4号",
-      "kind": "意見書案",
-      "title": "「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "owariasahi-r8-sep-19",
-      "session_id": "r8-sep",
-      "number_label": "請願第2号",
-      "kind": "請願",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書提出を求める請願",
-      "result": "採択（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "owariasahi-r8-sep-20",
-      "session_id": "r8-sep",
-      "number_label": "市長報告",
-      "kind": "報告",
-      "title": "専決処分の報告について（市道及び消防署における物損事故の損害賠償）",
-      "result": "議決なし（報告）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "owariasahi-r8-sep-21",
-      "session_id": "r8-sep",
-      "number_label": "陳情（配付）",
-      "kind": "陳情",
-      "title": "私立小・中学生に対する尾張旭市私立学校修学支援事業補助金制度の復活を求める陳情書",
-      "result": "議決なし（全議員へ配付のみ。上程・議決なし）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/56443.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "owariasahi-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "令和8年度尾張旭市一般会計補正予算（専決第1号）の専決処分の承認を求めることについて",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "owariasahi-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "第45号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市一般会計補正予算（第3号）",
-      "result": "原案可決（賛成多数。議員別賛否は公式サイトで未公表）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "owariasahi-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "第46号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-03",
+      "session_id": "r8-jun",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "owariasahi-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "第47号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市介護保険特別会計補正予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-04",
+      "session_id": "r8-jun",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "owariasahi-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "第48号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市後期高齢者医療特別会計補正予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-05",
+      "session_id": "r8-jun",
+      "number_label": "同意第8号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "owariasahi-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "第49号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市水道事業会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-06",
+      "session_id": "r8-jun",
+      "number_label": "同意第9号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "owariasahi-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "第50号議案",
-      "kind": "議案",
-      "title": "令和8年度尾張旭市公共下水道事業会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-07",
+      "session_id": "r8-jun",
+      "number_label": "同意第10号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "owariasahi-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "第51号議案",
-      "kind": "議案",
-      "title": "尾張旭市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の制定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-08",
+      "session_id": "r8-jun",
+      "number_label": "同意第11号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "owariasahi-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "第52号議案",
-      "kind": "議案",
-      "title": "尾張旭市家庭的保育事業等の設備及び運営に関する基準を定める条例の制定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-09",
+      "session_id": "r8-jun",
+      "number_label": "同意第12号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "owariasahi-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "第53号議案",
-      "kind": "議案",
-      "title": "尾張旭市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-10",
+      "session_id": "r8-jun",
+      "number_label": "同意第13号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "owariasahi-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "第54号議案",
-      "kind": "議案",
-      "title": "尾張旭市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-11",
+      "session_id": "r8-jun",
+      "number_label": "同意第14号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "owariasahi-r8-dec-12",
-      "session_id": "r8-dec",
-      "number_label": "第55号議案",
-      "kind": "議案",
-      "title": "尾張旭市少年センター設置条例の廃止について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-12",
+      "session_id": "r8-jun",
+      "number_label": "同意第15号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "owariasahi-r8-dec-13",
-      "session_id": "r8-dec",
-      "number_label": "第56号議案",
-      "kind": "議案",
-      "title": "尾張旭市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "原案可決（賛成多数。議員別賛否は公式サイトで未公表）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-13",
+      "session_id": "r8-jun",
+      "number_label": "同意第16号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "owariasahi-r8-dec-14",
-      "session_id": "r8-dec",
-      "number_label": "第57号議案",
+      "id": "takahama-r8-jun-14",
+      "session_id": "r8-jun",
+      "number_label": "議案第33号",
       "kind": "議案",
-      "title": "尾張旭市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
-      "result": "原案可決（賛成多数。議員別賛否は公式サイトで未公表）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "高浜市税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "owariasahi-r8-dec-15",
-      "session_id": "r8-dec",
-      "number_label": "第58号議案",
+      "id": "takahama-r8-jun-15",
+      "session_id": "r8-jun",
+      "number_label": "議案第34号",
       "kind": "議案",
-      "title": "尾張旭市職員の給与に関する条例等の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "高浜市都市計画税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "owariasahi-r8-dec-16",
-      "session_id": "r8-dec",
-      "number_label": "第59号議案",
+      "id": "takahama-r8-jun-16",
+      "session_id": "r8-jun",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "尾張旭市職員の旅費支給に関する条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "高浜市国民健康保険税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "owariasahi-r8-dec-17",
-      "session_id": "r8-dec",
-      "number_label": "第60号議案",
+      "id": "takahama-r8-jun-17",
+      "session_id": "r8-jun",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "尾張旭市財政状況の公表に関する条例等の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "高浜市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "owariasahi-r8-dec-18",
-      "session_id": "r8-dec",
-      "number_label": "第61号議案",
+      "id": "takahama-r8-jun-18",
+      "session_id": "r8-jun",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "尾張旭市市税条例の一部を改正する条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "高浜市介護保険・介護予防の総合的な実施及び推進に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "owariasahi-r8-dec-19",
-      "session_id": "r8-dec",
-      "number_label": "第62号議案",
+      "id": "takahama-r8-jun-19",
+      "session_id": "r8-jun",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "尾張旭市スポーツ施設の設置及び管理に関する条例及び尾張旭市立小中学校体育施設使用料条例の一部改正について",
-      "result": "原案可決（賛成多数。議員別賛否は公式サイトで未公表）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "事業契約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "owariasahi-r8-dec-20",
-      "session_id": "r8-dec",
-      "number_label": "第63号議案",
+      "id": "takahama-r8-jun-20",
+      "session_id": "r8-jun",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "尾張旭市ふれあい会館の設置及び管理に関する条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "令和8年度高浜市一般会計補正予算（第1回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "owariasahi-r8-dec-21",
-      "session_id": "r8-dec",
-      "number_label": "第64号議案",
+      "id": "takahama-r8-jun-21",
+      "session_id": "r8-jun",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "尾張旭市火災予防条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "令和8年度高浜市一般会計補正予算（第2回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "owariasahi-r8-dec-22",
-      "session_id": "r8-dec",
-      "number_label": "第65号議案",
+      "id": "takahama-r8-jun-22",
+      "session_id": "r8-jun",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "尾張旭市スポーツ施設の指定管理者の指定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "owariasahi-r8-dec-23",
-      "session_id": "r8-dec",
-      "number_label": "第66号議案",
+      "id": "takahama-r8-jun-23",
+      "session_id": "r8-jun",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "令和8年度尾張旭市水道事業会計補正予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "損害賠償の額の決定及び和解について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 23
     },
     {
-      "id": "owariasahi-r8-dec-24",
-      "session_id": "r8-dec",
-      "number_label": "第67号議案",
+      "id": "takahama-r8-jun-24",
+      "session_id": "r8-jun",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "令和8年度尾張旭市公共下水道事業会計補正予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "title": "損害賠償の額の決定及び和解について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 24
     },
     {
-      "id": "owariasahi-r8-dec-25",
-      "session_id": "r8-dec",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて（池田幸雄氏の再推薦）",
-      "result": "適任（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-25",
+      "session_id": "r8-jun",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度高浜市一般会計補正予算（第3回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 25
     },
     {
-      "id": "owariasahi-r8-dec-26",
-      "session_id": "r8-dec",
-      "number_label": "委員会提案第2号",
-      "kind": "委員会提案",
-      "title": "尾張旭市議会個人情報保護条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-26",
+      "session_id": "r8-jun",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "権利放棄の報告について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 26
     },
     {
-      "id": "owariasahi-r8-dec-27",
-      "session_id": "r8-dec",
-      "number_label": "請願第3号",
-      "kind": "請願",
-      "title": "介護・福祉・医療など社会保障の施策拡充について国へ意見書提出を求める請願書",
-      "result": "不採択（賛成少数。議員別賛否は公式サイトで未公表）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-27",
+      "session_id": "r8-jun",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "繰越明許費繰越計算書（一般会計）",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 27
     },
     {
-      "id": "owariasahi-r8-dec-28",
-      "session_id": "r8-dec",
-      "number_label": "請願第4号",
-      "kind": "請願",
-      "title": "介護・福祉・医療など社会保障の施策拡充について愛知県へ意見書提出を求める請願書",
-      "result": "不採択（賛成少数。議員別賛否は公式サイトで未公表）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-28",
+      "session_id": "r8-jun",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度高浜市水道事業会計予算の繰越しについて",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 28
     },
     {
-      "id": "owariasahi-r8-dec-29",
-      "session_id": "r8-dec",
-      "number_label": "請願第5号",
-      "kind": "請願",
-      "title": "介護・福祉・医療など社会保障の施策拡充についての請願書",
-      "result": "不採択（賛成少数。議員別賛否は公式サイトで未公表）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html",
+      "id": "takahama-r8-jun-29",
+      "session_id": "r8-jun",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度高浜市下水道事業会計予算の繰越しについて",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 29
     },
     {
-      "id": "owariasahi-r8-dec-30",
-      "session_id": "r8-dec",
-      "number_label": "陳情（配付）",
-      "kind": "陳情",
-      "title": "深夜のバイク騒音による生活被害の改善に向けた対策強化を求める陳情",
-      "result": "議決なし（全議員へ配付のみ。上程・議決なし）",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/56443.html",
+      "id": "takahama-r8-jun-30",
+      "session_id": "r8-jun",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度高浜市土地開発公社の経営状況について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
       "source_is_pdf": false,
       "sort_order": 30
+    },
+    {
+      "id": "takahama-r8-jun-31",
+      "session_id": "r8-jun",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度高浜市総合サービス株式会社の経営状況について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
+      "source_is_pdf": false,
+      "sort_order": 31
+    },
+    {
+      "id": "takahama-r8-jun-32",
+      "session_id": "r8-jun",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
+      "source_is_pdf": false,
+      "sort_order": 32
+    },
+    {
+      "id": "takahama-r8-jun-33",
+      "session_id": "r8-jun",
+      "number_label": "意見案第1号",
+      "kind": "意見案",
+      "title": "公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書",
+      "result": "原案否決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
+      "source_is_pdf": false,
+      "sort_order": 33
+    },
+    {
+      "id": "takahama-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "同意第17号",
+      "kind": "同意",
+      "title": "公平委員会委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "takahama-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "同意第18号",
+      "kind": "同意",
+      "title": "教育委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "takahama-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "高浜市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "takahama-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "市道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "takahama-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "高浜市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "takahama-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度高浜市一般会計補正予算（第4回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "takahama-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度高浜市国民健康保険事業特別会計補正予算（第1回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "takahama-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度高浜市土地取得費特別会計補正予算（第1回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "takahama-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度高浜市公共駐車場事業特別会計補正予算（第1回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "takahama-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度高浜市介護保険特別会計補正予算（第1回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "takahama-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和8年度高浜市後期高齢者医療特別会計補正予算（第1回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "takahama-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度高浜市下水道事業会計補正予算（第1回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "takahama-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度高浜市一般会計補正予算（第5回）",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "takahama-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度高浜市一般会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "takahama-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度高浜市国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "takahama-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度高浜市土地取得費特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "takahama-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度高浜市公共駐車場事業特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "takahama-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度高浜市介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "takahama-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度高浜市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "takahama-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度高浜市水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "takahama-r8-sep-21",
+      "session_id": "r8-sep",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度高浜市下水道事業会計決算認定について",
+      "result": "原案認定",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "takahama-r8-sep-22",
+      "session_id": "r8-sep",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和7年度健全化判断比率及び公営企業資金不足比率について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "takahama-r8-sep-23",
+      "session_id": "r8-sep",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "takahama-r8-sep-24",
+      "session_id": "r8-sep",
+      "number_label": "報告第15号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告。公式会議結果表に掲載なし）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "takahama-r8-sep-25",
+      "session_id": "r8-sep",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "高校生世代までの通院医療費の全額助成を求める請願",
+      "result": "不採択",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "takahama-r8-sep-26",
+      "session_id": "r8-sep",
+      "number_label": "陳情第1号",
+      "kind": "陳情",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情",
+      "result": "採択",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "takahama-r8-sep-27",
+      "session_id": "r8-sep",
+      "number_label": "意見案第2号",
+      "kind": "意見案",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "takahama-r8-sep-28",
+      "session_id": "r8-sep",
+      "number_label": "決議案第1号",
+      "kind": "決議案",
+      "title": "高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議",
+      "result": "原案可決",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
+      "source_is_pdf": false,
+      "sort_order": 28
+    },
+    {
+      "id": "takahama-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "takahama-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "同意第19号",
+      "kind": "同意",
+      "title": "教育委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "takahama-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "高浜市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "takahama-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "高浜市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "takahama-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "高浜市職員の給与に関する条例等の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "takahama-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "高浜市事務分掌条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "takahama-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "組織構造改革に伴う関係条例の整備について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "takahama-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "高浜市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "takahama-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "高浜市使用料及び手数料条例及び高浜市公の施設の指定管理者の利用料金に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "takahama-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "令和８年度高浜市一般会計補正予算（第６回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "takahama-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "令和８年度高浜市一般会計補正予算（第７回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "takahama-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "令和８年度高浜市国民健康保険事業特別会計補正予算（第２回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "takahama-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "令和８年度高浜市介護保険特別会計補正予算（第２回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "takahama-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "令和８年度高浜市後期高齢者医療特別会計補正予算（第２回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "takahama-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "令和８年度高浜市水道事業会計補正予算（第１回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "takahama-r8-dec-16",
+      "session_id": "r8-dec",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "令和８年度高浜市下水道事業会計補正予算（第２回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "takahama-r8-dec-17",
+      "session_id": "r8-dec",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "令和８年度高浜市一般会計補正予算（第８回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "takahama-r8-dec-18",
+      "session_id": "r8-dec",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "令和８年度高浜市国民健康保険事業特別会計補正予算（第３回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "takahama-r8-dec-19",
+      "session_id": "r8-dec",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "令和８年度高浜市介護保険特別会計補正予算（第３回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "takahama-r8-dec-20",
+      "session_id": "r8-dec",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "令和８年度高浜市水道事業会計補正予算（第２回）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "takahama-r8-dec-21",
+      "session_id": "r8-dec",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "調停の成立について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "takahama-r8-dec-22",
+      "session_id": "r8-dec",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "調停の成立について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "takahama-r8-dec-23",
+      "session_id": "r8-dec",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "工事請負契約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "takahama-r8-dec-24",
+      "session_id": "r8-dec",
+      "number_label": "議員提出議案第3号",
+      "kind": "議員提出議案",
+      "title": "高浜市議会の議員の期末手当の支給割合の特例に関する条例の全部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "takahama-r8-dec-25",
+      "session_id": "r8-dec",
+      "number_label": "議員提出議案第4号",
+      "kind": "議員提出議案",
+      "title": "高浜市議会の個人情報の保護に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "takahama-r8-dec-26",
+      "session_id": "r8-dec",
+      "number_label": "報告第16号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "結果は公式サイトで未公表（報告）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "takahama-r8-dec-27",
+      "session_id": "r8-dec",
+      "number_label": "報告第17号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "結果は公式サイトで未公表（報告）",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
+      "source_is_pdf": false,
+      "sort_order": 27
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "owariasahi-r8-may-extra-01",
+      "bill_id": "takahama-r8-may-extra-01",
       "level": "normal",
-      "summary": "「尾張旭市市税条例等の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、承認（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市市税条例等の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、承認（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/54774.html"
+      "summary": "「監査委員の選任について」（同意第4号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「監査委員の選任について」（同意第4号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
     },
     {
-      "bill_id": "owariasahi-r8-may-extra-02",
+      "bill_id": "takahama-r8-may-extra-02",
       "level": "normal",
-      "summary": "「尾張旭市国民健康保険税条例等の一部を改正する条例の専決処分の承認を求めることについて」（承認第3号）は、承認（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市国民健康保険税条例等の一部を改正する条例の専決処分の承認を求めることについて」（承認第3号）は、承認（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/54774.html"
+      "summary": "「専決処分の承認を求めることについて」（承認第2号）は、原案承認となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて」（承認第2号）は、原案承認となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
     },
     {
-      "bill_id": "owariasahi-r8-may-extra-03",
+      "bill_id": "takahama-r8-may-extra-03",
       "level": "normal",
-      "summary": "「監査委員の選任について」（同意案第2号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「監査委員の選任について」（同意案第2号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/54774.html"
+      "summary": "「専決処分の報告について」（報告第4号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について」（報告第4号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
     },
     {
-      "bill_id": "owariasahi-r8-may-extra-04",
+      "bill_id": "takahama-r8-may-extra-04",
       "level": "normal",
-      "summary": "「専決処分の報告について（霞ケ丘ふれあい会館における物損事故の損害賠償）」（市長報告）は、議決なし（報告）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について（霞ケ丘ふれあい会館における物損事故の損害賠償）」（市長報告）は、議決なし（報告）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "http://www.city.owariasahi.lg.jp/uploaded/attachment/39975.pdf"
+      "summary": "「専決処分の報告について」（報告第5号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について」（報告第5号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-01",
+      "bill_id": "takahama-r8-jun-01",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市一般会計補正予算（第1号）」（第32号議案）は、原案可決（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市一般会計補正予算（第1号）」（第32号議案）は、原案可決（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「人権擁護委員の推薦について」（諮問第1号）は、異議ない旨 答申となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（諮問第1号）は、異議ない旨 答申となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-02",
+      "bill_id": "takahama-r8-jun-02",
       "level": "normal",
-      "summary": "「尾張旭市平子町北地内市有地利活用事業者審査会条例の制定について」（第33号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市平子町北地内市有地利活用事業者審査会条例の制定について」（第33号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第5号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第5号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-03",
+      "bill_id": "takahama-r8-jun-03",
       "level": "normal",
-      "summary": "「尾張旭市職員の特殊勤務手当に関する条例の一部改正について」（第34号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市職員の特殊勤務手当に関する条例の一部改正について」（第34号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第6号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第6号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-04",
+      "bill_id": "takahama-r8-jun-04",
       "level": "normal",
-      "summary": "「尾張旭市市税条例の一部改正について」（第35号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市市税条例の一部改正について」（第35号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第7号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第7号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-05",
+      "bill_id": "takahama-r8-jun-05",
       "level": "normal",
-      "summary": "「救助工作車の取得について」（第36号議案）は、原案可決（賛成18・反対1。反対：山下幹雄）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「救助工作車の取得について」（第36号議案）は、原案可決（賛成18・反対1。反対：山下幹雄）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第8号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第8号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-06",
+      "bill_id": "takahama-r8-jun-06",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第3号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第3号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第9号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第9号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-07",
+      "bill_id": "takahama-r8-jun-07",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第4号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第4号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第10号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第10号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-08",
+      "bill_id": "takahama-r8-jun-08",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第5号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第5号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第11号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第11号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-09",
+      "bill_id": "takahama-r8-jun-09",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第6号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第6号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第12号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第12号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-10",
+      "bill_id": "takahama-r8-jun-10",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第7号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第7号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第13号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第13号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-11",
+      "bill_id": "takahama-r8-jun-11",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第8号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第8号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第14号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第14号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-12",
+      "bill_id": "takahama-r8-jun-12",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第9号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第9号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第15号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第15号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-13",
+      "bill_id": "takahama-r8-jun-13",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第10号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第10号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「農業委員会委員の任命について」（同意第16号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第16号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-14",
+      "bill_id": "takahama-r8-jun-14",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第11号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第11号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「高浜市税条例の一部改正について」（議案第33号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市税条例の一部改正について」（議案第33号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-15",
+      "bill_id": "takahama-r8-jun-15",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第12号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第12号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「高浜市都市計画税条例の一部改正について」（議案第34号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市都市計画税条例の一部改正について」（議案第34号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-16",
+      "bill_id": "takahama-r8-jun-16",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意案第13号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意案第13号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「高浜市国民健康保険税条例の一部改正について」（議案第35号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市国民健康保険税条例の一部改正について」（議案第35号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-17",
+      "bill_id": "takahama-r8-jun-17",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて（水野茂氏の再推薦）」（諮問第1号）は、適任（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて（水野茂氏の再推薦）」（諮問第1号）は、適任（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「高浜市消防団員等公務災害補償条例の一部改正について」（議案第36号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市消防団員等公務災害補償条例の一部改正について」（議案第36号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-18",
+      "bill_id": "takahama-r8-jun-18",
       "level": "normal",
-      "summary": "「ドナーミルクの利用拡大を求める意見書（番号は議会運営委員会資料では意見書案第3号と記載され、公式資料間で相違があります）」（意見書案第1号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「ドナーミルクの利用拡大を求める意見書（番号は議会運営委員会資料では意見書案第3号と記載され、公式資料間で相違があります）」（意見書案第1号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「高浜市介護保険・介護予防の総合的な実施及び推進に関する条例の一部改正について」（議案第37号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市介護保険・介護予防の総合的な実施及び推進に関する条例の一部改正について」（議案第37号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-19",
+      "bill_id": "takahama-r8-jun-19",
       "level": "normal",
-      "summary": "「憲法尊重擁護義務の徹底と慎重な憲法改正議論を求める意見書提出を求める請願」（請願第1号）は、不採択（賛成3・反対16。賛成：大島もえ、川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「憲法尊重擁護義務の徹底と慎重な憲法改正議論を求める意見書提出を求める請願」（請願第1号）は、不採択（賛成3・反対16。賛成：大島もえ、川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「事業契約の変更について」（議案第38号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「事業契約の変更について」（議案第38号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-20",
+      "bill_id": "takahama-r8-jun-20",
       "level": "normal",
-      "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第2号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第2号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「令和8年度高浜市一般会計補正予算（第1回）」（議案第39号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市一般会計補正予算（第1回）」（議案第39号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-21",
+      "bill_id": "takahama-r8-jun-21",
       "level": "normal",
-      "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第3号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第3号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「令和8年度高浜市一般会計補正予算（第2回）」（議案第40号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市一般会計補正予算（第2回）」（議案第40号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-22",
+      "bill_id": "takahama-r8-jun-22",
       "level": "normal",
-      "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「工事請負契約の締結について」（議案第41号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結について」（議案第41号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-23",
+      "bill_id": "takahama-r8-jun-23",
       "level": "normal",
-      "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「損害賠償の額の決定及び和解について」（議案第42号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「損害賠償の額の決定及び和解について」（議案第42号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-24",
+      "bill_id": "takahama-r8-jun-24",
       "level": "normal",
-      "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「損害賠償の額の決定及び和解について」（議案第43号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「損害賠償の額の決定及び和解について」（議案第43号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-25",
+      "bill_id": "takahama-r8-jun-25",
       "level": "normal",
-      "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第7号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第7号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「令和8年度高浜市一般会計補正予算（第3回）」（議案第44号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市一般会計補正予算（第3回）」（議案第44号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-26",
+      "bill_id": "takahama-r8-jun-26",
       "level": "normal",
-      "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第8号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第8号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「権利放棄の報告について」（報告第6号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「権利放棄の報告について」（報告第6号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-27",
+      "bill_id": "takahama-r8-jun-27",
       "level": "normal",
-      "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第9号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第9号）は、不採択（賛成2・反対17。賛成：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「繰越明許費繰越計算書（一般会計）」（報告第7号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「繰越明許費繰越計算書（一般会計）」（報告第7号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-jun-28",
+      "bill_id": "takahama-r8-jun-28",
       "level": "normal",
-      "summary": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」（陳情第10号）は、不採択（賛成2・反対17。賛成：勝股修二、山下幹雄）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」（陳情第10号）は、不採択（賛成2・反対17。賛成：勝股修二、山下幹雄）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/55281.html"
+      "summary": "「令和7年度高浜市水道事業会計予算の繰越しについて」（報告第8号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市水道事業会計予算の繰越しについて」（報告第8号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-01",
+      "bill_id": "takahama-r8-jun-29",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市一般会計補正予算（第2号）」（第37号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市一般会計補正予算（第2号）」（第37号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和7年度高浜市下水道事業会計予算の繰越しについて」（報告第9号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市下水道事業会計予算の繰越しについて」（報告第9号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-02",
+      "bill_id": "takahama-r8-jun-30",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市国民健康保険特別会計補正予算（第1号）」（第38号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市国民健康保険特別会計補正予算（第1号）」（第38号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和7年度高浜市土地開発公社の経営状況について」（報告第10号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市土地開発公社の経営状況について」（報告第10号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-03",
+      "bill_id": "takahama-r8-jun-31",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市介護保険特別会計補正予算（第1号）」（第39号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市介護保険特別会計補正予算（第1号）」（第39号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和7年度高浜市総合サービス株式会社の経営状況について」（報告第11号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市総合サービス株式会社の経営状況について」（報告第11号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-04",
+      "bill_id": "takahama-r8-jun-32",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市後期高齢者医療特別会計補正予算（第1号）」（第40号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市後期高齢者医療特別会計補正予算（第1号）」（第40号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「専決処分の報告について」（報告第12号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について」（報告第12号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-05",
+      "bill_id": "takahama-r8-jun-33",
       "level": "normal",
-      "summary": "「尾張旭市印鑑の登録及び証明に関する条例の一部改正について」（第41号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市印鑑の登録及び証明に関する条例の一部改正について」（第41号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書」（意見案第1号）は、原案否決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書」（意見案第1号）は、原案否決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-06",
+      "bill_id": "takahama-r8-sep-01",
       "level": "normal",
-      "summary": "「尾張旭市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第42号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第42号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「公平委員会委員の選任について」（同意第17号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「公平委員会委員の選任について」（同意第17号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-07",
+      "bill_id": "takahama-r8-sep-02",
       "level": "normal",
-      "summary": "「尾張旭市保養センター尾張あさひ苑の指定管理者の指定期間の変更について」（第43号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市保養センター尾張あさひ苑の指定管理者の指定期間の変更について」（第43号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「教育委員会委員の任命について」（同意第18号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「教育委員会委員の任命について」（同意第18号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-08",
+      "bill_id": "takahama-r8-sep-03",
       "level": "normal",
-      "summary": "「和解及び損害賠償の額の決定について」（第44号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「和解及び損害賠償の額の決定について」（第44号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「高浜市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第45号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第45号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-09",
+      "bill_id": "takahama-r8-sep-04",
       "level": "normal",
-      "summary": "「教育委員会委員の任命について」（同意案第14号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「教育委員会委員の任命について」（同意案第14号）は、同意（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「市道路線の認定について」（議案第46号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「市道路線の認定について」（議案第46号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-10",
+      "bill_id": "takahama-r8-sep-05",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市一般会計歳入歳出決算認定について」（認定第1号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市一般会計歳入歳出決算認定について」（認定第1号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「高浜市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第47号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第47号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-11",
+      "bill_id": "takahama-r8-sep-06",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市一般会計補正予算（第4回）」（議案第48号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市一般会計補正予算（第4回）」（議案第48号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-12",
+      "bill_id": "takahama-r8-sep-07",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市土地取得特別会計歳入歳出決算認定について」（認定第3号）は、認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市土地取得特別会計歳入歳出決算認定について」（認定第3号）は、認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市国民健康保険事業特別会計補正予算（第1回）」（議案第49号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市国民健康保険事業特別会計補正予算（第1回）」（議案第49号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-13",
+      "bill_id": "takahama-r8-sep-08",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市旭平和墓園事業特別会計歳入歳出決算認定について」（認定第4号）は、認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市旭平和墓園事業特別会計歳入歳出決算認定について」（認定第4号）は、認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市土地取得費特別会計補正予算（第1回）」（議案第50号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市土地取得費特別会計補正予算（第1回）」（議案第50号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-14",
+      "bill_id": "takahama-r8-sep-09",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市公共駐車場事業特別会計補正予算（第1回）」（議案第51号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市公共駐車場事業特別会計補正予算（第1回）」（議案第51号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-15",
+      "bill_id": "takahama-r8-sep-10",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市後期高齢者医療特別会計歳入歳出決算認定について」（認定第6号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市後期高齢者医療特別会計歳入歳出決算認定について」（認定第6号）は、認定（賛成17・反対2。反対：川村つよし、榊原利宏）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市介護保険特別会計補正予算（第1回）」（議案第52号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市介護保険特別会計補正予算（第1回）」（議案第52号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-16",
+      "bill_id": "takahama-r8-sep-11",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市水道事業会計利益の処分及び決算認定について」（認定第7号）は、原案可決及び認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市水道事業会計利益の処分及び決算認定について」（認定第7号）は、原案可決及び認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市後期高齢者医療特別会計補正予算（第1回）」（議案第53号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市後期高齢者医療特別会計補正予算（第1回）」（議案第53号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-17",
+      "bill_id": "takahama-r8-sep-12",
       "level": "normal",
-      "summary": "「令和7年度尾張旭市公共下水道事業会計利益の処分及び決算認定について」（認定第8号）は、原案可決及び認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和7年度尾張旭市公共下水道事業会計利益の処分及び決算認定について」（認定第8号）は、原案可決及び認定（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市下水道事業会計補正予算（第1回）」（議案第54号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市下水道事業会計補正予算（第1回）」（議案第54号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-18",
+      "bill_id": "takahama-r8-sep-13",
       "level": "normal",
-      "summary": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第4号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第4号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和8年度高浜市一般会計補正予算（第5回）」（議案第55号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和8年度高浜市一般会計補正予算（第5回）」（議案第55号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-19",
+      "bill_id": "takahama-r8-sep-14",
       "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書提出を求める請願」（請願第2号）は、採択（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書提出を求める請願」（請願第2号）は、採択（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和7年度高浜市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-20",
+      "bill_id": "takahama-r8-sep-15",
       "level": "normal",
-      "summary": "「専決処分の報告について（市道及び消防署における物損事故の損害賠償）」（市長報告）は、議決なし（報告）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について（市道及び消防署における物損事故の損害賠償）」（市長報告）は、議決なし（報告）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/57430.html"
+      "summary": "「令和7年度高浜市国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-sep-21",
+      "bill_id": "takahama-r8-sep-16",
       "level": "normal",
-      "summary": "「私立小・中学生に対する尾張旭市私立学校修学支援事業補助金制度の復活を求める陳情書」（陳情（配付））は、議決なし（全議員へ配付のみ。上程・議決なし）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「私立小・中学生に対する尾張旭市私立学校修学支援事業補助金制度の復活を求める陳情書」（陳情（配付））は、議決なし（全議員へ配付のみ。上程・議決なし）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/56443.html"
+      "summary": "「令和7年度高浜市土地取得費特別会計歳入歳出決算認定について」（認定第3号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市土地取得費特別会計歳入歳出決算認定について」（認定第3号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-01",
+      "bill_id": "takahama-r8-sep-17",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市一般会計補正予算（専決第1号）の専決処分の承認を求めることについて」（承認第4号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市一般会計補正予算（専決第1号）の専決処分の承認を求めることについて」（承認第4号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和7年度高浜市公共駐車場事業特別会計歳入歳出決算認定について」（認定第4号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市公共駐車場事業特別会計歳入歳出決算認定について」（認定第4号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-02",
+      "bill_id": "takahama-r8-sep-18",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市一般会計補正予算（第3号）」（第45号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市一般会計補正予算（第3号）」（第45号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和7年度高浜市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-03",
+      "bill_id": "takahama-r8-sep-19",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市国民健康保険特別会計補正予算（第2号）」（第46号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市国民健康保険特別会計補正予算（第2号）」（第46号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和7年度高浜市後期高齢者医療特別会計歳入歳出決算認定について」（認定第6号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市後期高齢者医療特別会計歳入歳出決算認定について」（認定第6号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-04",
+      "bill_id": "takahama-r8-sep-20",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市介護保険特別会計補正予算（第2号）」（第47号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市介護保険特別会計補正予算（第2号）」（第47号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和7年度高浜市水道事業会計決算認定について」（認定第7号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市水道事業会計決算認定について」（認定第7号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-05",
+      "bill_id": "takahama-r8-sep-21",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市後期高齢者医療特別会計補正予算（第2号）」（第48号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市後期高齢者医療特別会計補正予算（第2号）」（第48号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和7年度高浜市下水道事業会計決算認定について」（認定第8号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度高浜市下水道事業会計決算認定について」（認定第8号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-06",
+      "bill_id": "takahama-r8-sep-22",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市水道事業会計補正予算（第1号）」（第49号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市水道事業会計補正予算（第1号）」（第49号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和7年度健全化判断比率及び公営企業資金不足比率について」（報告第13号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和7年度健全化判断比率及び公営企業資金不足比率について」（報告第13号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-07",
+      "bill_id": "takahama-r8-sep-23",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市公共下水道事業会計補正予算（第1号）」（第50号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市公共下水道事業会計補正予算（第1号）」（第50号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「専決処分の報告について」（報告第14号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について」（報告第14号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-08",
+      "bill_id": "takahama-r8-sep-24",
       "level": "normal",
-      "summary": "「尾張旭市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の制定について」（第51号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の制定について」（第51号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「専決処分の報告について」（報告第15号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について」（報告第15号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-09",
+      "bill_id": "takahama-r8-sep-25",
       "level": "normal",
-      "summary": "「尾張旭市家庭的保育事業等の設備及び運営に関する基準を定める条例の制定について」（第52号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市家庭的保育事業等の設備及び運営に関する基準を定める条例の制定について」（第52号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高校生世代までの通院医療費の全額助成を求める請願」（請願第2号）は、不採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高校生世代までの通院医療費の全額助成を求める請願」（請願第2号）は、不採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-10",
+      "bill_id": "takahama-r8-sep-26",
       "level": "normal",
-      "summary": "「尾張旭市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について」（第53号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について」（第53号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第1号）は、採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第1号）は、採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-11",
+      "bill_id": "takahama-r8-sep-27",
       "level": "normal",
-      "summary": "「尾張旭市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（第54号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（第54号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見案第2号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見案第2号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-12",
+      "bill_id": "takahama-r8-sep-28",
       "level": "normal",
-      "summary": "「尾張旭市少年センター設置条例の廃止について」（第55号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市少年センター設置条例の廃止について」（第55号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議」（決議案第1号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議」（決議案第1号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-13",
+      "bill_id": "takahama-r8-dec-01",
       "level": "normal",
-      "summary": "「尾張旭市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（第56号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（第56号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「人権擁護委員の推薦について」（諮問第2号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（諮問第2号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-14",
+      "bill_id": "takahama-r8-dec-02",
       "level": "normal",
-      "summary": "「尾張旭市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（第57号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（第57号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「教育委員会委員の任命について」（同意第19号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「教育委員会委員の任命について」（同意第19号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-15",
+      "bill_id": "takahama-r8-dec-03",
       "level": "normal",
-      "summary": "「尾張旭市職員の給与に関する条例等の一部改正について」（第58号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市職員の給与に関する条例等の一部改正について」（第58号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高浜市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第56号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第56号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-16",
+      "bill_id": "takahama-r8-dec-04",
       "level": "normal",
-      "summary": "「尾張旭市職員の旅費支給に関する条例の一部改正について」（第59号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市職員の旅費支給に関する条例の一部改正について」（第59号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高浜市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第57号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第57号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-17",
+      "bill_id": "takahama-r8-dec-05",
       "level": "normal",
-      "summary": "「尾張旭市財政状況の公表に関する条例等の一部改正について」（第60号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市財政状況の公表に関する条例等の一部改正について」（第60号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高浜市職員の給与に関する条例等の一部改正について」（議案第58号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市職員の給与に関する条例等の一部改正について」（議案第58号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-18",
+      "bill_id": "takahama-r8-dec-06",
       "level": "normal",
-      "summary": "「尾張旭市市税条例の一部を改正する条例の一部改正について」（第61号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市市税条例の一部を改正する条例の一部改正について」（第61号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高浜市事務分掌条例の一部改正について」（議案第59号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市事務分掌条例の一部改正について」（議案第59号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-19",
+      "bill_id": "takahama-r8-dec-07",
       "level": "normal",
-      "summary": "「尾張旭市スポーツ施設の設置及び管理に関する条例及び尾張旭市立小中学校体育施設使用料条例の一部改正について」（第62号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市スポーツ施設の設置及び管理に関する条例及び尾張旭市立小中学校体育施設使用料条例の一部改正について」（第62号議案）は、原案可決（賛成多数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「組織構造改革に伴う関係条例の整備について」（議案第60号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「組織構造改革に伴う関係条例の整備について」（議案第60号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-20",
+      "bill_id": "takahama-r8-dec-08",
       "level": "normal",
-      "summary": "「尾張旭市ふれあい会館の設置及び管理に関する条例の一部改正について」（第63号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市ふれあい会館の設置及び管理に関する条例の一部改正について」（第63号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高浜市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第61号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第61号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-21",
+      "bill_id": "takahama-r8-dec-09",
       "level": "normal",
-      "summary": "「尾張旭市火災予防条例の一部改正について」（第64号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市火災予防条例の一部改正について」（第64号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「高浜市使用料及び手数料条例及び高浜市公の施設の指定管理者の利用料金に関する条例の一部改正について」（議案第62号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市使用料及び手数料条例及び高浜市公の施設の指定管理者の利用料金に関する条例の一部改正について」（議案第62号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-22",
+      "bill_id": "takahama-r8-dec-10",
       "level": "normal",
-      "summary": "「尾張旭市スポーツ施設の指定管理者の指定について」（第65号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市スポーツ施設の指定管理者の指定について」（第65号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市一般会計補正予算（第６回）」（議案第63号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市一般会計補正予算（第６回）」（議案第63号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-23",
+      "bill_id": "takahama-r8-dec-11",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市水道事業会計補正予算（第2号）」（第66号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市水道事業会計補正予算（第2号）」（第66号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市一般会計補正予算（第７回）」（議案第64号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市一般会計補正予算（第７回）」（議案第64号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-24",
+      "bill_id": "takahama-r8-dec-12",
       "level": "normal",
-      "summary": "「令和8年度尾張旭市公共下水道事業会計補正予算（第2号）」（第67号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「令和8年度尾張旭市公共下水道事業会計補正予算（第2号）」（第67号議案）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第２回）」（議案第65号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第２回）」（議案第65号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-25",
+      "bill_id": "takahama-r8-dec-13",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて（池田幸雄氏の再推薦）」（諮問第2号）は、適任（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて（池田幸雄氏の再推薦）」（諮問第2号）は、適任（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市介護保険特別会計補正予算（第２回）」（議案第66号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市介護保険特別会計補正予算（第２回）」（議案第66号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-26",
+      "bill_id": "takahama-r8-dec-14",
       "level": "normal",
-      "summary": "「尾張旭市議会個人情報保護条例の一部改正について」（委員会提案第2号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「尾張旭市議会個人情報保護条例の一部改正について」（委員会提案第2号）は、原案可決（全員賛成）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市後期高齢者医療特別会計補正予算（第２回）」（議案第67号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市後期高齢者医療特別会計補正予算（第２回）」（議案第67号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-27",
+      "bill_id": "takahama-r8-dec-15",
       "level": "normal",
-      "summary": "「介護・福祉・医療など社会保障の施策拡充について国へ意見書提出を求める請願書」（請願第3号）は、不採択（賛成少数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「介護・福祉・医療など社会保障の施策拡充について国へ意見書提出を求める請願書」（請願第3号）は、不採択（賛成少数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市水道事業会計補正予算（第１回）」（議案第68号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市水道事業会計補正予算（第１回）」（議案第68号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-28",
+      "bill_id": "takahama-r8-dec-16",
       "level": "normal",
-      "summary": "「介護・福祉・医療など社会保障の施策拡充について愛知県へ意見書提出を求める請願書」（請願第4号）は、不採択（賛成少数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「介護・福祉・医療など社会保障の施策拡充について愛知県へ意見書提出を求める請願書」（請願第4号）は、不採択（賛成少数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市下水道事業会計補正予算（第２回）」（議案第69号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市下水道事業会計補正予算（第２回）」（議案第69号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-29",
+      "bill_id": "takahama-r8-dec-17",
       "level": "normal",
-      "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書」（請願第5号）は、不採択（賛成少数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書」（請願第5号）は、不採択（賛成少数。議員別賛否は公式サイトで未公表）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/59957.html"
+      "summary": "「令和８年度高浜市一般会計補正予算（第８回）」（議案第70号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市一般会計補正予算（第８回）」（議案第70号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     },
     {
-      "bill_id": "owariasahi-r8-dec-30",
+      "bill_id": "takahama-r8-dec-18",
       "level": "normal",
-      "summary": "「深夜のバイク騒音による生活被害の改善に向けた対策強化を求める陳情」（陳情（配付））は、議決なし（全議員へ配付のみ。上程・議決なし）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "body": "「深夜のバイク騒音による生活被害の改善に向けた対策強化を求める陳情」（陳情（配付））は、議決なし（全議員へ配付のみ。上程・議決なし）となりました。公式資料（尾張旭市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/56443.html"
+      "summary": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第３回）」（議案第71号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第３回）」（議案第71号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-19",
+      "level": "normal",
+      "summary": "「令和８年度高浜市介護保険特別会計補正予算（第３回）」（議案第72号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市介護保険特別会計補正予算（第３回）」（議案第72号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-20",
+      "level": "normal",
+      "summary": "「令和８年度高浜市水道事業会計補正予算（第２回）」（議案第73号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「令和８年度高浜市水道事業会計補正予算（第２回）」（議案第73号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-21",
+      "level": "normal",
+      "summary": "「調停の成立について」（議案第74号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「調停の成立について」（議案第74号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-22",
+      "level": "normal",
+      "summary": "「調停の成立について」（議案第75号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「調停の成立について」（議案第75号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-23",
+      "level": "normal",
+      "summary": "「工事請負契約の変更について」（議案第76号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「工事請負契約の変更について」（議案第76号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-24",
+      "level": "normal",
+      "summary": "「高浜市議会の議員の期末手当の支給割合の特例に関する条例の全部改正について」（議員提出議案第3号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市議会の議員の期末手当の支給割合の特例に関する条例の全部改正について」（議員提出議案第3号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-25",
+      "level": "normal",
+      "summary": "「高浜市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第4号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「高浜市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第4号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-26",
+      "level": "normal",
+      "summary": "「専決処分の報告について」（報告第16号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について」（報告第16号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
+    },
+    {
+      "bill_id": "takahama-r8-dec-27",
+      "level": "normal",
+      "summary": "「専決処分の報告について」（報告第17号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について」（報告第17号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-jun",
-      "member_name": "谷口武司",
-      "faction": "令和あさひ",
+      "member_name": "今原ゆかり",
+      "faction": "高浜市議会公明党",
       "topics": [
-        "初期消火の重要性と街頭消火器について",
-        "公立学校の教育における「公平」の理念に基づく教育の実施について"
+        "オーラルフレイル対策について",
+        "投票率の向上と投票環境の改善について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「だより掲載テーマ「街頭消火器、今後どうする？」」の答弁要旨：過去10年の戸建て住宅火災で消火器による初期消火は実行5件・成功4件だが街頭消火器の使用事例はなく家庭用だった。初期消火可能なうちに街頭消火器を取りに行くのは難しい。街頭消火器は使用期限10年を経過したものから順次撤去していく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-jun",
-      "member_name": "丸山幸子",
-      "faction": "公明党尾張旭市議団",
+      "member_name": "黒川美克",
+      "faction": "凛々会",
       "topics": [
-        "学校に水筒給水機の設置を",
-        "不登校児童生徒の健康診断について",
-        "身寄りのない高齢者等への終活支援を",
-        "「ディスレクシア」など読み書き困難な人に「ひらがな表記」を"
+        "高浜市の働き方改革について",
+        "避難行動要支援者対策について",
+        "福祉ボランティアについて",
+        "かわら美術館・図書館・郷土資料について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「身寄りのない高齢者等に対する支援制度の構築を！」」の答弁要旨：優先的に取り組むべき課題。検討中の「重層的支援体制整備事業」の枠組みをいかし支援体制の確立に努める。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-jun",
-      "member_name": "櫻井直樹",
-      "faction": "市民クラブ",
+      "member_name": "福岡里香",
+      "faction": "凛々会",
       "topics": [
-        "中学校部活動の廃部問題について"
+        "DX推進の実効性と市民サービス向上について",
+        "市営住宅の実態把握と課題への対応について",
+        "契約事務の適正執行と地域防災力の確保について",
+        "子どもの安全に関する情報発信と対応のあり方について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「中学校部活動の廃部問題について」」の答弁要旨：平日部活動がなくなり学びの場が減ることは生徒に少なからず影響。教職員が本来業務に注力できるようにし、形は変わるが部活動の教育的意義を継承できる環境を整え、学校教育への信頼感向上につなげる。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-jun",
-      "member_name": "山下幹雄",
-      "faction": "愛知維新の会尾張旭市議団",
+      "member_name": "野々山啓",
+      "faction": "高浜市議会公明党",
       "topics": [
-        "民間木造住宅等耐震改修促進事業の進捗状況と今後について",
-        "食料品等物価高騰対策支援事業（バニラVisaギフトカード配付事務）の進捗について",
-        "高齢者外出支援事業（タクシー・市営バス共通券交付）について",
-        "指定ごみ袋の臨時措置について",
-        "三郷駅前地区市街地再開発事業の工期及び費用における社会情勢不安との関連について"
+        "避難行動要支援者支援の実効性について",
+        "平和行政の継続と次世代への継承について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「バニラVisaギフトカード『端数が使いにくい』」」の答弁要旨：端数の使いにくさは現金と併用できないことが要因。独自対応により併用できる店舗を市ホームページで周知し始めた。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-jun",
-      "member_name": "市原誠二",
-      "faction": "市民クラブ",
+      "member_name": "倉田利奈",
+      "faction": "高浜市民の会",
       "topics": [
-        "軽救急車の導入による救急体制強化について",
-        "デジタルサイネージ等の電子看板に関する景観及び生活環境保全について",
-        "中学校生徒会活動の充実について"
+        "市長の政治姿勢と政策について",
+        "下水道事業について",
+        "旧刈谷豊田総合病院高浜分院跡地と中央保健センターについて"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「軽救急車を導入し迅速な救命体制の構築を！」」の答弁要旨：狭あい地では資機材を担いで向かう等の対応。軽救急車は機動力と低コストが利点で迅速な救命処置に寄与が期待される。他市の運用状況を調査し導入可能性を研究していく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-jun",
-      "member_name": "勝股修二",
-      "faction": "愛知維新の会尾張旭市議団",
+      "member_name": "柴口征寛",
+      "faction": "日本共産党",
       "topics": [
-        "南海トラフ巨大地震に向けた備えについて",
-        "町内会等の負担軽減と運営活性化に向けた支援について"
+        "教育行政について",
+        "平和行政について",
+        "猛暑から市民の命と健康を守る取組について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「大災害！停電が続くと上下水道はどうなる」」の答弁要旨：配水場は約14時間、浄化センターは約24時間、備蓄燃料で稼働するが長期化すれば運転に支障。県営水道からの給水停止リスクもあり、最悪の事態として大規模な断水や下水道への排水制限も想定される。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-jun",
-      "member_name": "いとう伸一",
-      "faction": "市民クラブ",
+      "member_name": "長谷川広昌",
+      "faction": "市政クラブ",
       "topics": [
-        "子どもの弱視について",
-        "視覚障がいとスポーツ振興について",
-        "麻しん（はしか）と風しんの予防接種を1回のみ受けた方への対応について"
+        "カスハラ対策について",
+        "財政運営について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「子どもの弱視を皆で理解しましょう」」の答弁要旨：保育園では座席の前方・正面配置や他の児童への理解促進、小学校では拡大教科書やタブレット活用などの配慮をしており、柔軟な対応を検討していく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-jun",
-      "member_name": "早川八郎",
-      "faction": "市民クラブ",
+      "member_name": "橋本友樹",
+      "faction": "市政クラブ",
       "topics": [
-        "中学校部活動と教職員の働き方改革の今後について",
-        "三郷駅前再開発における交通安全対策と歩車分離促進について"
+        "環境行政について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「中学校部活動と教職員の働き方改革の今後について」」の答弁要旨：休日部活動の考え方を大きく見直したこともあり今後はより丁寧な情報発信に努める。指導者確保は最重要課題で、地域や各種団体・民間企業と連携し確保に努める。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-jun",
-      "member_name": "若杉たかし",
-      "faction": "令和あさひ",
+      "member_name": "北川広人",
+      "faction": "市政クラブ",
       "topics": [
-        "尾張旭市の警固について",
-        "白山林の戦いについて",
-        "どうだん亭の今後について",
-        "学芸員の活用について"
+        "学校給食について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「白山林の戦いについて」」の答弁要旨：令和5年大河ドラマを契機に「小牧・長久手の戦い」にゆかりのある市町と同盟を結び史跡めぐり等のイベントを開催しており、その取組も合わせて歴史的資産をいかしたシティセールスを引き続き展開していく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-jun",
-      "member_name": "松原たかし",
-      "faction": "令和あさひ",
+      "member_name": "荒川義孝",
+      "faction": "市政クラブ",
       "topics": [
-        "矢田川河川緑地について",
-        "都市計画道路平子線について"
+        "開庁時間の短縮について ～フロントヤード改革の観点から考える～"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「矢田川河川緑地の今後の整備について」」の答弁要旨：アクセス向上のため本年度、庄中橋下流の右岸側に駐車場を整備し路上駐車対策を進める。散歩道・自転車道は市民プールリニューアル等の環境変化も踏まえ今後の整備方向を改めて検討していく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
       "sort_order": 10
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "日比野和雄",
-      "faction": "令和あさひ",
-      "topics": [
-        "旭平和墓園について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「旭平和墓園の改修等の計画について」」の答弁要旨：一般墓地14区画のうちバリアフリー化済みは11区画、未実施はE・F・N区画。令和10年度を目途に全区画のバリアフリー化工事を計画していく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "榊原利宏",
-      "faction": "日本共産党尾張旭市議団",
-      "topics": [
-        "三郷駅前再開発について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「三郷駅橋上駅舎は政府要綱に即し名鉄に費用負担を求めよ」」の答弁要旨：自由通路は国の要綱に基づき市が全額負担。現駅舎が支障となるため機能補償として橋上駅舎を整備するが、国の要綱に定められた鉄道事業者の負担分を名鉄に求めていく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "安田吉宏",
-      "faction": "令和あさひ",
-      "topics": [
-        "「中日ドラゴンズファーム拠点の移転先誘致」について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「中日ドラゴンズファーム拠点の移転先誘致」」の答弁要旨：令和7年11月にプロジェクトチームを立ち上げた。バンテリンドームナゴヤから車で約30分・名鉄瀬戸線一本のアクセス、高橋宏斗投手の出身地、相互支援協定など強みがある。公募条件の課題を整理し優位性のある候補地に絞って検討を進めている。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "川村つよし",
-      "faction": "日本共産党尾張旭市議団",
-      "topics": [
-        "プッシュ型支援はどこまで実現可能か",
-        "太陽光発電について",
-        "熱中症から市民の命と健康を守る対策の強化について",
-        "市民と作るA-MAPの展開について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「熱中症から市民の命と健康を守る対策について」」の答弁要旨：生活保護世帯に夏季加算がなく冷房使用をためらう懸念は承知しているが、電気代補助制度を市単独で創設することは難しい。クールシェアスポットの紹介や酷暑日予報時の見守りなど丁寧な呼び掛けを行う。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "片渕卓三",
-      "faction": "公明党尾張旭市議団",
-      "topics": [
-        "高次脳機能障害について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「高次脳機能障害への理解促進について」」の答弁要旨：広報誌・ホームページ・SNSで特性や支援制度、相談窓口、支援団体を分かりやすく掲載し啓発を進める。県内2か所の高次脳機能障害支援センターの情報も周知する。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "秋田さとし",
-      "faction": "令和あさひ",
-      "topics": [
-        "自転車の道路交通法改正が始まって"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「道路交通法改正が始まって」」の答弁要旨：警察署ごとの件数は公表されていない。愛知県内では4月の青切符交付257件、指導・警告2,091件で、一時停止違反188件が最多。道路整備は自転車通行空間の安全性・連続性も考慮し方向性を検討する。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/41646.pdf",
-      "sort_order": 16
-    },
-    {
       "session_id": "r8-sep",
-      "member_name": "陣矢幸司",
-      "faction": "令和あさひ",
+      "member_name": "福岡里香",
+      "faction": "凛々会",
       "topics": [
-        "1期目、3年半の柴田市政について",
-        "柴田市長が思い描くこれからの尾張旭市について"
+        "大規模災害への備えについて"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「柴田市長、2期目へ向けての決意表明」」の答弁要旨：市長「住み続けたい」「住みたい」と選んでもらえる街が目指すべき姿。次の任期についても引き続き本市の発展と市民福祉向上のために尽力したい。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-sep",
-      "member_name": "市原誠二",
-      "faction": "市民クラブ",
+      "member_name": "黒川美克",
+      "faction": "凛々会",
       "topics": [
-        "大規模災害発生時における道路啓開計画の策定について",
-        "離婚後の共同親権制度施行に伴う就学援助制度の適正な運用について"
+        "高浜市の行財政改革について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「大規模災害発生時の道路啓開計画を策定するべき」」の答弁要旨：国や県で啓開計画の策定が進められているが、本市では業務継続計画や緊急事態対応マニュアルで網羅できる。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-sep",
-      "member_name": "櫻井直樹",
-      "faction": "市民クラブ",
+      "member_name": "柴口征寛",
+      "faction": "日本共産党",
       "topics": [
-        "市民が安心して利用できる公園の樹木管理について",
-        "今後の少年センターについて"
+        "18歳年度末までの子ども医療費無料化について",
+        "猛暑・豪雨時の災害から市民の命と暮らしを守る取組について",
+        "誰もが安心して暮らせる多文化共生のまちづくりについて"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「今後の少年センターについて」」の答弁要旨：青少年問題の複雑化・深刻化で組織見直しを行う自治体が増えている。本市も少年センターの業務を継続するとともに組織について検討中で、名称も併せて検討していく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-sep",
-      "member_name": "丸山幸子",
-      "faction": "公明党尾張旭市議団",
+      "member_name": "長谷川広昌",
+      "faction": "市政クラブ",
       "topics": [
-        "防災・減災対策の強化を",
-        "登下校時の熱中症対策について",
-        "給食センターでの給食提供「あさぴー食堂」について",
-        "高齢者肺炎球菌結合型ワクチン接種費用の独自助成制度の創設を"
+        "かわら美術館・図書館の今後の在り方について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「温かい食事の観点と給食センターの活用について！」」の答弁要旨：本年8月に調理業務委託先の株式会社ジーエスエフと「学校給食センターでの調理及び食事の提供等に関する協定」を締結。学校給食再開までの間、保管食材や備蓄食料を活用して温かい食事の提供が可能となる。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-sep",
-      "member_name": "いとう伸一",
-      "faction": "市民クラブ",
+      "member_name": "倉田利奈",
+      "faction": "高浜市民の会",
       "topics": [
-        "リニア中央新幹線が走る10年後（2036年）の尾張旭市"
+        "内部統制について",
+        "ごみ焼却施設について",
+        "適正な財務会計行為について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「リニア中央新幹線が走る10年後の尾張旭市」」の答弁要旨：上下水道等インフラの老朽化対策、道路橋梁の予防保全、企業誘致・創業支援、にぎわい創出、公園の計画的改修、少子化に応じた学校の適正規模など多くの課題解決に取り組み、転入して良かったと思えるまちづくりを目指す。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-sep",
-      "member_name": "早川八郎",
-      "faction": "市民クラブ",
+      "member_name": "橋本友樹",
+      "faction": "市政クラブ",
       "topics": [
-        "様々な角度からの税収アップへの期待について",
-        "公園等利活用トライアル事業について",
-        "日勤救急隊の運用拡大について"
+        "防災について",
+        "町内会について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「市民プールから見る寄附の考え方について」」の答弁要旨：寄附による大改修がかなったが維持管理費・修繕費の財源確保は課題。寄附金を主な原資とする基金を創設し財源とすることの検討を始めている。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-sep",
-      "member_name": "勝股修二",
-      "faction": "愛知維新の会尾張旭市議団",
+      "member_name": "荒川義孝",
+      "faction": "市政クラブ",
       "topics": [
-        "公共施設マネジメントと個別施設計画について",
-        "小中学校の在り方について",
-        "本市主要施設のバリアフリー化とユニバーサルデザインの推進について"
+        "シンギュラリティ時代における行財政改革について"
       ],
-      "answer_summary": "市議会だより掲載テーマ「「学校の余裕教室を活用した複合化を」」の答弁要旨：一般利用の場所とのゾーニング等の課題が解決できる見込みとなれば、改築を待たず現状の教室を生かした他施設との統合・複合化を検討すべきと考えている。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
+      "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "松原たかし",
-      "faction": "令和あさひ",
-      "topics": [
-        "風水害に伴う非常配備体制の変化について",
-        "公共施設等総合管理計画について",
-        "未利用地の状況の変化について",
-        "自主財源の確保について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「未利用地の状況の変化について」」の答弁要旨：活用方法は売却又は貸付けが基本。直近4年間で約3,000㎡、2億8,000万円程度を売却。売却以外では昨年度、霞ケ丘町中地内に定期借地で商業施設を誘致。今後も積極的に売却・貸付けを行う。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "榊原利宏",
-      "faction": "日本共産党尾張旭市議団",
-      "topics": [
-        "広告収入について",
-        "ふるさと納税の到達点について",
-        "18歳になる人の名簿を自衛隊に提供することについて"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「ふるさと納税の制度改正の影響はどうか」」の答弁要旨：令和8年度の返礼品基準厳格化・ポイント廃止で地場産品以外の安易な返礼品競争が減り寄附総額が鈍化するかもしれないが、長期的には「地域振興」という本来の目的に立ち戻った制度運営につながると期待する。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "片渕卓三",
-      "faction": "公明党尾張旭市議団",
-      "topics": [
-        "災害時における応援職員の受入れ体制について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「災害時における応援職員の受入れについて」」の答弁要旨：独立した「災害時受援計画」は策定していない。本市職員のみで業務処理は不可能であり受援計画の策定は必要。可能な限り早期の策定を目指し具体的・実効性のある計画を早急に進める。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "谷口武司",
-      "faction": "令和あさひ",
-      "topics": [
-        "尾張旭市の人口と中期財政計画について",
-        "「コンパクト＆ネットワーク」尾張旭市は名古屋市圏における地域拠点になり得るか"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「何を残し何を引き継ぐか、人口の維持と将来への投資」」の答弁要旨：投資的経費は令和9〜11年度に49億円、67億円、97億円と増加し、同期間で30億円の財源不足が生じる見込み。尾張旭駅は鉄道・バス乗降者や送迎も多く広域の交通結節点として機能しており地域拠点の可能性がある。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "川村つよし",
-      "faction": "日本共産党尾張旭市議団",
-      "topics": [
-        "スイっとあさぴー来場者と料金収入の状況について",
-        "育休退園解消の展望について",
-        "教員不足の現状について",
-        "図書館の将来像について",
-        "あさぴー号存続のための課題について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「あさぴー号補完計画 このは号（仮）の運行を」」の答弁要旨：乗りこぼし解消や運行時間短縮の効果が期待できる。デマンド交通も選択肢の一つとして、意見を丁寧に聞きながら中長期的な視点で検討を進めていく。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "安田吉宏",
-      "faction": "令和あさひ",
-      "topics": [
-        "「小学校給食費の負担軽減」と「給食の質の維持」について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「無償となった小学校給食の『質』の維持はできるのか」」の答弁要旨：食材費の調整は副食のみ可能で「税抜き」価格を基本とし、給食の質の向上に全力で取り組む。食育も進め、12月1日に紅茶を使ったメニューを予定している。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "秋田さとし",
-      "faction": "令和あさひ",
-      "topics": [
-        "加入率だけを目標にしない自治会、町内会活動へ",
-        "スイっとあさぴーについて",
-        "市民に「便利になった」と実感していただける行政サービスの推進について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「防犯灯の管理について」」の答弁要旨：防犯灯の市への移行にはメリット・デメリット両面がある。町内会の意向も反映しつつ慎重に調査・研究を重ね、本市にふさわしい形で維持管理できる仕組みを検討したい。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "山下幹雄",
-      "faction": "愛知維新の会尾張旭市議団",
-      "topics": [
-        "食料品等物価高騰対策支援事業（バニラVisaギフトカード）の利用状況について",
-        "集会施設の再編、統廃合を踏まえた有効活用について",
-        "公共交通における市営バス（あさぴー号）の立ち位置と課題について",
-        "青少年の非行・犯罪被害を防ぐ相談支援を含む行政体制について"
-      ],
-      "answer_summary": "市議会だより掲載テーマ「「バニラVisaカードの利用状況と今後の見通しは」」の答弁要旨：令和8年7月末時点の利用人数は約4万7,000人、金額は2億2,000万円で金額ベース利用率は約50％。年末までにできるだけ全額利用推進に向けチラシ配布などを行う。（掲載は1テーマのみで、全項目の答弁要旨ではありません）",
-      "notice_only": false,
-      "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/43104.pdf",
-      "sort_order": 15
-    },
-    {
       "session_id": "r8-dec",
-      "member_name": "谷口武司",
-      "faction": "令和あさひ",
+      "member_name": "柴口征寛",
+      "faction": "日本共産党",
       "topics": [
-        "自転車盗難の防止に向けた実効性のある対策について",
-        "たむろする集団とその問題点について",
-        "愛知県森林公園で開催された「あさひフェスタ2026」について"
+        "平和行政について",
+        "高齢者の補聴器購入助成について",
+        "障害者控除対象者認定書の交付について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-dec",
-      "member_name": "早川八郎",
-      "faction": "市民クラブ",
+      "member_name": "野々山啓",
+      "faction": "高浜市議会公明党",
       "topics": [
-        "市営バス「あさぴー号」の利便性向上と高齢者外出支援について",
-        "「おしえて あさぴー！」シリーズのテーマ拡大について",
-        "庁内及び学校現場における情報共有の徹底について",
-        "保育現場の備品不足と実態把握について"
+        "豪雨災害に対する本市の対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-dec",
-      "member_name": "市原誠二",
-      "faction": "市民クラブ",
+      "member_name": "倉田利奈",
+      "faction": "高浜市民の会",
       "topics": [
-        "尾張あさひ苑の利用環境の確保と持続可能な運営について",
-        "集中豪雨による住宅浸水被害の軽減と内水氾濫対策の強化について",
-        "SMSを活用した市税等の収納業務の効率化について",
-        "地域の協賛事業者と連携した結婚新生活支援について"
+        "市政における現状と課題"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-dec",
-      "member_name": "いとう伸一",
-      "faction": "市民クラブ",
+      "member_name": "黒川美克",
+      "faction": "凛々会",
       "topics": [
-        "公共施設で開催する講座の内容と参加状況について",
-        "将来の職員の採用計画と求める人材像について"
+        "杉浦市長及び深谷副市長任期中の行政運営と説明責任について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-dec",
-      "member_name": "安田吉宏",
-      "faction": "令和あさひ",
+      "member_name": "鈴木勝彦",
+      "faction": "市政クラブ",
       "topics": [
-        "令和8年9月8日の豪雨災害を踏まえた本市の対応と今後の課題について",
-        "令和8年11月8日の地震を踏まえた本市の初動対応と今後の課題について",
-        "防災庁発足と緊急要請を踏まえた本市の防災・減災対策について"
+        "令和9年度予算編成にあたって",
+        "高浜市行財政改革の推進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-dec",
-      "member_name": "丸山幸子",
-      "faction": "公明党尾張旭市議団",
+      "member_name": "荒川義孝",
+      "faction": "市政クラブ",
       "topics": [
-        "線状降水帯発生時などの対策について",
-        "より利便性の高いごみ収集を",
-        "困難な問題を抱える女性への支援について"
+        "令和9年度予算編成にあたって"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-dec",
-      "member_name": "秋田さとし",
-      "faction": "令和あさひ",
+      "member_name": "福岡里香",
+      "faction": "凛々会",
       "topics": [
-        "生活道路における安全対策について",
-        "風水害時における学校の対応と保護者の引取りについて"
+        "ふるさと納税の運用体制について",
+        "行政DXと情報管理について",
+        "日本語指導の支援体制について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-dec",
-      "member_name": "櫻井直樹",
-      "faction": "市民クラブ",
+      "member_name": "長谷川広昌",
+      "faction": "市政クラブ",
       "topics": [
-        "子どもたちの主体的な活動を支援する取組について"
+        "令和9年度予算編成にあたって"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-dec",
-      "member_name": "山下幹雄",
-      "faction": "愛知維新の会尾張旭市議団",
+      "member_name": "橋本友樹",
+      "faction": "市政クラブ",
       "topics": [
-        "選挙事務の効率化と市民の投票機会の充実について",
-        "公立学校における教育活動の充実と地域協働による財源確保について",
-        "行財政改革の進捗と持続可能な市政運営について"
+        "令和9年度予算編成にあたって",
+        "こども110番のぼりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-dec",
-      "member_name": "片渕卓三",
-      "faction": "公明党尾張旭市議団",
+      "member_name": "北川広人",
+      "faction": "市政クラブ",
       "topics": [
-        "市民目線に立った財政運営について"
+        "令和9年度予算編成にあたって"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
+      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
       "sort_order": 10
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "日比野和雄",
-      "faction": "令和あさひ",
-      "topics": [
-        "無形民俗文化財について",
-        "天体観測事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "松原たかし",
-      "faction": "令和あさひ",
-      "topics": [
-        "住宅の耐震化の推進について",
-        "生活の質の改善に向けて、補聴器の購入に一日も早い助成制度の導入について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "榊原利宏",
-      "faction": "日本共産党尾張旭市議団",
-      "topics": [
-        "尾張旭市保育所整備・改修計画について",
-        "介護保険制度について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "陣矢幸司",
-      "faction": "令和あさひ",
-      "topics": [
-        "市道巡検道線をいかした沿道のまちづくりについて",
-        "青色防犯パトロールを活用した地域防犯体制について",
-        "輪島市への災害支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "川村つよし",
-      "faction": "日本共産党尾張旭市議団",
-      "topics": [
-        "安全安心な自転車利用環境を目指して",
-        "中学生も知っておこう！働くルール"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "勝股修二",
-      "faction": "愛知維新の会尾張旭市議団",
-      "topics": [
-        "支援を必要とする児童生徒への対応と、家庭、教育、福祉の連携について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/60201.html",
-      "sort_order": 16
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "秋田さとし",
+      "name": "橋本友樹",
       "role": null,
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "市政クラブ",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 2,
-      "name": "芦原美佳子",
-      "role": null,
-      "faction": "公明党尾張旭市議団",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "name": "荒川義孝",
+      "role": "副議長",
+      "faction": "市政クラブ",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 3,
-      "name": "市原誠二",
-      "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "いとう伸一",
-      "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "name": "神谷直子",
+      "role": "議長",
+      "faction": "市政クラブ",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 5,
-      "name": "大島もえ",
-      "role": "副議長",
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "name": "野々山啓",
+      "role": null,
+      "faction": "高浜市議会公明党",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 6,
-      "name": "片渕卓三",
+      "name": "今原ゆかり",
       "role": null,
-      "faction": "公明党尾張旭市議団",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "高浜市議会公明党",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 7,
-      "name": "勝股修二",
+      "name": "福岡里香",
       "role": null,
-      "faction": "愛知維新の会尾張旭市議団",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "凛々会",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 8,
-      "name": "川村つよし",
+      "name": "岡田公作",
       "role": null,
-      "faction": "日本共産党尾張旭市議団",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "高志クラブ",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 9,
-      "name": "さかえ章演",
-      "role": "議長",
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "name": "長谷川広昌",
+      "role": null,
+      "faction": "市政クラブ",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 10,
-      "name": "榊原利宏",
+      "name": "北川広人",
       "role": null,
-      "faction": "日本共産党尾張旭市議団",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "市政クラブ",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 11,
-      "name": "櫻井直樹",
+      "name": "鈴木勝彦",
       "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "市政クラブ",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 12,
-      "name": "陣矢幸司",
+      "name": "柴口征寛",
       "role": null,
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 13,
-      "name": "谷口武司",
+      "name": "倉田利奈",
       "role": null,
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "高浜市民の会",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     },
     {
       "seat_number": 14,
-      "name": "早川八郎",
+      "name": "黒川美克",
       "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "日比野和雄",
-      "role": null,
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "松原たかし",
-      "role": null,
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
-    },
-    {
-      "seat_number": 17,
-      "name": "丸山幸子",
-      "role": null,
-      "faction": "公明党尾張旭市議団",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
-    },
-    {
-      "seat_number": 18,
-      "name": "安田吉宏",
-      "role": null,
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
-    },
-    {
-      "seat_number": 19,
-      "name": "山下幹雄",
-      "role": null,
-      "faction": "愛知維新の会尾張旭市議団",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
-    },
-    {
-      "seat_number": 20,
-      "name": "若杉たかし",
-      "role": null,
-      "faction": "令和あさひ",
-      "source_url": "https://www.city.owariasahi.lg.jp/site/gikai/3478.html"
+      "faction": "凛々会",
+      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
     }
   ]
 }
