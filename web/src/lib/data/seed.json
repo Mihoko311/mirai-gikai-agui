@@ -1,2080 +1,1642 @@
 {
  "sessions": [
   {
-   "id": "r8-rinji1",
-   "name": "令和8年第1回臨時会",
+   "id": "r8-rinji2",
+   "name": "令和8年第2回臨時会",
    "kind": "臨時会",
-   "starts_on": "2026-04-23",
-   "ends_on": "2026-04-23",
+   "starts_on": "2026-05-18",
+   "ends_on": "2026-05-18",
    "status": "held",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
    "sort_order": 1,
-   "summary": "2026年4月23日開催。議案等7件を審議し、全件原案可決・承認されました。一般質問の公式掲載はありません。"
+   "summary": "2026年5月18日に開催。議案等9件を審議し、全件全員賛成で承認・可決されました。一般質問の有無は公式未確認です。"
   },
   {
    "id": "r8-june",
    "name": "令和8年第2回定例会",
    "kind": "定例会",
    "starts_on": "2026-06-01",
-   "ends_on": "2026-06-25",
+   "ends_on": "2026-06-15",
    "status": "held",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/080601nittei-1.pdf",
    "sort_order": 2,
-   "summary": "2026年6月1日から25日まで開催。議案等29件を審議し、陳情8件はいずれも不採択となりました。一般質問は12人で、答弁要旨は議会だより第160号掲載分を収録しています。"
+   "summary": "2026年6月1日から15日まで開催。議案等14件を審議し、全件全員賛成で可決・同意されました。一般質問は9人で、答弁要旨は議会だよりNO.177掲載分ですが縦書きPDFのため目視転記待ちです。"
   },
   {
    "id": "r8-september",
    "name": "令和8年第3回定例会",
    "kind": "定例会",
    "starts_on": "2026-08-31",
-   "ends_on": "2026-09-30",
+   "ends_on": "2026-09-17",
    "status": "held",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/0831giann-1.pdf",
    "sort_order": 3,
-   "summary": "2026年8月31日から9月30日まで開催。議案等19件を審議し、決算認定6件はすべて認定、請願・意見書案は採択されました。一般質問は12人で、答弁要旨は議会だより第161号掲載分を収録しています。"
+   "summary": "2026年8月31日から9月17日まで開催。議案等22件を審議し、令和7年度一般会計決算の認定と令和8年度一般会計補正予算（第3号）は賛成多数、その他は全員賛成で可決・認定・採択されました。一般質問は8人で、答弁要旨は議会だよりNO.178掲載分です。"
   },
   {
    "id": "r8-december",
    "name": "令和8年第4回定例会",
    "kind": "定例会",
-   "starts_on": "2026-11-26",
-   "ends_on": "2026-12-22",
+   "starts_on": "2026-12-07",
+   "ends_on": "2026-12-23",
    "status": "held",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
    "sort_order": 4,
-   "summary": "2026年11月26日から12月22日まで開催。議案等24件の審議結果は公式公表済みで、請願1件は不採択、陳情1件は採択されました。一般質問は12人で、答弁要旨は未公表のため通告段階です。"
+   "summary": "2026年12月7日から23日まで開催。議案等22件が提出され、一般質問は7人です。審議結果と答弁要旨は2026-12-23時点で公式サイトに未公表のため、一般質問は通告段階と明記しています。"
   },
   {
    "id": "r9-march",
    "name": "令和9年第1回定例会",
    "kind": "定例会",
-   "starts_on": "2027-02-22",
-   "ends_on": "2027-03-24",
+   "starts_on": "2027-03-01",
+   "ends_on": "2027-03-18",
    "status": "scheduled",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_4/13934.html",
+   "source_url": "https://www.town.toyoyama.lg.jp/chosei/gikai/index.html",
    "sort_order": 5,
-   "summary": "2027年2月22日から3月24日まで開催予定です。議案・一般質問者は公式サイトで未公表です。"
+   "summary": "2027年3月1日から18日まで開催予定です（年間予定表公表済み）。議案・一般質問者は未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "togo-r8-rinji1-01",
-   "session_id": "r8-rinji1",
-   "number_label": "議案第19号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（長寿命化改修工事）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
-   "source_is_pdf": false,
+   "id": "toyoyama-r8-rinji2-01",
+   "session_id": "r8-rinji2",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "令和7年度用排水路整備工事（週休2日）の変更契約の専決処分について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "togo-r8-rinji1-02",
-   "session_id": "r8-rinji1",
-   "number_label": "議案第20号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（屋内運動場空調設置工事）（その1）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
-   "source_is_pdf": false,
+   "id": "toyoyama-r8-rinji2-02",
+   "session_id": "r8-rinji2",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "下水道工事（その1）（週休2日）の変更契約の専決処分について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "togo-r8-rinji1-03",
-   "session_id": "r8-rinji1",
-   "number_label": "議案第21号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（屋内運動場空調設置工事）（その2）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
-   "source_is_pdf": false,
+   "id": "toyoyama-r8-rinji2-03",
+   "session_id": "r8-rinji2",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "下水道工事（その2）（週休2日）の変更契約の専決処分について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "togo-r8-rinji1-04",
-   "session_id": "r8-rinji1",
-   "number_label": "議案第22号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（本館調理場空調設置工事）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
-   "source_is_pdf": false,
+   "id": "toyoyama-r8-rinji2-04",
+   "session_id": "r8-rinji2",
+   "number_label": "承認第2号",
+   "kind": "承認",
+   "title": "豊山町税条例の一部改正の専決処分について",
+   "result": "全員賛成・承認",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "togo-r8-rinji1-05",
-   "session_id": "r8-rinji1",
-   "number_label": "専承第1号",
-   "kind": "専承",
-   "title": "東郷町税条例の一部改正について",
-   "result": "承認",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "togo-r8-rinji1-06",
-   "session_id": "r8-rinji1",
-   "number_label": "専承第2号",
-   "kind": "専承",
-   "title": "東郷町都市計画税条例の一部改正について",
-   "result": "承認",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "togo-r8-rinji1-07",
-   "session_id": "r8-rinji1",
-   "number_label": "専承第3号",
-   "kind": "専承",
-   "title": "東郷町国民健康保険税条例の一部改正について",
-   "result": "承認",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "togo-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "議案第23号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "togo-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議案第24号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "togo-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議案第25号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "togo-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議案第26号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "togo-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議案第27号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "togo-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議案第28号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "togo-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "togo-r8-june-08",
-   "session_id": "r8-june",
+   "id": "toyoyama-r8-rinji2-05",
+   "session_id": "r8-rinji2",
    "number_label": "議案第30号",
    "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
+   "title": "工事請負契約の締結について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "toyoyama-r8-rinji2-06",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "toyoyama-r8-rinji2-07",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "toyoyama-r8-rinji2-08",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "豊山町行政組織改正に伴う関係条例の整備に関する条例の制定について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "togo-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議案第31号",
+   "id": "toyoyama-r8-rinji2-09",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第34号",
    "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
+   "title": "令和8年度豊山町一般会計補正予算（第1号）",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "togo-r8-june-10",
+   "id": "toyoyama-r8-june-01",
    "session_id": "r8-june",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "農業委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 10
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "令和7年度豊山町一般会計予算繰越明許費繰越計算書について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080601gianichiran-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
   },
   {
-   "id": "togo-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "固定資産評価審査委員会の委員の選任について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "togo-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "東郷町税条例の一部改正について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "togo-r8-june-13",
+   "id": "toyoyama-r8-june-02",
    "session_id": "r8-june",
    "number_label": "議案第35号",
    "kind": "議案",
-   "title": "東郷町都市計画税条例の一部改正について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 13
+   "title": "工事請負契約の締結について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
   },
   {
-   "id": "togo-r8-june-14",
+   "id": "toyoyama-r8-june-03",
    "session_id": "r8-june",
    "number_label": "議案第36号",
    "kind": "議案",
-   "title": "東郷町消防団員等公務災害補償条例の一部改正について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 14
+   "title": "豊山町農業委員会委員の任命について",
+   "result": "全員賛成・同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
   },
   {
-   "id": "togo-r8-june-15",
+   "id": "toyoyama-r8-june-04",
    "session_id": "r8-june",
    "number_label": "議案第37号",
    "kind": "議案",
-   "title": "物品の買入れについて",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 15
+   "title": "豊山町農業委員会委員の任命について",
+   "result": "全員賛成・同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
   },
   {
-   "id": "togo-r8-june-16",
+   "id": "toyoyama-r8-june-05",
    "session_id": "r8-june",
    "number_label": "議案第38号",
    "kind": "議案",
-   "title": "町道路線の認定について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 16
+   "title": "豊山町農業委員会委員の任命について",
+   "result": "全員賛成・同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
   },
   {
-   "id": "togo-r8-june-17",
+   "id": "toyoyama-r8-june-06",
    "session_id": "r8-june",
    "number_label": "議案第39号",
    "kind": "議案",
-   "title": "令和8年度東郷町一般会計補正予算（第1号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 17
+   "title": "豊山町農業委員会委員の任命について",
+   "result": "全員賛成・同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
   },
   {
-   "id": "togo-r8-june-18",
+   "id": "toyoyama-r8-june-07",
    "session_id": "r8-june",
    "number_label": "議案第40号",
    "kind": "議案",
-   "title": "令和8年度東郷町下水道事業会計補正予算（第1号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 18
+   "title": "豊山町農業委員会委員の任命について",
+   "result": "全員賛成・同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
   },
   {
-   "id": "togo-r8-june-19",
+   "id": "toyoyama-r8-june-08",
    "session_id": "r8-june",
    "number_label": "議案第41号",
    "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 19
+   "title": "豊山町農業委員会委員の任命について",
+   "result": "全員賛成・同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
   },
   {
-   "id": "togo-r8-june-20",
+   "id": "toyoyama-r8-june-09",
    "session_id": "r8-june",
    "number_label": "議案第42号",
    "kind": "議案",
-   "title": "物品の売払いについて",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 20
+   "title": "豊山町農業委員会委員の任命について",
+   "result": "全員賛成・同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
   },
   {
-   "id": "togo-r8-june-21",
+   "id": "toyoyama-r8-june-10",
    "session_id": "r8-june",
    "number_label": "議案第43号",
    "kind": "議案",
-   "title": "令和8年度東郷町一般会計補正予算（第2号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 21
+   "title": "豊山町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
   },
   {
-   "id": "togo-r8-june-22",
+   "id": "toyoyama-r8-june-11",
    "session_id": "r8-june",
-   "number_label": "陳情第2号",
-   "kind": "陳情",
-   "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成5・反対9）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "togo-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "陳情第3号",
-   "kind": "陳情",
-   "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
-   "result": "不採択（賛成5・反対9）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "togo-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "陳情第4号",
-   "kind": "陳情",
-   "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成4・反対10）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "togo-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "陳情第5号",
-   "kind": "陳情",
-   "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成2・反対12）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "togo-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "陳情第6号",
-   "kind": "陳情",
-   "title": "地方財政の拡充を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成2・反対12）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "togo-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "陳情第7号",
-   "kind": "陳情",
-   "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成5・反対9）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "togo-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "陳情第8号",
-   "kind": "陳情",
-   "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
-   "result": "不採択（賛成3・反対11）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "togo-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "陳情第9号",
-   "kind": "陳情",
-   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成3・反対11）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "togo-r8-september-01",
-   "session_id": "r8-september",
    "number_label": "議案第44号",
    "kind": "議案",
-   "title": "教育委員会の委員の任命について",
-   "result": "同意（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
+   "title": "豊山町税条例の一部改正について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "toyoyama-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "豊山町都市計画税条例の一部改正について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "toyoyama-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "豊山町消防団員等公務災害補償条例の一部改正について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "toyoyama-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "令和8年度豊山町一般会計補正予算（第2号）",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "toyoyama-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "令和6年度豊山町財政の健全化判断比率等の報告について",
+   "result": "報告済",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 1
   },
   {
-   "id": "togo-r8-september-02",
+   "id": "toyoyama-r8-september-02",
    "session_id": "r8-september",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "令和8年度東郷町一般会計補正予算（第3号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和7年度豊山町財政の健全化判断比率等の報告について",
+   "result": "報告済",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 2
   },
   {
-   "id": "togo-r8-september-03",
+   "id": "toyoyama-r8-september-03",
    "session_id": "r8-september",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "東郷町廃棄物等持ち去り防止に関する条例の制定について",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "令和7年度豊山町下水道事業会計資金不足比率の報告について",
+   "result": "報告済",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 3
   },
   {
-   "id": "togo-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "東郷町印鑑の登録及び証明に関する条例の一部改正等について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "togo-r8-september-05",
+   "id": "toyoyama-r8-september-04",
    "session_id": "r8-september",
    "number_label": "議案第48号",
    "kind": "議案",
-   "title": "東郷町少人数学級編制等の実施に係る任期付町費負担教員の任用等に関する条例の一部改正について",
-   "result": "原案可決（賛成12・反対2）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "togo-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "東郷町使用料及び手数料条例の一部改正について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "togo-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "令和8年度東郷町一般会計補正予算（第4号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "togo-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "令和8年度東郷町国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "togo-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "令和8年度東郷町後期高齢者医療特別会計補正予算（第1号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "togo-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "令和8年度東郷町介護保険特別会計補正予算（第1号）",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "togo-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "原案可決（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "togo-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度東郷町一般会計歳入歳出決算認定について",
-   "result": "認定（賛成12・反対2）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "togo-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度東郷町国民健康保険特別会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対1）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "togo-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度東郷町国民健康保険東郷診療所特別会計歳入歳出決算認定について",
-   "result": "認定（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "togo-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度東郷町後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対1）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "togo-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度東郷町介護保険特別会計歳入歳出決算認定について",
-   "result": "認定（賛成14・反対0）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "togo-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度東郷町下水道事業会計決算認定について",
-   "result": "認定（賛成13・反対1）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "togo-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持および拡充を求める請願書",
-   "result": "採択（賛成12・反対2）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "togo-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "意見書案第1号",
-   "kind": "意見書案",
-   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持および拡充を求める意見書",
-   "result": "採択（賛成12・反対2）",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "togo-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "人権擁護委員の候補者の推薦につき意見を求めることについて",
-   "result": "適任",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "togo-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "東郷町監査委員に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "togo-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "東郷町少人数学級編制等の実施に係る任期付町費負担教員の任用等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "togo-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "東郷町使用料及び手数料条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "工事請負変更契約の締結について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 4
   },
   {
-   "id": "togo-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議案第59号",
+   "id": "toyoyama-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案第49号",
    "kind": "議案",
-   "title": "東郷町財政状況の公表に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "工事請負契約の締結について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 5
   },
   {
-   "id": "togo-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議案第60号",
+   "id": "toyoyama-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案第50号",
    "kind": "議案",
-   "title": "東郷町下水道事業の設置等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "豊山町固定資産評価審査委員会委員の選任同意について",
+   "result": "同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 6
   },
   {
-   "id": "togo-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議案第61号",
+   "id": "toyoyama-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議案第51号",
    "kind": "議案",
-   "title": "東郷町下水道条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "豊山町教育委員会委員の任命同意について",
+   "result": "同意",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 7
   },
   {
-   "id": "togo-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議案第62号",
+   "id": "toyoyama-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議案第52号",
    "kind": "議案",
-   "title": "物品の買入れについて",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 8
   },
   {
-   "id": "togo-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議案第63号",
+   "id": "toyoyama-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議案第53号",
    "kind": "議案",
-   "title": "令和8年度東郷町一般会計補正予算（第5号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "豊山町職員の給与に関する条例の一部改正について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 9
   },
   {
-   "id": "togo-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議案第64号",
+   "id": "toyoyama-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議案第54号",
    "kind": "議案",
-   "title": "令和8年度東郷町国民健康保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "豊山町手数料条例の一部改正について",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 10
   },
   {
-   "id": "togo-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議案第65号",
+   "id": "toyoyama-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議案第55号",
    "kind": "議案",
-   "title": "令和8年度東郷町介護保険特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和7年度豊山町一般会計歳入歳出決算の認定について",
+   "result": "賛成多数・認定",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 11
   },
   {
-   "id": "togo-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議案第66号",
+   "id": "toyoyama-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "議案第56号",
    "kind": "議案",
-   "title": "東郷町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和7年度国民健康保険特別会計歳入歳出決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 12
   },
   {
-   "id": "togo-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議案第67号",
+   "id": "toyoyama-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議案第57号",
    "kind": "議案",
-   "title": "東郷町特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和7年度後期高齢者医療特別会計歳入歳出決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 13
   },
   {
-   "id": "togo-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議案第68号",
+   "id": "toyoyama-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議案第58号",
    "kind": "議案",
-   "title": "東郷町職員の給与に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和7年度介護保険特別会計歳入歳出決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 14
   },
   {
-   "id": "togo-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議案第69号",
+   "id": "toyoyama-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議案第59号",
    "kind": "議案",
-   "title": "東郷町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和7年度介護サービス事業特別会計歳入歳出決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 15
   },
   {
-   "id": "togo-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議案第70号",
+   "id": "toyoyama-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議案第60号",
    "kind": "議案",
-   "title": "令和8年度東郷町一般会計補正予算（第6号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和7年度下水道事業会計決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 16
   },
   {
-   "id": "togo-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "議案第71号",
+   "id": "toyoyama-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議案第61号",
    "kind": "議案",
-   "title": "令和8年度東郷町国民健康保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和8年度一般会計補正予算（第3号）",
+   "result": "賛成多数・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 17
   },
   {
-   "id": "togo-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議案第72号",
+   "id": "toyoyama-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議案第62号",
    "kind": "議案",
-   "title": "令和8年度東郷町国民健康保険東郷診療所特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和8年度国民健康保険特別会計補正予算（第1号）",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 18
   },
   {
-   "id": "togo-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "議案第73号",
+   "id": "toyoyama-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "議案第63号",
    "kind": "議案",
-   "title": "令和8年度東郷町介護保険特別会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和8年度後期高齢者医療特別会計補正予算（第1号）",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 19
   },
   {
-   "id": "togo-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議案第74号",
+   "id": "toyoyama-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "議案第64号",
    "kind": "議案",
-   "title": "令和8年度東郷町下水道事業会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "title": "令和8年度介護保険特別会計補正予算（第1号）",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 20
   },
   {
-   "id": "togo-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "請願第2号",
-   "kind": "請願",
-   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書",
-   "result": "不採択",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "id": "toyoyama-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "令和8年度介護サービス事業特別会計補正予算（第1号）",
+   "result": "全員賛成・可決",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 21
   },
   {
-   "id": "togo-r8-december-22",
-   "session_id": "r8-december",
-   "number_label": "陳情第10号",
-   "kind": "陳情",
-   "title": "陳情書「地元自治体との連携による商工会支援体制の強化と地域商工業振興に対する施策の拡充」",
-   "result": "採択",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
+   "id": "toyoyama-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "発議第2号",
+   "kind": "発議",
+   "title": "新たな「定数改善計画」の策定・実施を求める意見書の提出について",
+   "result": "全員賛成・採択",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
+   "source_is_pdf": true,
    "sort_order": 22
   },
   {
-   "id": "togo-r8-december-23",
+   "id": "toyoyama-r8-december-01",
    "session_id": "r8-december",
-   "number_label": "発議第1号",
-   "kind": "発議",
-   "title": "東郷町議会基本条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
-   "sort_order": 23
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "損害賠償の額の決定に関する専決処分について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
   },
   {
-   "id": "togo-r8-december-24",
+   "id": "toyoyama-r8-december-02",
    "session_id": "r8-december",
-   "number_label": "発議第2号",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "工事請負変更契約の締結について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "toyoyama-r8-december-03",
+   "session_id": "r8-december",
+   "number_label": "議案第67号",
+   "kind": "議案",
+   "title": "豊山町道路線の廃止について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "toyoyama-r8-december-04",
+   "session_id": "r8-december",
+   "number_label": "議案第68号",
+   "kind": "議案",
+   "title": "豊山町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "toyoyama-r8-december-05",
+   "session_id": "r8-december",
+   "number_label": "議案第69号",
+   "kind": "議案",
+   "title": "豊山町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "toyoyama-r8-december-06",
+   "session_id": "r8-december",
+   "number_label": "議案第70号",
+   "kind": "議案",
+   "title": "豊山町職員の給与に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "toyoyama-r8-december-07",
+   "session_id": "r8-december",
+   "number_label": "議案第71号",
+   "kind": "議案",
+   "title": "豊山町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "toyoyama-r8-december-08",
+   "session_id": "r8-december",
+   "number_label": "議案第72号",
+   "kind": "議案",
+   "title": "豊山町税条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "toyoyama-r8-december-09",
+   "session_id": "r8-december",
+   "number_label": "議案第73号",
+   "kind": "議案",
+   "title": "豊山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "toyoyama-r8-december-10",
+   "session_id": "r8-december",
+   "number_label": "議案第74号",
+   "kind": "議案",
+   "title": "豊山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "toyoyama-r8-december-11",
+   "session_id": "r8-december",
+   "number_label": "議案第75号",
+   "kind": "議案",
+   "title": "豊山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "toyoyama-r8-december-12",
+   "session_id": "r8-december",
+   "number_label": "議案第76号",
+   "kind": "議案",
+   "title": "豊山町子ども医療費支給条例等の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "toyoyama-r8-december-13",
+   "session_id": "r8-december",
+   "number_label": "議案第77号",
+   "kind": "議案",
+   "title": "豊山町福祉作業所の設置及び管理に関する条例の廃止について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "toyoyama-r8-december-14",
+   "session_id": "r8-december",
+   "number_label": "議案第78号",
+   "kind": "議案",
+   "title": "令和8年度一般会計補正予算（第4号）",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "toyoyama-r8-december-15",
+   "session_id": "r8-december",
+   "number_label": "議案第79号",
+   "kind": "議案",
+   "title": "令和8年度国民健康保険特別会計補正予算（第2号）",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "toyoyama-r8-december-16",
+   "session_id": "r8-december",
+   "number_label": "議案第80号",
+   "kind": "議案",
+   "title": "令和8年度後期高齢者医療特別会計補正予算（第2号）",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "toyoyama-r8-december-17",
+   "session_id": "r8-december",
+   "number_label": "議案第81号",
+   "kind": "議案",
+   "title": "令和8年度介護保険特別会計補正予算（第2号）",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "toyoyama-r8-december-18",
+   "session_id": "r8-december",
+   "number_label": "議案第82号",
+   "kind": "議案",
+   "title": "令和8年度下水道事業会計補正予算（第1号）",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "toyoyama-r8-december-19",
+   "session_id": "r8-december",
+   "number_label": "議案第83号",
+   "kind": "議案",
+   "title": "消防団員等公務災害補償条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "toyoyama-r8-december-20",
+   "session_id": "r8-december",
+   "number_label": "議案第84号",
+   "kind": "議案",
+   "title": "消防団員退職報償金支給条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "toyoyama-r8-december-21",
+   "session_id": "r8-december",
+   "number_label": "議案第85号",
+   "kind": "議案",
+   "title": "議会議員の報酬等に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "toyoyama-r8-december-22",
+   "session_id": "r8-december",
+   "number_label": "発議第3号",
    "kind": "発議",
-   "title": "東郷町議会個人情報保護条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html",
-   "source_is_pdf": false,
-   "sort_order": 24
+   "title": "豊山町議会の個人情報の保護に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "togo-r8-rinji1-01",
+   "bill_id": "toyoyama-r8-rinji2-01",
    "level": "normal",
-   "summary": "「工事請負契約の締結について（長寿命化改修工事）」（議案第19号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について（長寿命化改修工事）」（議案第19号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html"
+   "summary": "「令和7年度用排水路整備工事（週休2日）の変更契約の専決処分について」（報告第2号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度用排水路整備工事（週休2日）の変更契約の専決処分について」（報告第2号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf"
   },
   {
-   "bill_id": "togo-r8-rinji1-02",
+   "bill_id": "toyoyama-r8-rinji2-02",
    "level": "normal",
-   "summary": "「工事請負契約の締結について（屋内運動場空調設置工事）（その1）」（議案第20号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について（屋内運動場空調設置工事）（その1）」（議案第20号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html"
+   "summary": "「下水道工事（その1）（週休2日）の変更契約の専決処分について」（報告第3号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「下水道工事（その1）（週休2日）の変更契約の専決処分について」（報告第3号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf"
   },
   {
-   "bill_id": "togo-r8-rinji1-03",
+   "bill_id": "toyoyama-r8-rinji2-03",
    "level": "normal",
-   "summary": "「工事請負契約の締結について（屋内運動場空調設置工事）（その2）」（議案第21号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について（屋内運動場空調設置工事）（その2）」（議案第21号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html"
+   "summary": "「下水道工事（その2）（週休2日）の変更契約の専決処分について」（報告第4号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「下水道工事（その2）（週休2日）の変更契約の専決処分について」（報告第4号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf"
   },
   {
-   "bill_id": "togo-r8-rinji1-04",
+   "bill_id": "toyoyama-r8-rinji2-04",
    "level": "normal",
-   "summary": "「工事請負契約の締結について（本館調理場空調設置工事）」（議案第22号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について（本館調理場空調設置工事）」（議案第22号）は、令和8年第1回臨時会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html"
+   "summary": "「豊山町税条例の一部改正の専決処分について」（承認第2号）は、令和8年第2回臨時会で審議され、結果は全員賛成・承認となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町税条例の一部改正の専決処分について」（承認第2号）は、令和8年第2回臨時会で審議され、結果は全員賛成・承認となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-rinji1-05",
+   "bill_id": "toyoyama-r8-rinji2-05",
    "level": "normal",
-   "summary": "「東郷町税条例の一部改正について」（専承第1号）は、令和8年第1回臨時会で審議され、結果は承認となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町税条例の一部改正について」（専承第1号）は、令和8年第1回臨時会で審議され、結果は承認となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html"
+   "summary": "「工事請負契約の締結について」（議案第30号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について」（議案第30号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-rinji1-06",
+   "bill_id": "toyoyama-r8-rinji2-06",
    "level": "normal",
-   "summary": "「東郷町都市計画税条例の一部改正について」（専承第2号）は、令和8年第1回臨時会で審議され、結果は承認となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町都市計画税条例の一部改正について」（専承第2号）は、令和8年第1回臨時会で審議され、結果は承認となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html"
+   "summary": "「工事請負契約の締結について」（議案第31号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について」（議案第31号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-rinji1-07",
+   "bill_id": "toyoyama-r8-rinji2-07",
    "level": "normal",
-   "summary": "「東郷町国民健康保険税条例の一部改正について」（専承第3号）は、令和8年第1回臨時会で審議され、結果は承認となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町国民健康保険税条例の一部改正について」（専承第3号）は、令和8年第1回臨時会で審議され、結果は承認となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13557.html"
+   "summary": "「工事請負契約の締結について」（議案第32号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について」（議案第32号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-01",
+   "bill_id": "toyoyama-r8-rinji2-08",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第23号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第23号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町行政組織改正に伴う関係条例の整備に関する条例の制定について」（議案第33号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町行政組織改正に伴う関係条例の整備に関する条例の制定について」（議案第33号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-02",
+   "bill_id": "toyoyama-r8-rinji2-09",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第24号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第24号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和8年度豊山町一般会計補正予算（第1号）」（議案第34号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度豊山町一般会計補正予算（第1号）」（議案第34号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-03",
+   "bill_id": "toyoyama-r8-june-01",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第25号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第25号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和7年度豊山町一般会計予算繰越明許費繰越計算書について」（報告第5号）は、令和8年第2回定例会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度豊山町一般会計予算繰越明許費繰越計算書について」（報告第5号）は、令和8年第2回定例会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080601gianichiran-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-04",
+   "bill_id": "toyoyama-r8-june-02",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第26号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第26号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「工事請負契約の締結について」（議案第35号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について」（議案第35号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-05",
+   "bill_id": "toyoyama-r8-june-03",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第27号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第27号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町農業委員会委員の任命について」（議案第36号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町農業委員会委員の任命について」（議案第36号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-06",
+   "bill_id": "toyoyama-r8-june-04",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第28号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第28号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町農業委員会委員の任命について」（議案第37号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町農業委員会委員の任命について」（議案第37号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-07",
+   "bill_id": "toyoyama-r8-june-05",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第29号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第29号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町農業委員会委員の任命について」（議案第38号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町農業委員会委員の任命について」（議案第38号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-08",
+   "bill_id": "toyoyama-r8-june-06",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第30号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第30号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町農業委員会委員の任命について」（議案第39号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町農業委員会委員の任命について」（議案第39号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-09",
+   "bill_id": "toyoyama-r8-june-07",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第31号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第31号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町農業委員会委員の任命について」（議案第40号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町農業委員会委員の任命について」（議案第40号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-10",
+   "bill_id": "toyoyama-r8-june-08",
    "level": "normal",
-   "summary": "「農業委員会の委員の任命について」（議案第32号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について」（議案第32号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町農業委員会委員の任命について」（議案第41号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町農業委員会委員の任命について」（議案第41号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-11",
+   "bill_id": "toyoyama-r8-june-09",
    "level": "normal",
-   "summary": "「固定資産評価審査委員会の委員の選任について」（議案第33号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「固定資産評価審査委員会の委員の選任について」（議案第33号）は、令和8年第2回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町農業委員会委員の任命について」（議案第42号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町農業委員会委員の任命について」（議案第42号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-12",
+   "bill_id": "toyoyama-r8-june-10",
    "level": "normal",
-   "summary": "「東郷町税条例の一部改正について」（議案第34号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町税条例の一部改正について」（議案第34号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第43号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第43号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-13",
+   "bill_id": "toyoyama-r8-june-11",
    "level": "normal",
-   "summary": "「東郷町都市計画税条例の一部改正について」（議案第35号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町都市計画税条例の一部改正について」（議案第35号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町税条例の一部改正について」（議案第44号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町税条例の一部改正について」（議案第44号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-14",
+   "bill_id": "toyoyama-r8-june-12",
    "level": "normal",
-   "summary": "「東郷町消防団員等公務災害補償条例の一部改正について」（議案第36号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町消防団員等公務災害補償条例の一部改正について」（議案第36号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町都市計画税条例の一部改正について」（議案第45号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町都市計画税条例の一部改正について」（議案第45号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-15",
+   "bill_id": "toyoyama-r8-june-13",
    "level": "normal",
-   "summary": "「物品の買入れについて」（議案第37号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「物品の買入れについて」（議案第37号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町消防団員等公務災害補償条例の一部改正について」（議案第46号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町消防団員等公務災害補償条例の一部改正について」（議案第46号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-16",
+   "bill_id": "toyoyama-r8-june-14",
    "level": "normal",
-   "summary": "「町道路線の認定について」（議案第38号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「町道路線の認定について」（議案第38号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和8年度豊山町一般会計補正予算（第2号）」（議案第47号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度豊山町一般会計補正予算（第2号）」（議案第47号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-17",
+   "bill_id": "toyoyama-r8-september-01",
    "level": "normal",
-   "summary": "「令和8年度東郷町一般会計補正予算（第1号）」（議案第39号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町一般会計補正予算（第1号）」（議案第39号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和6年度豊山町財政の健全化判断比率等の報告について」（報告第6号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和6年度豊山町財政の健全化判断比率等の報告について」（報告第6号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-18",
+   "bill_id": "toyoyama-r8-september-02",
    "level": "normal",
-   "summary": "「令和8年度東郷町下水道事業会計補正予算（第1号）」（議案第40号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町下水道事業会計補正予算（第1号）」（議案第40号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和7年度豊山町財政の健全化判断比率等の報告について」（報告第7号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度豊山町財政の健全化判断比率等の報告について」（報告第7号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-19",
+   "bill_id": "toyoyama-r8-september-03",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」（議案第41号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について」（議案第41号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和7年度豊山町下水道事業会計資金不足比率の報告について」（報告第8号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度豊山町下水道事業会計資金不足比率の報告について」（報告第8号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-20",
+   "bill_id": "toyoyama-r8-september-04",
    "level": "normal",
-   "summary": "「物品の売払いについて」（議案第42号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「物品の売払いについて」（議案第42号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「工事請負変更契約の締結について」（議案第48号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「工事請負変更契約の締結について」（議案第48号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-21",
+   "bill_id": "toyoyama-r8-september-05",
    "level": "normal",
-   "summary": "「令和8年度東郷町一般会計補正予算（第2号）」（議案第43号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町一般会計補正予算（第2号）」（議案第43号）は、令和8年第2回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「工事請負契約の締結について」（議案第49号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について」（議案第49号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-22",
+   "bill_id": "toyoyama-r8-september-06",
    "level": "normal",
-   "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第2号）は、令和8年第2回定例会で審議され、結果は不採択（賛成5・反対9）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第2号）は、令和8年第2回定例会で審議され、結果は不採択（賛成5・反対9）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町固定資産評価審査委員会委員の選任同意について」（議案第50号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町固定資産評価審査委員会委員の選任同意について」（議案第50号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-23",
+   "bill_id": "toyoyama-r8-september-07",
    "level": "normal",
-   "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第3号）は、令和8年第2回定例会で審議され、結果は不採択（賛成5・反対9）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第3号）は、令和8年第2回定例会で審議され、結果は不採択（賛成5・反対9）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町教育委員会委員の任命同意について」（議案第51号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町教育委員会委員の任命同意について」（議案第51号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-24",
+   "bill_id": "toyoyama-r8-september-08",
    "level": "normal",
-   "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、令和8年第2回定例会で審議され、結果は不採択（賛成4・反対10）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第4号）は、令和8年第2回定例会で審議され、結果は不採択（賛成4・反対10）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について」（議案第52号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について」（議案第52号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-25",
+   "bill_id": "toyoyama-r8-september-09",
    "level": "normal",
-   "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、令和8年第2回定例会で審議され、結果は不採択（賛成2・反対12）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第5号）は、令和8年第2回定例会で審議され、結果は不採択（賛成2・反対12）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町職員の給与に関する条例の一部改正について」（議案第53号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町職員の給与に関する条例の一部改正について」（議案第53号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-26",
+   "bill_id": "toyoyama-r8-september-10",
    "level": "normal",
-   "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、令和8年第2回定例会で審議され、結果は不採択（賛成2・反対12）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第6号）は、令和8年第2回定例会で審議され、結果は不採択（賛成2・反対12）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「豊山町手数料条例の一部改正について」（議案第54号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町手数料条例の一部改正について」（議案第54号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-27",
+   "bill_id": "toyoyama-r8-september-11",
    "level": "normal",
-   "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第7号）は、令和8年第2回定例会で審議され、結果は不採択（賛成5・反対9）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第7号）は、令和8年第2回定例会で審議され、結果は不採択（賛成5・反対9）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和7年度豊山町一般会計歳入歳出決算の認定について」（議案第55号）は、令和8年第3回定例会で審議され、結果は賛成多数・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度豊山町一般会計歳入歳出決算の認定について」（議案第55号）は、令和8年第3回定例会で審議され、結果は賛成多数・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-28",
+   "bill_id": "toyoyama-r8-september-12",
    "level": "normal",
-   "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第8号）は、令和8年第2回定例会で審議され、結果は不採択（賛成3・反対11）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第8号）は、令和8年第2回定例会で審議され、結果は不採択（賛成3・反対11）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和7年度国民健康保険特別会計歳入歳出決算の認定について」（議案第56号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度国民健康保険特別会計歳入歳出決算の認定について」（議案第56号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-june-29",
+   "bill_id": "toyoyama-r8-september-13",
    "level": "normal",
-   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第9号）は、令和8年第2回定例会で審議され、結果は不採択（賛成3・反対11）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第9号）は、令和8年第2回定例会で審議され、結果は不採択（賛成3・反対11）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13395.html"
+   "summary": "「令和7年度後期高齢者医療特別会計歳入歳出決算の認定について」（議案第57号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度後期高齢者医療特別会計歳入歳出決算の認定について」（議案第57号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-01",
+   "bill_id": "toyoyama-r8-september-14",
    "level": "normal",
-   "summary": "「教育委員会の委員の任命について」（議案第44号）は、令和8年第3回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「教育委員会の委員の任命について」（議案第44号）は、令和8年第3回定例会で審議され、結果は同意（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和7年度介護保険特別会計歳入歳出決算の認定について」（議案第58号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度介護保険特別会計歳入歳出決算の認定について」（議案第58号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-02",
+   "bill_id": "toyoyama-r8-september-15",
    "level": "normal",
-   "summary": "「令和8年度東郷町一般会計補正予算（第3号）」（議案第45号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町一般会計補正予算（第3号）」（議案第45号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和7年度介護サービス事業特別会計歳入歳出決算の認定について」（議案第59号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度介護サービス事業特別会計歳入歳出決算の認定について」（議案第59号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-03",
+   "bill_id": "toyoyama-r8-september-16",
    "level": "normal",
-   "summary": "「東郷町廃棄物等持ち去り防止に関する条例の制定について」（議案第46号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町廃棄物等持ち去り防止に関する条例の制定について」（議案第46号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和7年度下水道事業会計決算の認定について」（議案第60号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和7年度下水道事業会計決算の認定について」（議案第60号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-04",
+   "bill_id": "toyoyama-r8-september-17",
    "level": "normal",
-   "summary": "「東郷町印鑑の登録及び証明に関する条例の一部改正等について」（議案第47号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町印鑑の登録及び証明に関する条例の一部改正等について」（議案第47号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和8年度一般会計補正予算（第3号）」（議案第61号）は、令和8年第3回定例会で審議され、結果は賛成多数・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度一般会計補正予算（第3号）」（議案第61号）は、令和8年第3回定例会で審議され、結果は賛成多数・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-05",
+   "bill_id": "toyoyama-r8-september-18",
    "level": "normal",
-   "summary": "「東郷町少人数学級編制等の実施に係る任期付町費負担教員の任用等に関する条例の一部改正について」（議案第48号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町少人数学級編制等の実施に係る任期付町費負担教員の任用等に関する条例の一部改正について」（議案第48号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和8年度国民健康保険特別会計補正予算（第1号）」（議案第62号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度国民健康保険特別会計補正予算（第1号）」（議案第62号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-06",
+   "bill_id": "toyoyama-r8-september-19",
    "level": "normal",
-   "summary": "「東郷町使用料及び手数料条例の一部改正について」（議案第49号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町使用料及び手数料条例の一部改正について」（議案第49号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和8年度後期高齢者医療特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度後期高齢者医療特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-07",
+   "bill_id": "toyoyama-r8-september-20",
    "level": "normal",
-   "summary": "「令和8年度東郷町一般会計補正予算（第4号）」（議案第50号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町一般会計補正予算（第4号）」（議案第50号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和8年度介護保険特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度介護保険特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-08",
+   "bill_id": "toyoyama-r8-september-21",
    "level": "normal",
-   "summary": "「令和8年度東郷町国民健康保険特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町国民健康保険特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「令和8年度介護サービス事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度介護サービス事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-09",
+   "bill_id": "toyoyama-r8-september-22",
    "level": "normal",
-   "summary": "「令和8年度東郷町後期高齢者医療特別会計補正予算（第1号）」（議案第52号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町後期高齢者医療特別会計補正予算（第1号）」（議案第52号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「新たな「定数改善計画」の策定・実施を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会で審議され、結果は全員賛成・採択となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「新たな「定数改善計画」の策定・実施を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会で審議され、結果は全員賛成・採択となりました。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
   },
   {
-   "bill_id": "togo-r8-september-10",
+   "bill_id": "toyoyama-r8-december-01",
    "level": "normal",
-   "summary": "「令和8年度東郷町介護保険特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町介護保険特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「損害賠償の額の決定に関する専決処分について」（報告第9号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「損害賠償の額の決定に関する専決処分について」（報告第9号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-11",
+   "bill_id": "toyoyama-r8-december-02",
    "level": "normal",
-   "summary": "「工事請負契約の変更について」（議案第54号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「工事請負契約の変更について」（議案第54号）は、令和8年第3回定例会で審議され、結果は原案可決（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「工事請負変更契約の締結について」（議案第66号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「工事請負変更契約の締結について」（議案第66号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-12",
+   "bill_id": "toyoyama-r8-december-03",
    "level": "normal",
-   "summary": "「令和7年度東郷町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会で審議され、結果は認定（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和7年度東郷町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会で審議され、結果は認定（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町道路線の廃止について」（議案第67号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町道路線の廃止について」（議案第67号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-13",
+   "bill_id": "toyoyama-r8-december-04",
    "level": "normal",
-   "summary": "「令和7年度東郷町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会で審議され、結果は認定（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和7年度東郷町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会で審議され、結果は認定（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第68号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第68号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-14",
+   "bill_id": "toyoyama-r8-december-05",
    "level": "normal",
-   "summary": "「令和7年度東郷町国民健康保険東郷診療所特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会で審議され、結果は認定（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和7年度東郷町国民健康保険東郷診療所特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会で審議され、結果は認定（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第69号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第69号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-15",
+   "bill_id": "toyoyama-r8-december-06",
    "level": "normal",
-   "summary": "「令和7年度東郷町後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会で審議され、結果は認定（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和7年度東郷町後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会で審議され、結果は認定（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町職員の給与に関する条例の一部改正について」（議案第70号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町職員の給与に関する条例の一部改正について」（議案第70号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-16",
+   "bill_id": "toyoyama-r8-december-07",
    "level": "normal",
-   "summary": "「令和7年度東郷町介護保険特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会で審議され、結果は認定（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和7年度東郷町介護保険特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会で審議され、結果は認定（賛成14・反対0）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第71号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第71号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-17",
+   "bill_id": "toyoyama-r8-december-08",
    "level": "normal",
-   "summary": "「令和7年度東郷町下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会で審議され、結果は認定（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和7年度東郷町下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会で審議され、結果は認定（賛成13・反対1）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町税条例の一部改正について」（議案第72号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町税条例の一部改正について」（議案第72号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-18",
+   "bill_id": "toyoyama-r8-december-09",
    "level": "normal",
-   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持および拡充を求める請願書」（請願第1号）は、令和8年第3回定例会で審議され、結果は採択（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持および拡充を求める請願書」（請願第1号）は、令和8年第3回定例会で審議され、結果は採択（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第73号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第73号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-september-19",
+   "bill_id": "toyoyama-r8-december-10",
    "level": "normal",
-   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持および拡充を求める意見書」（意見書案第1号）は、令和8年第3回定例会で審議され、結果は採択（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持および拡充を求める意見書」（意見書案第1号）は、令和8年第3回定例会で審議され、結果は採択（賛成12・反対2）となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13691.html"
+   "summary": "「豊山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第74号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第74号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-01",
+   "bill_id": "toyoyama-r8-december-11",
    "level": "normal",
-   "summary": "「人権擁護委員の候補者の推薦につき意見を求めることについて」（議案第55号）は、令和8年第4回定例会で審議され、結果は適任となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「人権擁護委員の候補者の推薦につき意見を求めることについて」（議案第55号）は、令和8年第4回定例会で審議され、結果は適任となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「豊山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第75号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第75号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-02",
+   "bill_id": "toyoyama-r8-december-12",
    "level": "normal",
-   "summary": "「東郷町監査委員に関する条例の一部改正について」（議案第56号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町監査委員に関する条例の一部改正について」（議案第56号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「豊山町子ども医療費支給条例等の一部改正について」（議案第76号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町子ども医療費支給条例等の一部改正について」（議案第76号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-03",
+   "bill_id": "toyoyama-r8-december-13",
    "level": "normal",
-   "summary": "「東郷町少人数学級編制等の実施に係る任期付町費負担教員の任用等に関する条例の一部改正について」（議案第57号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町少人数学級編制等の実施に係る任期付町費負担教員の任用等に関する条例の一部改正について」（議案第57号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「豊山町福祉作業所の設置及び管理に関する条例の廃止について」（議案第77号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町福祉作業所の設置及び管理に関する条例の廃止について」（議案第77号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-04",
+   "bill_id": "toyoyama-r8-december-14",
    "level": "normal",
-   "summary": "「東郷町使用料及び手数料条例の一部改正について」（議案第58号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町使用料及び手数料条例の一部改正について」（議案第58号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「令和8年度一般会計補正予算（第4号）」（議案第78号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度一般会計補正予算（第4号）」（議案第78号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-05",
+   "bill_id": "toyoyama-r8-december-15",
    "level": "normal",
-   "summary": "「東郷町財政状況の公表に関する条例の一部改正について」（議案第59号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町財政状況の公表に関する条例の一部改正について」（議案第59号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「令和8年度国民健康保険特別会計補正予算（第2号）」（議案第79号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度国民健康保険特別会計補正予算（第2号）」（議案第79号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-06",
+   "bill_id": "toyoyama-r8-december-16",
    "level": "normal",
-   "summary": "「東郷町下水道事業の設置等に関する条例の一部改正について」（議案第60号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町下水道事業の設置等に関する条例の一部改正について」（議案第60号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「令和8年度後期高齢者医療特別会計補正予算（第2号）」（議案第80号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度後期高齢者医療特別会計補正予算（第2号）」（議案第80号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-07",
+   "bill_id": "toyoyama-r8-december-17",
    "level": "normal",
-   "summary": "「東郷町下水道条例の一部改正について」（議案第61号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町下水道条例の一部改正について」（議案第61号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「令和8年度介護保険特別会計補正予算（第2号）」（議案第81号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度介護保険特別会計補正予算（第2号）」（議案第81号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-08",
+   "bill_id": "toyoyama-r8-december-18",
    "level": "normal",
-   "summary": "「物品の買入れについて」（議案第62号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「物品の買入れについて」（議案第62号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「令和8年度下水道事業会計補正予算（第1号）」（議案第82号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「令和8年度下水道事業会計補正予算（第1号）」（議案第82号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-09",
+   "bill_id": "toyoyama-r8-december-19",
    "level": "normal",
-   "summary": "「令和8年度東郷町一般会計補正予算（第5号）」（議案第63号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町一般会計補正予算（第5号）」（議案第63号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「消防団員等公務災害補償条例の一部改正について」（議案第83号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「消防団員等公務災害補償条例の一部改正について」（議案第83号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-10",
+   "bill_id": "toyoyama-r8-december-20",
    "level": "normal",
-   "summary": "「令和8年度東郷町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「消防団員退職報償金支給条例の一部改正について」（議案第84号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「消防団員退職報償金支給条例の一部改正について」（議案第84号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-11",
+   "bill_id": "toyoyama-r8-december-21",
    "level": "normal",
-   "summary": "「令和8年度東郷町介護保険特別会計補正予算（第2号）」（議案第65号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町介護保険特別会計補正予算（第2号）」（議案第65号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「議会議員の報酬等に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「議会議員の報酬等に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   },
   {
-   "bill_id": "togo-r8-december-12",
+   "bill_id": "toyoyama-r8-december-22",
    "level": "normal",
-   "summary": "「東郷町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第66号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第66号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-13",
-   "level": "normal",
-   "summary": "「東郷町特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正について」（議案第67号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正について」（議案第67号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-14",
-   "level": "normal",
-   "summary": "「東郷町職員の給与に関する条例の一部改正について」（議案第68号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町職員の給与に関する条例の一部改正について」（議案第68号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-15",
-   "level": "normal",
-   "summary": "「東郷町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第69号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第69号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-16",
-   "level": "normal",
-   "summary": "「令和8年度東郷町一般会計補正予算（第6号）」（議案第70号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町一般会計補正予算（第6号）」（議案第70号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-17",
-   "level": "normal",
-   "summary": "「令和8年度東郷町国民健康保険特別会計補正予算（第3号）」（議案第71号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町国民健康保険特別会計補正予算（第3号）」（議案第71号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-18",
-   "level": "normal",
-   "summary": "「令和8年度東郷町国民健康保険東郷診療所特別会計補正予算（第1号）」（議案第72号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町国民健康保険東郷診療所特別会計補正予算（第1号）」（議案第72号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-19",
-   "level": "normal",
-   "summary": "「令和8年度東郷町介護保険特別会計補正予算（第3号）」（議案第73号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町介護保険特別会計補正予算（第3号）」（議案第73号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-20",
-   "level": "normal",
-   "summary": "「令和8年度東郷町下水道事業会計補正予算（第2号）」（議案第74号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「令和8年度東郷町下水道事業会計補正予算（第2号）」（議案第74号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-21",
-   "level": "normal",
-   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書」（請願第2号）は、令和8年第4回定例会で審議され、結果は不採択となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書」（請願第2号）は、令和8年第4回定例会で審議され、結果は不採択となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-22",
-   "level": "normal",
-   "summary": "「陳情書「地元自治体との連携による商工会支援体制の強化と地域商工業振興に対する施策の拡充」」（陳情第10号）は、令和8年第4回定例会で審議され、結果は採択となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「陳情書「地元自治体との連携による商工会支援体制の強化と地域商工業振興に対する施策の拡充」」（陳情第10号）は、令和8年第4回定例会で審議され、結果は採択となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-23",
-   "level": "normal",
-   "summary": "「東郷町議会基本条例の一部改正について」（発議第1号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町議会基本条例の一部改正について」（発議第1号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
-  },
-  {
-   "bill_id": "togo-r8-december-24",
-   "level": "normal",
-   "summary": "「東郷町議会個人情報保護条例の一部改正について」（発議第2号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "body": "「東郷町議会個人情報保護条例の一部改正について」（発議第2号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（東郷町公式サイト）に基づきます。",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/1/9/11-2_3/13753.html"
+   "summary": "「豊山町議会の個人情報の保護に関する条例の一部改正について」（発議第3号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "body": "「豊山町議会の個人情報の保護に関する条例の一部改正について」（発議第3号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "中野まさひろ",
+   "member_name": "岩村みゆき",
    "faction": null,
    "topics": [
-    "住民主体の地域の公共交通への支援について",
-    "不登校対策について",
-    "学校給食について",
-    "小中学校における熱中症対策について"
+    "「生命の安全教育」を",
+    "学校給食無償化を全ての子どもたちへ",
+    "書かない窓口・DXの推進について"
    ],
-   "answer_summary": "地域住民主体の移動支援: 次期公共交通計画に基づき、地域が主体となって移動サービスを構築・運営できるようマニュアル等を作成する。既に検討が始まっている取組には、助言や関係機関への調整などの伴走支援を積極的に行う体制を整えている。 小学校への校内教育支援センター設置: 部屋の確保や指導員配置などの課題もある。各小学校の意見も聞きながら検討する。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/9-1.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "石原えりか",
-   "faction": "明風会",
+   "member_name": "大口司郎",
+   "faction": null,
    "topics": [
-    "町長が掲げるまちづくり政策について",
-    "中学校部活動の地域展開について",
-    "中高年（プレシニア）世代のヘルスケアと将来への支援について"
+    "自治会について"
    ],
-   "answer_summary": "町長政策の進捗: 各施策は概ね順調に進捗しているが、引き続き調整・検討を要する事項もある。地域の声を丁寧に聞き課題解決に着実に取り組む。町民の日常生活に直結する施策はスピード感を優先し、成果を実感できるよう総力を上げていく。 中学校部活動の休日の地域展開: 要綱・ガイドラインの制定、委託業者を決定し準備を進めてきた。7月までに保護者説明会を予定。9月の開始後、年内に生徒・保護者・教員アンケートを実施予定。 中高年世代対象事業: がん検診負担金費用一部助成、いきいきとうごう健康マイレージ、歯周病検診実施、帯状疱疹予防接種費用の一部助成がある。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/10-1.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-june",
-   "member_name": "高木佳子",
-   "faction": "公明党",
+   "member_name": "熊沢直紀",
+   "faction": null,
    "topics": [
-    "子ども達の命を守る",
-    "子どもと家庭を守る",
-    "女性の健康を守る"
+    "臨空第2公園の今後の在り方について"
    ],
-   "answer_summary": "自転車乗車用ヘルメット着用促進事業の未就学児への補助対象拡大: 未就学児の事故は重傷化の恐れがあり、保護者による安全対策やヘルメット着用は大変重要。幼児期からの着用習慣も大変重要。対象拡大は県や近隣市の動向、町内の事故状況を踏まえながら研究していく。 若年女性のやせによる健康リスク: 貧血、神経性やせ症、低出生体重児の出生割合の増加が起こりうると認識。健診結果説明会で貧血対策やバランスの良い食事の情報提供と「女性のこころとからだ」パンフレット設置を行っている。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/10-1.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-june",
-   "member_name": "山下茂",
+   "member_name": "岡島政信",
    "faction": null,
    "topics": [
-    "強靭で持続可能な下水道事業に向けて",
-    "本町のワクチン行政の現状と課題",
-    "小中学校で目指す言語教育とは"
+    "介護保険料の抑制と次期介護保険事業計画について"
    ],
-   "answer_summary": "下水道事業の弱み: 人口減少による収益性の低下が要因の一つ。境川流域構成市町の令和6年度決算ベースの総収支比率は平均104.3％に対し本町は100.3％と平均を下回り、人口減少による収入減が加わると更に収益を押し下げる。 使用料改定が「機会」とされる点: 「好機」の意図ではなく、収益性低下に対応するため下水道使用料を改定せざるを得なくなる時期が来る「可能性」を示している。 老朽管更新: マンホール内目視点検で管・マンホールの劣化状況を調べ、著しい劣化箇所にテレビカメラを投入して詳細調査し、早急に改築が必要な箇所を更新している。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/11-1.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-june",
-   "member_name": "髙橋道則",
-   "faction": "東郷維新の会",
+   "member_name": "坂田芳郎",
+   "faction": null,
    "topics": [
-    "事業系ごみについて",
-    "東郷町の歴史的遺構について",
-    "道路の安全対策について",
-    "副首都構想について"
+    "一人暮らし高齢者の孤立防止と日常生活支援及び緊急時における安否確認体制"
    ],
-   "answer_summary": "歴史的遺構の活用: 歴史講座の中で活用している。TOGO大学講座に290人が参加し、今後も続けていく。 事業系ごみ: 町の収集運搬許可事業者は7社、これらを利用する排出事業者は291社。 和合ケ丘の道路安全対策: 昨年8月に愛知警察署から自治会に対して一定の回答があった。 副首都構想への関与: 考えはない。安全な町を作ることを目指し自助・公助を進める。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/11-1.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-june",
-   "member_name": "加藤のぶひさ",
-   "faction": "国民民主党",
+   "member_name": "作野桂子",
+   "faction": null,
    "topics": [
-    "小一の壁について",
-    "オープンデータについて"
+    "熱中症対策の推進を",
+    "今後の財政運営は",
+    "情報公開と透明性の推進は"
    ],
-   "answer_summary": "小1の壁・早朝受け入れ: 学校教育活動に支障がない範囲で学校施設を利用することは研究する必要がある。児童の安全を優先し、教員の働き方改革に逆行しない方法が重要。登校時間前の見守りは学校教育活動に付随しないため現時点では検討する考えはない（通常の登下校中の安全確保はスクールガード等地域の協力で実施）。 オープンデータ: 町ホームページのトップページに専用アイコンを用意している。Webサイトやアプリ開発に活用されており、活用のあり方は研究を続けていく。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/12-1.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-june",
-   "member_name": "熊田彰夫",
+   "member_name": "岩下竜也",
    "faction": null,
    "topics": [
-    "小学生通学時の自転車を利用した通勤・通学の通行について"
+    "既存公共施設を活用した子ども・高齢者の居場所づくりについて"
    ],
-   "answer_summary": "通学時間帯の自転車通行への指導・啓発: 交通指導の強化は交通事故防止の観点から非常に重要と認識し、通学時間帯における注意等の実施を愛知警察署へ要望していく。交通安全運動でも連携を密にし、広報誌・ホームページ・チラシ等で自転車利用者へのルール遵守や歩行者への配慮の啓発を図る。高校・企業等へも愛知警察署と連携し周知・指導を求めていく。標識増設は通学路の通行量の実態、地域の意見等を踏まえ愛知警察署に要望していきたい。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/12-1.pdf",
    "sort_order": 7
   },
   {
    "session_id": "r8-june",
-   "member_name": "加藤宏明",
+   "member_name": "水野晃",
    "faction": null,
    "topics": [
-    "農業の現状と今後の方向性及び愛知用水枝配管の保全管理について",
-    "住民から問われている諸課題について"
+    "保育施設及び学校における防火管理体制等について",
+    "側溝等生活用排水路の一斉清掃の今後の在り方について"
    ],
-   "answer_summary": "指定ごみ袋の品薄懸念（諸課題の一つとして掲載）: 指定ごみ袋の在庫は十分であり心配ない。緊急的な事態に備え代替手段を含め対応策は検討する。 外国人住民への転入対応: 英語とポルトガル語の通訳者（委託）や翻訳機を活用し、「手続きのご案内」を示して該当項目を各部署で共有している。 農業: 耕地面積は1803haの17.8％に当たる322haで、7割が田、3割が畑。田の4割を東郷農産が担っている。 愛知用水枝配管の老朽化・修理対応: 地元地区主体であるが、被害の規模、緊急性、周辺環境の影響を加味し判断する。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/13-1.pdf",
    "sort_order": 8
   },
   {
    "session_id": "r8-june",
-   "member_name": "若園ひでこ",
+   "member_name": "岡島剛",
    "faction": null,
    "topics": [
-    "防災ラジオ貸与事業について",
-    "町内に設置されている横断旗について",
-    "町の公共施設・公園・街路樹の倒木対応について"
+    "組織再編について",
+    "町道の交通規制見直しについて",
+    "期末手当について"
    ],
-   "answer_summary": "防災ラジオ貸与事業の見直し: 令和8年4月1日より改正後の要綱で運用を開始。主な見直しは対象者要件の緩和で、満65歳以上の方のみで構成される世帯を対象とした。見直し完了はホームページに公表している。見直し後の貸与申請は現時点でない。倉庫保管中の89台の有効利用は、避難所への配備や多様的な活用について引き続き検討を進めたい。（議会だより第160号掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/13-1.pdf",
    "sort_order": 9
   },
   {
-   "session_id": "r8-june",
-   "member_name": "門原武志",
-   "faction": "日本共産党東郷町議員団",
-   "topics": [
-    "事業者の活動で出る廃棄物について",
-    "住民の生活を守ることについて"
-   ],
-   "answer_summary": "事業者ごみの計画収集: 区・自治会やマンション管理組合は廃棄物処理法上の事業者であるが、区・自治会が出すごみは家庭ごみとして扱っている。名古屋市の事業者資源物回収は受入能力の問題から困難だが、リサイクル推進の観点から参考になる。事業者への啓発はするが、事業ごみの計画収集は考えていない。 税滞納者への対応: 納税相談で生活困窮などの特別な事情を把握した際は福祉担当者へつなぎ、多重債務の場合は専門相談窓口を案内している。（議会だより第160号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "こう田さとみ",
+   "session_id": "r8-september",
+   "member_name": "熊沢直紀",
    "faction": null,
    "topics": [
-    "生活排水が及ぼす水質汚染と環境保全について",
-    "障がい児及び医療的ケア児における支援について"
+    "豊山配水場のPFAS問題について",
+    "公共施設等総合管理計画と財政運営について"
    ],
-   "answer_summary": "障がい児・医療的ケア児の預け先・居場所: 日中一時支援、放課後等デイサービス、放課後児童クラブ、放課後子ども教室。放課後等デイサービスの時間外対応は新たな職員の確保等事業所の現状を把握しながら研究していく。保護者付き添いを必要としない環境整備は児童生徒の安全確保を最優先しながら保護者負担軽減に向けて検討していきたい。 18歳以降の居場所・移行支援: 年齢到達前から相談を実施。居場所の選択肢を広げるためサービス事業者増に向け新規事業所開設の補助制度を設置。 企業等の両立支援制度利用促進: 新創設の小規模企業及び中小企業振興補助金を活用した両立支援制度の導入を期待。 生活排水・水環境の啓発: 中部・たかね保育園に手作りビオトープを設置し水辺の環境教育を実施し、家庭へも啓発。（議会だより第160号掲載分）",
+   "answer_summary": "豊山配水場は取水停止を継続し中央配水場への機能統合を進め水源として再使用しない方針。対策設備は初期費用約2億円、維持費は年間数千万円との試算。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "山田達郎",
-   "faction": "無所属の会",
-   "topics": [
-    "安全確保を最優先する下水道マネジメントについて",
-    "東郷町内の陥没について",
-    "災害時の発電機と衛星ネットについて"
-   ],
-   "answer_summary": "陥没の恐れのある道路: 昨年12月に事業者より、地盤調査の結果地下に空洞が存在し町道に影響が懸念されるとの相談があった。道路パトロールや町民からの通報への対応に努め事故の未然防止に努める。町長は「部長の答弁の通り」と答弁。（議会だより第160号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori160sokuhou.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "加藤のぶひさ",
-   "faction": "国民民主党",
-   "topics": [
-    "町内事業者との協力について"
-   ],
-   "answer_summary": "低価格落札時の履行確認: 町として把握している苦情事案はないが、低価格落札の場合も監督・検査を実施し、履行遅延・品質低下のないよう対処する。 最低制限価格: 低価格入札による弊害が想定され客観的な算出が可能な工事に限り設定している。「官公需における価格転嫁・取引適正化加速化プラン」が最低制限価格の活用を推進しており、適用範囲の拡大を検討する。 指名業者選定・町内事業者の入札機会確保: 公平性の観点から選定基準を踏まえ選定している。東郷町公契約条例の「地域経済の発展への配慮」は、建設工事における入札参加者要件の緩和、町内下請け業者の活用要請に努めることで実現している。（議会だより第161号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-september",
-   "member_name": "中野まさひろ",
+   "member_name": "作野桂子",
    "faction": null,
    "topics": [
-    "境川緑地の官民連携による再整備と魅力向上について",
-    "酷暑から町民の命と健康を守る木陰の形成と都市緑化について",
-    "長期休業中における子どもの居場所の確保と食の支援について"
+    "保育園における防災ヘルメットの導入について",
+    "デジタル商品券の本人認証について"
    ],
-   "answer_summary": "境川緑地: 維持管理経費は臨時も含め毎年1500万円ほど。昭和53年供用開始の交通児童遊園の遊具は耐用年数を過ぎている。利用率は交通児童遊園は自由利用のため不明、第1多目的広場約30％、第2多目的広場約50％。Park-PFIは有効で手法を研究中（見出しQ&A）。 木陰の形成: 公園や道路整備の計画において、樹木等の自然を活かした木陰ができるスペースを作ることも視野に入れ、樹木選定の参考にする。 長期休業中の子どもの居場所・食の支援: 国通知に沿い児童館等で支援する考えについて、多様で複合的な困難に直面する子どもへの支援の先行事例について情報収集する。（議会だより第161号掲載分）",
+   "answer_summary": "保育園児用防災ヘルメットの備蓄は現時点でなく先進事例を参考に調査研究。デジタル商品券の認証のあり方を検討。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-september",
-   "member_name": "高木佳子",
-   "faction": "公明党",
+   "member_name": "坂田昌則",
+   "faction": null,
    "topics": [
-    "子どもたちの権利を守るために",
-    "誰も取り残さない情報アクセシビリティの推進と環境づくり"
+    "豊山グラウンドのネーミングライツについて"
    ],
-   "answer_summary": "こども性暴力防止法: こどもに接する場でこどもへの性暴力を防ぎ、こどもの心と身体を守るための法律で、令和8年12月25日に施行される。こどもに教育・保育等を提供する事業者に対し、性暴力等を防止する措置を講じることなどを義務付ける。施行に向け法の周知啓発及び研修の準備、不適切な行為の検討、相談窓口の整備や保護者等への周知に向けた準備をしている。 ヘルプシールの作成・配布: デザインやマーク使用に関する団体等のルールや著作権その他の権利関係を確認する必要がある。必要な支援のあり方について研究していく。（議会だより第161号掲載分）",
+   "answer_summary": "中部大学がパートナーとなり愛称が決定。契約は令和8年7月25日から5年間、年額110万円で収入は施設維持・修繕等に活用。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-september",
-   "member_name": "山下茂",
+   "member_name": "岡島剛",
    "faction": null,
    "topics": [
-    "大規模災害発生時における防犯対策及び危機管理について",
-    "安全な歩行環境の確保と計画的な歩道整備について",
-    "120周年事業を契機とした郷土愛醸成と自発的な学びの推進について"
+    "町長公約の実行について"
    ],
-   "answer_summary": "大規模災害時の防犯対策: 他被災地での事例を踏まえ、今後実効性のある取組について研究する。避難所への不正侵入防止は出入口付近に総合受付を設置し外来者を確認できる体制とし、夜間は当番制の当直者が出入りする人を確認する。女性専用スペース等を異性の目が気にならない場所に設け、死角や危険な場所をあらかじめ把握し犯罪を抑止する動線の確保に努める。地域自主防災組織とは現状では具体的な協議までは至っていないが、意見交換などを含めどのような取組が可能か検討していきたい。（議会だより第161号掲載分）",
+   "answer_summary": "前提条件が変化した場合は事業の可否や優先順位を再検討し総合的に判断。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-september",
-   "member_name": "熊田彰夫",
+   "member_name": "大口智子",
    "faction": null,
    "topics": [
-    "白土・涼松地区における地区計画道路の整備について",
-    "県道の草刈りについて",
-    "小・中学校体育館の空調設備について"
+    "災害に強いまちづくりについて"
    ],
-   "answer_summary": "避難所となる小・中学校体育館の空調設備の安全性: 都市ガス・プロパンを切り替え使用する。機器は震度5相当を感知すると安全装置が起動しガスの供給が停止する。ガス漏れを検知する機器は整備していない。地震発生時、ガス供給が停止する。ガスがたまり爆発する様な状況はないと考えている。（議会だより第161号掲載分）",
+   "answer_summary": "久田良木川排水機場増強は令和12年度末完了予定。小学校体育館空調は令和9年度に3校同時設置の方向で検討。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-september",
-   "member_name": "加藤啓二",
+   "member_name": "岩下竜也",
    "faction": null,
    "topics": [
-    "シルバー人材センターを核としたシニアが活躍できるまちづくり"
+    "職員の負担と体制について"
    ],
-   "answer_summary": "シルバー人材センター会員は「自主・自立、共働・共助」の理念のもと、長年培われた豊富な経験や知識を活かして地域社会の発展に多大な貢献をしている。センターを通じた就労や活動が地域における社会活動の重要な一翼を担い、生きがいづくり、地域の活性化に繋がっている。 支援: 総合計画において、高齢者の就労や社会参加、地域貢献活動を推進するため活動を支援するとともに、自らの能力を活かしボランティアや地域活動等の担い手として活躍できる体制を整え位置付けている。（議会だより第161号掲載分）",
+   "answer_summary": "業務負担の見える化や職員の声による改善、年度途中の分担見直し等で体制を点検・改善。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-september",
-   "member_name": "石原えりか",
-   "faction": "明風会",
+   "member_name": "山内良治",
+   "faction": null,
    "topics": [
-    "中高年（プレシニア）世代のヘルスケアと将来への支援について",
-    "公園施設について",
-    "南部保育園の民間移管と東郷町の保育について"
+    "農業委員会と農政のあり方について",
+    "個別避難計画の推進について"
    ],
-   "answer_summary": "がん検診助成拡大の効果: 受診率向上や早期発見に直結している。休日開催やLINE申込み等で利便性を向上。今後は受診者の生の声の発信や研究に努める。 公園改修: 長寿命化計画に基づき改修を推進。アンケート実施や木製ベンチ等を設置。近隣市を参考に草刈りや公園愛護会による活動も研究する。 南部保育園の民間移管: 園舎や敷地周辺の建設工事、保育士確保は順調。現在は南部保育園で交流保育を実施。9月末の保護者説明会、近隣地区への情報発信など、町と事業者が連携し進める。町立保育園の土曜日保育は保育士配置や効果的な運営・確保のため令和9年度より中部保育園に集約する。なお新設認定こども園では土曜日保育を実施する。（議会だより第161号掲載分）",
+   "answer_summary": "農業委員会の廃止・一元化を直ちに具体検討する考えはない。個別避難計画は年間約100件でおおむね4年を目途に進める。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 7
   },
   {
    "session_id": "r8-september",
-   "member_name": "門原武志",
-   "faction": "日本共産党東郷町議員団",
+   "member_name": "岩村充夫",
+   "faction": null,
    "topics": [
-    "じゅんかい君の増車・運賃見直しについて",
-    "高齢者の町外移動を支える公共交通のあり方について",
-    "「東郷町版敬老パス」の創設について",
-    "じゅんかい君と名鉄バスの連携について"
+    "財政調整基金と今後の予算編成について",
+    "5歳児健診の導入について"
    ],
-   "answer_summary": "じゅんかい君増車（4台から6台）・料金値上げ（100円から200円、65歳以上は無料から100円）時の事業費・料金収入割合の見込み: ルートとダイヤが確定していない現段階での推計は難しい。 料金設定と利用者増: 乗る回数を減らす人への配慮もして料金設定した。予定している増車は地域によって出ている運行本数の違いを是正し利便性の格差をなくすためのもので、結果として利用者増が期待できる。運行経費の大部分を公費で負担し物価高の影響もあり年々増加している。町民の移動手段を将来も確保するため、公費に過度に依存することなく利用者に一定の負担をお願いする。 町長答弁: 「毎回100円払うのは大変なので定期券を」という意見もあるため、検討したい。（議会だより第161号掲載分）",
+   "answer_summary": "財政調整基金枯渇の恐れがあり法人町民税の超過課税の早期導入を指示する予定。5歳児健診は導入に向けて検討。（議会だよりNO.178掲載分）",
    "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
    "sort_order": 8
   },
   {
-   "session_id": "r8-september",
-   "member_name": "髙橋道則",
-   "faction": "東郷維新の会",
-   "topics": [
-    "熊本地震について",
-    "副首都構想について"
-   ],
-   "answer_summary": "副首都構想: 知事は県の強みを強調されている。情報収集に努め、県内自治体の一員として県と連携しながら適切に対応していきたい。8月6日の愛知県副首都推進会議では制度概要や県の考えが説明され、オール愛知で指定を目指す方向性が確認された。 熊本地震からの教訓: 本町の防災・減災対策に活かすことは重要である。移動式トイレカーの導入予定は現時点ではないがメリットはある。段ボールベッドの備蓄は十分とはいえない。本町からの支援は募金箱を設けて支援を呼びかけた。今後、職員派遣など依頼があった場合には対応していきたい。（議会だより第161号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "若園ひでこ",
-   "faction": null,
-   "topics": [
-    "放課後児童クラブ（学童保育）事業について",
-    "郡上市との交流について"
-   ],
-   "answer_summary": "放課後児童クラブの定員・利用者: 定員に対し利用を希望する児童を全て受け入れており待機児童はいない。夏休みなどの長期休業期間は要望が増加し各児童館の定員を超える申し込みがある場合があり、その場合は旧自然体験学習館を臨時児童クラブとして開設し受け入れを行っている。各児童館は定員に近い日もあり場所の確保が課題。就労支援を必要とする保護者は増える可能性がある。 民間型放課後児童クラブ開設への支援: こども達や保護者の放課後の居場所の選択肢が増えることに繋がると考える。（議会だより第161号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "こう田さとみ",
-   "faction": null,
-   "topics": [
-    "地域資源としての人やコミュニティの活性化と活用について",
-    "妊産婦・乳幼児を守る災害時の対策、対応について"
-   ],
-   "answer_summary": "妊産婦・乳幼児の福祉避難所利用: 対象ではあるが、そのうち一般避難所での生活に特別な配慮が必要な人としている。早期把握は避難所受付時の母子手帳提示、利用者登録票、「ポケットサイン防災」アプリにて行い、アプリは今後広く周知し登録者を増やしたい。必要な備蓄はいこまい館を始め12か所の施設・防災倉庫に分散して備蓄し必要に応じて移送する。 子育て支援センター等既存施設を妊産婦・乳幼児向け福祉避難所とすることについて町長答弁: 対象者別の指定避難所が設けられるのであれば、それも検討しつつ積極的に動いていく。 協働による町づくり提案事業の発展強化: 多様な分野へ展開し周知啓発に努める。（議会だより第161号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "山田達郎",
-   "faction": "無所属の会",
-   "topics": [
-    "狂犬病予防行政と犬の健康・動物福祉について"
-   ],
-   "answer_summary": "未接種犬の実態把握: 令和6年度の犬の登録数は3476頭、狂犬病予防注射数は2300頭で接種率は66.2％。届出等がない場合は理由別の頭数を把握できていない。高齢犬や疾病犬については獣医師の診断に基づく猶予の仕組みを設けている。今後、死亡・転出犬の実態調査を進め、診断書等の運用についてもより分かりやすく明確なものとなるよう確認していく。（議会だより第161号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/gikaidayori161sokuhou.pdf",
-   "sort_order": 12
-  },
-  {
    "session_id": "r8-december",
-   "member_name": "石原えりか",
-   "faction": "明風会",
+   "member_name": "熊沢直紀",
+   "faction": null,
    "topics": [
-    "人と人とのつながりで防ぐ孤独・孤立",
-    "閉院を迎える東郷診療所について",
-    "地域とともにある学校づくりについて",
-    "東郷創立120周年を機に踏み出す一歩"
+    "財政調整基金の見通しについて"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_01_ishiharaerika.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-december",
-   "member_name": "加藤啓二",
+   "member_name": "作野桂子",
    "faction": null,
    "topics": [
-    "東郷町公共施設包括管理委託について",
-    "デジタル技術を活用した防災DXの推進について"
+    "子どもの安全対策について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_02_katoukeiji.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-december",
-   "member_name": "高木佳子",
-   "faction": "公明党",
+   "member_name": "坂田昌則",
+   "faction": null,
    "topics": [
-    "避難所計画の充実について",
-    "学校火災への対応について",
-    "切れ目のない支援、5歳児健診の導入について"
+    "公共施設の維持管理について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_03_takagikeiko.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-december",
-   "member_name": "熊田彰夫",
+   "member_name": "大口智子",
    "faction": null,
    "topics": [
-    "11月8日に発生した地震について"
+    "防災・減災対策について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_04_kumadaakio.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-december",
-   "member_name": "中野まさひろ",
+   "member_name": "岩下竜也",
    "faction": null,
    "topics": [
-    "可燃ごみの減量及び資源化について",
-    "小学校における「校内教育支援センター」設置とコミュニティスクールについて",
-    "「感震ブレーカー」設置の促進とより実際に即した防災訓練について"
+    "町政運営について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_05_nakanomasahiro.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-december",
-   "member_name": "山下茂",
+   "member_name": "山内良治",
    "faction": null,
    "topics": [
-    "議会による提言から読み解く課題と将来像",
-    "AX活用による自治体行政の再構築への取組"
+    "農業振興について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_06_yamashitashigeru.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-december",
-   "member_name": "髙橋道則",
-   "faction": "東郷維新の会",
+   "member_name": "岩村充夫",
+   "faction": null,
    "topics": [
-    "介護リスクについて",
-    "情報漏洩問題について",
-    "道路の草刈りについて",
-    "物価高騰について",
-    "環境学について"
+    "今後の財政運営について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_07_takahashimitinori.pdf",
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
    "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "門原武志",
-   "faction": "日本共産党東郷町議員団",
-   "topics": [
-    "じゅんかい君の運賃見直しの判断根拠と高齢者の移動支援について",
-    "加齢性難聴の早期発見と補聴器購入費助成について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_08_kadoharatakeshi.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "加藤のぶひさ",
-   "faction": "国民民主党",
-   "topics": [
-    "住民の土地・家屋に関する財産権について",
-    "東郷町人事行政について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_09_katounobuhisa.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "若園ひでこ",
-   "faction": null,
-   "topics": [
-    "「地方公共団体の経営・財務マネジメント強化事業の積極的な活用」について",
-    "「基金の管理」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_10_wakazonohideko.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "こう田さとみ",
-   "faction": null,
-   "topics": [
-    "子どもたちの学びと育ちを支える地域協働について",
-    "子どもたちの健やかな成長を支えるデジタル機器の適正使用について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_11_koudasatomi.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "山田達郎",
-   "faction": "無所属の会",
-   "topics": [
-    "第2次東郷町地域福祉グランドデザインについて",
-    "地域交通計画の策定について",
-    "災害時の支援物資の受け入れ、仕分け、避難所配送体制の実効性について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.aichi-togo.lg.jp/material/files/group/27/202612_12_yamadatatsurou.pdf",
-   "sort_order": 12
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "石原えりか",
-   "role": null,
-   "faction": "明風会",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "name": "坪井孝仁",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 2,
-   "name": "加藤のぶひさ",
-   "role": null,
-   "faction": "国民民主党",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "name": "岡島剛",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 3,
-   "name": "髙橋道則",
-   "role": null,
-   "faction": "東郷維新の会",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "name": "作野桂子",
+   "role": "監査委員",
+   "faction": null,
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 4,
-   "name": "高木佳子",
-   "role": "副議長",
-   "faction": "公明党",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "name": "岩下竜也",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 5,
-   "name": "中野まさひろ",
+   "name": "岩村みゆき",
    "role": null,
    "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 6,
-   "name": "山下茂",
+   "name": "大口司郎",
    "role": null,
    "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 7,
-   "name": "熊田彰夫",
+   "name": "岡島政信",
    "role": null,
    "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "熊沢直紀",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 9,
-   "name": "こう田さとみ",
+   "name": "坂田芳郎",
    "role": null,
    "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   },
   {
    "seat_number": 10,
-   "name": "山田達郎",
-   "role": null,
-   "faction": "無所属の会",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "加藤宏明",
+   "name": "水野晃",
    "role": null,
    "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "水川淳",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "加藤啓二",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "若園ひでこ",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
-  },
-  {
-   "seat_number": 15,
-   "name": "門原武志",
-   "role": null,
-   "faction": "日本共産党 東郷町議員団",
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
-  },
-  {
-   "seat_number": 16,
-   "name": "菱川和英",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
   }
  ]
 }
