@@ -1,1863 +1,2201 @@
 {
  "sessions": [
   {
-   "id": "r8-rinji2",
-   "name": "令和8年第2回（5月）臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-05-18",
-   "ends_on": "2026-05-18",
-   "status": "held",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
-   "sort_order": 1,
-   "summary": "2026年5月18日開催。議案等4件を審議し、専決処分の承認3件は原案承認、一般会計補正予算は原案可決となりました。一般質問はありませんでした。"
-  },
-  {
    "id": "r8-june",
-   "name": "令和8年第2回（6月）定例会",
+   "name": "令和8年6月定例会",
    "kind": "定例会",
-   "starts_on": "2026-06-12",
-   "ends_on": "2026-06-30",
+   "starts_on": "2026-05-29",
+   "ends_on": "2026-06-22",
    "status": "held",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
-   "sort_order": 2,
-   "summary": "2026年6月12日〜6月30日開催。議案等23件を審議し、すべて原案可決・原案同意となりました（報告4件は議決なし）。一般質問10人の答弁要旨は議会だより第156号掲載分を収録しています。"
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "sort_order": 1,
+   "summary": "2026年5月29日〜6月22日開催。議案等15件を審議し、八島堅志市長に対する問責決議は賛成16・反対4で可決、請願1件・陳情1件は採択されました。一般質問は18人が行い、答弁要旨は議会だより掲載分が目視転記待ちです。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年第3回（9月）定例会",
+   "name": "令和8年9月定例会",
    "kind": "定例会",
-   "starts_on": "2026-09-01",
+   "starts_on": "2026-08-25",
    "ends_on": "2026-09-18",
    "status": "held",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
-   "sort_order": 3,
-   "summary": "2026年9月1日〜9月18日開催。議案等20件を審議し、決算認定6件はすべて原案認定となりました（国民健康保険・介護保険・後期高齢者医療の決算認定は賛成18・反対1）。代表質問・一般質問8人の答弁要旨は議会だより第157号に公表済みですが、目視転記待ちのため未収録です。"
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "sort_order": 2,
+   "summary": "2026年8月25日〜9月18日開催。議案等25件を審議し、決算認定9件はすべて認定、一般会計補正予算は修正可決、議長不信任決議は否決、100条委員会設置決議は可決されました。一般質問は15人が行い、答弁要旨は議会だより掲載分が目視転記待ちです。"
   },
   {
    "id": "r8-december",
-   "name": "令和8年第4回（12月）定例会",
+   "name": "令和8年12月定例会",
    "kind": "定例会",
-   "starts_on": "2026-11-30",
-   "ends_on": "2026-12-17",
+   "starts_on": "2026-11-26",
+   "ends_on": "2026-12-18",
    "status": "held",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
-   "sort_order": 4,
-   "summary": "2026年11月30日〜12月17日開催。議案等27件を審議し、すべて原案可決・原案同意となりました（報告2件は議決なし）。意見書第1号は賛成17・反対1・欠席1で原案可決。一般質問9人は通告段階で、答弁要旨は公式サイトで未公表です。"
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "sort_order": 3,
+   "summary": "2026年11月26日〜12月18日開催。議案等39件を審議し、議員報酬条例改正と特別職給与条例改正は否決、請願17件はすべて不採択となりました。一般質問は15人が行い、答弁要旨は未公表のため通告段階です。"
   },
   {
    "id": "r9-march",
    "name": "令和9年3月定例会",
    "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
+   "starts_on": "2027-02-22",
+   "ends_on": "2027-03-18",
    "status": "scheduled",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
-   "sort_order": 5,
-   "summary": "日程は公式サイトで未公表です。開催予定としてのみ掲載し、資料は入れていません。"
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003996.html",
+   "sort_order": 4,
+   "summary": "2027年2月22日〜3月18日開催予定（公式「議会の日程」）。議案・一般質問は未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "miyoshi-r8-rinji2-01",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて（みよし市国民健康保険税条例の一部を改正する条例）",
-   "result": "原案承認（2026-05-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "承認第2号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（あま市税条例の一部を改正する条例について）",
+   "result": "賛成多数・承認（賛成18・反対2）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "miyoshi-r8-rinji2-02",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "専決処分の承認を求めることについて（みよし市税条例の一部を改正する条例）",
-   "result": "原案承認（2026-05-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "承認第3号",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（あま市国民健康保険税条例の一部を改正する条例について）",
+   "result": "賛成多数・承認（賛成18・反対2）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "miyoshi-r8-rinji2-03",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第38号",
+   "id": "ama-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案第31号",
    "kind": "議案",
-   "title": "専決処分の承認を求めることについて（みよし市都市計画税条例の一部を改正する条例）",
-   "result": "原案承認（2026-05-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市税条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "miyoshi-r8-rinji2-04",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第39号",
+   "id": "ama-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案第32号",
    "kind": "議案",
-   "title": "令和8年度みよし市一般会計補正予算（第1号）",
-   "result": "原案可決（2026-05-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 4
   },
   {
-   "id": "miyoshi-r8-june-01",
+   "id": "ama-r8-june-05",
    "session_id": "r8-june",
-   "number_label": "議案第40号",
+   "number_label": "議案第33号",
    "kind": "議案",
-   "title": "みよし市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
-   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "miyoshi-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "みよし市消防団員等公務災害補償条例の一部改正について",
-   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "miyoshi-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "みよし市税条例の一部改正について",
-   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "miyoshi-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "みよし市都市計画税条例の一部改正について",
-   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "miyoshi-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "令和8年度みよし市一般会計補正予算（第2号）",
-   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 5
   },
   {
-   "id": "miyoshi-r8-june-06",
+   "id": "ama-r8-june-06",
    "session_id": "r8-june",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "あま市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 6
   },
   {
-   "id": "miyoshi-r8-june-07",
+   "id": "ama-r8-june-07",
    "session_id": "r8-june",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "あま市介護保険条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 7
   },
   {
-   "id": "miyoshi-r8-june-08",
+   "id": "ama-r8-june-08",
    "session_id": "r8-june",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "令和8年度あま市一般会計補正予算（第2号）",
+   "result": "賛成多数・原案可決（賛成19・反対1）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "miyoshi-r8-june-09",
+   "id": "ama-r8-june-09",
    "session_id": "r8-june",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "令和8年度あま市介護保険特別会計補正予算（第1号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "miyoshi-r8-june-10",
+   "id": "ama-r8-june-10",
    "session_id": "r8-june",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "市道路線の廃止について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "miyoshi-r8-june-11",
+   "id": "ama-r8-june-11",
    "session_id": "r8-june",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "miyoshi-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "miyoshi-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "miyoshi-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "同意第13号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "miyoshi-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "同意第14号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "miyoshi-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "同意第15号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "miyoshi-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "同意第16号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "miyoshi-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "同意第17号",
-   "kind": "同意",
-   "title": "農業委員会の委員の選任について",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "miyoshi-r8-june-19",
+   "id": "ama-r8-june-12",
    "session_id": "r8-june",
    "number_label": "諮問第1号",
    "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "原案同意（2026-06-12）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "miyoshi-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "みよし市土地開発公社の経営状況について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "miyoshi-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "一般財団法人みよし市学校給食協会の経営状況について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "miyoshi-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "継続費の逓次繰越しについて",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "miyoshi-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "繰越明許費の繰越しについて",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "miyoshi-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "みよし市の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "miyoshi-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "みよし市認可地縁団体印鑑条例の一部改正について",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "miyoshi-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "みよし市病院事業の設置等に関する条例の一部改正について",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "miyoshi-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "みよし市廃棄物の処理及び清掃に関する条例の一部改正について",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "miyoshi-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "水と緑の風景を守り育てる条例の一部改正について",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "miyoshi-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "令和8年度みよし市一般会計補正予算（第3号）",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "miyoshi-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "令和8年度みよし市国民健康保険特別会計補正予算（第1号）",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "miyoshi-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "令和8年度みよし市介護保険特別会計補正予算（第1号）",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "miyoshi-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "令和8年度みよし市病院事業会計補正予算（第1号）",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "miyoshi-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "令和7年度みよし市下水道事業会計未処分利益剰余金の処分について",
-   "result": "原案可決（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "miyoshi-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "同意第18号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会の委員の選任について",
-   "result": "原案同意（2026-09-01）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "miyoshi-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "同意第19号",
-   "kind": "同意",
-   "title": "教育委員会の委員の選任について",
-   "result": "原案同意（2026-09-01）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
+   "title": "人権擁護委員候補者の推薦について（犬飼喜美江氏）",
+   "result": "全員賛成・適任と答申",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "miyoshi-r8-september-13",
+   "id": "ama-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "美和公民館の利用継続と地域のクラブ活動支援についての請願書（3月定例会から継続審議）",
+   "result": "全員賛成・採択",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "ama-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "陳情第1号",
+   "kind": "陳情",
+   "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+   "result": "賛成多数・採択（賛成18・反対2）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "ama-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "発議第1号",
+   "kind": "発議",
+   "title": "八島堅志市長に対する問責決議について",
+   "result": "賛成多数・原案可決（賛成16・反対4）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "ama-r8-september-01",
    "session_id": "r8-september",
    "number_label": "認定第1号",
    "kind": "認定",
-   "title": "令和7年度みよし市一般会計歳入歳出決算認定について",
-   "result": "原案認定（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "miyoshi-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度みよし市国民健康保険特別会計歳入歳出決算認定について",
-   "result": "原案認定（2026-09-18）（賛成18・反対1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "miyoshi-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度みよし市介護保険特別会計歳入歳出決算認定について",
-   "result": "原案認定（2026-09-18）（賛成18・反対1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "miyoshi-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度みよし市後期高齢者医療特別会計歳入歳出決算認定について",
-   "result": "原案認定（2026-09-18）（賛成18・反対1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "miyoshi-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度みよし市下水道事業会計決算認定について",
-   "result": "原案認定（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "miyoshi-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度みよし市病院事業会計決算認定について",
-   "result": "原案認定（2026-09-18）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "miyoshi-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度決算に基づく健全化判断比率等の報告について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "miyoshi-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "miyoshi-r8-december-01",
-   "session_id": "r8-december",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "みよし市教育委員会教育長の給与の特例に関する条例の制定について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "令和7年度あま市一般会計歳入歳出決算の認定について",
+   "result": "賛成多数・認定（賛成19・反対1）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "miyoshi-r8-december-02",
-   "session_id": "r8-december",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "みよし市部設置条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度あま市国民健康保険特別会計歳入歳出決算の認定について",
+   "result": "賛成多数・認定（賛成19・反対1）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "miyoshi-r8-december-03",
-   "session_id": "r8-december",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "みよし市職員定数条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度あま市営住宅管理事業特別会計歳入歳出決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "miyoshi-r8-december-04",
-   "session_id": "r8-december",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "みよし市職員の給与に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "認定第4号",
+   "kind": "認定",
+   "title": "令和7年度あま市介護保険特別会計歳入歳出決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 4
   },
   {
-   "id": "miyoshi-r8-december-05",
-   "session_id": "r8-december",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "みよし市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "認定第5号",
+   "kind": "認定",
+   "title": "令和7年度あま市後期高齢者医療特別会計歳入歳出決算の認定について",
+   "result": "賛成多数・認定（賛成18・反対2）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 5
   },
   {
-   "id": "miyoshi-r8-december-06",
-   "session_id": "r8-december",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "みよし市職員の特殊勤務手当に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "認定第6号",
+   "kind": "認定",
+   "title": "令和7年度あま市水道事業会計決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 6
   },
   {
-   "id": "miyoshi-r8-december-07",
-   "session_id": "r8-december",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "みよし市特別職の職員で常勤のものの給与に関する条例及びみよし市病院事業管理者の給与に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "認定第7号",
+   "kind": "認定",
+   "title": "令和7年度あま市簡易水道事業会計決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 7
   },
   {
-   "id": "miyoshi-r8-december-08",
-   "session_id": "r8-december",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "みよし市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "認定第8号",
+   "kind": "認定",
+   "title": "令和7年度あま市下水道事業会計決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "miyoshi-r8-december-09",
-   "session_id": "r8-december",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "みよし市会計年度任用職員の報酬等に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "認定第9号",
+   "kind": "認定",
+   "title": "令和7年度あま市病院事業会計決算の認定について",
+   "result": "全員賛成・認定",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "miyoshi-r8-december-10",
-   "session_id": "r8-december",
-   "number_label": "議案第64号",
+   "id": "ama-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議案第40号",
    "kind": "議案",
-   "title": "みよし市任期付市費負担教員の任用、給与等に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "miyoshi-r8-december-11",
-   "session_id": "r8-december",
-   "number_label": "議案第65号",
+   "id": "ama-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "議案第41号",
    "kind": "議案",
-   "title": "みよし市放課後児童クラブ条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "miyoshi-r8-december-12",
-   "session_id": "r8-december",
-   "number_label": "議案第66号",
+   "id": "ama-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "議案第42号",
    "kind": "議案",
-   "title": "みよし市病院事業職員の給与の種類及び基準に関する条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市水道事業の設置に関する条例等の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "miyoshi-r8-december-13",
-   "session_id": "r8-december",
-   "number_label": "議案第67号",
+   "id": "ama-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "議案第43号",
    "kind": "議案",
-   "title": "みよし市下水道条例の一部を改正する条例について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市病院事業の設置等に関する条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "miyoshi-r8-december-14",
-   "session_id": "r8-december",
-   "number_label": "議案第68号",
+   "id": "ama-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "議案第44号",
    "kind": "議案",
-   "title": "令和8年度みよし市一般会計補正予算（第4号）",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "あま市消防団員等公務災害補償条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "miyoshi-r8-december-15",
-   "session_id": "r8-december",
-   "number_label": "議案第69号",
+   "id": "ama-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "議案第45号",
    "kind": "議案",
-   "title": "令和8年度みよし市国民健康保険特別会計補正予算（第2号）",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度あま市一般会計補正予算（第3号）",
+   "result": "賛成多数・修正可決（修正案 賛成13・反対7（修正案を除く原案の賛否は公式一覧に掲載なし））",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 15
   },
   {
-   "id": "miyoshi-r8-december-16",
-   "session_id": "r8-december",
-   "number_label": "議案第70号",
+   "id": "ama-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "議案第46号",
    "kind": "議案",
-   "title": "令和8年度みよし市介護保険特別会計補正予算（第2号）",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度あま市国民健康保険特別会計補正予算（第1号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 16
   },
   {
-   "id": "miyoshi-r8-december-17",
-   "session_id": "r8-december",
-   "number_label": "議案第71号",
+   "id": "ama-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議案第47号",
    "kind": "議案",
-   "title": "令和8年度みよし市下水道事業会計補正予算（第1号）",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度あま市営住宅管理事業特別会計補正予算（第1号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 17
   },
   {
-   "id": "miyoshi-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議案第72号",
+   "id": "ama-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議案第48号",
    "kind": "議案",
-   "title": "令和8年度みよし市病院事業会計補正予算（第2号）",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度あま市介護保険特別会計補正予算（第2号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 18
   },
   {
-   "id": "miyoshi-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "議案第73号",
+   "id": "ama-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "議案第49号",
    "kind": "議案",
-   "title": "令和8年度みよし市一般会計補正予算（第5号）",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度あま市後期高齢者医療特別会計補正予算（第1号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 19
   },
   {
-   "id": "miyoshi-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議案第74号",
+   "id": "ama-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "議案第50号",
    "kind": "議案",
-   "title": "和解及び損害賠償の額の決定について",
-   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "title": "土地売買契約の締結につき許諾を求める件について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 20
   },
   {
-   "id": "miyoshi-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "原案同意（2026-11-30）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-21",
+   "session_id": "r8-september",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "小・中学校体育館にエアコンの設置を求める請願書",
+   "result": "全員賛成・採択（委員会は賛成多数・採択）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 21
   },
   {
-   "id": "miyoshi-r8-december-22",
-   "session_id": "r8-december",
-   "number_label": "諮問第3号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "原案同意（2026-11-30）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-22",
+   "session_id": "r8-september",
+   "number_label": "陳情第2号",
+   "kind": "陳情",
+   "title": "義務教育費国庫負担制度の堅持及び拡充を求める陳情書",
+   "result": "全員賛成・採択",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 22
   },
   {
-   "id": "miyoshi-r8-december-23",
-   "session_id": "r8-december",
-   "number_label": "諮問第4号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦につき意見を求めることについて",
-   "result": "原案同意（2026-11-30）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-23",
+   "session_id": "r8-september",
+   "number_label": "発議第2号",
+   "kind": "発議",
+   "title": "山内隆久議長の不信任決議について",
+   "result": "賛成少数・否決（賛成3・反対17）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 23
   },
   {
-   "id": "miyoshi-r8-december-24",
-   "session_id": "r8-december",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-24",
+   "session_id": "r8-september",
+   "number_label": "発議第3号",
+   "kind": "発議",
+   "title": "地方自治法第100条の規定による事務の調査を行うための特別委員会を設置する決議について",
+   "result": "賛成多数・原案可決（賛成17・反対3）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 24
   },
   {
-   "id": "miyoshi-r8-december-25",
-   "session_id": "r8-december",
-   "number_label": "報告第10号",
-   "kind": "報告",
-   "title": "専決処分の報告について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf",
-   "source_is_pdf": true,
+   "id": "ama-r8-september-25",
+   "session_id": "r8-september",
+   "number_label": "発議第4号",
+   "kind": "発議",
+   "title": "義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html",
+   "source_is_pdf": false,
    "sort_order": 25
   },
   {
-   "id": "miyoshi-r8-december-26",
+   "id": "ama-r8-december-01",
    "session_id": "r8-december",
-   "number_label": "議員提出議案第3号",
-   "kind": "議員提出議案",
-   "title": "みよし市議会の個人情報の保護に関する条例の一部改正について",
-   "result": "原案可決（2026-11-30）（賛成19・反対0）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "あま市コミュニティ防災センター条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "ama-r8-december-02",
+   "session_id": "r8-december",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "あま市職員の給与に関する条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "ama-r8-december-03",
+   "session_id": "r8-december",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "あま市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "ama-r8-december-04",
+   "session_id": "r8-december",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "あま市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+   "result": "賛成少数・原案否決（委員会は賛成者なし・原案否決）（賛成1・反対19）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "ama-r8-december-05",
+   "session_id": "r8-december",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "あま市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+   "result": "賛成少数・原案否決（委員会は賛成者なし・原案否決）（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "ama-r8-december-06",
+   "session_id": "r8-december",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "あま市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+   "result": "賛成多数・原案可決（賛成19・反対1）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "ama-r8-december-07",
+   "session_id": "r8-december",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "あま市障がい者福祉サービス施設条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "ama-r8-december-08",
+   "session_id": "r8-december",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "あま市水道事業給水条例の一部を改正する条例について",
+   "result": "賛成多数・修正可決（修正案 賛成16・反対4／修正案を除く原案 賛成18・反対2）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "ama-r8-december-09",
+   "session_id": "r8-december",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "あま市公共下水道及び都市下水路の構造等に関する技術上の基準を定める条例の一部を改正する条例について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "ama-r8-december-10",
+   "session_id": "r8-december",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "あま市甚目寺産業会館の指定管理者の指定について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "ama-r8-december-11",
+   "session_id": "r8-december",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "損害賠償の額の決定及び和解について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "ama-r8-december-12",
+   "session_id": "r8-december",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "令和8年度あま市一般会計補正予算（第4号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "ama-r8-december-13",
+   "session_id": "r8-december",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "令和8年度あま市国民健康保険特別会計補正予算（第2号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "ama-r8-december-14",
+   "session_id": "r8-december",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "令和8年度あま市介護保険特別会計補正予算（第3号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "ama-r8-december-15",
+   "session_id": "r8-december",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "令和8年度あま市後期高齢者医療特別会計補正予算（第2号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "ama-r8-december-16",
+   "session_id": "r8-december",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "令和8年度あま市病院事業会計補正予算（第1号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "ama-r8-december-17",
+   "session_id": "r8-december",
+   "number_label": "議案第67号",
+   "kind": "議案",
+   "title": "財産の処分について",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "ama-r8-december-18",
+   "session_id": "r8-december",
+   "number_label": "諮問第2号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦について（後藤幹寿氏）",
+   "result": "全員賛成・適任と答申",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "ama-r8-december-19",
+   "session_id": "r8-december",
+   "number_label": "諮問第3号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦について（中村伸二氏）",
+   "result": "全員賛成・適任と答申",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "ama-r8-december-20",
+   "session_id": "r8-december",
+   "number_label": "諮問第4号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦について（奥田利奈氏）",
+   "result": "全員賛成・適任と答申",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "ama-r8-december-21",
+   "session_id": "r8-december",
+   "number_label": "請願第3号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（国民健康保険財政への国庫負担の増額を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  },
+  {
+   "id": "ama-r8-december-22",
+   "session_id": "r8-december",
+   "number_label": "請願第4号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（物価高に即した年金増額、公的年金制度の改善を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 22
+  },
+  {
+   "id": "ama-r8-december-23",
+   "session_id": "r8-december",
+   "number_label": "請願第5号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（介護保険制度の改善を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 23
+  },
+  {
+   "id": "ama-r8-december-24",
+   "session_id": "r8-december",
+   "number_label": "請願第6号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（介護福祉労働者の夜勤の労働環境の改善を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成1・反対19）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 24
+  },
+  {
+   "id": "ama-r8-december-25",
+   "session_id": "r8-december",
+   "number_label": "請願第7号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（介護・福祉労働者の処遇改善を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成1・反対19）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 25
+  },
+  {
+   "id": "ama-r8-december-26",
+   "session_id": "r8-december",
+   "number_label": "請願第8号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（加齢性難聴者の補聴器購入助成制度の創設等を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
    "sort_order": 26
   },
   {
-   "id": "miyoshi-r8-december-27",
+   "id": "ama-r8-december-27",
    "session_id": "r8-december",
-   "number_label": "意見書第1号",
-   "kind": "意見書",
-   "title": "火葬場整備事業に関する国庫補助制度の創設等を求める意見書",
-   "result": "原案可決（2026-12-17）（賛成17・反対1・欠席1）",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
-   "source_is_pdf": true,
+   "number_label": "請願第9号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（18歳年度末までの医療費無料制度創設を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成3・反対17）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
    "sort_order": 27
+  },
+  {
+   "id": "ama-r8-december-28",
+   "session_id": "r8-december",
+   "number_label": "請願第10号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（学校給食費の完全無償化の早期実現を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成3・反対17）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 28
+  },
+  {
+   "id": "ama-r8-december-29",
+   "session_id": "r8-december",
+   "number_label": "請願第11号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（障害者児の「暮らしの場」の拡充・充実を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成1・反対19）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 29
+  },
+  {
+   "id": "ama-r8-december-30",
+   "session_id": "r8-december",
+   "number_label": "請願第12号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（国民健康保険への愛知県の一般会計からの独自繰り入れで、市町村が愛知県に収める納付金の引き下げを求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成3・反対17）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 30
+  },
+  {
+   "id": "ama-r8-december-31",
+   "session_id": "r8-december",
+   "number_label": "請願第13号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（加齢性難聴者の補聴器購入助成制度の創設等を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 31
+  },
+  {
+   "id": "ama-r8-december-32",
+   "session_id": "r8-december",
+   "number_label": "請願第14号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（子どもの医療費助成制度の18歳までの引き上げを求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成3・反対17）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 32
+  },
+  {
+   "id": "ama-r8-december-33",
+   "session_id": "r8-december",
+   "number_label": "請願第15号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（愛知県に学校給食完全無償化のための補助を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 33
+  },
+  {
+   "id": "ama-r8-december-34",
+   "session_id": "r8-december",
+   "number_label": "請願第16号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（地域に必要な病床の確保を求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成1・反対19）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 34
+  },
+  {
+   "id": "ama-r8-december-35",
+   "session_id": "r8-december",
+   "number_label": "請願第17号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書（地域医療介護総合確保基金を活用し、医療・介護・福祉職員の人材定着支援を拡充することを求める意見書の提出を求める請願書）",
+   "result": "賛成少数・不採択（賛成1・反対19）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 35
+  },
+  {
+   "id": "ama-r8-december-36",
+   "session_id": "r8-december",
+   "number_label": "請願第18号",
+   "kind": "請願",
+   "title": "巡回バスの拡充とデマンド交通の実施を求める請願書",
+   "result": "賛成少数・不採択（賛成2・反対18）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 36
+  },
+  {
+   "id": "ama-r8-december-37",
+   "session_id": "r8-december",
+   "number_label": "請願第19号",
+   "kind": "請願",
+   "title": "巡回バスの拡充とデマンド交通の実施を求める請願書",
+   "result": "不採択（請願第18号と同一内容のため採決を行わず、第18号の結果と同一とみなした旨、公式ページに注記）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 37
+  },
+  {
+   "id": "ama-r8-december-38",
+   "session_id": "r8-december",
+   "number_label": "議案第68号",
+   "kind": "議案",
+   "title": "令和8年度あま市一般会計補正予算（第5号）",
+   "result": "全員賛成・原案可決",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 38
+  },
+  {
+   "id": "ama-r8-december-39",
+   "session_id": "r8-december",
+   "number_label": "発議第5号",
+   "kind": "発議",
+   "title": "あま市議会の個人情報の保護に関する条例の一部を改正する条例について",
+   "result": "賛成多数・原案可決（賛成19・反対1）",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html",
+   "source_is_pdf": false,
+   "sort_order": 39
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "miyoshi-r8-rinji2-01",
+   "bill_id": "ama-r8-june-01",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（みよし市国民健康保険税条例の一部を改正する条例）」（議案第36号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（みよし市国民健康保険税条例の一部を改正する条例）」（議案第36号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+   "summary": "「専決処分の承認を求めることについて（あま市税条例の一部を改正する条例について）」（承認第2号）は、令和8年6月定例会で審議され、結果は賛成多数・承認（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（あま市税条例の一部を改正する条例について）」（承認第2号）は、令和8年6月定例会で審議され、結果は賛成多数・承認（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-rinji2-02",
+   "bill_id": "ama-r8-june-02",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（みよし市税条例の一部を改正する条例）」（議案第37号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（みよし市税条例の一部を改正する条例）」（議案第37号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+   "summary": "「専決処分の承認を求めることについて（あま市国民健康保険税条例の一部を改正する条例について）」（承認第3号）は、令和8年6月定例会で審議され、結果は賛成多数・承認（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（あま市国民健康保険税条例の一部を改正する条例について）」（承認第3号）は、令和8年6月定例会で審議され、結果は賛成多数・承認（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-rinji2-03",
+   "bill_id": "ama-r8-june-03",
    "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（みよし市都市計画税条例の一部を改正する条例）」（議案第38号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（みよし市都市計画税条例の一部を改正する条例）」（議案第38号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+   "summary": "「あま市税条例の一部を改正する条例について」（議案第31号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市税条例の一部を改正する条例について」（議案第31号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-rinji2-04",
+   "bill_id": "ama-r8-june-04",
    "level": "normal",
-   "summary": "「令和8年度みよし市一般会計補正予算（第1号）」（議案第39号）は、令和8年第2回（5月）臨時会で審議され、結果は原案可決（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市一般会計補正予算（第1号）」（議案第39号）は、令和8年第2回（5月）臨時会で審議され、結果は原案可決（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+   "summary": "「あま市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」（議案第32号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」（議案第32号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-01",
+   "bill_id": "ama-r8-june-05",
    "level": "normal",
-   "summary": "「みよし市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第40号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第40号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「あま市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第33号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第33号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-02",
+   "bill_id": "ama-r8-june-06",
    "level": "normal",
-   "summary": "「みよし市消防団員等公務災害補償条例の一部改正について」（議案第41号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市消防団員等公務災害補償条例の一部改正について」（議案第41号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「あま市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第34号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第34号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-03",
+   "bill_id": "ama-r8-june-07",
    "level": "normal",
-   "summary": "「みよし市税条例の一部改正について」（議案第42号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市税条例の一部改正について」（議案第42号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「あま市介護保険条例の一部を改正する条例について」（議案第35号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市介護保険条例の一部を改正する条例について」（議案第35号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-04",
+   "bill_id": "ama-r8-june-08",
    "level": "normal",
-   "summary": "「みよし市都市計画税条例の一部改正について」（議案第43号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市都市計画税条例の一部改正について」（議案第43号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和8年度あま市一般会計補正予算（第2号）」（議案第36号）は、令和8年6月定例会で審議され、結果は賛成多数・原案可決（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市一般会計補正予算（第2号）」（議案第36号）は、令和8年6月定例会で審議され、結果は賛成多数・原案可決（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-05",
+   "bill_id": "ama-r8-june-09",
    "level": "normal",
-   "summary": "「令和8年度みよし市一般会計補正予算（第2号）」（議案第44号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市一般会計補正予算（第2号）」（議案第44号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和8年度あま市介護保険特別会計補正予算（第1号）」（議案第37号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市介護保険特別会計補正予算（第1号）」（議案第37号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-06",
+   "bill_id": "ama-r8-june-10",
    "level": "normal",
-   "summary": "「固定資産評価審査委員会の委員の選任について」（同意第5号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「固定資産評価審査委員会の委員の選任について」（同意第5号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「市道路線の廃止について」（議案第38号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「市道路線の廃止について」（議案第38号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-07",
+   "bill_id": "ama-r8-june-11",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第6号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第6号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「財産の取得について」（議案第39号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「財産の取得について」（議案第39号）は、令和8年6月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-08",
+   "bill_id": "ama-r8-june-12",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第7号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第7号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「人権擁護委員候補者の推薦について（犬飼喜美江氏）」（諮問第1号）は、令和8年6月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について（犬飼喜美江氏）」（諮問第1号）は、令和8年6月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-09",
+   "bill_id": "ama-r8-june-13",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第8号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第8号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「美和公民館の利用継続と地域のクラブ活動支援についての請願書（3月定例会から継続審議）」（請願第1号）は、令和8年6月定例会で審議され、結果は全員賛成・採択となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「美和公民館の利用継続と地域のクラブ活動支援についての請願書（3月定例会から継続審議）」（請願第1号）は、令和8年6月定例会で審議され、結果は全員賛成・採択となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-10",
+   "bill_id": "ama-r8-june-14",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第9号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第9号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」（陳情第1号）は、令和8年6月定例会で審議され、結果は賛成多数・採択（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」（陳情第1号）は、令和8年6月定例会で審議され、結果は賛成多数・採択（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-11",
+   "bill_id": "ama-r8-june-15",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第10号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第10号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「八島堅志市長に対する問責決議について」（発議第1号）は、令和8年6月定例会で審議され、結果は賛成多数・原案可決（賛成16・反対4）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「八島堅志市長に対する問責決議について」（発議第1号）は、令和8年6月定例会で審議され、結果は賛成多数・原案可決（賛成16・反対4）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010748.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-12",
+   "bill_id": "ama-r8-september-01",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第11号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第11号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年9月定例会で審議され、結果は賛成多数・認定（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年9月定例会で審議され、結果は賛成多数・認定（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-13",
+   "bill_id": "ama-r8-september-02",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第12号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第12号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年9月定例会で審議され、結果は賛成多数・認定（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年9月定例会で審議され、結果は賛成多数・認定（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-14",
+   "bill_id": "ama-r8-september-03",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第13号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第13号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市営住宅管理事業特別会計歳入歳出決算の認定について」（認定第3号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市営住宅管理事業特別会計歳入歳出決算の認定について」（認定第3号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-15",
+   "bill_id": "ama-r8-september-04",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第14号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第14号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市介護保険特別会計歳入歳出決算の認定について」（認定第4号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市介護保険特別会計歳入歳出決算の認定について」（認定第4号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-16",
+   "bill_id": "ama-r8-september-05",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第15号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第15号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第5号）は、令和8年9月定例会で審議され、結果は賛成多数・認定（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第5号）は、令和8年9月定例会で審議され、結果は賛成多数・認定（賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-17",
+   "bill_id": "ama-r8-september-06",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第16号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第16号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市水道事業会計決算の認定について」（認定第6号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市水道事業会計決算の認定について」（認定第6号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-18",
+   "bill_id": "ama-r8-september-07",
    "level": "normal",
-   "summary": "「農業委員会の委員の選任について」（同意第17号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の選任について」（同意第17号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市簡易水道事業会計決算の認定について」（認定第7号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市簡易水道事業会計決算の認定について」（認定第7号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-19",
+   "bill_id": "ama-r8-september-08",
    "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+   "summary": "「令和7年度あま市下水道事業会計決算の認定について」（認定第8号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市下水道事業会計決算の認定について」（認定第8号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-20",
+   "bill_id": "ama-r8-september-09",
    "level": "normal",
-   "summary": "「みよし市土地開発公社の経営状況について」（報告第3号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「みよし市土地開発公社の経営状況について」（報告第3号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+   "summary": "「令和7年度あま市病院事業会計決算の認定について」（認定第9号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和7年度あま市病院事業会計決算の認定について」（認定第9号）は、令和8年9月定例会で審議され、結果は全員賛成・認定となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-21",
+   "bill_id": "ama-r8-september-10",
    "level": "normal",
-   "summary": "「一般財団法人みよし市学校給食協会の経営状況について」（報告第4号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「一般財団法人みよし市学校給食協会の経営状況について」（報告第4号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+   "summary": "「あま市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第40号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第40号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-22",
+   "bill_id": "ama-r8-september-11",
    "level": "normal",
-   "summary": "「継続費の逓次繰越しについて」（報告第5号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「継続費の逓次繰越しについて」（報告第5号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+   "summary": "「あま市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第41号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第41号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-june-23",
+   "bill_id": "ama-r8-september-12",
    "level": "normal",
-   "summary": "「繰越明許費の繰越しについて」（報告第6号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「繰越明許費の繰越しについて」（報告第6号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+   "summary": "「あま市水道事業の設置に関する条例等の一部を改正する条例について」（議案第42号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市水道事業の設置に関する条例等の一部を改正する条例について」（議案第42号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-01",
+   "bill_id": "ama-r8-september-13",
    "level": "normal",
-   "summary": "「みよし市の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」（議案第45号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」（議案第45号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「あま市病院事業の設置等に関する条例の一部を改正する条例について」（議案第43号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市病院事業の設置等に関する条例の一部を改正する条例について」（議案第43号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-02",
+   "bill_id": "ama-r8-september-14",
    "level": "normal",
-   "summary": "「みよし市認可地縁団体印鑑条例の一部改正について」（議案第46号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市認可地縁団体印鑑条例の一部改正について」（議案第46号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「あま市消防団員等公務災害補償条例の一部を改正する条例について」（議案第44号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市消防団員等公務災害補償条例の一部を改正する条例について」（議案第44号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-03",
+   "bill_id": "ama-r8-september-15",
    "level": "normal",
-   "summary": "「みよし市病院事業の設置等に関する条例の一部改正について」（議案第47号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市病院事業の設置等に関する条例の一部改正について」（議案第47号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「令和8年度あま市一般会計補正予算（第3号）」（議案第45号）は、令和8年9月定例会で審議され、結果は賛成多数・修正可決（修正案 賛成13・反対7（修正案を除く原案の賛否は公式一覧に掲載なし））となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市一般会計補正予算（第3号）」（議案第45号）は、令和8年9月定例会で審議され、結果は賛成多数・修正可決（修正案 賛成13・反対7（修正案を除く原案の賛否は公式一覧に掲載なし））となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-04",
+   "bill_id": "ama-r8-september-16",
    "level": "normal",
-   "summary": "「みよし市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第48号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第48号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「令和8年度あま市国民健康保険特別会計補正予算（第1号）」（議案第46号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市国民健康保険特別会計補正予算（第1号）」（議案第46号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-05",
+   "bill_id": "ama-r8-september-17",
    "level": "normal",
-   "summary": "「水と緑の風景を守り育てる条例の一部改正について」（議案第49号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「水と緑の風景を守り育てる条例の一部改正について」（議案第49号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「令和8年度あま市営住宅管理事業特別会計補正予算（第1号）」（議案第47号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市営住宅管理事業特別会計補正予算（第1号）」（議案第47号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-06",
+   "bill_id": "ama-r8-september-18",
    "level": "normal",
-   "summary": "「令和8年度みよし市一般会計補正予算（第3号）」（議案第50号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市一般会計補正予算（第3号）」（議案第50号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「令和8年度あま市介護保険特別会計補正予算（第2号）」（議案第48号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市介護保険特別会計補正予算（第2号）」（議案第48号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-07",
+   "bill_id": "ama-r8-september-19",
    "level": "normal",
-   "summary": "「令和8年度みよし市国民健康保険特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市国民健康保険特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「令和8年度あま市後期高齢者医療特別会計補正予算（第1号）」（議案第49号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市後期高齢者医療特別会計補正予算（第1号）」（議案第49号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-08",
+   "bill_id": "ama-r8-september-20",
    "level": "normal",
-   "summary": "「令和8年度みよし市介護保険特別会計補正予算（第1号）」（議案第52号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市介護保険特別会計補正予算（第1号）」（議案第52号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「土地売買契約の締結につき許諾を求める件について」（議案第50号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「土地売買契約の締結につき許諾を求める件について」（議案第50号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-09",
+   "bill_id": "ama-r8-september-21",
    "level": "normal",
-   "summary": "「令和8年度みよし市病院事業会計補正予算（第1号）」（議案第53号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市病院事業会計補正予算（第1号）」（議案第53号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「小・中学校体育館にエアコンの設置を求める請願書」（請願第2号）は、令和8年9月定例会で審議され、結果は全員賛成・採択（委員会は賛成多数・採択）となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「小・中学校体育館にエアコンの設置を求める請願書」（請願第2号）は、令和8年9月定例会で審議され、結果は全員賛成・採択（委員会は賛成多数・採択）となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-10",
+   "bill_id": "ama-r8-september-22",
    "level": "normal",
-   "summary": "「令和7年度みよし市下水道事業会計未処分利益剰余金の処分について」（議案第54号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和7年度みよし市下水道事業会計未処分利益剰余金の処分について」（議案第54号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第2号）は、令和8年9月定例会で審議され、結果は全員賛成・採択となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第2号）は、令和8年9月定例会で審議され、結果は全員賛成・採択となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-11",
+   "bill_id": "ama-r8-september-23",
    "level": "normal",
-   "summary": "「固定資産評価審査委員会の委員の選任について」（同意第18号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「固定資産評価審査委員会の委員の選任について」（同意第18号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「山内隆久議長の不信任決議について」（発議第2号）は、令和8年9月定例会で審議され、結果は賛成少数・否決（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「山内隆久議長の不信任決議について」（発議第2号）は、令和8年9月定例会で審議され、結果は賛成少数・否決（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-12",
+   "bill_id": "ama-r8-september-24",
    "level": "normal",
-   "summary": "「教育委員会の委員の選任について」（同意第19号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「教育委員会の委員の選任について」（同意第19号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「地方自治法第100条の規定による事務の調査を行うための特別委員会を設置する決議について」（発議第3号）は、令和8年9月定例会で審議され、結果は賛成多数・原案可決（賛成17・反対3）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「地方自治法第100条の規定による事務の調査を行うための特別委員会を設置する決議について」（発議第3号）は、令和8年9月定例会で審議され、結果は賛成多数・原案可決（賛成17・反対3）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-13",
+   "bill_id": "ama-r8-september-25",
    "level": "normal",
-   "summary": "「令和7年度みよし市一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和7年度みよし市一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第4号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第4号）は、令和8年9月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010749.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-14",
+   "bill_id": "ama-r8-december-01",
    "level": "normal",
-   "summary": "「令和7年度みよし市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和7年度みよし市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「あま市コミュニティ防災センター条例の一部を改正する条例について」（議案第51号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市コミュニティ防災センター条例の一部を改正する条例について」（議案第51号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-15",
+   "bill_id": "ama-r8-december-02",
    "level": "normal",
-   "summary": "「令和7年度みよし市介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和7年度みよし市介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「あま市職員の給与に関する条例の一部を改正する条例について」（議案第52号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市職員の給与に関する条例の一部を改正する条例について」（議案第52号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-16",
+   "bill_id": "ama-r8-december-03",
    "level": "normal",
-   "summary": "「令和7年度みよし市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和7年度みよし市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「あま市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第53号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第53号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-17",
+   "bill_id": "ama-r8-december-04",
    "level": "normal",
-   "summary": "「令和7年度みよし市下水道事業会計決算認定について」（認定第5号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和7年度みよし市下水道事業会計決算認定について」（認定第5号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「あま市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」（議案第54号）は、令和8年12月定例会で審議され、結果は賛成少数・原案否決（委員会は賛成者なし・原案否決）（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について」（議案第54号）は、令和8年12月定例会で審議され、結果は賛成少数・原案否決（委員会は賛成者なし・原案否決）（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-18",
+   "bill_id": "ama-r8-december-05",
    "level": "normal",
-   "summary": "「令和7年度みよし市病院事業会計決算認定について」（認定第6号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和7年度みよし市病院事業会計決算認定について」（認定第6号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+   "summary": "「あま市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第55号）は、令和8年12月定例会で審議され、結果は賛成少数・原案否決（委員会は賛成者なし・原案否決）（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第55号）は、令和8年12月定例会で審議され、結果は賛成少数・原案否決（委員会は賛成者なし・原案否決）（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-19",
+   "bill_id": "ama-r8-december-06",
    "level": "normal",
-   "summary": "「令和7年度決算に基づく健全化判断比率等の報告について」（報告第7号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「令和7年度決算に基づく健全化判断比率等の報告について」（報告第7号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf"
+   "summary": "「あま市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第56号）は、令和8年12月定例会で審議され、結果は賛成多数・原案可決（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第56号）は、令和8年12月定例会で審議され、結果は賛成多数・原案可決（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-september-20",
+   "bill_id": "ama-r8-december-07",
    "level": "normal",
-   "summary": "「専決処分の報告について」（報告第8号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「専決処分の報告について」（報告第8号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf"
+   "summary": "「あま市障がい者福祉サービス施設条例の一部を改正する条例について」（議案第57号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市障がい者福祉サービス施設条例の一部を改正する条例について」（議案第57号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-01",
+   "bill_id": "ama-r8-december-08",
    "level": "normal",
-   "summary": "「みよし市教育委員会教育長の給与の特例に関する条例の制定について」（議案第55号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市教育委員会教育長の給与の特例に関する条例の制定について」（議案第55号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「あま市水道事業給水条例の一部を改正する条例について」（議案第58号）は、令和8年12月定例会で審議され、結果は賛成多数・修正可決（修正案 賛成16・反対4／修正案を除く原案 賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市水道事業給水条例の一部を改正する条例について」（議案第58号）は、令和8年12月定例会で審議され、結果は賛成多数・修正可決（修正案 賛成16・反対4／修正案を除く原案 賛成18・反対2）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-02",
+   "bill_id": "ama-r8-december-09",
    "level": "normal",
-   "summary": "「みよし市部設置条例の一部を改正する条例について」（議案第56号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市部設置条例の一部を改正する条例について」（議案第56号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「あま市公共下水道及び都市下水路の構造等に関する技術上の基準を定める条例の一部を改正する条例について」（議案第59号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市公共下水道及び都市下水路の構造等に関する技術上の基準を定める条例の一部を改正する条例について」（議案第59号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-03",
+   "bill_id": "ama-r8-december-10",
    "level": "normal",
-   "summary": "「みよし市職員定数条例の一部を改正する条例について」（議案第57号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市職員定数条例の一部を改正する条例について」（議案第57号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「あま市甚目寺産業会館の指定管理者の指定について」（議案第60号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市甚目寺産業会館の指定管理者の指定について」（議案第60号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-04",
+   "bill_id": "ama-r8-december-11",
    "level": "normal",
-   "summary": "「みよし市職員の給与に関する条例の一部を改正する条例について」（議案第58号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市職員の給与に関する条例の一部を改正する条例について」（議案第58号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「損害賠償の額の決定及び和解について」（議案第61号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「損害賠償の額の決定及び和解について」（議案第61号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-05",
+   "bill_id": "ama-r8-december-12",
    "level": "normal",
-   "summary": "「みよし市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第59号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第59号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「令和8年度あま市一般会計補正予算（第4号）」（議案第62号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市一般会計補正予算（第4号）」（議案第62号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-06",
+   "bill_id": "ama-r8-december-13",
    "level": "normal",
-   "summary": "「みよし市職員の特殊勤務手当に関する条例の一部を改正する条例について」（議案第60号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市職員の特殊勤務手当に関する条例の一部を改正する条例について」（議案第60号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「令和8年度あま市国民健康保険特別会計補正予算（第2号）」（議案第63号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市国民健康保険特別会計補正予算（第2号）」（議案第63号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-07",
+   "bill_id": "ama-r8-december-14",
    "level": "normal",
-   "summary": "「みよし市特別職の職員で常勤のものの給与に関する条例及びみよし市病院事業管理者の給与に関する条例の一部を改正する条例について」（議案第61号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市特別職の職員で常勤のものの給与に関する条例及びみよし市病院事業管理者の給与に関する条例の一部を改正する条例について」（議案第61号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「令和8年度あま市介護保険特別会計補正予算（第3号）」（議案第64号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市介護保険特別会計補正予算（第3号）」（議案第64号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-08",
+   "bill_id": "ama-r8-december-15",
    "level": "normal",
-   "summary": "「みよし市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第62号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第62号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「令和8年度あま市後期高齢者医療特別会計補正予算（第2号）」（議案第65号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市後期高齢者医療特別会計補正予算（第2号）」（議案第65号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-09",
+   "bill_id": "ama-r8-december-16",
    "level": "normal",
-   "summary": "「みよし市会計年度任用職員の報酬等に関する条例の一部を改正する条例について」（議案第63号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市会計年度任用職員の報酬等に関する条例の一部を改正する条例について」（議案第63号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「令和8年度あま市病院事業会計補正予算（第1号）」（議案第66号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市病院事業会計補正予算（第1号）」（議案第66号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-10",
+   "bill_id": "ama-r8-december-17",
    "level": "normal",
-   "summary": "「みよし市任期付市費負担教員の任用、給与等に関する条例の一部を改正する条例について」（議案第64号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市任期付市費負担教員の任用、給与等に関する条例の一部を改正する条例について」（議案第64号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「財産の処分について」（議案第67号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「財産の処分について」（議案第67号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-11",
+   "bill_id": "ama-r8-december-18",
    "level": "normal",
-   "summary": "「みよし市放課後児童クラブ条例の一部を改正する条例について」（議案第65号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市放課後児童クラブ条例の一部を改正する条例について」（議案第65号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「人権擁護委員候補者の推薦について（後藤幹寿氏）」（諮問第2号）は、令和8年12月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について（後藤幹寿氏）」（諮問第2号）は、令和8年12月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-12",
+   "bill_id": "ama-r8-december-19",
    "level": "normal",
-   "summary": "「みよし市病院事業職員の給与の種類及び基準に関する条例の一部を改正する条例について」（議案第66号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市病院事業職員の給与の種類及び基準に関する条例の一部を改正する条例について」（議案第66号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「人権擁護委員候補者の推薦について（中村伸二氏）」（諮問第3号）は、令和8年12月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について（中村伸二氏）」（諮問第3号）は、令和8年12月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-13",
+   "bill_id": "ama-r8-december-20",
    "level": "normal",
-   "summary": "「みよし市下水道条例の一部を改正する条例について」（議案第67号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市下水道条例の一部を改正する条例について」（議案第67号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「人権擁護委員候補者の推薦について（奥田利奈氏）」（諮問第4号）は、令和8年12月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について（奥田利奈氏）」（諮問第4号）は、令和8年12月定例会で審議され、結果は全員賛成・適任と答申となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-14",
+   "bill_id": "ama-r8-december-21",
    "level": "normal",
-   "summary": "「令和8年度みよし市一般会計補正予算（第4号）」（議案第68号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市一般会計補正予算（第4号）」（議案第68号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（国民健康保険財政への国庫負担の増額を求める意見書の提出を求める請願書）」（請願第3号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（国民健康保険財政への国庫負担の増額を求める意見書の提出を求める請願書）」（請願第3号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-15",
+   "bill_id": "ama-r8-december-22",
    "level": "normal",
-   "summary": "「令和8年度みよし市国民健康保険特別会計補正予算（第2号）」（議案第69号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市国民健康保険特別会計補正予算（第2号）」（議案第69号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（物価高に即した年金増額、公的年金制度の改善を求める意見書の提出を求める請願書）」（請願第4号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（物価高に即した年金増額、公的年金制度の改善を求める意見書の提出を求める請願書）」（請願第4号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-16",
+   "bill_id": "ama-r8-december-23",
    "level": "normal",
-   "summary": "「令和8年度みよし市介護保険特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市介護保険特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（介護保険制度の改善を求める意見書の提出を求める請願書）」（請願第5号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（介護保険制度の改善を求める意見書の提出を求める請願書）」（請願第5号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-17",
+   "bill_id": "ama-r8-december-24",
    "level": "normal",
-   "summary": "「令和8年度みよし市下水道事業会計補正予算（第1号）」（議案第71号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市下水道事業会計補正予算（第1号）」（議案第71号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（介護福祉労働者の夜勤の労働環境の改善を求める意見書の提出を求める請願書）」（請願第6号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（介護福祉労働者の夜勤の労働環境の改善を求める意見書の提出を求める請願書）」（請願第6号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-18",
+   "bill_id": "ama-r8-december-25",
    "level": "normal",
-   "summary": "「令和8年度みよし市病院事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市病院事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（介護・福祉労働者の処遇改善を求める意見書の提出を求める請願書）」（請願第7号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（介護・福祉労働者の処遇改善を求める意見書の提出を求める請願書）」（請願第7号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-19",
+   "bill_id": "ama-r8-december-26",
    "level": "normal",
-   "summary": "「令和8年度みよし市一般会計補正予算（第5号）」（議案第73号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「令和8年度みよし市一般会計補正予算（第5号）」（議案第73号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（加齢性難聴者の補聴器購入助成制度の創設等を求める意見書の提出を求める請願書）」（請願第8号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（加齢性難聴者の補聴器購入助成制度の創設等を求める意見書の提出を求める請願書）」（請願第8号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-20",
+   "bill_id": "ama-r8-december-27",
    "level": "normal",
-   "summary": "「和解及び損害賠償の額の決定について」（議案第74号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「和解及び損害賠償の額の決定について」（議案第74号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（18歳年度末までの医療費無料制度創設を求める意見書の提出を求める請願書）」（請願第9号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（18歳年度末までの医療費無料制度創設を求める意見書の提出を求める請願書）」（請願第9号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-21",
+   "bill_id": "ama-r8-december-28",
    "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第2号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第2号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（学校給食費の完全無償化の早期実現を求める意見書の提出を求める請願書）」（請願第10号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（学校給食費の完全無償化の早期実現を求める意見書の提出を求める請願書）」（請願第10号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-22",
+   "bill_id": "ama-r8-december-29",
    "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（障害者児の「暮らしの場」の拡充・充実を求める意見書の提出を求める請願書）」（請願第11号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（障害者児の「暮らしの場」の拡充・充実を求める意見書の提出を求める請願書）」（請願第11号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-23",
+   "bill_id": "ama-r8-december-30",
    "level": "normal",
-   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第4号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第4号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（国民健康保険への愛知県の一般会計からの独自繰り入れで、市町村が愛知県に収める納付金の引き下げを求める意見書の提出を求める請願書）」（請願第12号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（国民健康保険への愛知県の一般会計からの独自繰り入れで、市町村が愛知県に収める納付金の引き下げを求める意見書の提出を求める請願書）」（請願第12号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-24",
+   "bill_id": "ama-r8-december-31",
    "level": "normal",
-   "summary": "「専決処分の報告について」（報告第9号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「専決処分の報告について」（報告第9号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（加齢性難聴者の補聴器購入助成制度の創設等を求める意見書の提出を求める請願書）」（請願第13号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（加齢性難聴者の補聴器購入助成制度の創設等を求める意見書の提出を求める請願書）」（請願第13号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-25",
+   "bill_id": "ama-r8-december-32",
    "level": "normal",
-   "summary": "「専決処分の報告について」（報告第10号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "body": "「専決処分の報告について」（報告第10号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（子どもの医療費助成制度の18歳までの引き上げを求める意見書の提出を求める請願書）」（請願第14号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（子どもの医療費助成制度の18歳までの引き上げを求める意見書の提出を求める請願書）」（請願第14号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成3・反対17）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-26",
+   "bill_id": "ama-r8-december-33",
    "level": "normal",
-   "summary": "「みよし市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「みよし市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（愛知県に学校給食完全無償化のための補助を求める意見書の提出を求める請願書）」（請願第15号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（愛知県に学校給食完全無償化のための補助を求める意見書の提出を求める請願書）」（請願第15号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   },
   {
-   "bill_id": "miyoshi-r8-december-27",
+   "bill_id": "ama-r8-december-34",
    "level": "normal",
-   "summary": "「火葬場整備事業に関する国庫補助制度の創設等を求める意見書」（意見書第1号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成17・反対1・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "body": "「火葬場整備事業に関する国庫補助制度の創設等を求める意見書」（意見書第1号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成17・反対1・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（地域に必要な病床の確保を求める意見書の提出を求める請願書）」（請願第16号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（地域に必要な病床の確保を求める意見書の提出を求める請願書）」（請願第16号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
+  },
+  {
+   "bill_id": "ama-r8-december-35",
+   "level": "normal",
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書（地域医療介護総合確保基金を活用し、医療・介護・福祉職員の人材定着支援を拡充することを求める意見書の提出を求める請願書）」（請願第17号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書（地域医療介護総合確保基金を活用し、医療・介護・福祉職員の人材定着支援を拡充することを求める意見書の提出を求める請願書）」（請願第17号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成1・反対19）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
+  },
+  {
+   "bill_id": "ama-r8-december-36",
+   "level": "normal",
+   "summary": "「巡回バスの拡充とデマンド交通の実施を求める請願書」（請願第18号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「巡回バスの拡充とデマンド交通の実施を求める請願書」（請願第18号）は、令和8年12月定例会で審議され、結果は賛成少数・不採択（賛成2・反対18）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
+  },
+  {
+   "bill_id": "ama-r8-december-37",
+   "level": "normal",
+   "summary": "「巡回バスの拡充とデマンド交通の実施を求める請願書」（請願第19号）は、令和8年12月定例会で審議され、結果は不採択（請願第18号と同一内容のため採決を行わず、第18号の結果と同一とみなした旨、公式ページに注記）となりました。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「巡回バスの拡充とデマンド交通の実施を求める請願書」（請願第19号）は、令和8年12月定例会で審議され、結果は不採択（請願第18号と同一内容のため採決を行わず、第18号の結果と同一とみなした旨、公式ページに注記）となりました。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
+  },
+  {
+   "bill_id": "ama-r8-december-38",
+   "level": "normal",
+   "summary": "「令和8年度あま市一般会計補正予算（第5号）」（議案第68号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「令和8年度あま市一般会計補正予算（第5号）」（議案第68号）は、令和8年12月定例会で審議され、結果は全員賛成・原案可決となりました。公式賛否一覧は全員賛成の議案の掲載を省略しているため、全員賛成と記録しています。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
+  },
+  {
+   "bill_id": "ama-r8-december-39",
+   "level": "normal",
+   "summary": "「あま市議会の個人情報の保護に関する条例の一部を改正する条例について」（発議第5号）は、令和8年12月定例会で審議され、結果は賛成多数・原案可決（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "body": "「あま市議会の個人情報の保護に関する条例の一部を改正する条例について」（発議第5号）は、令和8年12月定例会で審議され、結果は賛成多数・原案可決（賛成19・反対1）となりました。賛成・反対数は公式「議案に対する賛否一覧」の議員別記号を数えたもので、議長は採決に加わらないため20名分です。公式資料（あま市公式サイト）に基づきます。",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003997/1010745/1010750.html"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "塚本直樹",
-   "faction": "新世紀の会",
+   "member_name": "松下昭憲",
+   "faction": "市民改革クラブ",
    "topics": [
-    "1 防災対策について（地震から生命・財産を守る施策／風水害への備え／新たな災害リスクへの対応） 2 アジア競技大会の開催に向けて（大会概要と実施種別／テストイベントの成果と改善点／大会本番に向けた市の取組み／レガシーを残す取組み）"
+    "1．市長の公約について"
    ],
-   "answer_summary": "防災訓練は暑熱対策で9月1日直前から11月28日に変更し小・中学校4校で避難所開設訓練を同時実施予定。土砂災害警戒区域等は市内42カ所、対策工事は明知町砲録山地区で完了・福谷町市場地区で継続、住民へ防災メール・ハザードマップで周知。境川の福田・西一色地区浸水対策は福田第2雨水ポンプ場が平成30年から供用開始、西一色は水路改築と調整池整備後に福田南部の対策へ。アジア大会期間中は三好公園施設・芝生広場・駐車場・三好池外周道路等に利用規制、市民への無料チケット1,400枚配布と小学3年生・中学2年生の無料観戦を計画。（議会だより第156号掲載の要旨）",
+   "answer_summary": "デマンド交通・市営乗り合いタクシー・高齢者タクシー代助成について、巡回バスの課題を検証し、制度設計と実証運行を含め導入方法を検討すると答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "寺本弘子",
-   "faction": "希望の風",
+   "member_name": "江波圭一",
+   "faction": "志政会",
    "topics": [
-    "1 朝の小1の壁の解消に向けて（朝の子どもの居場所づくり） 2 みよし市育エールカンパニーの推進（育エールカンパニー認定事業）"
+    "1．県道須成七宝稲沢線（都市計画道路七宝蟹江線）の整備及び県道整備に伴う周辺への影響について"
    ],
-   "answer_summary": "早朝利用ニーズ調査を令和8年7〜8月の放課後児童クラブアンケートに設問追加して実施し、次年度入学予定家庭にも保育園・幼稚園・こども園経由で同時期に調査予定。結果で喫緊の課題と示されれば地域協力・見守り体制を早急に検討し支援方法を探る。育エールカンパニーは認定メリット（離職防止、人材流出防止、ワークライフバランス、採用力向上等）をしっかり伝えて認定事業者を増やす。（議会だより第156号掲載の要旨）",
+   "answer_summary": "七宝蟹江線整備は重要と認識し、県の調査・設計や協議を経て事業化を検討。踏切廃止時の七宝駅アクセス対策も住民意向と財政状況を踏まえ判断すると答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-june",
-   "member_name": "渡邊郁夫",
-   "faction": "市民フォーラム",
+   "member_name": "宮崎環",
+   "faction": "志政会",
    "topics": [
-    "1 補助金制度の効果検証と見直しについて（補助制度の政策評価の現状／運輸部門における脱炭素施策の現状と課題／小型電動モビリティ及び次世代自動車の普及）"
+    "1．公園整備について 2．七宝焼アートヴィレッジのこれからについて 3．学校施設における空調整備について"
    ],
-   "answer_summary": "「令和8年度補助金等の見直しに関する基本方針」で公益性を原則に必要性・有効性・公平性・透明性の視点を加え令和9年度施行に向け見直し中。アウトプット／アウトカム指標をKPIとしてPDCAで定期評価し因果関係を検証、CO2削減効果を定量把握して政策評価に生かす。次世代自動車購入・充電インフラ補助を実施し、ごみ収集への燃料電池自動車導入拡大を検討。EVバイクは国・県動向と先進事例を踏まえ次回見直しで導入を目指し検討、補助率・上限は車両価格等を考慮し効果的な制度設計を進める。（議会だより第156号掲載の要旨）",
+   "answer_summary": "防球ネット等でボール遊び可能な公園づくりに着手。七宝焼アートヴィレッジ周辺のセントラルパーク化は多機能な場を目指し、Park-PFI等の官民連携も検討すると答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-june",
-   "member_name": "伊地田妙子",
-   "faction": "公明党",
+   "member_name": "後藤哲哉",
+   "faction": "志政会",
    "topics": [
-    "1 女性のライフコースを通じた健康支援（若い世代からの健康づくり／将来を見据えた女性の健康づくり／更年期世代の健康と社会参加支援／治療と社会生活の両立を支えるアピアランスケア）"
+    "1．選挙公報について"
    ],
-   "answer_summary": "若い女性の「やせ」は月経異常・不妊・骨粗しょう症・低出生体重児出産の危険因子となり本人と次世代の健康に大きな影響。簡略更年期指数（SMI）はホームページ等に掲載しセルフチェックできるようにする。フェムテック・フェムケアの正しい理解を広める普及啓発を行う。エピテーゼはがん治療に伴う身体欠損に対する医療用シリコン等の人工補正具で、補助は購入費用の2分の1・上限3万円。（議会だより第156号掲載の要旨）",
+   "answer_summary": "選挙公報の「1期4年で即実行」は任期中の実現への決意とし、防災公園は雨水調整池の配置等を踏まえ検討、財源・工程・事業費は現時点で示せないと答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-june",
-   "member_name": "水野隆市",
-   "faction": "無所属",
+   "member_name": "山本雄一",
+   "faction": "新政会",
    "topics": [
-    "1 熱中症から児童・生徒を守るための小中学校における予防対策について 2 難聴を含めた認知症の予防対策について 3 みよし市職員へのリスキリングの取組について"
+    "1．選挙公約について"
    ],
-   "answer_summary": "全小学校に冷凍庫33台を配備する予算を6月補正予算に計上。中学校は自転車通学・下校時間分散等で状況が異なるため現時点で冷凍庫設置予定なし。難聴と認知症の関連は令和8年度から保健師の出前教室で講話と9項目の簡易チェックを実施予定、後期高齢者健診受診者へもヒアリングフレイルのチラシを健診結果とともに配布。※リスキリングの答弁は第156号掲載分で確認できず。（議会だより第156号掲載の要旨）",
+   "answer_summary": "都市計画税導入への賛成は選挙公約で訴えたものとし、使途はまず汚水下水道整備、その後に雨水下水道計画を立案する方向と答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-june",
-   "member_name": "奥村祐右",
-   "faction": "新世紀の会",
+   "member_name": "伊藤嘉規",
+   "faction": "志政会",
    "topics": [
-    "1 みよし市まちづくりへの取り組みに関して（福谷城跡に関して／中日ドラゴンズファーム本拠地誘致に関して／やすらぎ霊園に関して）"
+    "1．法令・条例遵守について 2．行財政改革について"
    ],
-   "answer_summary": "ドラゴンズファーム本拠地誘致は令和8年1月に庁内横断プロジェクトチームを発足し先行事例調査と誘致場所検討を進め、5月臨時議会で支援業務委託の補正予算を議決。公募募集要項発表後、民間事業者をプロポーザルで選定し、一次提案を7月17日まで・二次提案を10月30日までに提出、令和9年5月頃に優先交渉権者決定予定。本拠地を核としたまちづくりで交流・定住人口増加等を目指す。※福谷城跡・やすらぎ霊園の答弁は第156号掲載分で確認できず。（議会だより第156号掲載の要旨）",
+   "answer_summary": "不当要求は実態調査し、条例に基づく対策や法的措置も含め厳正に対処すると答弁。都市計画税のスケジュールは未定とした。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-june",
-   "member_name": "阿部憲明",
-   "faction": "公明党",
+   "member_name": "新見尚美",
+   "faction": "新政会",
    "topics": [
-    "1 みよし市の自然環境を守る（「自然共生サイト」登録に向けて／深狭池2号湿地の価値の評価／農地の保全と有機農業の推進／「オーガニック給食」の取り組み）"
+    "1．学校給食について"
    ],
-   "answer_summary": "自然共生サイト登録想定エリアは黒笹町小持松一帯の境川源流部、長田池から森林部分を含む谷戸エリア約10ヘクタール。保全計画策定後に認定取得、その後に保全整備実施の段階を踏む。深狭池2号湿地は生物多様性戦略で保全上重要な場所と位置づけ自然保全区域に指定。国の認証制度（企業支援証明書・表示権）は有効な施策と考える。特別栽培米「赤とんぼ米」を小中学校給食で年3回提供予定。（議会だより第156号掲載の要旨）",
+   "answer_summary": "給食デザートは栄養バランスや予算の範囲で種類の工夫・地元企業活用の調査研究を進め、無償化期間中も献立・食材の質は維持すると答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 7
   },
   {
    "session_id": "r8-june",
-   "member_name": "御国しおん",
-   "faction": "日本維新の会",
+   "member_name": "足立詔子",
+   "faction": "公明党あま市議団",
    "topics": [
-    "1 性暴力からこどもを守る取組について（本市の対策と現状／こども性暴力防止法および日本版DBS制度における本市の役割／学校設置者等における運用／委託事業者対応／民間事業者認定支援／総合的な取組）"
+    "1．医療的ケア児レスパイト事業の推進について"
    ],
-   "answer_summary": "市は学校・保育園等の設置者として対象業務従事者の犯罪事実確認・防止措置・調査再発防止体制・研修等の義務を負い、監督支援の立場で民間事業者への周知・相談・情報提供も行う。対象従事者への説明は運用方法決定後に丁寧に行う。民間事業者向け説明会予定はないが、こども政策課を窓口に対応し、小規模事業者には制度説明・相談支援・情報提供を行う。（議会だより第156号掲載の要旨）",
+   "answer_summary": "医療的ケア児は令和8年3月31日時点で19人把握。レスパイト需要は調査結果に応じて関係機関と協議し、情報提供に努めると答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 8
   },
   {
    "session_id": "r8-june",
-   "member_name": "鳥羽富士夫",
-   "faction": "新世紀の会",
+   "member_name": "森耕治",
+   "faction": "志政会",
    "topics": [
-    "1 市議会議員選挙における電子投票導入について（本市の認識／課題とシステム不具合対応／導入コストと費用対効果／今後の研究姿勢） 2 高齢市民を対象にした住民集いの場について 3 児童遊園地管理の行政区負担について"
+    "1．旧七宝庁舎跡地の今後について 2．各種ごみ回収について"
    ],
-   "answer_summary": "電子投票はネットワーク接続しない方式に変更しデータ消失リスクに二重保存等で対応、高齢者へは広報周知と体験会・当日サポートスタッフ配置。通いの場は拡充が必要と認識し活動団体補助等で支援、老人憩いの家がないのは13行政区で、カリヨンハウス市民ラウンジ化は考えていない。児童遊園地は行政区との取り決め事項はなく維持管理を依頼し、市も年2回草刈り・年4回遊具点検を実施、維持管理の差は認識しているが全公園の市管理は考えておらず従来どおり行政区に依頼する。（議会だより第156号掲載の要旨）",
+   "answer_summary": "旧七宝庁舎跡地への障害福祉サービス事業所誘致は公募で事業者が決定し、土地貸付は年額308万円・30年契約で、災害時の福祉避難所活用等を指導すると答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
    "sort_order": 9
   },
   {
    "session_id": "r8-june",
-   "member_name": "原口百合子",
-   "faction": "希望の風",
+   "member_name": "野中幸夫",
+   "faction": "日本共産党あま市議団",
    "topics": [
-    "1 さんさんバスの利便性向上について（高齢者利用／遅延状況／支払方法） 2 交通安全について（交通安全教育／自転車の安全走行）"
+    "1．令和8年度の随意契約について 2．給食費について 3．萱津保育園の民間活力導入について"
    ],
-   "answer_summary": "バスロケーションシステムで運行状況は把握可能だが正確な遅延状況把握までは至っていない。時刻表は改正機会に状況調査・アンケート等で利用者の声を聞き反映させる。交通系ICカードは令和2年度検討時に導入・維持管理費用が高額で導入に至らず、費用対効果から導入する考えはない。自転車走行可能歩道の周知は道路標識以外実施しておらず今後効果的な周知方法を検討。中学校自転車通学推奨ルートは注意喚起・指導を継続し学校と協議してより安全なルート選定を行う。（議会だより第156号掲載の要旨）",
+   "answer_summary": "菅津保育園は駐車場・用地確保の課題から民間活力による整備が有効とし、子ども・子育て会議には今後諮ると答弁。（議会だより第65号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "毛利尚義",
+   "faction": "維新の会あま市議団",
+   "topics": [
+    "1．いじめ対応について 2．行財政改革について 3．共同親権について"
+   ],
+   "answer_summary": "いじめ対策課は令和10年度発足を想定し具体スケジュール未定。土日開庁の予定はなく、ネーミングライツ等の募集拡大、共同親権に伴う離婚届様式変更への対応を答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "前田豊光",
+   "faction": "新政会",
+   "topics": [
+    "1．新市長の基本方針について"
+   ],
+   "answer_summary": "西尾張中央道西側への公設避難所新設は難しく、公民館耐震化や企業協定等の選択肢を示す。乗り合いタクシーは財源・補助制度を精査して検討すると答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "柏原功",
+   "faction": "公明党あま市議団",
+   "topics": [
+    "1．あま市での「地域猫」活動について"
+   ],
+   "answer_summary": "地域猫活動は住民・団体・行政の三者協力が基本とし、無料不妊手術チケットの周知等を実施。補助制度の実施を調査研究すると答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "林正彦",
+   "faction": "健政会",
+   "topics": [
+    "1．都市計画税等に関して"
+   ],
+   "answer_summary": "都市計画税は目的税として都市基盤整備に充当し、令和9・10年度は0.15％、令和11年度以降0.3％とする条例で、しかるべき時期に改正案を提出して議論すると答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "近藤みどり",
+   "faction": "公明党あま市議団",
+   "topics": [
+    "1．予防接種事業について 2．低出生体重児（リトルベビー）に関する取組について"
+   ],
+   "answer_summary": "予防接種のデジタル予診票は令和10年4月のデジタル化に向け判断。低出生体重児への搾乳パック助成は調査研究し、授乳施設の表示設置を検討すると答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "石田良雄",
+   "faction": "新政会",
+   "topics": [
+    "1．新市長の政治姿勢と今後の市政運営における基本方針について（グランドデザイン） 2．農業支援と学校給食について 3．地元業者の育成と受注機会の確保について"
+   ],
+   "answer_summary": "ハラスメント根絶に取り組み職員を守る既存の仕組みを継続。地元業者の受注機会確保、無農薬・有機農業の担い手育成や学校給食との連携支援を検討すると答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "美濃島絢太",
+   "faction": "市民改革クラブ",
+   "topics": [
+    "1．地域の安全・防犯対策について 2．自転車交通安全について 3．夏休み期間中の子どもの支援について"
+   ],
+   "answer_summary": "不法投棄の通報・処理件数は令和5年度36件、6年度39件、7年度45件。警察との連携を強化し、自転車の歩道通行等の周知・啓発を進めると答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 17
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "横井敏夫",
+   "faction": "志政会",
+   "topics": [
+    "1．あま市の行財政について"
+   ],
+   "answer_summary": "旧市民病院・旧3町庁舎等は老朽化し建て替えが急務で補助金等を活用。財政指標の悪化は扶助費等の需要増、基金減少は経費増に税収・交付税が追いつかないためと答弁。（議会だより第65号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/748/ixtupannsitumonntuukokuitirann6.pdf",
+   "sort_order": 18
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "毛利尚義",
+   "faction": "維新の会あま市議団",
+   "topics": [
+    "1．学習環境の向上について"
+   ],
+   "answer_summary": "雨漏りする体育館は非構造部材の耐震改修と併せて修繕予定。校門の遠隔施錠の全校整備は難しく、特別教室棟トイレの新設やスクールサポーター配置基準の見直しは考えていないと答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "野中幸夫",
+   "faction": "日本共産党あま市議団",
+   "topics": [
+    "1．学校体育館のエアコン設置について 2．避難所運営マニュアルの変更について 3．コミュニティ防災センターについて"
+   ],
+   "answer_summary": "体育館エアコンは重要課題とし、国・県補助を活用した財源確保で実施可能性を検討。避難生活支援マニュアルの改訂を進めていると答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "足立詔子",
+   "faction": "公明党あま市議団",
+   "topics": [
+    "1．あま市の財政について"
+   ],
+   "answer_summary": "経常収支比率は令和7年度96.9％で財政の硬直化が懸念される。高校生等の通院医療費助成は年約9,000万円、小中給食無償化は約2億円が必要で、財源確保に努め継続を目指すと答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "伊藤嘉規",
+   "faction": "志政会",
+   "topics": [
+    "1．法令・条例・規則の遵守について 2．行財政改革について"
+   ],
+   "answer_summary": "都市計画税への賛成理由として、行財政改革の進展、使途の拡大、雨水浸水シミュレーションによる公平性の確保等を説明。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "森耕治",
+   "faction": "志政会",
+   "topics": [
+    "1．デジタル教科書の運用について 2．北朝鮮による拉致問題について（啓発と教育）"
+   ],
+   "answer_summary": "デジタル教科書は英語・算数／数学以外は採用せず国の動向を注視。マルチメディアデイジーは必要に応じて周知・研修し、北朝鮮拉致問題の啓発事業を実施すると答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "新見尚美",
+   "faction": "新政会",
+   "topics": [
+    "1．児童生徒が安心して学校生活を送るための環境整備について"
+   ],
+   "answer_summary": "水筒忘れ時は学校ごとに保護者連絡や飲料の貸し出し等で対応。通学かばんはランドセル原則だが学校相談で変更可能とし、リュック利用を市ウェブサイトで周知したと答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "後藤哲哉",
+   "faction": "志政会",
+   "topics": [
+    "1．大型公園整備について（市長公約） 2．旧本庁舎等の利活用について"
+   ],
+   "answer_summary": "セントラルパーク構想は基本構想と大きく異なるものではなく、事業費総額は示せないが断念するつもりはないと答弁。美和公民館は縮減しながら可能な限り存続させるとした。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "宮崎環",
+   "faction": "志政会",
+   "topics": [
+    "1．18歳までの子ども医療費助成について 2．市民に寄り添う窓口サービスについて"
+   ],
+   "answer_summary": "高校生通院医療費は令和9年度以降も年約9,000万円見込みだが継続に努力する。庁舎窓口の開庁時間見直しで時間外勤務が約32％減少し、休日開庁等は考えていないと答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "江波圭一",
+   "faction": "志政会",
+   "topics": [
+    "1．市民の生命財産を守る排水対策と都市計画税について"
+   ],
+   "answer_summary": "排水基本計画の5地区の概算事業費は合計約190億円。下水道企業債残高は令和7年度末約104億円で、浸水シミュレーションに基づく全市的計画を作ると答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "柏原功",
+   "faction": "公明党あま市議団",
+   "topics": [
+    "1．あま市の防災について 2．高齢者施設に設置の電位治療器について"
+   ],
+   "answer_summary": "受援計画は業務継続計画の見直しと並行して見直し中。近隣14市町村や遠隔自治体との相互応援協定があると答弁。（議会だより第66号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
    "sort_order": 10
   },
   {
    "session_id": "r8-september",
-   "member_name": "竹谷明永",
-   "faction": "新世紀の会",
+   "member_name": "近藤みどり",
+   "faction": "公明党あま市議団",
    "topics": [
-    "1 令和7年度決算と財政運営について（決算概要／財政運営等／下水道事業会計／病院事業会計） 2 魅力と活力があふれるまちについて（これからの農業施策／火葬場／高温対策）（代表質問）"
+    "1．学校安全の取組について"
    ],
-   "answer_summary": "令和7年度決算の概要と病院事業会計を質問。一般会計歳入は364億6,739万8千円（前年度比2.0％増）、歳出は340億713万8千円（5.6％増）で、城山保育園建設工事費や子育て応援手当、GIGAスクール用タブレット購入費の増が主な要因と答弁。医療介護連携拠点施設は令和9年3月末竣工、5月連休明け開所予定。（議会だより第157号掲載分）",
+   "answer_summary": "修学旅行・部活動移動・学校施設の安全点検体制を説明し、教員運転のレンタカー移動はないとした。危機管理マニュアルはPDCAで見直すと答弁。（議会だより第66号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 1
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 11
   },
   {
    "session_id": "r8-september",
-   "member_name": "原口百合子",
-   "faction": "希望の風",
+   "member_name": "石田良雄",
+   "faction": "新政会",
    "topics": [
-    "1 今後の財政運営について（財政力指数／技術職人材の確保） 2 災害への備えについて（熊本地震への職員派遣／夏期災害対応／災害への備えの準備状況／民間木造住宅耐震診断／今年度の防災訓練）（代表質問）"
+    "1．生活保護制度の現状と自立支援の取組について 2．河川法等の公法上の制限地における課税適正化と将来の土地管理について 3．政治団体が行う政治活動について"
    ],
-   "answer_summary": "技術職人材の確保と災害への備えを質問。技術職は不足しており、採用と定着の両面から「選ばれる市役所」を目指すと答弁。受援体制の手順・役割分担の事前整理、災害用トイレのさらなる確保、防災訓練の11月28日開催（4カ所）などを説明。（議会だより第157号掲載分）",
+   "answer_summary": "生活保護世帯・人員と保護費は増加傾向で医療扶助費が最大項目。ケースワーカーは9人で1人当たり76世帯と答弁。（議会だより第66号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 2
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 12
   },
   {
    "session_id": "r8-september",
-   "member_name": "田中祐二",
-   "faction": "市民フォーラム",
+   "member_name": "美濃島絢太",
+   "faction": "市民改革クラブ",
    "topics": [
-    "1 高齢者の健康づくり（フレイル予防事業の現状と課題／データを活用した健康づくり／健康づくりへの参加を広げる取組） 2 誰もが相談しやすい環境づくり（男女共同参画の推進／相談支援体制／誰もが相談しやすい環境づくり） 3 令和8年熊本地震を踏まえた本市の災害対応（被災地支援を通じた災害対応の検証／避難所における衛生環境の更なる充実）（代表質問）"
+    "1．有機農業について 2．予防接種健康被害救済制度及び副反応疑い報告の運用について"
    ],
-   "answer_summary": "高齢者の健康づくり、相談しやすい環境づくり、熊本地震を踏まえた災害対応を質問。フレイル予防では医療機関等との連携強化とKDBシステムによる科学的根拠に基づく推進、重層的支援のアウトリーチ活用、多機能車両の調査研究を答弁。（議会だより第157号掲載分）",
+   "answer_summary": "継続的に有機農業に取り組む農家は現在おらず、農地集約化や省力化技術の情報収集を進める。有機農業実施計画の策定着手は考えておらず、相談には農政課で応じると答弁。（議会だより第66号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 3
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 13
   },
   {
    "session_id": "r8-september",
-   "member_name": "伊地田妙子",
-   "faction": "公明党",
+   "member_name": "横井敏夫",
+   "faction": "志政会",
    "topics": [
-    "1 誰もが必要な情報を受け取れるまちづくり（視覚障がいのある方への情報提供／音声コード「ユニボイス」の活用／音声案内システム「ナビレンス」の活用／ヘルプシールによる支援／誰も取り残さない情報提供） 2 高齢者肺炎球菌ワクチン（制度改正と接種状況／市民への周知と今後の取組）（代表質問）"
+    "1．市政運営の制度的継続性について"
    ],
-   "answer_summary": "情報を受け取れるまちづくりと高齢者肺炎球菌ワクチンを質問。「ユニボイス」や「ヘルプシール」は他自治体の状況を踏まえ調査研究、コミュニケーション条例は令和9年4月1日施行を目指し準備中、ワクチンは国の動向を注視し市独自助成の必要性も含め検討と答弁。（議会だより第157号掲載分）",
+   "answer_summary": "合併後の制度統一は激変緩和を図りながら進めてきたとし、都市計画税の導入見送りは消費税率引き上げやコロナ禍での市民負担を避けた判断だったと答弁。（議会だより第66号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 4
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 14
   },
   {
    "session_id": "r8-september",
-   "member_name": "寺本弘子",
-   "faction": "希望の風",
+   "member_name": "山本雄一",
+   "faction": "新政会",
    "topics": [
-    "1 こどものデジタル障害対策について（SNS利用の危険や依存からどう守るか） 2 不登校児童生徒の支援について（民間フリースクール利用者・設置者への支援） 3 地域学校協働活動の支援について（持続可能な地域学校協働活動への支援）"
+    "1．入札制度について 2．防災対策及び都市基盤整備について 3．都市計画税について"
    ],
-   "answer_summary": "こどもをSNS利用の危険や依存から守る方策を質問。出産前からの啓発、就学時健康診断や入学説明会での啓発、こどものSNS長時間使用の現状調査と専門家の助言を受ける場の検討を答弁。（議会だより第157号掲載分）",
+   "answer_summary": "財政調整基金は令和9年度末に枯渇する見込みで危機感を示した。都市計画税は0.15％を公約としており、本則税率0.15％への条例改正の方法を検討すると答弁。（議会だより第66号掲載分）",
    "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "林久子",
-   "faction": "希望の風",
-   "topics": [
-    "1 高齢者の熱中症対策について 2 フレイル予防対策について（オーラルフレイル予防）"
-   ],
-   "answer_summary": "高齢者の熱中症対策とオーラルフレイル予防を質問。クーリングシェルターは計38施設で拡充を募集、エアコン購入助成は調査研究、成人歯科健診の受診率5.5％（令和7年度）とオーラルフレイル健診導入の検討を答弁。（議会だより第157号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "阿部憲明",
-   "faction": "公明党",
-   "topics": [
-    "1 里親制度の推進（取り組みの現状／本市に求める支援） 2 メンタルケアの取り組み（給食センターを活用した不登校児童生徒への給食提供／「こころの体温計」の活用）"
-   ],
-   "answer_summary": "里親制度の推進を質問。なり手不足の要因と課題、「里親ショートステイ」の有効性、養子縁組前提の里親の育児休業対象、周知・啓発の継続、自立支援の伴走支援を答弁。（議会だより第157号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "牧田充生",
-   "faction": "日本共産党",
-   "topics": [
-    "1 （戦後）・被爆81年、平和行政と平和教育（平和行政・平和教育の取り組み） 2 こどもの貧困家庭支援（夏休み期間中の食事支援とこども応援緊急手当） 3 社会保障制度の現状（国民健康保険税の状況） 4 三好池周辺の桜について（桜の維持管理）"
-   ],
-   "answer_summary": "平和行政・平和教育を質問。中学生平和学習広島派遣事業（16名参加）、8月6日・9日・15日の黙とうと半旗掲揚、「被爆ピアノ」を使用した平和学習などを答弁。（議会だより第157号掲載分）",
-   "notice_only": false,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
-   "sort_order": 8
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/749/202609tuukokuitirann.pdf",
+   "sort_order": 15
   },
   {
    "session_id": "r8-december",
-   "member_name": "塚本直樹",
-   "faction": "新世紀の会",
+   "member_name": "森耕治",
+   "faction": "志政会",
    "topics": [
-    "1 第20回アジア競技大会を終えて、国際大会開催の成果と今後の取組（市の担当業務と市民参加の取組／アジア大会のレガシーとカヌーのまちの今後） 2 安全安心なまちづくり、交通事故から児童・生徒を守るために（交通事故発生件数の推移／通学団の編成と通学路の安全対策／通過交通増加に伴う安全対策、生活道路・農道への道路標識設置／交通安全教室、安全のみどり線、通学の見守り）"
+    "1．産業廃棄物の仮置場（ヤード）を取り巻く環境について 2．名古屋津島線バイパスと周辺の整備について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 1
   },
   {
    "session_id": "r8-december",
-   "member_name": "林久子",
-   "faction": "希望の風",
+   "member_name": "毛利尚義",
+   "faction": "維新の会あま市議団",
    "topics": [
-    "1 災害時の避難所開設と地域の役割について（11月8日に発生した地震に対する対応／災害時の避難所開設／地域の自主防災組織の活性化／市民の防災意識の醸成） 2 今後のオープンデータの活用について（オープンデータの現状と今後の活用／市民とのデジタルを使った意見交流の事業の導入／デジタル人材の育成）"
+    "1．災害対応について 2．不正アクセスについて 3．審議会、委員会について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 2
   },
   {
    "session_id": "r8-december",
-   "member_name": "渡邊郁夫",
-   "faction": "市民フォーラム",
+   "member_name": "足立詔子",
+   "faction": "公明党あま市議団",
    "topics": [
-    "1 これから求められる遊び場のあり方について（児童遊園地等の利用実態と維持管理／地域の変化に応じた児童遊園地等のあり方／気候の変化に対応した遊び場） 2 夏場におけるスポーツ環境と空調使用料のあり方について（夏季料金半額化の効果／安全確保と受益者負担／空調使用料の公平性と制度の見直し）"
+    "1．あま市主催「親子ナイト夏まつり」について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 3
   },
   {
    "session_id": "r8-december",
-   "member_name": "伊地田妙子",
-   "faction": "公明党",
+   "member_name": "新見尚美",
+   "faction": "新政会",
    "topics": [
-    "1 落雷事故防止と教職員・指導者の判断負担の軽減（落雷事故防止に向けた現状と課題／教職員や指導者の判断負担の軽減／新たな技術を活用した落雷事故防止対策） 2 災害時における学校施設の有効活用（避難所としての学校施設の活用） 3 香りによる健康への影響と安心して学べる学校環境づくり（香害に対する教育委員会の認識と現状／学校生活における香りへの配慮と実態把握／香害への理解促進と学校における周知啓発）"
+    "1．市民の声を未来につなぐまちづくりについて"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 4
   },
   {
    "session_id": "r8-december",
-   "member_name": "奥村祐右",
-   "faction": "新世紀の会",
+   "member_name": "林正彦",
+   "faction": "健政会",
    "topics": [
-    "1 高齢者福祉サービスに関して（「ささえ愛みよし21 第9期みよし市高齢者福祉計画兼介護保険事業計画」に関して／地域包括支援センターの課題への対応） 2 本市のまちづくりについて（三好ケ丘駅周辺のまちづくり）"
+    "1．市の農業について 2．市の安全安心について 3．財政調整基金等について 4．市長選挙の選挙公報について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 5
   },
   {
    "session_id": "r8-december",
-   "member_name": "鳥羽富士夫",
-   "faction": "新世紀の会",
+   "member_name": "野中幸夫",
+   "faction": "日本共産党あま市議団",
    "topics": [
-    "1 本市の災害未然防止対応（市道における集中豪雨時の道路冠水／地震発生時における建築物の窓ガラス等の落下防止） 2 本市の人口動態と子育て支援策の成果について（年齢別人口変動／子育て支援策の成果／今後の進むべき方向）"
+    "1．後期高齢者福祉医療について 2．あま市職員の公正な職務の執行の確保に関する条例について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 6
   },
   {
    "session_id": "r8-december",
-   "member_name": "寺本弘子",
-   "faction": "希望の風",
+   "member_name": "宮崎環",
+   "faction": "志政会",
    "topics": [
-    "1 ICT教育の現状と課題について 2 教員の働き方改革について（教員の職場環境の現状と課題／教員の働き方改革の今後の対策）"
+    "1．持続可能な学校施設の在り方について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 7
   },
   {
    "session_id": "r8-december",
-   "member_name": "牧田充生",
-   "faction": "日本共産党",
+   "member_name": "柏原功",
+   "faction": "公明党あま市議団",
    "topics": [
-    "1 開庁時間短縮による職員の働き方について（開庁時間短縮による現在と今後） 2 少人数学級の現在と今後の考え方（現在のクラス状況と今後／今後の少人数学級の考え方） 3 こどもの支援状況（こどもの貧困家庭支援／こども応援緊急手当の支給）"
+    "1．あま市の認知症対策について 2．愛知県パーキング・パーミット制度について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 8
   },
   {
    "session_id": "r8-december",
-   "member_name": "原口百合子",
-   "faction": "希望の風",
+   "member_name": "後藤哲哉",
+   "faction": "志政会",
    "topics": [
-    "1 民生委員活動について（民生児童委員の制度／民生児童委員活動の関連事項） 2 防災について（避難所開設訓練／避難行動要支援者への対応）"
+    "1．「親子ナイト夏まつり」について 2．あま市シルバーカレッジについて"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
    "sort_order": 9
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "石田良雄",
+   "faction": "新政会",
+   "topics": [
+    "1．（仮称）萱津こども園の公募について 2．自治会解散に伴う防犯灯の消灯問題と市の責務について 3．学校給食における地場産物・有機農産物の活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "近藤みどり",
+   "faction": "公明党あま市議団",
+   "topics": [
+    "1．医療的ケア児支援法の改正に伴う対応について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "江波圭一",
+   "faction": "志政会",
+   "topics": [
+    "1．市長公約の実現と行財政改革について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "山本雄一",
+   "faction": "新政会",
+   "topics": [
+    "1．親子ナイト夏まつりについて 2．行財政改革について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "美濃島絢太",
+   "faction": "市民改革クラブ",
+   "topics": [
+    "1．人口ビジョンについて 2．子どもを性暴力・虐待から守る仕組みについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "横井敏夫",
+   "faction": "志政会",
+   "topics": [
+    "1．成果に基づく行政運営及び予算編成について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/010/750/202612tuukokuitirann.pdf",
+   "sort_order": 15
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "御国しおん",
+   "name": "江波圭一",
    "role": null,
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "志政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 2,
-   "name": "寺本弘子",
+   "name": "宮崎環",
    "role": null,
-   "faction": "希望の風",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "志政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 3,
-   "name": "奥村祐右",
+   "name": "近藤みどり",
    "role": null,
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "公明党あま市議団",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 4,
-   "name": "田中祐二",
+   "name": "足立詔子",
    "role": null,
-   "faction": "市民フォーラム",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "公明党あま市議団",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 5,
-   "name": "伊地田妙子",
+   "name": "柏原功",
    "role": null,
-   "faction": "公明党",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "公明党あま市議団",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 6,
-   "name": "林久子",
+   "name": "野中幸夫",
    "role": null,
-   "faction": "希望の風",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "日本共産党あま市議団",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 7,
-   "name": "竹谷明永",
+   "name": "山本雄一",
    "role": null,
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "新政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 8,
-   "name": "原口百合子",
+   "name": "新見尚美",
    "role": null,
-   "faction": "希望の風",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "新政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 9,
-   "name": "鳥羽富士夫",
+   "name": "後藤哲哉",
    "role": null,
-   "faction": "共創みよし",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "志政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 10,
-   "name": "増岡義弘",
-   "role": "議長",
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "name": "森耕治",
+   "role": null,
+   "faction": "志政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 11,
-   "name": "塚本直樹",
-   "role": null,
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "name": "山内隆久",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 12,
-   "name": "渡邊郁夫",
+   "name": "奥田哲弘",
    "role": null,
-   "faction": "市民フォーラム",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "健政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 13,
-   "name": "福安金之助",
+   "name": "毛利尚義",
    "role": null,
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "維新の会あま市議団",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 14,
-   "name": "牧田充生",
+   "name": "美濃島絢太",
    "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "市民改革クラブ",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 15,
-   "name": "阿部憲明",
+   "name": "石田良雄",
    "role": null,
-   "faction": "公明党",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "新政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 16,
-   "name": "水谷正邦",
+   "name": "前田豊光",
    "role": null,
-   "faction": "共創みよし",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "新政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 17,
-   "name": "塚本克彦",
+   "name": "伊藤嘉規",
    "role": null,
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "志政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 18,
-   "name": "藤川仁司",
+   "name": "横井敏夫",
    "role": null,
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "志政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 19,
-   "name": "水野隆市",
+   "name": "後藤幸正",
    "role": null,
-   "faction": "共創みよし",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "faction": "健政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   },
   {
    "seat_number": 20,
-   "name": "小嶋立夫",
-   "role": "副議長",
-   "faction": "新世紀の会",
-   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+   "name": "林正彦",
+   "role": null,
+   "faction": "健政会",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
+  },
+  {
+   "seat_number": 22,
+   "name": "松下昭憲",
+   "role": null,
+   "faction": "市民改革クラブ",
+   "source_url": "https://www.city.ama.aichi.jp/gikai/1003923.html"
   }
  ]
 }
