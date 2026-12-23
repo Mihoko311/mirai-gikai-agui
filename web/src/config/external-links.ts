@@ -5,6 +5,6 @@ export const EXTERNAL_LINKS = {
   SOURCE_REPO: SOURCE_REPO_URL,
   REPORT: REPORT_ISSUES_URL,
   UPSTREAM_REPO: UPSTREAM_REPO_URL,
-  OBU_COUNCIL:
-    "https://www.city.obu.aichi.jp/",
+  CHITA_COUNCIL:
+    "https://www.city.chita.lg.jp/",
 } as const;
