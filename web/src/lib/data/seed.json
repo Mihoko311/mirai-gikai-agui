@@ -1,2275 +1,1786 @@
 {
   "sessions": [
     {
-      "id": "r8-may",
-      "name": "令和8年5月臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-11",
-      "ends_on": "2026-05-12",
-      "status": "held",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
-      "sort_order": 1,
-      "summary": "2026年5月11日〜12日開催。議案3件はいずれも全会一致で承認・可決・同意しました。議長に大場康議議員、副議長に藤田裕喜議員が選出されました（いずれも2年続けての就任）。一般質問はありませんでした。"
-    },
-    {
       "id": "r8-jun",
-      "name": "令和8年6月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-12",
-      "ends_on": "2026-06-25",
+      "name": "令和8年6月定例議会",
+      "kind": "定例議会",
+      "starts_on": "2026-06-05",
+      "ends_on": "2026-06-30",
       "status": "held",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "sort_order": 2,
-      "summary": "2026年6月12日〜25日開催。議案18件と陳情8件を審議しました。賛否が分かれた議案は5件（第44・45・51・58・61号）で、議員別賛否は議会だよりNo.133に掲載済みですが賛成・反対数は目視転記待ちです。陳情8件はいずれも不採択でした。一般質問は16人・33項目で、答弁要旨は議会だよりNo.133に掲載済みですが目視転記待ちです。"
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
+      "sort_order": 1,
+      "summary": "2026年6月5日〜30日の26日間。一般質問は6月15日〜18日、議案質疑は6月19日・22日、採決は6月30日。議案27件・修正案1件・委員会提出議案1件・諮問3件・報告4件の計36件を収録。公式の議員別賛否表によれば、附属機関設置条例の一部改正は賛成14・反対3、一般会計補正予算（第2号）に対する修正案は賛成5・反対12で否決、同補正予算は賛成13・反対4、委員会提出議案は賛成12・反対5で可決し、その他は全会一致でした。一般質問は議長を除く17名・56項目（通告のみ収録、答弁要旨は公式サイトで確認できず）。"
     },
     {
-      "id": "r8-sep",
-      "name": "令和8年9月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-09-02",
+      "id": "r8-jul",
+      "name": "令和8年7月臨時議会",
+      "kind": "臨時議会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "held",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r0807.pdf",
+      "sort_order": 2,
+      "summary": "開催日は公式サイトで確認できず（2026年12月23日確認時点）。第78号議案「令和8年度犬山市一般会計補正予算（第4号）」1件が、公式の議員別賛否表によれば賛成16・反対0（欠席1名）で可決されました。一般質問は確認できていません。"
+    },
+    {
+      "id": "r8-aug",
+      "name": "令和8年8月定例議会",
+      "kind": "定例議会",
+      "starts_on": "2026-08-28",
       "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
       "sort_order": 3,
-      "summary": "2026年9月2日〜18日開催。議案24件、意見書案1件、陳情1件を審議しました。決算11件はいずれも認定されました。賛否が分かれた議案は8件（第62・65・67・72・73・74・82・83号）で、議員別賛否は議会だよりNo.134に掲載済みですが賛成・反対数は目視転記待ちです。陳情1件は採択され、意見書案第1号が全会一致で可決しました。一般質問は17人・40項目で、答弁要旨は議会だよりNo.134に掲載済みですが目視転記待ちです。"
+      "summary": "2026年8月28日〜9月18日の22日間。一般質問は9月3日・4日・7日・8日、第89号議案（一般会計補正予算第5号）は初日の8月28日に採決、最終採決は9月18日。提出議案22件・報告2件の計24件を収録済みです。審議結果・議員別賛否・一般質問通告一覧は公式サイトで確認できず（2026年12月23日確認時点）、結果欄にその旨を明記しています。議員・委員会提出議案や請願・陳情の有無も未確認のため、件数は収録済みの数です。"
     },
     {
-      "id": "r8-dec",
-      "name": "令和8年12月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-12-02",
-      "ends_on": "2026-12-14",
+      "id": "r8-oct",
+      "name": "令和8年10月定例議会",
+      "kind": "定例議会",
+      "starts_on": "2026-10-27",
+      "ends_on": "2026-11-18",
       "status": "held",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
       "sort_order": 4,
-      "summary": "2026年12月2日〜14日開催。議案21件（第86〜106号）、議員提出第2号議案、陳情1件が採決・審査されましたが、審議結果は2026年12月23日時点で公式サイトで未公表です（議会だよりは2027年1月25日発行予定）。第95〜106号と議員提出第2号の件名も公式資料で未確認です。一般質問は17人・41項目で通告段階です。"
+      "summary": "2026年10月27日〜11月18日の23日間。一般質問は11月2日・4日・5日・6日、採決は11月18日。提出議案14件を収録済みです。審議結果・議員別賛否・一般質問通告一覧は公式サイトで確認できず（2026年12月23日確認時点）、結果欄にその旨を明記しています。議員・委員会提出議案や請願・陳情の有無も未確認のため、件数は収録済みの数です。12月会期は公式日程に示されておらず、次の定例議会は令和9年2月定例議会です。"
     },
     {
-      "id": "r9-mar",
-      "name": "令和9年3月定例会（開催予定）",
-      "kind": "定例会",
-      "starts_on": "2027-02-25",
-      "ends_on": "2027-03-23",
+      "id": "r9-feb",
+      "name": "令和9年2月定例議会",
+      "kind": "定例議会",
+      "starts_on": "2027-02-22",
+      "ends_on": "2027-03-18",
       "status": "scheduled",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/114921.pdf",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000364/1000365.html",
       "sort_order": 5,
-      "summary": "2027年2月25日開会、3月23日閉会の予定です（令和8年度年間予定表）。議案・一般質問は未公表です。"
+      "summary": "開催予定のみ収録。公式の議会日程（案）によれば2027年2月22日〜3月18日の25日間で、一般質問は3月2日・3日・4日・8日、採決は3月18日の予定です。議案・一般質問は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "gamagori-r8-may-01",
-      "session_id": "r8-may",
-      "number_label": "第41号議案",
-      "kind": "議案",
-      "title": "専決処分の承認（市税条例の一部改正）",
-      "result": "原案承認・全会一致（5月12日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "gamagori-r8-may-02",
-      "session_id": "r8-may",
-      "number_label": "第42号議案",
-      "kind": "議案",
-      "title": "令和8年度一般会計補正予算（第1号）",
-      "result": "原案可決・全会一致（5月12日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "gamagori-r8-may-03",
-      "session_id": "r8-may",
-      "number_label": "第43号議案",
-      "kind": "議案",
-      "title": "監査委員の選任",
-      "result": "原案同意・全会一致（5月12日採決）。大須賀林議員の辞任に伴い鈴木将浩議員を選任",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "gamagori-r8-jun-01",
-      "session_id": "r8-jun",
-      "number_label": "第44号議案",
-      "kind": "議案",
-      "title": "西浦町財産区管理会条例の制定について",
-      "result": "可決・賛否が分かれた（総務委員会付託、6月25日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "gamagori-r8-jun-02",
-      "session_id": "r8-jun",
-      "number_label": "第45号議案",
-      "kind": "議案",
-      "title": "蒲郡市市税条例の一部改正について",
-      "result": "可決・賛否が分かれた（総務委員会付託、6月25日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "gamagori-r8-jun-03",
-      "session_id": "r8-jun",
-      "number_label": "第46号議案",
-      "kind": "議案",
-      "title": "蒲郡市消防団員等公務災害補償条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "gamagori-r8-jun-04",
-      "session_id": "r8-jun",
-      "number_label": "第47号議案",
-      "kind": "議案",
-      "title": "東三河都市計画春日浦地区計画の区域内における建築物の制限に関する条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "gamagori-r8-jun-05",
-      "session_id": "r8-jun",
-      "number_label": "第48号議案",
-      "kind": "議案",
-      "title": "東三河都市計画ラグーナ蒲郡地区計画の区域内における建築物の制限に関する条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "gamagori-r8-jun-06",
-      "session_id": "r8-jun",
-      "number_label": "第49号議案",
-      "kind": "議案",
-      "title": "蒲郡市公共駐車場条例及び蒲郡市定住促進駐車場の設置及び管理に関する条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "gamagori-r8-jun-07",
-      "session_id": "r8-jun",
-      "number_label": "第50号議案",
-      "kind": "議案",
-      "title": "蒲郡市下水道事業の設置等に関する条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "gamagori-r8-jun-08",
+      "id": "inuyama-r8-jun-01",
       "session_id": "r8-jun",
       "number_label": "第51号議案",
       "kind": "議案",
-      "title": "蒲郡市国民健康保険税条例の一部改正について",
-      "result": "可決・賛否が分かれた（文教委員会付託、6月25日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市犯罪被害者等支援条例の制定について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 8
+      "sort_order": 1
     },
     {
-      "id": "gamagori-r8-jun-09",
+      "id": "inuyama-r8-jun-02",
       "session_id": "r8-jun",
       "number_label": "第52号議案",
       "kind": "議案",
-      "title": "蒲郡市視聴覚ライブラリー設置条例等の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市行政手続条例の一部改正について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 9
+      "sort_order": 2
     },
     {
-      "id": "gamagori-r8-jun-10",
+      "id": "inuyama-r8-jun-03",
       "session_id": "r8-jun",
       "number_label": "第53号議案",
       "kind": "議案",
-      "title": "蒲郡市公民館設置及び管理に関する条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市附属機関設置条例の一部改正について",
+      "result": "可決（賛成14・反対3）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 10
+      "sort_order": 3
     },
     {
-      "id": "gamagori-r8-jun-11",
+      "id": "inuyama-r8-jun-04",
       "session_id": "r8-jun",
       "number_label": "第54号議案",
       "kind": "議案",
-      "title": "農業委員会委員の任命（議会だより略称）",
-      "result": "同意・全会一致（6月12日即日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市手数料条例の一部改正について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 11
+      "sort_order": 4
     },
     {
-      "id": "gamagori-r8-jun-12",
+      "id": "inuyama-r8-jun-05",
       "session_id": "r8-jun",
       "number_label": "第55号議案",
       "kind": "議案",
-      "title": "物品の購入（高規格救急自動車）（議会だより略称）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 12
+      "sort_order": 5
     },
     {
-      "id": "gamagori-r8-jun-13",
+      "id": "inuyama-r8-jun-06",
       "session_id": "r8-jun",
       "number_label": "第56号議案",
       "kind": "議案",
-      "title": "工事請負契約の締結（大塚地区保育園新築工事）（議会だより略称）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 13
+      "sort_order": 6
     },
     {
-      "id": "gamagori-r8-jun-14",
+      "id": "inuyama-r8-jun-07",
       "session_id": "r8-jun",
       "number_label": "第57号議案",
       "kind": "議案",
-      "title": "令和8年度一般会計補正予算（第2号）（議会だより略称）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 14
+      "sort_order": 7
     },
     {
-      "id": "gamagori-r8-jun-15",
+      "id": "inuyama-r8-jun-08",
       "session_id": "r8-jun",
       "number_label": "第58号議案",
       "kind": "議案",
-      "title": "令和8年度国民健康保険事業特別会計補正予算（第1号）（議会だより略称）",
-      "result": "可決・賛否が分かれた（6月25日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市介護保険条例の一部改正について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 15
+      "sort_order": 8
     },
     {
-      "id": "gamagori-r8-jun-16",
+      "id": "inuyama-r8-jun-09",
       "session_id": "r8-jun",
       "number_label": "第59号議案",
       "kind": "議案",
-      "title": "令和8年度下水道事業会計補正予算（第1号）（議会だより略称）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "犬山市消防団員等公務災害補償条例の一部改正について",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 16
+      "sort_order": 9
     },
     {
-      "id": "gamagori-r8-jun-17",
+      "id": "inuyama-r8-jun-10",
       "session_id": "r8-jun",
       "number_label": "第60号議案",
       "kind": "議案",
-      "title": "調停の申立て等（議会だより略称）",
-      "result": "可決・全会一致（6月25日、説明から採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "財産の取得について（資機材搬送車（積載車））",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 17
+      "sort_order": 10
     },
     {
-      "id": "gamagori-r8-jun-18",
+      "id": "inuyama-r8-jun-11",
       "session_id": "r8-jun",
       "number_label": "第61号議案",
       "kind": "議案",
-      "title": "令和8年度一般会計補正予算（第3号）（議会だより略称）",
-      "result": "可決・賛否が分かれた（6月25日、説明から採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "title": "和解及び損害賠償の額を定めることについて",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
-      "sort_order": 18
+      "sort_order": 11
     },
     {
-      "id": "gamagori-r8-jun-19",
+      "id": "inuyama-r8-jun-12",
       "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
-      "result": "不採択（経済委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "gamagori-r8-jun-20",
-      "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
-      "result": "不採択（経済委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "gamagori-r8-jun-21",
-      "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
-      "result": "不採択（総務委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "gamagori-r8-jun-22",
-      "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
-      "result": "不採択（総務委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "gamagori-r8-jun-23",
-      "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "地方財政の拡充を求める意見書の提出を求める陳情",
-      "result": "不採択（総務委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "gamagori-r8-jun-24",
-      "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
-      "result": "不採択（文教委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "gamagori-r8-jun-25",
-      "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
-      "result": "不採択（文教委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "gamagori-r8-jun-26",
-      "session_id": "r8-jun",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
-      "result": "不採択（文教委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "gamagori-r8-sep-01",
-      "session_id": "r8-sep",
       "number_label": "第62号議案",
       "kind": "議案",
-      "title": "蒲郡市公の施設の指定管理者の指定の手続等に関する条例の一部改正について",
-      "result": "可決・賛否が分かれた（総務委員会付託、9月18日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "gamagori-r8-sep-02",
-      "session_id": "r8-sep",
-      "number_label": "第63号議案",
-      "kind": "議案",
-      "title": "蒲郡市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "gamagori-r8-sep-03",
-      "session_id": "r8-sep",
-      "number_label": "第64号議案",
-      "kind": "議案",
-      "title": "名鉄西尾・蒲郡線鉄道事業再構築事業基金条例の制定について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "gamagori-r8-sep-04",
-      "session_id": "r8-sep",
-      "number_label": "第65号議案",
-      "kind": "議案",
-      "title": "蒲郡市個人番号の利用に関する条例の一部改正について",
-      "result": "可決・賛否が分かれた（文教委員会付託、9月18日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "gamagori-r8-sep-05",
-      "session_id": "r8-sep",
-      "number_label": "第66号議案",
-      "kind": "議案",
-      "title": "蒲郡市看護師等修学資金貸与条例の一部改正について",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "gamagori-r8-sep-06",
-      "session_id": "r8-sep",
-      "number_label": "第67号議案",
-      "kind": "議案",
-      "title": "物品の購入（塩津地区学校複合施設什器等）（議会だより略称）",
-      "result": "可決・賛否が分かれた（9月18日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "gamagori-r8-sep-07",
-      "session_id": "r8-sep",
-      "number_label": "第68号議案",
-      "kind": "議案",
-      "title": "財産の取得（市立小中学校ネットワーク機器等）（議会だより略称）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "gamagori-r8-sep-08",
-      "session_id": "r8-sep",
-      "number_label": "第69号議案",
-      "kind": "議案",
-      "title": "工事請負契約の締結（新最終処分場埋立地造成工事）（議会だより略称。工事名の前後の文字は抽出で崩れており要目視確認）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "gamagori-r8-sep-09",
-      "session_id": "r8-sep",
-      "number_label": "第70号議案",
-      "kind": "議案",
-      "title": "工事請負契約の締結（大塚地区保育園新築機械設備工事）（議会だより略称）",
-      "result": "可決・全会一致（9月2日即日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "gamagori-r8-sep-10",
-      "session_id": "r8-sep",
-      "number_label": "第71号議案",
-      "kind": "議案",
-      "title": "令和7年度モーターボート競走事業会計未処分利益剰余金の処分（議会だより略称）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "gamagori-r8-sep-11",
-      "session_id": "r8-sep",
-      "number_label": "第72号議案",
-      "kind": "議案",
-      "title": "令和7年度一般会計歳入歳出決算の認定（議会だより略称）",
-      "result": "認定・賛否が分かれた（決算審査特別委員会付託、9月18日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "gamagori-r8-sep-12",
-      "session_id": "r8-sep",
-      "number_label": "第73号議案",
-      "kind": "議案",
-      "title": "令和7年度国民健康保険事業特別会計歳入歳出決算の認定（議会だより略称）",
-      "result": "認定・賛否が分かれた",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "gamagori-r8-sep-13",
-      "session_id": "r8-sep",
-      "number_label": "第74号議案",
+      "id": "inuyama-r8-jun-13",
+      "session_id": "r8-jun",
+      "number_label": "第63号議案",
       "kind": "議案",
-      "title": "令和7年度後期高齢者医療事業特別会計歳入歳出決算の認定（議会だより略称）",
-      "result": "認定・賛否が分かれた",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "gamagori-r8-sep-14",
-      "session_id": "r8-sep",
-      "number_label": "第75号議案",
+      "id": "inuyama-r8-jun-14",
+      "session_id": "r8-jun",
+      "number_label": "第64号議案",
       "kind": "議案",
-      "title": "令和7年度土地区画整理事業特別会計歳入歳出決算の認定（議会だより略称）",
-      "result": "認定・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "gamagori-r8-sep-15",
-      "session_id": "r8-sep",
-      "number_label": "第76号議案",
+      "id": "inuyama-r8-jun-15",
+      "session_id": "r8-jun",
+      "number_label": "第65号議案",
       "kind": "議案",
-      "title": "令和7年度公共用地対策事業特別会計歳入歳出決算の認定（議会だより略称）",
-      "result": "認定・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "gamagori-r8-sep-16",
-      "session_id": "r8-sep",
-      "number_label": "第77号議案",
+      "id": "inuyama-r8-jun-16",
+      "session_id": "r8-jun",
+      "number_label": "第66号議案",
       "kind": "議案",
-      "title": "令和7年度三谷町財産区特別会計歳入歳出決算の認定（議会だより略称）",
-      "result": "認定・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "gamagori-r8-sep-17",
-      "session_id": "r8-sep",
-      "number_label": "第78号議案",
+      "id": "inuyama-r8-jun-17",
+      "session_id": "r8-jun",
+      "number_label": "第67号議案",
       "kind": "議案",
-      "title": "令和7年度西浦町財産区特別会計歳入歳出決算の認定（議会だより略称）",
-      "result": "認定・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "gamagori-r8-sep-18",
-      "session_id": "r8-sep",
-      "number_label": "第79号議案",
+      "id": "inuyama-r8-jun-18",
+      "session_id": "r8-jun",
+      "number_label": "第68号議案",
       "kind": "議案",
-      "title": "令和7年度水道事業会計決算の認定（議会だより略称）",
-      "result": "認定・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "gamagori-r8-sep-19",
-      "session_id": "r8-sep",
-      "number_label": "第80号議案",
+      "id": "inuyama-r8-jun-19",
+      "session_id": "r8-jun",
+      "number_label": "第69号議案",
       "kind": "議案",
-      "title": "令和7年度下水道事業会計決算の認定（議会だより略称）",
-      "result": "認定・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "gamagori-r8-sep-20",
-      "session_id": "r8-sep",
-      "number_label": "第81号議案",
+      "id": "inuyama-r8-jun-20",
+      "session_id": "r8-jun",
+      "number_label": "第70号議案",
       "kind": "議案",
-      "title": "令和7年度病院事業会計決算の認定（議会だより略称）",
-      "result": "認定・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "gamagori-r8-sep-21",
-      "session_id": "r8-sep",
-      "number_label": "第82号議案",
+      "id": "inuyama-r8-jun-21",
+      "session_id": "r8-jun",
+      "number_label": "第71号議案",
       "kind": "議案",
-      "title": "令和7年度モーターボート競走事業会計決算の認定（議会だより略称）",
-      "result": "認定・賛否が分かれた",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "犬山市農業委員会委員の任命について",
+      "result": "同意・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "gamagori-r8-sep-22",
-      "session_id": "r8-sep",
-      "number_label": "第83号議案",
+      "id": "inuyama-r8-jun-22",
+      "session_id": "r8-jun",
+      "number_label": "第72号議案",
       "kind": "議案",
-      "title": "令和8年度一般会計補正予算（第4号）（議会だより略称）",
-      "result": "可決・賛否が分かれた（9月18日採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "令和8年度犬山市一般会計補正予算（第2号）",
+      "result": "可決（賛成13・反対4）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "gamagori-r8-sep-23",
-      "session_id": "r8-sep",
-      "number_label": "第84号議案",
-      "kind": "議案",
-      "title": "令和8年度病院事業会計補正予算（第1号）（議会だより略称）",
-      "result": "可決・全会一致",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "id": "inuyama-r8-jun-23",
+      "session_id": "r8-jun",
+      "number_label": "第72号議案修正案",
+      "kind": "修正案",
+      "title": "令和8年度犬山市一般会計補正予算（第2号）に対する修正動議",
+      "result": "否決（賛成5・反対12）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "gamagori-r8-sep-24",
-      "session_id": "r8-sep",
-      "number_label": "第85号議案",
+      "id": "inuyama-r8-jun-24",
+      "session_id": "r8-jun",
+      "number_label": "第73号議案",
       "kind": "議案",
-      "title": "令和8年度病院事業会計補正予算（第2号）（議会だより略称）",
-      "result": "可決・全会一致（9月18日、説明から採決）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "title": "令和8年度犬山市犬山城費特別会計補正予算（第2号）",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "gamagori-r8-sep-25",
-      "session_id": "r8-sep",
-      "number_label": "意見書案第1号",
-      "kind": "意見書",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
-      "result": "可決・全会一致（意見書の提出先: 内閣総理大臣、内閣官房長官、文部科学大臣、財務大臣、総務大臣）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "id": "inuyama-r8-jun-25",
+      "session_id": "r8-jun",
+      "number_label": "第74号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市介護保険特別会計補正予算（第1号）",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "gamagori-r8-sep-26",
-      "session_id": "r8-sep",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書（提出者 蒲郡市教員組合 執行委員長 大竹伸明 はじめ350名）",
-      "result": "採択（文教委員会）",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "id": "inuyama-r8-jun-26",
+      "session_id": "r8-jun",
+      "number_label": "第75号議案",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（善師野防災広場整備工事）",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "gamagori-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "第86号議案",
+      "id": "inuyama-r8-jun-27",
+      "session_id": "r8-jun",
+      "number_label": "第76号議案",
       "kind": "議案",
-      "title": "蒲郡市職員の給与に関する条例等の一部改正について",
-      "result": "結果は公式サイトで未公表（総務委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市一般会計補正予算（第3号）",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "inuyama-r8-jun-28",
+      "session_id": "r8-jun",
+      "number_label": "第77号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市水道事業会計補正予算（第2号）",
+      "result": "可決・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "inuyama-r8-jun-29",
+      "session_id": "r8-jun",
+      "number_label": "委員会提出議案第1号",
+      "kind": "委員会提出議案",
+      "title": "犬山市の議会の議員及び長の選挙における自動車の使用並びにビラ及びポスターの作成の公営に関する条例の一部改正について",
+      "result": "可決（賛成12・反対5）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "inuyama-r8-jun-30",
+      "session_id": "r8-jun",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦について",
+      "result": "適任・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "inuyama-r8-jun-31",
+      "session_id": "r8-jun",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦について",
+      "result": "適任・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "inuyama-r8-jun-32",
+      "session_id": "r8-jun",
+      "number_label": "諮問第3号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦について",
+      "result": "適任・全会一致（賛成17・反対0）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "inuyama-r8-jun-33",
+      "session_id": "r8-jun",
+      "number_label": "報告第1号",
+      "kind": "報告",
+      "title": "令和7年度犬山市一般会計予算繰越明許費繰越計算書について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "inuyama-r8-jun-34",
+      "session_id": "r8-jun",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "令和7年度犬山市下水道事業会計予算繰越計算書について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "inuyama-r8-jun-35",
+      "session_id": "r8-jun",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度犬山市土地開発公社決算について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "inuyama-r8-jun-36",
+      "session_id": "r8-jun",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和8年度犬山市土地開発公社事業計画、予算等について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
+      "source_is_pdf": true,
+      "sort_order": 36
+    },
+    {
+      "id": "inuyama-r8-jul-01",
+      "session_id": "r8-jul",
+      "number_label": "第78号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市一般会計補正予算（第4号）",
+      "result": "可決（賛成16・反対0、欠席1名）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r0807.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "gamagori-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "第87号議案",
+      "id": "inuyama-r8-aug-01",
+      "session_id": "r8-aug",
+      "number_label": "第79号議案",
       "kind": "議案",
-      "title": "蒲郡市部等設置条例の一部改正について",
-      "result": "結果は公式サイトで未公表（総務委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "犬山市職員の特殊勤務手当に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "inuyama-r8-aug-02",
+      "session_id": "r8-aug",
+      "number_label": "第80号議案",
+      "kind": "議案",
+      "title": "犬山市子どものための教育・保育給付に係る利用者負担に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "gamagori-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "第88号議案",
+      "id": "inuyama-r8-aug-03",
+      "session_id": "r8-aug",
+      "number_label": "第81号議案",
       "kind": "議案",
-      "title": "蒲郡市火災予防条例の一部改正について",
-      "result": "結果は公式サイトで未公表（総務委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "犬山市子ども医療費支給条例等の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "gamagori-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "第89号議案",
+      "id": "inuyama-r8-aug-04",
+      "session_id": "r8-aug",
+      "number_label": "第82号議案",
       "kind": "議案",
-      "title": "蒲郡市景観条例の一部改正について",
-      "result": "結果は公式サイトで未公表（経済委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "犬山市民健康館の設置及び管理に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "gamagori-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "第90号議案",
+      "id": "inuyama-r8-aug-05",
+      "session_id": "r8-aug",
+      "number_label": "第83号議案",
       "kind": "議案",
-      "title": "蒲郡市立保育所の設置及び管理に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "犬山市廃棄物処理場等の設置及び管理に関する条例及び犬山市廃棄物の減量及び適正処理に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "gamagori-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "第91号議案",
+      "id": "inuyama-r8-aug-06",
+      "session_id": "r8-aug",
+      "number_label": "第84号議案",
       "kind": "議案",
-      "title": "蒲郡市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
-      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "犬山市景観条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "gamagori-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "第92号議案",
+      "id": "inuyama-r8-aug-07",
+      "session_id": "r8-aug",
+      "number_label": "第85号議案",
       "kind": "議案",
-      "title": "蒲郡市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "犬山市水道事業給水条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "gamagori-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "第93号議案",
+      "id": "inuyama-r8-aug-08",
+      "session_id": "r8-aug",
+      "number_label": "第86号議案",
       "kind": "議案",
-      "title": "蒲郡市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "財産の取得について（消防ポンプ自動車）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "gamagori-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "第94号議案",
+      "id": "inuyama-r8-aug-09",
+      "session_id": "r8-aug",
+      "number_label": "第87号議案",
       "kind": "議案",
-      "title": "蒲郡市公民館設置及び管理に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "市道路線の認定について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "gamagori-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "第95号議案",
+      "id": "inuyama-r8-aug-10",
+      "session_id": "r8-aug",
+      "number_label": "第88号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第95号議案）",
-      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "犬山市固定資産評価審査委員会委員の選任について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "gamagori-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "第96号議案",
+      "id": "inuyama-r8-aug-11",
+      "session_id": "r8-aug",
+      "number_label": "第89号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第96号議案）",
-      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市一般会計補正予算（第5号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "gamagori-r8-dec-12",
-      "session_id": "r8-dec",
-      "number_label": "第97号議案",
+      "id": "inuyama-r8-aug-12",
+      "session_id": "r8-aug",
+      "number_label": "第90号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第97号議案）",
-      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市一般会計補正予算（第6号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "gamagori-r8-dec-13",
-      "session_id": "r8-dec",
-      "number_label": "第98号議案",
+      "id": "inuyama-r8-aug-13",
+      "session_id": "r8-aug",
+      "number_label": "第91号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第98号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市国民健康保険特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "gamagori-r8-dec-14",
-      "session_id": "r8-dec",
-      "number_label": "第99号議案",
+      "id": "inuyama-r8-aug-14",
+      "session_id": "r8-aug",
+      "number_label": "第92号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第99号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市犬山城費特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "gamagori-r8-dec-15",
-      "session_id": "r8-dec",
-      "number_label": "第100号議案",
+      "id": "inuyama-r8-aug-15",
+      "session_id": "r8-aug",
+      "number_label": "第93号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第100号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市木曽川うかい事業費特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "gamagori-r8-dec-16",
-      "session_id": "r8-dec",
-      "number_label": "第101号議案",
+      "id": "inuyama-r8-aug-16",
+      "session_id": "r8-aug",
+      "number_label": "第94号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第101号議案）",
-      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市介護保険特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "gamagori-r8-dec-17",
-      "session_id": "r8-dec",
-      "number_label": "第102号議案",
+      "id": "inuyama-r8-aug-17",
+      "session_id": "r8-aug",
+      "number_label": "第95号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第102号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "gamagori-r8-dec-18",
-      "session_id": "r8-dec",
-      "number_label": "第103号議案",
+      "id": "inuyama-r8-aug-18",
+      "session_id": "r8-aug",
+      "number_label": "第96号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第103号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市水道事業会計補正予算（第3号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "gamagori-r8-dec-19",
-      "session_id": "r8-dec",
-      "number_label": "第104号議案",
+      "id": "inuyama-r8-aug-19",
+      "session_id": "r8-aug",
+      "number_label": "第97号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第104号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和8年度犬山市下水道事業会計補正予算（第2号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "gamagori-r8-dec-20",
-      "session_id": "r8-dec",
-      "number_label": "第105号議案",
+      "id": "inuyama-r8-aug-20",
+      "session_id": "r8-aug",
+      "number_label": "第98号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第105号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、説明から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和7年度犬山市一般会計及び特別会計の決算の認定について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "gamagori-r8-dec-21",
-      "session_id": "r8-dec",
-      "number_label": "第106号議案",
+      "id": "inuyama-r8-aug-21",
+      "session_id": "r8-aug",
+      "number_label": "第99号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（第106号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、説明から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和7年度犬山市水道事業会計の決算の認定について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "gamagori-r8-dec-22",
-      "session_id": "r8-dec",
-      "number_label": "議員提出第2号議案",
+      "id": "inuyama-r8-aug-22",
+      "session_id": "r8-aug",
+      "number_label": "第100号議案",
       "kind": "議案",
-      "title": "件名は公式資料で未確認（議員提出第2号議案）",
-      "result": "結果は公式サイトで未公表（12月14日、説明から採決実施）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "title": "令和7年度犬山市下水道事業会計未処分利益剰余金の処分及び決算の認定について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "gamagori-r8-dec-23",
-      "session_id": "r8-dec",
-      "number_label": "陳情（番号は公式資料で未確認）",
-      "kind": "陳情",
-      "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書",
-      "result": "結果は公式サイトで未公表（文教委員会で審査、12月9日）",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
-      "source_is_pdf": false,
+      "id": "inuyama-r8-aug-23",
+      "session_id": "r8-aug",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度犬山市一般会計予算継続費精算報告書について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
       "sort_order": 23
+    },
+    {
+      "id": "inuyama-r8-aug-24",
+      "session_id": "r8-aug",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度犬山まちづくり株式会社決算等について",
+      "result": "報告（議決なし）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "inuyama-r8-oct-01",
+      "session_id": "r8-oct",
+      "number_label": "第101号議案",
+      "kind": "議案",
+      "title": "犬山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "inuyama-r8-oct-02",
+      "session_id": "r8-oct",
+      "number_label": "第102号議案",
+      "kind": "議案",
+      "title": "犬山市財政状況の公表に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "inuyama-r8-oct-03",
+      "session_id": "r8-oct",
+      "number_label": "第103号議案",
+      "kind": "議案",
+      "title": "犬山市相馬育英事業基金の設置及び管理に関する条例及び犬山市岡部育英事業基金の設置及び管理に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "inuyama-r8-oct-04",
+      "session_id": "r8-oct",
+      "number_label": "第104号議案",
+      "kind": "議案",
+      "title": "犬山市水道事業の設置等に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "inuyama-r8-oct-05",
+      "session_id": "r8-oct",
+      "number_label": "第105号議案",
+      "kind": "議案",
+      "title": "犬山市下水道事業の設置等に関する条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "inuyama-r8-oct-06",
+      "session_id": "r8-oct",
+      "number_label": "第106号議案",
+      "kind": "議案",
+      "title": "犬山市下水道条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "inuyama-r8-oct-07",
+      "session_id": "r8-oct",
+      "number_label": "第107号議案",
+      "kind": "議案",
+      "title": "犬山市火災予防条例の一部改正について",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "inuyama-r8-oct-08",
+      "session_id": "r8-oct",
+      "number_label": "第108号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市一般会計補正予算（第7号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "inuyama-r8-oct-09",
+      "session_id": "r8-oct",
+      "number_label": "第109号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市国民健康保険特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "inuyama-r8-oct-10",
+      "session_id": "r8-oct",
+      "number_label": "第110号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市犬山城費特別会計補正予算（第4号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "inuyama-r8-oct-11",
+      "session_id": "r8-oct",
+      "number_label": "第111号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市木曽川うかい事業費特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "inuyama-r8-oct-12",
+      "session_id": "r8-oct",
+      "number_label": "第112号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市介護保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "inuyama-r8-oct-13",
+      "session_id": "r8-oct",
+      "number_label": "第113号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市水道事業会計補正予算（第4号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "inuyama-r8-oct-14",
+      "session_id": "r8-oct",
+      "number_label": "第114号議案",
+      "kind": "議案",
+      "title": "令和8年度犬山市下水道事業会計補正予算（第3号）",
+      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "gamagori-r8-may-01",
+      "bill_id": "inuyama-r8-jun-01",
       "level": "normal",
-      "summary": "「専決処分の承認（市税条例の一部改正）」（第41号議案）は、原案承認・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「専決処分の承認（市税条例の一部改正）」（第41号議案）は、原案承認・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf"
+      "summary": "「犬山市犯罪被害者等支援条例の制定について」（第51号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市犯罪被害者等支援条例の制定について」（第51号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-may-02",
+      "bill_id": "inuyama-r8-jun-02",
       "level": "normal",
-      "summary": "「令和8年度一般会計補正予算（第1号）」（第42号議案）は、原案可決・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度一般会計補正予算（第1号）」（第42号議案）は、原案可決・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf"
+      "summary": "「犬山市行政手続条例の一部改正について」（第52号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市行政手続条例の一部改正について」（第52号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-may-03",
+      "bill_id": "inuyama-r8-jun-03",
       "level": "normal",
-      "summary": "「監査委員の選任」（第43号議案）は、原案同意・全会一致（5月12日採決）。大須賀林議員の辞任に伴い鈴木将浩議員を選任となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「監査委員の選任」（第43号議案）は、原案同意・全会一致（5月12日採決）。大須賀林議員の辞任に伴い鈴木将浩議員を選任となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf"
+      "summary": "「犬山市附属機関設置条例の一部改正について」（第53号議案）は、可決（賛成14・反対3）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市附属機関設置条例の一部改正について」（第53号議案）は、可決（賛成14・反対3）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-01",
+      "bill_id": "inuyama-r8-jun-04",
       "level": "normal",
-      "summary": "「西浦町財産区管理会条例の制定について」（第44号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「西浦町財産区管理会条例の制定について」（第44号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市手数料条例の一部改正について」（第54号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市手数料条例の一部改正について」（第54号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-02",
+      "bill_id": "inuyama-r8-jun-05",
       "level": "normal",
-      "summary": "「蒲郡市市税条例の一部改正について」（第45号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市市税条例の一部改正について」（第45号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第55号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第55号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-03",
+      "bill_id": "inuyama-r8-jun-06",
       "level": "normal",
-      "summary": "「蒲郡市消防団員等公務災害補償条例の一部改正について」（第46号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市消防団員等公務災害補償条例の一部改正について」（第46号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（第56号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（第56号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-04",
+      "bill_id": "inuyama-r8-jun-07",
       "level": "normal",
-      "summary": "「東三河都市計画春日浦地区計画の区域内における建築物の制限に関する条例の一部改正について」（第47号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「東三河都市計画春日浦地区計画の区域内における建築物の制限に関する条例の一部改正について」（第47号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第57号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第57号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-05",
+      "bill_id": "inuyama-r8-jun-08",
       "level": "normal",
-      "summary": "「東三河都市計画ラグーナ蒲郡地区計画の区域内における建築物の制限に関する条例の一部改正について」（第48号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「東三河都市計画ラグーナ蒲郡地区計画の区域内における建築物の制限に関する条例の一部改正について」（第48号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市介護保険条例の一部改正について」（第58号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市介護保険条例の一部改正について」（第58号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-06",
+      "bill_id": "inuyama-r8-jun-09",
       "level": "normal",
-      "summary": "「蒲郡市公共駐車場条例及び蒲郡市定住促進駐車場の設置及び管理に関する条例の一部改正について」（第49号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市公共駐車場条例及び蒲郡市定住促進駐車場の設置及び管理に関する条例の一部改正について」（第49号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市消防団員等公務災害補償条例の一部改正について」（第59号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市消防団員等公務災害補償条例の一部改正について」（第59号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-07",
+      "bill_id": "inuyama-r8-jun-10",
       "level": "normal",
-      "summary": "「蒲郡市下水道事業の設置等に関する条例の一部改正について」（第50号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市下水道事業の設置等に関する条例の一部改正について」（第50号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「財産の取得について（資機材搬送車（積載車））」（第60号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「財産の取得について（資機材搬送車（積載車））」（第60号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-08",
+      "bill_id": "inuyama-r8-jun-11",
       "level": "normal",
-      "summary": "「蒲郡市国民健康保険税条例の一部改正について」（第51号議案）は、可決・賛否が分かれた（文教委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市国民健康保険税条例の一部改正について」（第51号議案）は、可決・賛否が分かれた（文教委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「和解及び損害賠償の額を定めることについて」（第61号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「和解及び損害賠償の額を定めることについて」（第61号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-09",
+      "bill_id": "inuyama-r8-jun-12",
       "level": "normal",
-      "summary": "「蒲郡市視聴覚ライブラリー設置条例等の一部改正について」（第52号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市視聴覚ライブラリー設置条例等の一部改正について」（第52号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第62号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第62号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-10",
+      "bill_id": "inuyama-r8-jun-13",
       "level": "normal",
-      "summary": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第53号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第53号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第63号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第63号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-11",
+      "bill_id": "inuyama-r8-jun-14",
       "level": "normal",
-      "summary": "「農業委員会委員の任命（議会だより略称）」（第54号議案）は、同意・全会一致（6月12日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「農業委員会委員の任命（議会だより略称）」（第54号議案）は、同意・全会一致（6月12日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第64号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第64号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-12",
+      "bill_id": "inuyama-r8-jun-15",
       "level": "normal",
-      "summary": "「物品の購入（高規格救急自動車）（議会だより略称）」（第55号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「物品の購入（高規格救急自動車）（議会だより略称）」（第55号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第65号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第65号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-13",
+      "bill_id": "inuyama-r8-jun-16",
       "level": "normal",
-      "summary": "「工事請負契約の締結（大塚地区保育園新築工事）（議会だより略称）」（第56号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「工事請負契約の締結（大塚地区保育園新築工事）（議会だより略称）」（第56号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第66号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第66号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-14",
+      "bill_id": "inuyama-r8-jun-17",
       "level": "normal",
-      "summary": "「令和8年度一般会計補正予算（第2号）（議会だより略称）」（第57号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度一般会計補正予算（第2号）（議会だより略称）」（第57号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第67号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第67号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-15",
+      "bill_id": "inuyama-r8-jun-18",
       "level": "normal",
-      "summary": "「令和8年度国民健康保険事業特別会計補正予算（第1号）（議会だより略称）」（第58号議案）は、可決・賛否が分かれた（6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度国民健康保険事業特別会計補正予算（第1号）（議会だより略称）」（第58号議案）は、可決・賛否が分かれた（6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第68号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第68号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-16",
+      "bill_id": "inuyama-r8-jun-19",
       "level": "normal",
-      "summary": "「令和8年度下水道事業会計補正予算（第1号）（議会だより略称）」（第59号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度下水道事業会計補正予算（第1号）（議会だより略称）」（第59号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第69号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第69号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-17",
+      "bill_id": "inuyama-r8-jun-20",
       "level": "normal",
-      "summary": "「調停の申立て等（議会だより略称）」（第60号議案）は、可決・全会一致（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「調停の申立て等（議会だより略称）」（第60号議案）は、可決・全会一致（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第70号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第70号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-18",
+      "bill_id": "inuyama-r8-jun-21",
       "level": "normal",
-      "summary": "「令和8年度一般会計補正予算（第3号）（議会だより略称）」（第61号議案）は、可決・賛否が分かれた（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度一般会計補正予算（第3号）（議会だより略称）」（第61号議案）は、可決・賛否が分かれた（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市農業委員会委員の任命について」（第71号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市農業委員会委員の任命について」（第71号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-19",
+      "bill_id": "inuyama-r8-jun-22",
       "level": "normal",
-      "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「令和8年度犬山市一般会計補正予算（第2号）」（第72号議案）は、可決（賛成13・反対4）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市一般会計補正予算（第2号）」（第72号議案）は、可決（賛成13・反対4）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-20",
+      "bill_id": "inuyama-r8-jun-23",
       "level": "normal",
-      "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「令和8年度犬山市一般会計補正予算（第2号）に対する修正動議」（第72号議案修正案）は、否決（賛成5・反対12）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市一般会計補正予算（第2号）に対する修正動議」（第72号議案修正案）は、否決（賛成5・反対12）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-21",
+      "bill_id": "inuyama-r8-jun-24",
       "level": "normal",
-      "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「令和8年度犬山市犬山城費特別会計補正予算（第2号）」（第73号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市犬山城費特別会計補正予算（第2号）」（第73号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-22",
+      "bill_id": "inuyama-r8-jun-25",
       "level": "normal",
-      "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「令和8年度犬山市介護保険特別会計補正予算（第1号）」（第74号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市介護保険特別会計補正予算（第1号）」（第74号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-23",
+      "bill_id": "inuyama-r8-jun-26",
       "level": "normal",
-      "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「工事請負契約の締結について（善師野防災広場整備工事）」（第75号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「工事請負契約の締結について（善師野防災広場整備工事）」（第75号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-24",
+      "bill_id": "inuyama-r8-jun-27",
       "level": "normal",
-      "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「令和8年度犬山市一般会計補正予算（第3号）」（第76号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市一般会計補正予算（第3号）」（第76号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-25",
+      "bill_id": "inuyama-r8-jun-28",
       "level": "normal",
-      "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「令和8年度犬山市水道事業会計補正予算（第2号）」（第77号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市水道事業会計補正予算（第2号）」（第77号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-jun-26",
+      "bill_id": "inuyama-r8-jun-29",
       "level": "normal",
-      "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+      "summary": "「犬山市の議会の議員及び長の選挙における自動車の使用並びにビラ及びポスターの作成の公営に関する条例の一部改正について」（委員会提出議案第1号）は、可決（賛成12・反対5）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「犬山市の議会の議員及び長の選挙における自動車の使用並びにビラ及びポスターの作成の公営に関する条例の一部改正について」（委員会提出議案第1号）は、可決（賛成12・反対5）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-01",
+      "bill_id": "inuyama-r8-jun-30",
       "level": "normal",
-      "summary": "「蒲郡市公の施設の指定管理者の指定の手続等に関する条例の一部改正について」（第62号議案）は、可決・賛否が分かれた（総務委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市公の施設の指定管理者の指定の手続等に関する条例の一部改正について」（第62号議案）は、可決・賛否が分かれた（総務委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「人権擁護委員の推薦について」（諮問第1号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（諮問第1号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-02",
+      "bill_id": "inuyama-r8-jun-31",
       "level": "normal",
-      "summary": "「蒲郡市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第63号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第63号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「人権擁護委員の推薦について」（諮問第2号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（諮問第2号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-03",
+      "bill_id": "inuyama-r8-jun-32",
       "level": "normal",
-      "summary": "「名鉄西尾・蒲郡線鉄道事業再構築事業基金条例の制定について」（第64号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「名鉄西尾・蒲郡線鉄道事業再構築事業基金条例の制定について」（第64号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「人権擁護委員の推薦について」（諮問第3号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（諮問第3号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-04",
+      "bill_id": "inuyama-r8-jun-33",
       "level": "normal",
-      "summary": "「蒲郡市個人番号の利用に関する条例の一部改正について」（第65号議案）は、可決・賛否が分かれた（文教委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市個人番号の利用に関する条例の一部改正について」（第65号議案）は、可決・賛否が分かれた（文教委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和7年度犬山市一般会計予算繰越明許費繰越計算書について」（報告第1号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和7年度犬山市一般会計予算繰越明許費繰越計算書について」（報告第1号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-05",
+      "bill_id": "inuyama-r8-jun-34",
       "level": "normal",
-      "summary": "「蒲郡市看護師等修学資金貸与条例の一部改正について」（第66号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「蒲郡市看護師等修学資金貸与条例の一部改正について」（第66号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和7年度犬山市下水道事業会計予算繰越計算書について」（報告第2号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和7年度犬山市下水道事業会計予算繰越計算書について」（報告第2号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-06",
+      "bill_id": "inuyama-r8-jun-35",
       "level": "normal",
-      "summary": "「物品の購入（塩津地区学校複合施設什器等）（議会だより略称）」（第67号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「物品の購入（塩津地区学校複合施設什器等）（議会だより略称）」（第67号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和7年度犬山市土地開発公社決算について」（報告第3号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和7年度犬山市土地開発公社決算について」（報告第3号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-07",
+      "bill_id": "inuyama-r8-jun-36",
       "level": "normal",
-      "summary": "「財産の取得（市立小中学校ネットワーク機器等）（議会だより略称）」（第68号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「財産の取得（市立小中学校ネットワーク機器等）（議会だより略称）」（第68号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市土地開発公社事業計画、予算等について」（報告第4号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市土地開発公社事業計画、予算等について」（報告第4号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-08",
+      "bill_id": "inuyama-r8-jul-01",
       "level": "normal",
-      "summary": "「工事請負契約の締結（新最終処分場埋立地造成工事）（議会だより略称。工事名の前後の文字は抽出で崩れており要目視確認）」（第69号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「工事請負契約の締結（新最終処分場埋立地造成工事）（議会だより略称。工事名の前後の文字は抽出で崩れており要目視確認）」（第69号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市一般会計補正予算（第4号）」（第78号議案）は、可決（賛成16・反対0、欠席1名）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和8年度犬山市一般会計補正予算（第4号）」（第78号議案）は、可決（賛成16・反対0、欠席1名）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r0807.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-09",
+      "bill_id": "inuyama-r8-aug-01",
       "level": "normal",
-      "summary": "「工事請負契約の締結（大塚地区保育園新築機械設備工事）（議会だより略称）」（第70号議案）は、可決・全会一致（9月2日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「工事請負契約の締結（大塚地区保育園新築機械設備工事）（議会だより略称）」（第70号議案）は、可決・全会一致（9月2日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市職員の特殊勤務手当に関する条例の一部改正について」（第79号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市職員の特殊勤務手当に関する条例の一部改正について」（第79号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-10",
+      "bill_id": "inuyama-r8-aug-02",
       "level": "normal",
-      "summary": "「令和7年度モーターボート競走事業会計未処分利益剰余金の処分（議会だより略称）」（第71号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度モーターボート競走事業会計未処分利益剰余金の処分（議会だより略称）」（第71号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市子どものための教育・保育給付に係る利用者負担に関する条例の一部改正について」（第80号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市子どものための教育・保育給付に係る利用者負担に関する条例の一部改正について」（第80号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-11",
+      "bill_id": "inuyama-r8-aug-03",
       "level": "normal",
-      "summary": "「令和7年度一般会計歳入歳出決算の認定（議会だより略称）」（第72号議案）は、認定・賛否が分かれた（決算審査特別委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度一般会計歳入歳出決算の認定（議会だより略称）」（第72号議案）は、認定・賛否が分かれた（決算審査特別委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市子ども医療費支給条例等の一部改正について」（第81号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市子ども医療費支給条例等の一部改正について」（第81号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-12",
+      "bill_id": "inuyama-r8-aug-04",
       "level": "normal",
-      "summary": "「令和7年度国民健康保険事業特別会計歳入歳出決算の認定（議会だより略称）」（第73号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度国民健康保険事業特別会計歳入歳出決算の認定（議会だより略称）」（第73号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市民健康館の設置及び管理に関する条例の一部改正について」（第82号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市民健康館の設置及び管理に関する条例の一部改正について」（第82号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-13",
+      "bill_id": "inuyama-r8-aug-05",
       "level": "normal",
-      "summary": "「令和7年度後期高齢者医療事業特別会計歳入歳出決算の認定（議会だより略称）」（第74号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度後期高齢者医療事業特別会計歳入歳出決算の認定（議会だより略称）」（第74号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市廃棄物処理場等の設置及び管理に関する条例及び犬山市廃棄物の減量及び適正処理に関する条例の一部改正について」（第83号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市廃棄物処理場等の設置及び管理に関する条例及び犬山市廃棄物の減量及び適正処理に関する条例の一部改正について」（第83号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-14",
+      "bill_id": "inuyama-r8-aug-06",
       "level": "normal",
-      "summary": "「令和7年度土地区画整理事業特別会計歳入歳出決算の認定（議会だより略称）」（第75号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度土地区画整理事業特別会計歳入歳出決算の認定（議会だより略称）」（第75号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市景観条例の一部改正について」（第84号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市景観条例の一部改正について」（第84号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-15",
+      "bill_id": "inuyama-r8-aug-07",
       "level": "normal",
-      "summary": "「令和7年度公共用地対策事業特別会計歳入歳出決算の認定（議会だより略称）」（第76号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度公共用地対策事業特別会計歳入歳出決算の認定（議会だより略称）」（第76号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市水道事業給水条例の一部改正について」（第85号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市水道事業給水条例の一部改正について」（第85号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-16",
+      "bill_id": "inuyama-r8-aug-08",
       "level": "normal",
-      "summary": "「令和7年度三谷町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第77号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度三谷町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第77号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「財産の取得について（消防ポンプ自動車）」（第86号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「財産の取得について（消防ポンプ自動車）」（第86号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-17",
+      "bill_id": "inuyama-r8-aug-09",
       "level": "normal",
-      "summary": "「令和7年度西浦町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第78号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度西浦町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第78号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「市道路線の認定について」（第87号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「市道路線の認定について」（第87号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-18",
+      "bill_id": "inuyama-r8-aug-10",
       "level": "normal",
-      "summary": "「令和7年度水道事業会計決算の認定（議会だより略称）」（第79号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度水道事業会計決算の認定（議会だより略称）」（第79号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「犬山市固定資産評価審査委員会委員の選任について」（第88号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市固定資産評価審査委員会委員の選任について」（第88号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-19",
+      "bill_id": "inuyama-r8-aug-11",
       "level": "normal",
-      "summary": "「令和7年度下水道事業会計決算の認定（議会だより略称）」（第80号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度下水道事業会計決算の認定（議会だより略称）」（第80号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市一般会計補正予算（第5号）」（第89号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市一般会計補正予算（第5号）」（第89号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-20",
+      "bill_id": "inuyama-r8-aug-12",
       "level": "normal",
-      "summary": "「令和7年度病院事業会計決算の認定（議会だより略称）」（第81号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度病院事業会計決算の認定（議会だより略称）」（第81号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市一般会計補正予算（第6号）」（第90号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市一般会計補正予算（第6号）」（第90号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-21",
+      "bill_id": "inuyama-r8-aug-13",
       "level": "normal",
-      "summary": "「令和7年度モーターボート競走事業会計決算の認定（議会だより略称）」（第82号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和7年度モーターボート競走事業会計決算の認定（議会だより略称）」（第82号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市国民健康保険特別会計補正予算（第1号）」（第91号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市国民健康保険特別会計補正予算（第1号）」（第91号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-22",
+      "bill_id": "inuyama-r8-aug-14",
       "level": "normal",
-      "summary": "「令和8年度一般会計補正予算（第4号）（議会だより略称）」（第83号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度一般会計補正予算（第4号）（議会だより略称）」（第83号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市犬山城費特別会計補正予算（第3号）」（第92号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市犬山城費特別会計補正予算（第3号）」（第92号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-23",
+      "bill_id": "inuyama-r8-aug-15",
       "level": "normal",
-      "summary": "「令和8年度病院事業会計補正予算（第1号）（議会だより略称）」（第84号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度病院事業会計補正予算（第1号）（議会だより略称）」（第84号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第2号）」（第93号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第2号）」（第93号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-24",
+      "bill_id": "inuyama-r8-aug-16",
       "level": "normal",
-      "summary": "「令和8年度病院事業会計補正予算（第2号）（議会だより略称）」（第85号議案）は、可決・全会一致（9月18日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「令和8年度病院事業会計補正予算（第2号）（議会だより略称）」（第85号議案）は、可決・全会一致（9月18日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市介護保険特別会計補正予算（第2号）」（第94号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市介護保険特別会計補正予算（第2号）」（第94号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-25",
+      "bill_id": "inuyama-r8-aug-17",
       "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、可決・全会一致（意見書の提出先: 内閣総理大臣、内閣官房長官、文部科学大臣、財務大臣、総務大臣）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、可決・全会一致（意見書の提出先: 内閣総理大臣、内閣官房長官、文部科学大臣、財務大臣、総務大臣）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市後期高齢者医療特別会計補正予算（第1号）」（第95号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市後期高齢者医療特別会計補正予算（第1号）」（第95号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-sep-26",
+      "bill_id": "inuyama-r8-aug-18",
       "level": "normal",
-      "summary": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書（提出者 蒲郡市教員組合 執行委員長 大竹伸明 はじめ350名）」（陳情（番号は公式資料で未確認））は、採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "body": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書（提出者 蒲郡市教員組合 執行委員長 大竹伸明 はじめ350名）」（陳情（番号は公式資料で未確認））は、採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
-      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+      "summary": "「令和8年度犬山市水道事業会計補正予算（第3号）」（第96号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市水道事業会計補正予算（第3号）」（第96号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-01",
+      "bill_id": "inuyama-r8-aug-19",
       "level": "normal",
-      "summary": "「蒲郡市職員の給与に関する条例等の一部改正について」（第86号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市職員の給与に関する条例等の一部改正について」（第86号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市下水道事業会計補正予算（第2号）」（第97号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市下水道事業会計補正予算（第2号）」（第97号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-02",
+      "bill_id": "inuyama-r8-aug-20",
       "level": "normal",
-      "summary": "「蒲郡市部等設置条例の一部改正について」（第87号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市部等設置条例の一部改正について」（第87号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和7年度犬山市一般会計及び特別会計の決算の認定について」（第98号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和7年度犬山市一般会計及び特別会計の決算の認定について」（第98号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-03",
+      "bill_id": "inuyama-r8-aug-21",
       "level": "normal",
-      "summary": "「蒲郡市火災予防条例の一部改正について」（第88号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市火災予防条例の一部改正について」（第88号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和7年度犬山市水道事業会計の決算の認定について」（第99号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和7年度犬山市水道事業会計の決算の認定について」（第99号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-04",
+      "bill_id": "inuyama-r8-aug-22",
       "level": "normal",
-      "summary": "「蒲郡市景観条例の一部改正について」（第89号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市景観条例の一部改正について」（第89号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和7年度犬山市下水道事業会計未処分利益剰余金の処分及び決算の認定について」（第100号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和7年度犬山市下水道事業会計未処分利益剰余金の処分及び決算の認定について」（第100号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-05",
+      "bill_id": "inuyama-r8-aug-23",
       "level": "normal",
-      "summary": "「蒲郡市立保育所の設置及び管理に関する条例の一部改正について」（第90号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市立保育所の設置及び管理に関する条例の一部改正について」（第90号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和7年度犬山市一般会計予算継続費精算報告書について」（報告第5号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和7年度犬山市一般会計予算継続費精算報告書について」（報告第5号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-06",
+      "bill_id": "inuyama-r8-aug-24",
       "level": "normal",
-      "summary": "「蒲郡市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（第91号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（第91号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和7年度犬山まちづくり株式会社決算等について」（報告第6号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "body": "「令和7年度犬山まちづくり株式会社決算等について」（報告第6号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-07",
+      "bill_id": "inuyama-r8-oct-01",
       "level": "normal",
-      "summary": "「蒲郡市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第92号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第92号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「犬山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第101号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第101号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-08",
+      "bill_id": "inuyama-r8-oct-02",
       "level": "normal",
-      "summary": "「蒲郡市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第93号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第93号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「犬山市財政状況の公表に関する条例の一部改正について」（第102号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市財政状況の公表に関する条例の一部改正について」（第102号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-09",
+      "bill_id": "inuyama-r8-oct-03",
       "level": "normal",
-      "summary": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第94号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第94号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「犬山市相馬育英事業基金の設置及び管理に関する条例及び犬山市岡部育英事業基金の設置及び管理に関する条例の一部改正について」（第103号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市相馬育英事業基金の設置及び管理に関する条例及び犬山市岡部育英事業基金の設置及び管理に関する条例の一部改正について」（第103号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-10",
+      "bill_id": "inuyama-r8-oct-04",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第95号議案）」（第95号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第95号議案）」（第95号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「犬山市水道事業の設置等に関する条例の一部改正について」（第104号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市水道事業の設置等に関する条例の一部改正について」（第104号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-11",
+      "bill_id": "inuyama-r8-oct-05",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第96号議案）」（第96号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第96号議案）」（第96号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「犬山市下水道事業の設置等に関する条例の一部改正について」（第105号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市下水道事業の設置等に関する条例の一部改正について」（第105号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-12",
+      "bill_id": "inuyama-r8-oct-06",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第97号議案）」（第97号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第97号議案）」（第97号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「犬山市下水道条例の一部改正について」（第106号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市下水道条例の一部改正について」（第106号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-13",
+      "bill_id": "inuyama-r8-oct-07",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第98号議案）」（第98号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第98号議案）」（第98号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「犬山市火災予防条例の一部改正について」（第107号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「犬山市火災予防条例の一部改正について」（第107号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-14",
+      "bill_id": "inuyama-r8-oct-08",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第99号議案）」（第99号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第99号議案）」（第99号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市一般会計補正予算（第7号）」（第108号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市一般会計補正予算（第7号）」（第108号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-15",
+      "bill_id": "inuyama-r8-oct-09",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第100号議案）」（第100号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第100号議案）」（第100号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市国民健康保険特別会計補正予算（第2号）」（第109号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市国民健康保険特別会計補正予算（第2号）」（第109号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-16",
+      "bill_id": "inuyama-r8-oct-10",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第101号議案）」（第101号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第101号議案）」（第101号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市犬山城費特別会計補正予算（第4号）」（第110号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市犬山城費特別会計補正予算（第4号）」（第110号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-17",
+      "bill_id": "inuyama-r8-oct-11",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第102号議案）」（第102号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第102号議案）」（第102号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第3号）」（第111号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第3号）」（第111号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-18",
+      "bill_id": "inuyama-r8-oct-12",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第103号議案）」（第103号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第103号議案）」（第103号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市介護保険特別会計補正予算（第3号）」（第112号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市介護保険特別会計補正予算（第3号）」（第112号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-19",
+      "bill_id": "inuyama-r8-oct-13",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第104号議案）」（第104号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第104号議案）」（第104号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市水道事業会計補正予算（第4号）」（第113号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市水道事業会計補正予算（第4号）」（第113号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     },
     {
-      "bill_id": "gamagori-r8-dec-20",
+      "bill_id": "inuyama-r8-oct-14",
       "level": "normal",
-      "summary": "「件名は公式資料で未確認（第105号議案）」（第105号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第105号議案）」（第105号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
-    },
-    {
-      "bill_id": "gamagori-r8-dec-21",
-      "level": "normal",
-      "summary": "「件名は公式資料で未確認（第106号議案）」（第106号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（第106号議案）」（第106号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
-    },
-    {
-      "bill_id": "gamagori-r8-dec-22",
-      "level": "normal",
-      "summary": "「件名は公式資料で未確認（議員提出第2号議案）」（議員提出第2号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「件名は公式資料で未確認（議員提出第2号議案）」（議員提出第2号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
-    },
-    {
-      "bill_id": "gamagori-r8-dec-23",
-      "level": "normal",
-      "summary": "「介護・福祉・医療など社会保障の施策拡充についての陳情書」（陳情（番号は公式資料で未確認））の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "body": "「介護・福祉・医療など社会保障の施策拡充についての陳情書」（陳情（番号は公式資料で未確認））の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+      "summary": "「令和8年度犬山市下水道事業会計補正予算（第3号）」（第114号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "body": "「令和8年度犬山市下水道事業会計補正予算（第3号）」（第114号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-jun",
-      "member_name": "尾崎広道",
-      "faction": "蒲郡自由クラブ",
+      "member_name": "小川隆広",
+      "faction": "日本共産党犬山市議団",
       "topics": [
-        "西浦中学校解体について",
-        "震災後の液状化等による道路、下水道などの損壊後について",
-        "市営墓地について"
+        "身寄りのない高齢者支援について",
+        "リニア中央新幹線（西尾工区）の犬山の自然への影響について",
+        "特定外来生物オオキンケイギクの効果的な駆除について",
+        "鉄道と道路の交差の在り方について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-jun",
-      "member_name": "千賀充能",
-      "faction": "自由民主党・無所属の会",
+      "member_name": "諏訪毅",
+      "faction": "公明クラブ",
       "topics": [
-        "アジア・アジアパラ競技大会を契機とした蒲郡市の取組について",
-        "公共の場における植物管理とイネーブリングの視点について",
-        "林野火災対策について"
+        "RSウイルス感染症について",
+        "若年性認知症について",
+        "障がい児の「18歳の壁」について",
+        "多文化共生について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-jun",
-      "member_name": "牧野泰広",
-      "faction": "蒲郡自由クラブ",
+      "member_name": "増田修治",
+      "faction": "創犬会",
       "topics": [
-        "下水道事業について",
-        "持続可能な保育園運営について"
+        "市道整備と安全について",
+        "防犯・防災について",
+        "脱炭素について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-jun",
-      "member_name": "鈴木貴晶",
-      "faction": "蒲郡自由クラブ",
+      "member_name": "島田亜紀",
+      "faction": "公明クラブ",
       "topics": [
-        "愛知工科大学の学生募集停止への対応について",
-        "市民にも職員にもやさしい行政手続について",
-        "婚活支援の新たな整備について"
+        "災害級の暑さから子どもの命を守る熱中症対策について",
+        "事前防災の推進について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-jun",
-      "member_name": "松本昌成",
-      "faction": "公明党",
+      "member_name": "玉置幸哉",
+      "faction": "創犬会",
       "topics": [
-        "熱中症対策の強化について",
-        "ブックスタートとセカンドブックの推進について",
-        "ひきこもり支援について"
+        "公共施設トイレ洋式化整備計画について",
+        "中学校部活動吹奏楽について",
+        "尾張北部聖苑の今後について",
+        "市内事業所の人材確保の支援について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-jun",
-      "member_name": "青山義明",
-      "faction": "自由民主党・無所属の会",
+      "member_name": "光清毅",
+      "faction": "創犬会",
       "topics": [
-        "自主防災会について",
-        "西部小学校廃校跡地の利活用と地域コミュニティの承継について",
-        "街路樹の適切な維持管理と安全対策について"
+        "電子投票の導入について",
+        "子ども未来園施設整備の推進について",
+        "定住促進支援策の充実について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-jun",
-      "member_name": "日恵野佳代",
-      "faction": "無会派・日本共産党",
+      "member_name": "鈴木伸太郎",
+      "faction": "清風会",
       "topics": [
-        "石油化学原料（ナフサ）の不足に伴う、市民生活や、医療・介護現場及び地域経済への影響と緊急対策について"
+        "新たな居住、産業集積ゾーンとしての楽田を考える",
+        "通学路の安全確保を考える",
+        "多文化共生を考える",
+        "「行かなくてもいい市役所」を考える"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-jun",
-      "member_name": "竹内滋泰",
-      "faction": "蒲郡市政クラブ",
+      "member_name": "畑竜介",
+      "faction": "創犬会",
       "topics": [
-        "地域強靭化計画の進捗と実効性確保に向けた取組について"
+        "犬山城について",
+        "犬山口駅周辺のまちづくりについて",
+        "犬山南小学校に設置されている胸像について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-jun",
-      "member_name": "鈴木基夫",
-      "faction": "蒲郡自由クラブ",
+      "member_name": "小川清美",
+      "faction": "創犬会",
       "topics": [
-        "「再生医療の進歩」と「地域イネーブリング」が結びつくことで、蒲郡市が“長く・元気で・幸せに生きられるまち”へ進化する未来像について"
+        "小中学校における教育・教材について",
+        "通学路等における街路樹点検について",
+        "都市美化センターについて"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-jun",
-      "member_name": "伊藤享佑",
-      "faction": "蒲郡市政クラブ",
+      "member_name": "沼靖子",
+      "faction": "清風会",
       "topics": [
-        "障害児通所支援と相談支援体制の強化について",
-        "東港地区まちづくりビジョンについて"
+        "子ども食堂について",
+        "子どもの権利条例の制定にあたって",
+        "都市計画道路蝉屋長塚線整備事業について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-jun",
-      "member_name": "中野香余",
-      "faction": "自由民主党・無所属の会",
+      "member_name": "丸山幸治",
+      "faction": null,
       "topics": [
-        "蒲郡市の教育政策と地域政策の連携について"
+        "にじいろ保育園羽黒の出入口の安全について",
+        "自転車の交通反則通告制度（青切符）について",
+        "都市計画道路蝉屋長塚線の信号不設置について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-jun",
-      "member_name": "新実祥悟",
-      "faction": "蒲郡市政クラブ",
+      "member_name": "岡覚",
+      "faction": "日本共産党犬山市議団",
       "topics": [
-        "水道事業の広域化について",
-        "（仮）浅井新田鬼越1号線新設事業の進捗について",
-        "二項道路の解消について"
+        "「犬山の教育」の進展について",
+        "株式会社への指定管理や委託による地方自治や地域経済への影響について",
+        "土地開発公社の在り方について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 12
     },
     {
       "session_id": "r8-jun",
-      "member_name": "大須賀林",
-      "faction": "自由民主党・無所属の会",
+      "member_name": "ビアンキ恵子",
+      "faction": null,
       "topics": [
-        "豊岡大塚線の凍結解除に向けた進捗について",
-        "中日ドラゴンズ2軍拠点の誘致について",
-        "戦没者慰霊平和塔の解体について"
+        "犬山城入城の現状について",
+        "保育士不足の対応について",
+        "いじめ問題が起きた時の対応について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 13
     },
     {
       "session_id": "r8-jun",
-      "member_name": "太田哲也",
-      "faction": "公明党",
+      "member_name": "柴田浩行",
+      "faction": "創犬会",
       "topics": [
-        "三河大島及び小島・仏島について"
+        "橋五子ども未来園について",
+        "子ども子育て支援の強化について",
+        "文化が近くにあるまちづくりについて",
+        "犬山城・史跡犬山城跡の魅力向上について",
+        "市政運営について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 14
     },
     {
       "session_id": "r8-jun",
-      "member_name": "八田寿人",
-      "faction": "自由民主党・無所属の会",
+      "member_name": "柴山一生",
+      "faction": "清風会",
       "topics": [
-        "令和7年度渇水による節水対策等の報告について"
+        "犬山市の公共施設のキャンセルポリシーについて",
+        "原市長の「住むまちいぬやま」の進捗状況について",
+        "犬山市内の小規模校三校のメリットは伸ばし、デメリットを縮減する施策について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 15
     },
     {
       "session_id": "r8-jun",
-      "member_name": "鈴木将浩",
-      "faction": "自由民主党・無所属の会",
+      "member_name": "岡村千里",
+      "faction": "日本共産党犬山市議団",
       "topics": [
-        "地域課題解決事業の推進について",
-        "デジタル人材の確保・育成について"
+        "「わん！だーらんど」工事の検証について",
+        "生活保護制度の現状と課題について",
+        "中日ドラゴンズ2軍本拠地誘致について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "notice_only": true,
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 16
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "日恵野佳代",
-      "faction": "無会派・日本共産党",
+      "session_id": "r8-jun",
+      "member_name": "久世高裕",
+      "faction": "清風会",
       "topics": [
-        "竹谷町土砂災害の原因究明について",
-        "熊本地震を教訓とした避難所環境の改善について",
-        "竹島ふ頭の開発計画について",
-        "水道の広域化と渇水対策について",
-        "形原温泉あじさい祭りの渋滞対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "鈴木将浩",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "移住定住について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "青山義明",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "防犯カメラについて",
-        "企業誘致と企業用地整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "太田哲也",
-      "faction": "公明党",
-      "topics": [
-        "子宮頸がん及びHPV関連疾患の予防について",
-        "成人用肺炎球菌ワクチンの接種機会の確保について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "大須賀林",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "道の駅の進捗について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "千賀充能",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "西浦学園を魅力ある学校にするために",
-        "育休退園について",
-        "行政DX・マイナンバー活用について",
-        "「がまっと！」を活用した医療・介護・健康情報連携について",
-        "大久古土砂崩れ原因究明と住宅等への補助制度の創設について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "芦刈純奈",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "母乳バンクについて",
-        "サーキュラーシティ実証実験の社会実装と市立保育園でのお昼寝布団循環について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "鈴木基夫",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "リプロダクションの現状認識と正しい知識の普及について",
-        "急性期病床の適正化とPHR/EHRを活用した医療改革について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "尾崎広道",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "西浦学園公民館棟2階の体育館建築設備について",
-        "電位治療器ヘルストロンについて",
-        "がまごおり「みらいキャンバス」について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "八田寿人",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "学校等の火災時の避難経路について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "竹内滋泰",
-      "faction": "蒲郡市政クラブ",
-      "topics": [
-        "自治会の持続可能性確保と地域コミュニティ再構築に向けた行政の責任について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "牧野泰広",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "プレコンセプションケア推進5か年計画について",
-        "シティセールスの取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "伊藤享佑",
-      "faction": "蒲郡市政クラブ",
-      "topics": [
-        "子どもファーストを実現する子育て支援施策について",
-        "児童クラブについて",
-        "保育環境の整備について",
-        "安心安全なまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "鈴木貴晶",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "蒲郡まつりの運営",
-        "災害・断水時における生活用水の確保と支援体制"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "松本昌成",
-      "faction": "公明党",
-      "topics": [
-        "災害時応援職員の人的受援体制の強化について",
-        "医療的ケア児支援法の改正を踏まえた切れ目のない地域支援体制の構築について",
-        "ギフテッド児童生徒（特定分野に特異な才能のある児童生徒）への教育支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "来本健作",
-      "faction": "蒲郡市政クラブ",
-      "topics": [
-        "観光地における駐車場のあり方について",
-        "救急車の適正利用について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "中野香余",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "蒲郡駅周辺のプロジェクトについて",
-        "蒲郡駅周辺を中心としたまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
-      "sort_order": 17
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "中野香余",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "大型投資事業の見直しと今後のまちづくりについて",
-        "休日における子育て支援及び児童クラブ運営について"
+        "DX推進支援業務の外部委託について",
+        "AI時代における学校教育の在り方について",
+        "水道事業について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "鈴木基夫",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "災害時医療救護体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "松本昌成",
-      "faction": "公明党",
-      "topics": [
-        "災害に強いまちづくりについて",
-        "子ども・子育て支援の充実について",
-        "高齢者が安心して暮らせる地域づくりについて",
-        "不登校児童生徒への支援について",
-        "地域公共交通の充実について",
-        "令和9年度予算編成について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "尾崎広道",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "11月21日に行った西浦全地区合同防災避難訓練について",
-        "大災害後の仮設住宅について",
-        "大災害後の復興について",
-        "一色不燃物最終処分場への剪定枝等の持込について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "芦刈純奈",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "愛知県のパーキング・パーミット制度導入に伴う駐車場整備について",
-        "顔写真等の個人情報の適切な取扱いと管理体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "牧野泰広",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "大型投資事業の見直しと今後の公共施設マネジメントについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "伊藤享佑",
-      "faction": "蒲郡市政クラブ",
-      "topics": [
-        "産学官民連携した防災体制について",
-        "すべての子どもが共に学び、地域で活動できる環境作りについて",
-        "ケアラー支援の推進と条例制定について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "日恵野佳代",
-      "faction": "無会派・日本共産党",
-      "topics": [
-        "元気なうちに「いざという時の備え」人生後半からの安心を支える仕組みづくりを…終活支援と成年後見制度",
-        "竹谷町大久古における土砂災害の原因究明と市の説明責任について",
-        "大型投資事業の見直しと本市の財政運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "竹内滋泰",
-      "faction": "蒲郡市政クラブ",
-      "topics": [
-        "令和9年度予算編成方針と持続可能な行政経営について",
-        "南海トラフ巨大地震を見据えた危機管理体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "鈴木将浩",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "投票率向上について",
-        "地域猫活動・多頭飼育について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "八田寿人",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "「市民のためのDX」とアナログを活かした窓口改革・業務改革（BPR）及び緊急時の業務継続体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "千賀充能",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "子どもたちの水泳授業と今後のプールの在り方について",
-        "ボートレース蒲郡の地域貢献と収益金を活用した市民プールの整備・運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "来本健作",
-      "faction": "蒲郡市政クラブ",
-      "topics": [
-        "新しい観光の形ニューツーリズムの可能性について",
-        "政治と選挙の現状と重要性について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "青山義明",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "国道23号について",
-        "落合川の治水対策と河川整備の推進について",
-        "地区個別計画の抜本的見直しと中学校の適正配置について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "鈴木貴晶",
-      "faction": "蒲郡自由クラブ",
-      "topics": [
-        "三河大島について",
-        "盛土規制法による許可について",
-        "大型投資事業の見直しと、これからの公共施設整備における官民連携について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "太田哲也",
-      "faction": "公明党",
-      "topics": [
-        "カスタマーハラスメント対策について",
-        "仕事と介護の両立支援（ビジネスケアラー支援）について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "大須賀林",
-      "faction": "自由民主党・無所属の会",
-      "topics": [
-        "蒲郡市における主要幹線道路事業の進捗について",
-        "蒲郡市における主要道路及び港の投資額について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
       "sort_order": 17
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "来本健作",
+      "name": "丸山幸治",
       "role": null,
-      "faction": "蒲郡市政クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": null,
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 2,
-      "name": "大場康議",
-      "role": "議長",
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "name": "ビアンキ恵子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 3,
-      "name": "牧野泰広",
+      "name": "増田修治",
       "role": null,
-      "faction": "蒲郡自由クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "創犬会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 4,
-      "name": "鈴木基夫",
+      "name": "光清毅",
       "role": null,
-      "faction": "蒲郡自由クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "創犬会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 5,
-      "name": "千賀充能",
+      "name": "小川隆広",
       "role": null,
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "日本共産党犬山市議団",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 6,
-      "name": "新実祥悟",
+      "name": "島田亜紀",
       "role": null,
-      "faction": "蒲郡市政クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "公明クラブ",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 7,
-      "name": "芦刈純奈",
+      "name": "諏訪毅",
       "role": null,
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "公明クラブ",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 8,
-      "name": "中野香余",
+      "name": "小川清美",
       "role": null,
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "創犬会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 9,
-      "name": "太田哲也",
+      "name": "畑竜介",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "創犬会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 10,
-      "name": "藤田裕喜",
-      "role": "副議長",
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "name": "玉置幸哉",
+      "role": null,
+      "faction": "創犬会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 11,
-      "name": "鈴木将浩",
-      "role": "監査委員",
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "name": "岡覚",
+      "role": null,
+      "faction": "日本共産党犬山市議団",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 12,
-      "name": "青山義明",
+      "name": "岡村千里",
       "role": null,
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "日本共産党犬山市議団",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 13,
-      "name": "伊藤享佑",
+      "name": "鈴木伸太郎",
       "role": null,
-      "faction": "蒲郡市政クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "清風会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 14,
-      "name": "鈴木貴晶",
+      "name": "沼靖子",
       "role": null,
-      "faction": "蒲郡自由クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "清風会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 15,
-      "name": "松本昌成",
+      "name": "久世高裕",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "清風会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 16,
-      "name": "大須賀林",
+      "name": "柴山一生",
       "role": null,
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "清風会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 17,
-      "name": "日恵野佳代",
+      "name": "柴田浩行",
       "role": null,
-      "faction": "無会派・日本共産党",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "faction": "創犬会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     },
     {
       "seat_number": 18,
-      "name": "竹内滋泰",
-      "role": null,
-      "faction": "蒲郡市政クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
-    },
-    {
-      "seat_number": 19,
-      "name": "八田寿人",
-      "role": null,
-      "faction": "自由民主党・無所属の会",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
-    },
-    {
-      "seat_number": 20,
-      "name": "尾崎広道",
-      "role": null,
-      "faction": "蒲郡自由クラブ",
-      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+      "name": "大沢秀教",
+      "role": "議長",
+      "faction": "創犬会",
+      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
     }
   ]
 }
