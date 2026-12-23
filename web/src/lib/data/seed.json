@@ -1,1642 +1,1567 @@
 {
  "sessions": [
   {
-   "id": "r8-rinji2",
-   "name": "令和8年第2回臨時会",
+   "id": "r8-rinji3",
+   "name": "令和8年第3回臨時会",
    "kind": "臨時会",
-   "starts_on": "2026-05-18",
-   "ends_on": "2026-05-18",
+   "starts_on": null,
+   "ends_on": null,
    "status": "held",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
    "sort_order": 1,
-   "summary": "2026年5月18日に開催。議案等9件を審議し、全件全員賛成で承認・可決されました。一般質問の有無は公式未確認です。"
+   "summary": "2026年5月に開催（日程は公式一覧に表示なし）。議案第36号・第37号の2件を審議し、原案可決されました（公式議案・議決結果一覧）。"
   },
   {
    "id": "r8-june",
-   "name": "令和8年第2回定例会",
+   "name": "令和8年第4回定例会",
    "kind": "定例会",
    "starts_on": "2026-06-01",
-   "ends_on": "2026-06-15",
+   "ends_on": "2026-06-18",
    "status": "held",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/080601nittei-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2742.htm",
    "sort_order": 2,
-   "summary": "2026年6月1日から15日まで開催。議案等14件を審議し、全件全員賛成で可決・同意されました。一般質問は9人で、答弁要旨は議会だよりNO.177掲載分ですが縦書きPDFのため目視転記待ちです。"
+   "summary": "2026年6月1日に開会し、6月18日に閉会。議案等18件（議案第38〜41号、諮問第1号、同意第2〜13号、議員提出議案第1号）を審議しました（公式議案・議決結果一覧）。一般質問は11人が行い、答弁要旨は議会だよりNo.249に掲載されていますが、本文は目視転記待ちです。"
   },
   {
    "id": "r8-september",
-   "name": "令和8年第3回定例会",
+   "name": "令和8年第5回定例会",
    "kind": "定例会",
-   "starts_on": "2026-08-31",
-   "ends_on": "2026-09-17",
+   "starts_on": "2026-09-01",
+   "ends_on": "2026-09-25",
    "status": "held",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/0831giann-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2742.htm",
    "sort_order": 3,
-   "summary": "2026年8月31日から9月17日まで開催。議案等22件を審議し、令和7年度一般会計決算の認定と令和8年度一般会計補正予算（第3号）は賛成多数、その他は全員賛成で可決・認定・採択されました。一般質問は8人で、答弁要旨は議会だよりNO.178掲載分です。"
+   "summary": "2026年9月1日に開会し、9月25日に閉会。議案等19件（議案第42〜54号、同意第14号、認定第1・2号、議員提出議案第2〜4号）を審議しました（公式議案・議決結果一覧）。一般質問は9人が行い、答弁要旨は議会だよりNo.250に掲載されていますが、本文は目視転記待ちです。"
   },
   {
    "id": "r8-december",
-   "name": "令和8年第4回定例会",
+   "name": "令和8年第6回定例会",
    "kind": "定例会",
-   "starts_on": "2026-12-07",
-   "ends_on": "2026-12-23",
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-18",
    "status": "held",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2742.htm",
    "sort_order": 4,
-   "summary": "2026年12月7日から23日まで開催。議案等22件が提出され、一般質問は7人です。審議結果と答弁要旨は2026-12-23時点で公式サイトに未公表のため、一般質問は通告段階と明記しています。"
+   "summary": "2026年12月1日に開会し、12月18日に閉会。議案等17件（議案第55〜70号、委員会提出議案第2号）を審議し、審議結果は公表済みです（公式議案・議決結果一覧）。一般質問は10人が行いましたが、答弁要旨は未公表のため通告段階と明記しています。"
   },
   {
    "id": "r9-march",
    "name": "令和9年第1回定例会",
    "kind": "定例会",
-   "starts_on": "2027-03-01",
-   "ends_on": "2027-03-18",
+   "starts_on": null,
+   "ends_on": null,
    "status": "scheduled",
-   "source_url": "https://www.town.toyoyama.lg.jp/chosei/gikai/index.html",
+   "source_url": "https://www.town.oguchi.lg.jp/",
    "sort_order": 5,
-   "summary": "2027年3月1日から18日まで開催予定です（年間予定表公表済み）。議案・一般質問者は未公表です。"
+   "summary": "開催予定です。日程は公式未公表で、議案・一般質問者も未公表です。"
   }
  ],
  "bills": [
   {
-   "id": "toyoyama-r8-rinji2-01",
-   "session_id": "r8-rinji2",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "令和7年度用排水路整備工事（週休2日）の変更契約の専決処分について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "toyoyama-r8-rinji2-02",
-   "session_id": "r8-rinji2",
-   "number_label": "報告第3号",
-   "kind": "報告",
-   "title": "下水道工事（その1）（週休2日）の変更契約の専決処分について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "toyoyama-r8-rinji2-03",
-   "session_id": "r8-rinji2",
-   "number_label": "報告第4号",
-   "kind": "報告",
-   "title": "下水道工事（その2）（週休2日）の変更契約の専決処分について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "toyoyama-r8-rinji2-04",
-   "session_id": "r8-rinji2",
-   "number_label": "承認第2号",
-   "kind": "承認",
-   "title": "豊山町税条例の一部改正の専決処分について",
-   "result": "全員賛成・承認",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "toyoyama-r8-rinji2-05",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "toyoyama-r8-rinji2-06",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "toyoyama-r8-rinji2-07",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "toyoyama-r8-rinji2-08",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "豊山町行政組織改正に伴う関係条例の整備に関する条例の制定について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "toyoyama-r8-rinji2-09",
-   "session_id": "r8-rinji2",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "令和8年度豊山町一般会計補正予算（第1号）",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "toyoyama-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報告第5号",
-   "kind": "報告",
-   "title": "令和7年度豊山町一般会計予算繰越明許費繰越計算書について",
-   "result": "議決なし（報告）",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080601gianichiran-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "toyoyama-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "toyoyama-r8-june-03",
-   "session_id": "r8-june",
+   "id": "oguchi-r8-rinji3-01",
+   "session_id": "r8-rinji3",
    "number_label": "議案第36号",
    "kind": "議案",
-   "title": "豊山町農業委員会委員の任命について",
-   "result": "全員賛成・同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
+   "title": "大口町議会会議規則の一部を改正する規則について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 1
   },
   {
-   "id": "toyoyama-r8-june-04",
-   "session_id": "r8-june",
+   "id": "oguchi-r8-rinji3-02",
+   "session_id": "r8-rinji3",
    "number_label": "議案第37号",
    "kind": "議案",
-   "title": "豊山町農業委員会委員の任命について",
-   "result": "全員賛成・同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
+   "title": "大口町議会委員会条例の一部を改正する条例について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 2
   },
   {
-   "id": "toyoyama-r8-june-05",
+   "id": "oguchi-r8-june-01",
    "session_id": "r8-june",
    "number_label": "議案第38号",
    "kind": "議案",
-   "title": "豊山町農業委員会委員の任命について",
-   "result": "全員賛成・同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
+   "title": "大口町部設置条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 1
   },
   {
-   "id": "toyoyama-r8-june-06",
+   "id": "oguchi-r8-june-02",
    "session_id": "r8-june",
    "number_label": "議案第39号",
    "kind": "議案",
-   "title": "豊山町農業委員会委員の任命について",
-   "result": "全員賛成・同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
+   "title": "大口町職員の給与に関する条例等の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 2
   },
   {
-   "id": "toyoyama-r8-june-07",
+   "id": "oguchi-r8-june-03",
    "session_id": "r8-june",
    "number_label": "議案第40号",
    "kind": "議案",
-   "title": "豊山町農業委員会委員の任命について",
-   "result": "全員賛成・同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
+   "title": "令和8年度大口町一般会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 3
   },
   {
-   "id": "toyoyama-r8-june-08",
+   "id": "oguchi-r8-june-04",
    "session_id": "r8-june",
    "number_label": "議案第41号",
    "kind": "議案",
-   "title": "豊山町農業委員会委員の任命について",
-   "result": "全員賛成・同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町下水道事業会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "oguchi-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "諮問第1号",
+   "kind": "諮問",
+   "title": "人権擁護委員候補者の推薦について",
+   "result": "適任",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "oguchi-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "同意第2号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "oguchi-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "同意第3号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "oguchi-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "同意第4号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "toyoyama-r8-june-09",
+   "id": "oguchi-r8-june-09",
    "session_id": "r8-june",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "豊山町農業委員会委員の任命について",
-   "result": "全員賛成・同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意第5号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "toyoyama-r8-june-10",
+   "id": "oguchi-r8-june-10",
    "session_id": "r8-june",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "豊山町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意第6号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "toyoyama-r8-june-11",
+   "id": "oguchi-r8-june-11",
    "session_id": "r8-june",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "豊山町税条例の一部改正について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意第7号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "toyoyama-r8-june-12",
+   "id": "oguchi-r8-june-12",
    "session_id": "r8-june",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "豊山町都市計画税条例の一部改正について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意第8号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "toyoyama-r8-june-13",
+   "id": "oguchi-r8-june-13",
    "session_id": "r8-june",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "豊山町消防団員等公務災害補償条例の一部改正について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意第9号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "toyoyama-r8-june-14",
+   "id": "oguchi-r8-june-14",
    "session_id": "r8-june",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "令和8年度豊山町一般会計補正予算（第2号）",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意第10号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "toyoyama-r8-september-01",
+   "id": "oguchi-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "同意第11号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "oguchi-r8-june-16",
+   "session_id": "r8-june",
+   "number_label": "同意第12号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "oguchi-r8-june-17",
+   "session_id": "r8-june",
+   "number_label": "同意第13号",
+   "kind": "同意",
+   "title": "農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "oguchi-r8-june-18",
+   "session_id": "r8-june",
+   "number_label": "議員提出議案第1号",
+   "kind": "議員提出議案",
+   "title": "大口町議会の個人情報の保護に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "oguchi-r8-september-01",
    "session_id": "r8-september",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "令和6年度豊山町財政の健全化判断比率等の報告について",
-   "result": "報告済",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "大口町企業立地の促進に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "toyoyama-r8-september-02",
+   "id": "oguchi-r8-september-02",
    "session_id": "r8-september",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "令和7年度豊山町財政の健全化判断比率等の報告について",
-   "result": "報告済",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "大口町都市公園条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "toyoyama-r8-september-03",
+   "id": "oguchi-r8-september-03",
    "session_id": "r8-september",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "令和7年度豊山町下水道事業会計資金不足比率の報告について",
-   "result": "報告済",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "大口町生涯学習施設の設置及び管理に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "toyoyama-r8-september-04",
+   "id": "oguchi-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "大口町社会体育施設の設置及び管理に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "oguchi-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "令和8年度大口町一般会計補正予算（第4号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "oguchi-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "令和8年度大口町国民健康保険特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "oguchi-r8-september-07",
    "session_id": "r8-september",
    "number_label": "議案第48号",
    "kind": "議案",
-   "title": "工事請負変更契約の締結について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
+   "title": "令和8年度大口町介護保険特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 7
   },
   {
-   "id": "toyoyama-r8-september-05",
+   "id": "oguchi-r8-september-08",
    "session_id": "r8-september",
    "number_label": "議案第49号",
    "kind": "議案",
-   "title": "工事請負契約の締結について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
+   "title": "令和8年度大口町後期高齢者医療特別会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 8
   },
   {
-   "id": "toyoyama-r8-september-06",
+   "id": "oguchi-r8-september-09",
    "session_id": "r8-september",
    "number_label": "議案第50号",
    "kind": "議案",
-   "title": "豊山町固定資産評価審査委員会委員の選任同意について",
-   "result": "同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
+   "title": "令和8年度大口町水道事業会計補正予算（第1号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 9
   },
   {
-   "id": "toyoyama-r8-september-07",
+   "id": "oguchi-r8-september-10",
    "session_id": "r8-september",
    "number_label": "議案第51号",
    "kind": "議案",
-   "title": "豊山町教育委員会委員の任命同意について",
-   "result": "同意",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
+   "title": "令和8年度大口町下水道事業会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 10
   },
   {
-   "id": "toyoyama-r8-september-08",
+   "id": "oguchi-r8-september-11",
    "session_id": "r8-september",
    "number_label": "議案第52号",
    "kind": "議案",
-   "title": "地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
+   "title": "町道路線の廃止について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 11
   },
   {
-   "id": "toyoyama-r8-september-09",
+   "id": "oguchi-r8-september-12",
    "session_id": "r8-september",
    "number_label": "議案第53号",
    "kind": "議案",
-   "title": "豊山町職員の給与に関する条例の一部改正について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
+   "title": "町道路線の認定について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
+   "sort_order": 12
   },
   {
-   "id": "toyoyama-r8-september-10",
+   "id": "oguchi-r8-september-13",
    "session_id": "r8-september",
    "number_label": "議案第54号",
    "kind": "議案",
-   "title": "豊山町手数料条例の一部改正について",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "toyoyama-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "令和7年度豊山町一般会計歳入歳出決算の認定について",
-   "result": "賛成多数・認定",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "toyoyama-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "令和7年度国民健康保険特別会計歳入歳出決算の認定について",
-   "result": "全員賛成・認定",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "toyoyama-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "令和7年度後期高齢者医療特別会計歳入歳出決算の認定について",
-   "result": "全員賛成・認定",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "title": "工事請負契約の締結について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "toyoyama-r8-september-14",
+   "id": "oguchi-r8-september-14",
    "session_id": "r8-september",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "令和7年度介護保険特別会計歳入歳出決算の認定について",
-   "result": "全員賛成・認定",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "同意第14号",
+   "kind": "同意",
+   "title": "教育委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "toyoyama-r8-september-15",
+   "id": "oguchi-r8-september-15",
    "session_id": "r8-september",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "令和7年度介護サービス事業特別会計歳入歳出決算の認定について",
-   "result": "全員賛成・認定",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "認定第1号",
+   "kind": "認定",
+   "title": "令和7年度大口町一般会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 15
   },
   {
-   "id": "toyoyama-r8-september-16",
+   "id": "oguchi-r8-september-16",
    "session_id": "r8-september",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "令和7年度下水道事業会計決算の認定について",
-   "result": "全員賛成・認定",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度大口町特別会計歳入歳出決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 16
   },
   {
-   "id": "toyoyama-r8-september-17",
+   "id": "oguchi-r8-september-17",
    "session_id": "r8-september",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "令和8年度一般会計補正予算（第3号）",
-   "result": "賛成多数・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "議員提出議案第2号",
+   "kind": "議員提出議案",
+   "title": "地方財政の充実・強化を求める意見書について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 17
   },
   {
-   "id": "toyoyama-r8-september-18",
+   "id": "oguchi-r8-september-18",
    "session_id": "r8-september",
-   "number_label": "議案第62号",
-   "kind": "議案",
-   "title": "令和8年度国民健康保険特別会計補正予算（第1号）",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "議員提出議案第3号",
+   "kind": "議員提出議案",
+   "title": "自治体における「給付付き税額控除」の導入に向けた法整備等を求める意見書について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 18
   },
   {
-   "id": "toyoyama-r8-september-19",
+   "id": "oguchi-r8-september-19",
    "session_id": "r8-september",
-   "number_label": "議案第63号",
-   "kind": "議案",
-   "title": "令和8年度後期高齢者医療特別会計補正予算（第1号）",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
+   "number_label": "議員提出議案第4号",
+   "kind": "議員提出議案",
+   "title": "学校給食費無償化の実施に伴う全額国費負担と学校給食の質の確保等を求める意見書について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 19
   },
   {
-   "id": "toyoyama-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "令和8年度介護保険特別会計補正予算（第1号）",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "toyoyama-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "令和8年度介護サービス事業特別会計補正予算（第1号）",
-   "result": "全員賛成・可決",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "toyoyama-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "発議第2号",
-   "kind": "発議",
-   "title": "新たな「定数改善計画」の策定・実施を求める意見書の提出について",
-   "result": "全員賛成・採択",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "toyoyama-r8-december-01",
+   "id": "oguchi-r8-december-01",
    "session_id": "r8-december",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "損害賠償の額の決定に関する専決処分について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "大口町税条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 1
   },
   {
-   "id": "toyoyama-r8-december-02",
+   "id": "oguchi-r8-december-02",
    "session_id": "r8-december",
-   "number_label": "議案第66号",
+   "number_label": "議案第56号",
    "kind": "議案",
-   "title": "工事請負変更契約の締結について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "大口町立学校施設の開放に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 2
   },
   {
-   "id": "toyoyama-r8-december-03",
+   "id": "oguchi-r8-december-03",
    "session_id": "r8-december",
-   "number_label": "議案第67号",
+   "number_label": "議案第57号",
    "kind": "議案",
-   "title": "豊山町道路線の廃止について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "大口町町営住宅の設置及び管理に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 3
   },
   {
-   "id": "toyoyama-r8-december-04",
+   "id": "oguchi-r8-december-04",
    "session_id": "r8-december",
-   "number_label": "議案第68号",
+   "number_label": "議案第58号",
    "kind": "議案",
-   "title": "豊山町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "大口町コミュニティバス運行事業に関する基金条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 4
   },
   {
-   "id": "toyoyama-r8-december-05",
+   "id": "oguchi-r8-december-05",
    "session_id": "r8-december",
-   "number_label": "議案第69号",
+   "number_label": "議案第59号",
    "kind": "議案",
-   "title": "豊山町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "大口町高齢者等タクシー料金助成条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 5
   },
   {
-   "id": "toyoyama-r8-december-06",
+   "id": "oguchi-r8-december-06",
    "session_id": "r8-december",
-   "number_label": "議案第70号",
+   "number_label": "議案第60号",
    "kind": "議案",
-   "title": "豊山町職員の給与に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "大口町下水道事業の設置等に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 6
   },
   {
-   "id": "toyoyama-r8-december-07",
+   "id": "oguchi-r8-december-07",
    "session_id": "r8-december",
-   "number_label": "議案第71号",
+   "number_label": "議案第61号",
    "kind": "議案",
-   "title": "豊山町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町一般会計補正予算（第5号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 7
   },
   {
-   "id": "toyoyama-r8-december-08",
+   "id": "oguchi-r8-december-08",
    "session_id": "r8-december",
-   "number_label": "議案第72号",
+   "number_label": "議案第62号",
    "kind": "議案",
-   "title": "豊山町税条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町一般会計補正予算（第6号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 8
   },
   {
-   "id": "toyoyama-r8-december-09",
+   "id": "oguchi-r8-december-09",
    "session_id": "r8-december",
-   "number_label": "議案第73号",
+   "number_label": "議案第63号",
    "kind": "議案",
-   "title": "豊山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町一般会計補正予算（第7号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 9
   },
   {
-   "id": "toyoyama-r8-december-10",
+   "id": "oguchi-r8-december-10",
    "session_id": "r8-december",
-   "number_label": "議案第74号",
+   "number_label": "議案第64号",
    "kind": "議案",
-   "title": "豊山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町国民健康保険特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 10
   },
   {
-   "id": "toyoyama-r8-december-11",
+   "id": "oguchi-r8-december-11",
    "session_id": "r8-december",
-   "number_label": "議案第75号",
+   "number_label": "議案第65号",
    "kind": "議案",
-   "title": "豊山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町介護保険特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 11
   },
   {
-   "id": "toyoyama-r8-december-12",
+   "id": "oguchi-r8-december-12",
    "session_id": "r8-december",
-   "number_label": "議案第76号",
+   "number_label": "議案第66号",
    "kind": "議案",
-   "title": "豊山町子ども医療費支給条例等の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町国民健康保険特別改正補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 12
   },
   {
-   "id": "toyoyama-r8-december-13",
+   "id": "oguchi-r8-december-13",
    "session_id": "r8-december",
-   "number_label": "議案第77号",
+   "number_label": "議案第67号",
    "kind": "議案",
-   "title": "豊山町福祉作業所の設置及び管理に関する条例の廃止について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町後期高齢者医療特別会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 13
   },
   {
-   "id": "toyoyama-r8-december-14",
+   "id": "oguchi-r8-december-14",
    "session_id": "r8-december",
-   "number_label": "議案第78号",
+   "number_label": "議案第68号",
    "kind": "議案",
-   "title": "令和8年度一般会計補正予算（第4号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町水道事業会計補正予算（第2号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 14
   },
   {
-   "id": "toyoyama-r8-december-15",
+   "id": "oguchi-r8-december-15",
    "session_id": "r8-december",
-   "number_label": "議案第79号",
+   "number_label": "議案第69号",
    "kind": "議案",
-   "title": "令和8年度国民健康保険特別会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度大口町下水道事業会計補正予算（第3号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 15
   },
   {
-   "id": "toyoyama-r8-december-16",
+   "id": "oguchi-r8-december-16",
    "session_id": "r8-december",
-   "number_label": "議案第80号",
+   "number_label": "議案第70号",
    "kind": "議案",
-   "title": "令和8年度後期高齢者医療特別会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "title": "令和8年度一般会計補正予算（第8号）",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 16
   },
   {
-   "id": "toyoyama-r8-december-17",
+   "id": "oguchi-r8-december-17",
    "session_id": "r8-december",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "令和8年度介護保険特別会計補正予算（第2号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
+   "number_label": "委員会提出議案第2号",
+   "kind": "委員会提出議案",
+   "title": "大口町議会政務活動費の交付に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm",
+   "source_is_pdf": false,
    "sort_order": 17
-  },
-  {
-   "id": "toyoyama-r8-december-18",
-   "session_id": "r8-december",
-   "number_label": "議案第82号",
-   "kind": "議案",
-   "title": "令和8年度下水道事業会計補正予算（第1号）",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "toyoyama-r8-december-19",
-   "session_id": "r8-december",
-   "number_label": "議案第83号",
-   "kind": "議案",
-   "title": "消防団員等公務災害補償条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "toyoyama-r8-december-20",
-   "session_id": "r8-december",
-   "number_label": "議案第84号",
-   "kind": "議案",
-   "title": "消防団員退職報償金支給条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "toyoyama-r8-december-21",
-   "session_id": "r8-december",
-   "number_label": "議案第85号",
-   "kind": "議案",
-   "title": "議会議員の報酬等に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "toyoyama-r8-december-22",
-   "session_id": "r8-december",
-   "number_label": "発議第3号",
-   "kind": "発議",
-   "title": "豊山町議会の個人情報の保護に関する条例の一部改正について",
-   "result": "結果は公式サイトで未公表",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
   }
  ],
  "bill_contents": [
   {
-   "bill_id": "toyoyama-r8-rinji2-01",
+   "bill_id": "oguchi-r8-rinji3-01",
    "level": "normal",
-   "summary": "「令和7年度用排水路整備工事（週休2日）の変更契約の専決処分について」（報告第2号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度用排水路整備工事（週休2日）の変更契約の専決処分について」（報告第2号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf"
+   "summary": "「大口町議会会議規則の一部を改正する規則について」（議案第36号）は、令和8年第3回臨時会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町議会会議規則の一部を改正する規則について」（議案第36号）は、令和8年第3回臨時会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-02",
+   "bill_id": "oguchi-r8-rinji3-02",
    "level": "normal",
-   "summary": "「下水道工事（その1）（週休2日）の変更契約の専決処分について」（報告第3号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「下水道工事（その1）（週休2日）の変更契約の専決処分について」（報告第3号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf"
+   "summary": "「大口町議会委員会条例の一部を改正する条例について」（議案第37号）は、令和8年第3回臨時会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町議会委員会条例の一部を改正する条例について」（議案第37号）は、令和8年第3回臨時会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-03",
+   "bill_id": "oguchi-r8-june-01",
    "level": "normal",
-   "summary": "「下水道工事（その2）（週休2日）の変更契約の専決処分について」（報告第4号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「下水道工事（その2）（週休2日）の変更契約の専決処分について」（報告第4号）は、令和8年第2回臨時会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518jinjikaigianichirann-1.pdf"
+   "summary": "「大口町部設置条例の一部改正について」（議案第38号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町部設置条例の一部改正について」（議案第38号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-04",
+   "bill_id": "oguchi-r8-june-02",
    "level": "normal",
-   "summary": "「豊山町税条例の一部改正の専決処分について」（承認第2号）は、令和8年第2回臨時会で審議され、結果は全員賛成・承認となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町税条例の一部改正の専決処分について」（承認第2号）は、令和8年第2回臨時会で審議され、結果は全員賛成・承認となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
+   "summary": "「大口町職員の給与に関する条例等の一部改正について」（議案第39号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町職員の給与に関する条例等の一部改正について」（議案第39号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-05",
+   "bill_id": "oguchi-r8-june-03",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」（議案第30号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について」（議案第30号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
+   "summary": "「令和8年度大口町一般会計補正予算（第3号）」（議案第40号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町一般会計補正予算（第3号）」（議案第40号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-06",
+   "bill_id": "oguchi-r8-june-04",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」（議案第31号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について」（議案第31号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
+   "summary": "「令和8年度大口町下水道事業会計補正予算（第1号）」（議案第41号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町下水道事業会計補正予算（第1号）」（議案第41号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-07",
+   "bill_id": "oguchi-r8-june-05",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」（議案第32号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について」（議案第32号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
+   "summary": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第4回定例会で審議され、結果は適任となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第4回定例会で審議され、結果は適任となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-08",
+   "bill_id": "oguchi-r8-june-06",
    "level": "normal",
-   "summary": "「豊山町行政組織改正に伴う関係条例の整備に関する条例の制定について」（議案第33号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町行政組織改正に伴う関係条例の整備に関する条例の制定について」（議案第33号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第2号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第2号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-rinji2-09",
+   "bill_id": "oguchi-r8-june-07",
    "level": "normal",
-   "summary": "「令和8年度豊山町一般会計補正予算（第1号）」（議案第34号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度豊山町一般会計補正予算（第1号）」（議案第34号）は、令和8年第2回臨時会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080518rinjikaikekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第3号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第3号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-01",
+   "bill_id": "oguchi-r8-june-08",
    "level": "normal",
-   "summary": "「令和7年度豊山町一般会計予算繰越明許費繰越計算書について」（報告第5号）は、令和8年第2回定例会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度豊山町一般会計予算繰越明許費繰越計算書について」（報告第5号）は、令和8年第2回定例会で審議され、結果は議決なし（報告）となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080601gianichiran-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第4号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第4号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-02",
+   "bill_id": "oguchi-r8-june-09",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」（議案第35号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について」（議案第35号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第5号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第5号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-03",
+   "bill_id": "oguchi-r8-june-10",
    "level": "normal",
-   "summary": "「豊山町農業委員会委員の任命について」（議案第36号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町農業委員会委員の任命について」（議案第36号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第6号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第6号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-04",
+   "bill_id": "oguchi-r8-june-11",
    "level": "normal",
-   "summary": "「豊山町農業委員会委員の任命について」（議案第37号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町農業委員会委員の任命について」（議案第37号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第7号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第7号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-05",
+   "bill_id": "oguchi-r8-june-12",
    "level": "normal",
-   "summary": "「豊山町農業委員会委員の任命について」（議案第38号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町農業委員会委員の任命について」（議案第38号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第8号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第8号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-06",
+   "bill_id": "oguchi-r8-june-13",
    "level": "normal",
-   "summary": "「豊山町農業委員会委員の任命について」（議案第39号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町農業委員会委員の任命について」（議案第39号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第9号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第9号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-07",
+   "bill_id": "oguchi-r8-june-14",
    "level": "normal",
-   "summary": "「豊山町農業委員会委員の任命について」（議案第40号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町農業委員会委員の任命について」（議案第40号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第10号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第10号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-08",
+   "bill_id": "oguchi-r8-june-15",
    "level": "normal",
-   "summary": "「豊山町農業委員会委員の任命について」（議案第41号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町農業委員会委員の任命について」（議案第41号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第11号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第11号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-09",
+   "bill_id": "oguchi-r8-june-16",
    "level": "normal",
-   "summary": "「豊山町農業委員会委員の任命について」（議案第42号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町農業委員会委員の任命について」（議案第42号）は、令和8年第2回定例会で審議され、結果は全員賛成・同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第12号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第12号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-10",
+   "bill_id": "oguchi-r8-june-17",
    "level": "normal",
-   "summary": "「豊山町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第43号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第43号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「農業委員会委員の任命について」（同意第13号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「農業委員会委員の任命について」（同意第13号）は、令和8年第4回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-11",
+   "bill_id": "oguchi-r8-june-18",
    "level": "normal",
-   "summary": "「豊山町税条例の一部改正について」（議案第44号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町税条例の一部改正について」（議案第44号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「大口町議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第1号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第1号）は、令和8年第4回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-12",
+   "bill_id": "oguchi-r8-september-01",
    "level": "normal",
-   "summary": "「豊山町都市計画税条例の一部改正について」（議案第45号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町都市計画税条例の一部改正について」（議案第45号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「大口町企業立地の促進に関する条例の一部改正について」（議案第42号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町企業立地の促進に関する条例の一部改正について」（議案第42号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-13",
+   "bill_id": "oguchi-r8-september-02",
    "level": "normal",
-   "summary": "「豊山町消防団員等公務災害補償条例の一部改正について」（議案第46号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町消防団員等公務災害補償条例の一部改正について」（議案第46号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「大口町都市公園条例の一部改正について」（議案第43号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町都市公園条例の一部改正について」（議案第43号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-june-14",
+   "bill_id": "oguchi-r8-september-03",
    "level": "normal",
-   "summary": "「令和8年度豊山町一般会計補正予算（第2号）」（議案第47号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度豊山町一般会計補正予算（第2号）」（議案第47号）は、令和8年第2回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080615kekka-1.pdf"
+   "summary": "「大口町生涯学習施設の設置及び管理に関する条例の一部改正について」（議案第44号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町生涯学習施設の設置及び管理に関する条例の一部改正について」（議案第44号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-01",
+   "bill_id": "oguchi-r8-september-04",
    "level": "normal",
-   "summary": "「令和6年度豊山町財政の健全化判断比率等の報告について」（報告第6号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和6年度豊山町財政の健全化判断比率等の報告について」（報告第6号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「大口町社会体育施設の設置及び管理に関する条例の一部改正について」（議案第45号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町社会体育施設の設置及び管理に関する条例の一部改正について」（議案第45号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-02",
+   "bill_id": "oguchi-r8-september-05",
    "level": "normal",
-   "summary": "「令和7年度豊山町財政の健全化判断比率等の報告について」（報告第7号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度豊山町財政の健全化判断比率等の報告について」（報告第7号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和8年度大口町一般会計補正予算（第4号）」（議案第46号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町一般会計補正予算（第4号）」（議案第46号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-03",
+   "bill_id": "oguchi-r8-september-06",
    "level": "normal",
-   "summary": "「令和7年度豊山町下水道事業会計資金不足比率の報告について」（報告第8号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度豊山町下水道事業会計資金不足比率の報告について」（報告第8号）は、令和8年第3回定例会で審議され、結果は報告済となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和8年度大口町国民健康保険特別会計補正予算（第1号）」（議案第47号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町国民健康保険特別会計補正予算（第1号）」（議案第47号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-04",
+   "bill_id": "oguchi-r8-september-07",
    "level": "normal",
-   "summary": "「工事請負変更契約の締結について」（議案第48号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「工事請負変更契約の締結について」（議案第48号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和8年度大口町介護保険特別会計補正予算（第1号）」（議案第48号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町介護保険特別会計補正予算（第1号）」（議案第48号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-05",
+   "bill_id": "oguchi-r8-september-08",
    "level": "normal",
-   "summary": "「工事請負契約の締結について」（議案第49号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「工事請負契約の締結について」（議案第49号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和8年度大口町後期高齢者医療特別会計補正予算（第1号）」（議案第49号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町後期高齢者医療特別会計補正予算（第1号）」（議案第49号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-06",
+   "bill_id": "oguchi-r8-september-09",
    "level": "normal",
-   "summary": "「豊山町固定資産評価審査委員会委員の選任同意について」（議案第50号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町固定資産評価審査委員会委員の選任同意について」（議案第50号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和8年度大口町水道事業会計補正予算（第1号）」（議案第50号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町水道事業会計補正予算（第1号）」（議案第50号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-07",
+   "bill_id": "oguchi-r8-september-10",
    "level": "normal",
-   "summary": "「豊山町教育委員会委員の任命同意について」（議案第51号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町教育委員会委員の任命同意について」（議案第51号）は、令和8年第3回定例会で審議され、結果は同意となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和8年度大口町下水道事業会計補正予算（第2号）」（議案第51号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町下水道事業会計補正予算（第2号）」（議案第51号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-08",
+   "bill_id": "oguchi-r8-september-11",
    "level": "normal",
-   "summary": "「地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について」（議案第52号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について」（議案第52号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「町道路線の廃止について」（議案第52号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「町道路線の廃止について」（議案第52号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-09",
+   "bill_id": "oguchi-r8-september-12",
    "level": "normal",
-   "summary": "「豊山町職員の給与に関する条例の一部改正について」（議案第53号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町職員の給与に関する条例の一部改正について」（議案第53号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「町道路線の認定について」（議案第53号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「町道路線の認定について」（議案第53号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-10",
+   "bill_id": "oguchi-r8-september-13",
    "level": "normal",
-   "summary": "「豊山町手数料条例の一部改正について」（議案第54号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町手数料条例の一部改正について」（議案第54号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「工事請負契約の締結について」（議案第54号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について」（議案第54号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-11",
+   "bill_id": "oguchi-r8-september-14",
    "level": "normal",
-   "summary": "「令和7年度豊山町一般会計歳入歳出決算の認定について」（議案第55号）は、令和8年第3回定例会で審議され、結果は賛成多数・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度豊山町一般会計歳入歳出決算の認定について」（議案第55号）は、令和8年第3回定例会で審議され、結果は賛成多数・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「教育委員会委員の任命について」（同意第14号）は、令和8年第5回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「教育委員会委員の任命について」（同意第14号）は、令和8年第5回定例会で審議され、結果は同意となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-12",
+   "bill_id": "oguchi-r8-september-15",
    "level": "normal",
-   "summary": "「令和7年度国民健康保険特別会計歳入歳出決算の認定について」（議案第56号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度国民健康保険特別会計歳入歳出決算の認定について」（議案第56号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和7年度大口町一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年第5回定例会で審議され、結果は認定となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和7年度大口町一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年第5回定例会で審議され、結果は認定となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-13",
+   "bill_id": "oguchi-r8-september-16",
    "level": "normal",
-   "summary": "「令和7年度後期高齢者医療特別会計歳入歳出決算の認定について」（議案第57号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度後期高齢者医療特別会計歳入歳出決算の認定について」（議案第57号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「令和7年度大口町特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年第5回定例会で審議され、結果は認定となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和7年度大口町特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年第5回定例会で審議され、結果は認定となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-14",
+   "bill_id": "oguchi-r8-september-17",
    "level": "normal",
-   "summary": "「令和7年度介護保険特別会計歳入歳出決算の認定について」（議案第58号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度介護保険特別会計歳入歳出決算の認定について」（議案第58号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「地方財政の充実・強化を求める意見書について」（議員提出議案第2号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「地方財政の充実・強化を求める意見書について」（議員提出議案第2号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-15",
+   "bill_id": "oguchi-r8-september-18",
    "level": "normal",
-   "summary": "「令和7年度介護サービス事業特別会計歳入歳出決算の認定について」（議案第59号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度介護サービス事業特別会計歳入歳出決算の認定について」（議案第59号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「自治体における「給付付き税額控除」の導入に向けた法整備等を求める意見書について」（議員提出議案第3号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「自治体における「給付付き税額控除」の導入に向けた法整備等を求める意見書について」（議員提出議案第3号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-16",
+   "bill_id": "oguchi-r8-september-19",
    "level": "normal",
-   "summary": "「令和7年度下水道事業会計決算の認定について」（議案第60号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和7年度下水道事業会計決算の認定について」（議案第60号）は、令和8年第3回定例会で審議され、結果は全員賛成・認定となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「学校給食費無償化の実施に伴う全額国費負担と学校給食の質の確保等を求める意見書について」（議員提出議案第4号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「学校給食費無償化の実施に伴う全額国費負担と学校給食の質の確保等を求める意見書について」（議員提出議案第4号）は、令和8年第5回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-17",
+   "bill_id": "oguchi-r8-december-01",
    "level": "normal",
-   "summary": "「令和8年度一般会計補正予算（第3号）」（議案第61号）は、令和8年第3回定例会で審議され、結果は賛成多数・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度一般会計補正予算（第3号）」（議案第61号）は、令和8年第3回定例会で審議され、結果は賛成多数・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「大口町税条例の一部改正について」（議案第55号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町税条例の一部改正について」（議案第55号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-18",
+   "bill_id": "oguchi-r8-december-02",
    "level": "normal",
-   "summary": "「令和8年度国民健康保険特別会計補正予算（第1号）」（議案第62号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度国民健康保険特別会計補正予算（第1号）」（議案第62号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「大口町立学校施設の開放に関する条例の一部改正について」（議案第56号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町立学校施設の開放に関する条例の一部改正について」（議案第56号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-19",
+   "bill_id": "oguchi-r8-december-03",
    "level": "normal",
-   "summary": "「令和8年度後期高齢者医療特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度後期高齢者医療特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「大口町町営住宅の設置及び管理に関する条例の一部改正について」（議案第57号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町町営住宅の設置及び管理に関する条例の一部改正について」（議案第57号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-20",
+   "bill_id": "oguchi-r8-december-04",
    "level": "normal",
-   "summary": "「令和8年度介護保険特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度介護保険特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「大口町コミュニティバス運行事業に関する基金条例の制定について」（議案第58号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町コミュニティバス運行事業に関する基金条例の制定について」（議案第58号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-21",
+   "bill_id": "oguchi-r8-december-05",
    "level": "normal",
-   "summary": "「令和8年度介護サービス事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度介護サービス事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会で審議され、結果は全員賛成・可決となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「大口町高齢者等タクシー料金助成条例の制定について」（議案第59号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町高齢者等タクシー料金助成条例の制定について」（議案第59号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-september-22",
+   "bill_id": "oguchi-r8-december-06",
    "level": "normal",
-   "summary": "「新たな「定数改善計画」の策定・実施を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会で審議され、結果は全員賛成・採択となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「新たな「定数改善計画」の策定・実施を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会で審議され、結果は全員賛成・採択となりました。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080917kekka-1.pdf"
+   "summary": "「大口町下水道事業の設置等に関する条例の一部改正について」（議案第60号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町下水道事業の設置等に関する条例の一部改正について」（議案第60号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-01",
+   "bill_id": "oguchi-r8-december-07",
    "level": "normal",
-   "summary": "「損害賠償の額の決定に関する専決処分について」（報告第9号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「損害賠償の額の決定に関する専決処分について」（報告第9号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町一般会計補正予算（第5号）」（議案第61号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町一般会計補正予算（第5号）」（議案第61号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-02",
+   "bill_id": "oguchi-r8-december-08",
    "level": "normal",
-   "summary": "「工事請負変更契約の締結について」（議案第66号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「工事請負変更契約の締結について」（議案第66号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町一般会計補正予算（第6号）」（議案第62号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町一般会計補正予算（第6号）」（議案第62号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-03",
+   "bill_id": "oguchi-r8-december-09",
    "level": "normal",
-   "summary": "「豊山町道路線の廃止について」（議案第67号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町道路線の廃止について」（議案第67号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町一般会計補正予算（第7号）」（議案第63号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町一般会計補正予算（第7号）」（議案第63号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-04",
+   "bill_id": "oguchi-r8-december-10",
    "level": "normal",
-   "summary": "「豊山町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第68号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第68号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町国民健康保険特別会計補正予算（第2号）」（議案第64号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-05",
+   "bill_id": "oguchi-r8-december-11",
    "level": "normal",
-   "summary": "「豊山町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第69号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第69号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町介護保険特別会計補正予算（第2号）」（議案第65号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町介護保険特別会計補正予算（第2号）」（議案第65号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-06",
+   "bill_id": "oguchi-r8-december-12",
    "level": "normal",
-   "summary": "「豊山町職員の給与に関する条例の一部改正について」（議案第70号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町職員の給与に関する条例の一部改正について」（議案第70号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町国民健康保険特別改正補正予算（第3号）」（議案第66号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町国民健康保険特別改正補正予算（第3号）」（議案第66号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-07",
+   "bill_id": "oguchi-r8-december-13",
    "level": "normal",
-   "summary": "「豊山町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第71号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第71号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町後期高齢者医療特別会計補正予算（第2号）」（議案第67号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町後期高齢者医療特別会計補正予算（第2号）」（議案第67号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-08",
+   "bill_id": "oguchi-r8-december-14",
    "level": "normal",
-   "summary": "「豊山町税条例の一部改正について」（議案第72号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町税条例の一部改正について」（議案第72号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町水道事業会計補正予算（第2号）」（議案第68号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町水道事業会計補正予算（第2号）」（議案第68号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-09",
+   "bill_id": "oguchi-r8-december-15",
    "level": "normal",
-   "summary": "「豊山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第73号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第73号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度大口町下水道事業会計補正予算（第3号）」（議案第69号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度大口町下水道事業会計補正予算（第3号）」（議案第69号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-10",
+   "bill_id": "oguchi-r8-december-16",
    "level": "normal",
-   "summary": "「豊山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第74号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第74号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「令和8年度一般会計補正予算（第8号）」（議案第70号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「令和8年度一般会計補正予算（第8号）」（議案第70号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   },
   {
-   "bill_id": "toyoyama-r8-december-11",
+   "bill_id": "oguchi-r8-december-17",
    "level": "normal",
-   "summary": "「豊山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第75号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第75号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-12",
-   "level": "normal",
-   "summary": "「豊山町子ども医療費支給条例等の一部改正について」（議案第76号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町子ども医療費支給条例等の一部改正について」（議案第76号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-13",
-   "level": "normal",
-   "summary": "「豊山町福祉作業所の設置及び管理に関する条例の廃止について」（議案第77号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町福祉作業所の設置及び管理に関する条例の廃止について」（議案第77号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-14",
-   "level": "normal",
-   "summary": "「令和8年度一般会計補正予算（第4号）」（議案第78号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度一般会計補正予算（第4号）」（議案第78号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-15",
-   "level": "normal",
-   "summary": "「令和8年度国民健康保険特別会計補正予算（第2号）」（議案第79号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度国民健康保険特別会計補正予算（第2号）」（議案第79号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-16",
-   "level": "normal",
-   "summary": "「令和8年度後期高齢者医療特別会計補正予算（第2号）」（議案第80号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度後期高齢者医療特別会計補正予算（第2号）」（議案第80号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-17",
-   "level": "normal",
-   "summary": "「令和8年度介護保険特別会計補正予算（第2号）」（議案第81号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度介護保険特別会計補正予算（第2号）」（議案第81号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-18",
-   "level": "normal",
-   "summary": "「令和8年度下水道事業会計補正予算（第1号）」（議案第82号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「令和8年度下水道事業会計補正予算（第1号）」（議案第82号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-19",
-   "level": "normal",
-   "summary": "「消防団員等公務災害補償条例の一部改正について」（議案第83号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「消防団員等公務災害補償条例の一部改正について」（議案第83号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-20",
-   "level": "normal",
-   "summary": "「消防団員退職報償金支給条例の一部改正について」（議案第84号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「消防団員退職報償金支給条例の一部改正について」（議案第84号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-21",
-   "level": "normal",
-   "summary": "「議会議員の報酬等に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「議会議員の報酬等に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
-  },
-  {
-   "bill_id": "toyoyama-r8-december-22",
-   "level": "normal",
-   "summary": "「豊山町議会の個人情報の保護に関する条例の一部改正について」（発議第3号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "body": "「豊山町議会の個人情報の保護に関する条例の一部改正について」（発議第3号）は、令和8年第4回定例会に提出されました。結果は公式サイトで未公表です。公式資料（豊山町公式サイト）に基づきます。",
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081207gianichiran-2.pdf"
+   "summary": "「大口町議会政務活動費の交付に関する条例の一部改正について」（委員会提出議案第2号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "body": "「大口町議会政務活動費の交付に関する条例の一部改正について」（委員会提出議案第2号）は、令和8年第6回定例会で審議され、結果は原案可決となりました。公式資料（大口町公式サイト）に基づきます。",
+   "source_url": "https://www.town.oguchi.lg.jp/2739.htm"
   }
  ],
  "general_questions": [
   {
    "session_id": "r8-june",
-   "member_name": "岩村みゆき",
+   "member_name": "酒井行義",
    "faction": null,
    "topics": [
-    "「生命の安全教育」を",
-    "学校給食無償化を全ての子どもたちへ",
-    "書かない窓口・DXの推進について"
+    "大口町公共施設等総合管理計画について",
+    "健康文化センター（ほほえみプラザ）について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/9-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 1
   },
   {
    "session_id": "r8-june",
-   "member_name": "大口司郎",
+   "member_name": "江口昌史",
    "faction": null,
    "topics": [
-    "自治会について"
+    "大口町における防災対策について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/10-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 2
   },
   {
    "session_id": "r8-june",
-   "member_name": "熊沢直紀",
+   "member_name": "佐名かよ子",
    "faction": null,
    "topics": [
-    "臨空第2公園の今後の在り方について"
+    "公立保育園・学校における防災対策の充実について",
+    "保育園・学校における食物アレルギー対策の充実について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/10-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 3
   },
   {
    "session_id": "r8-june",
-   "member_name": "岡島政信",
+   "member_name": "宮川基英",
    "faction": null,
    "topics": [
-    "介護保険料の抑制と次期介護保険事業計画について"
+    "これからの大口町のスポーツ振興について",
+    "消防団の現状と課題について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/11-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 4
   },
   {
    "session_id": "r8-june",
-   "member_name": "坂田芳郎",
+   "member_name": "鈴木和江",
    "faction": null,
    "topics": [
-    "一人暮らし高齢者の孤立防止と日常生活支援及び緊急時における安否確認体制"
+    "避難所運営のあり方について",
+    "多文化共生について",
+    "ごみの減量化について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/11-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 5
   },
   {
    "session_id": "r8-june",
-   "member_name": "作野桂子",
+   "member_name": "社本與七",
    "faction": null,
    "topics": [
-    "熱中症対策の推進を",
-    "今後の財政運営は",
-    "情報公開と透明性の推進は"
+    "五条川河川堤防の安全と管理の状況について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/12-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 6
   },
   {
    "session_id": "r8-june",
-   "member_name": "岩下竜也",
+   "member_name": "丹羽一正",
    "faction": null,
    "topics": [
-    "既存公共施設を活用した子ども・高齢者の居場所づくりについて"
+    "「子ども食堂」の開設について",
+    "水道料金における基本料金の無償化について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/12-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 7
   },
   {
    "session_id": "r8-june",
-   "member_name": "水野晃",
+   "member_name": "仙田王一",
    "faction": null,
    "topics": [
-    "保育施設及び学校における防火管理体制等について",
-    "側溝等生活用排水路の一斉清掃の今後の在り方について"
+    "防災・減災について",
+    "高齢者福祉について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/13-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 8
   },
   {
    "session_id": "r8-june",
-   "member_name": "岡島剛",
+   "member_name": "飯田正志",
    "faction": null,
    "topics": [
-    "組織再編について",
-    "町道の交通規制見直しについて",
-    "期末手当について"
+    "地域包括ケアについて"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/008/021/13-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 9
   },
   {
-   "session_id": "r8-september",
-   "member_name": "熊沢直紀",
+   "session_id": "r8-june",
+   "member_name": "藤田俊司",
    "faction": null,
    "topics": [
-    "豊山配水場のPFAS問題について",
-    "公共施設等総合管理計画と財政運営について"
+    "大口町における少子化対策について"
    ],
-   "answer_summary": "豊山配水場は取水停止を継続し中央配水場への機能統合を進め水源として再使用しない方針。対策設備は初期費用約2億円、維持費は年間数千万円との試算。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "松本佳子",
+   "faction": null,
+   "topics": [
+    "「地域包括支援センター」の運営について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "仙田王一",
+   "faction": null,
+   "topics": [
+    "自然災害と防災について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 1
   },
   {
    "session_id": "r8-september",
-   "member_name": "作野桂子",
+   "member_name": "鈴木和江",
    "faction": null,
    "topics": [
-    "保育園における防災ヘルメットの導入について",
-    "デジタル商品券の本人認証について"
+    "これからの自治会、区長の仕事について",
+    "8050問題への対応について",
+    "元気体操について"
    ],
-   "answer_summary": "保育園児用防災ヘルメットの備蓄は現時点でなく先進事例を参考に調査研究。デジタル商品券の認証のあり方を検討。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 2
   },
   {
    "session_id": "r8-september",
-   "member_name": "坂田昌則",
+   "member_name": "江口昌史",
    "faction": null,
    "topics": [
-    "豊山グラウンドのネーミングライツについて"
+    "孤独・孤立を防ぎ、誰もが地域とつながって暮らせるまちづくりについて"
    ],
-   "answer_summary": "中部大学がパートナーとなり愛称が決定。契約は令和8年7月25日から5年間、年額110万円で収入は施設維持・修繕等に活用。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 3
   },
   {
    "session_id": "r8-september",
-   "member_name": "岡島剛",
+   "member_name": "佐名かよ子",
    "faction": null,
    "topics": [
-    "町長公約の実行について"
+    "災害関連死ゼロを目指した防災対策の強化について",
+    "学校および園所における紫外線対策と子どもの目の健康を守る取組について",
+    "集団がん検診の電子申請導入の成果と今後について",
+    "道路等における草木の適切な維持管理について"
    ],
-   "answer_summary": "前提条件が変化した場合は事業の可否や優先順位を再検討し総合的に判断。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 4
   },
   {
    "session_id": "r8-september",
-   "member_name": "大口智子",
+   "member_name": "飯田正志",
    "faction": null,
    "topics": [
-    "災害に強いまちづくりについて"
+    "学習等共同利用施設に防災倉庫設置について",
+    "本町の観光について",
+    "本町の耕作放棄地について"
    ],
-   "answer_summary": "久田良木川排水機場増強は令和12年度末完了予定。小学校体育館空調は令和9年度に3校同時設置の方向で検討。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 5
   },
   {
    "session_id": "r8-september",
-   "member_name": "岩下竜也",
+   "member_name": "宮川基英",
    "faction": null,
    "topics": [
-    "職員の負担と体制について"
+    "被害者支援体制の充実を",
+    "伝統継承のための取り組みを"
    ],
-   "answer_summary": "業務負担の見える化や職員の声による改善、年度途中の分担見直し等で体制を点検・改善。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 6
   },
   {
    "session_id": "r8-september",
-   "member_name": "山内良治",
+   "member_name": "社本與七",
    "faction": null,
    "topics": [
-    "農業委員会と農政のあり方について",
-    "個別避難計画の推進について"
+    "交通安全対策の検証と今後について"
    ],
-   "answer_summary": "農業委員会の廃止・一元化を直ちに具体検討する考えはない。個別避難計画は年間約100件でおおむね4年を目途に進める。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 7
   },
   {
    "session_id": "r8-september",
-   "member_name": "岩村充夫",
+   "member_name": "松本佳子",
    "faction": null,
    "topics": [
-    "財政調整基金と今後の予算編成について",
-    "5歳児健診の導入について"
+    "どうする、これからの地域コミュニティ ―地域自治組織13年、その先へ―"
    ],
-   "answer_summary": "財政調整基金枯渇の恐れがあり法人町民税の超過課税の早期導入を指示する予定。5歳児健診は導入に向けて検討。（議会だよりNO.178掲載分）",
+   "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/080907ippann2-1.pdf",
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "江幡満世志",
+   "faction": null,
+   "topics": [
+    "学校給食を自校方式に転換せよ",
+    "町道をもっと頑丈に作ってほしい",
+    "コミュニティバス事業に対する展望を問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "酒井行義",
+   "faction": null,
+   "topics": [
+    "町の財政運営について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "佐名かよ子",
+   "faction": null,
+   "topics": [
+    "不登校児童生徒への支援の充実について",
+    "保育園・学校における安全対策と保護者への情報提供について",
+    "子どもの権利の尊重について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "鈴木和江",
+   "faction": null,
+   "topics": [
+    "大口町の教育のあり方について",
+    "大口町の子どもの育ちについて",
+    "防災行政無線について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "宮川基英",
+   "faction": null,
+   "topics": [
+    "大口町の環境問題について",
+    "道路行政について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "江口昌史",
+   "faction": null,
+   "topics": [
+    "部活動の地域展開について",
+    "子どもたちの体力向上について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "松本佳子",
+   "faction": null,
+   "topics": [
+    "「第3次大口町男女共同参画推進プラン」の推進について",
+    "高齢者の移動支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "仙田王一",
+   "faction": null,
+   "topics": [
+    "自然災害と防災について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "藤田俊司",
+   "faction": null,
+   "topics": [
+    "大口町における自治体DXの推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
    "sort_order": 8
   },
   {
    "session_id": "r8-december",
-   "member_name": "熊沢直紀",
+   "member_name": "飯田正志",
    "faction": null,
    "topics": [
-    "財政調整基金の見通しについて"
+    "防災について",
+    "高齢者の運転免許証自主返納後の支援について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
-   "sort_order": 1
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 9
   },
   {
    "session_id": "r8-december",
-   "member_name": "作野桂子",
+   "member_name": "江幡満世志",
    "faction": null,
    "topics": [
-    "子どもの安全対策について"
+    "国保税を引き下げよ",
+    "小中学校の給食費の無償化を",
+    "不登校児童生徒について"
    ],
    "answer_summary": null,
    "notice_only": true,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "坂田昌則",
-   "faction": null,
-   "topics": [
-    "公共施設の維持管理について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "大口智子",
-   "faction": null,
-   "topics": [
-    "防災・減災対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "岩下竜也",
-   "faction": null,
-   "topics": [
-    "町政運営について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "山内良治",
-   "faction": null,
-   "topics": [
-    "農業振興について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "岩村充夫",
-   "faction": null,
-   "topics": [
-    "今後の財政運営について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/432/081214ippansitsumon-2.pdf",
-   "sort_order": 7
+   "source_url": "https://www.town.oguchi.lg.jp/2740.htm",
+   "sort_order": 10
   }
  ],
  "councilors": [
   {
    "seat_number": 1,
-   "name": "坪井孝仁",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "name": "山﨑卓美",
+   "role": null,
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 2,
-   "name": "岡島剛",
-   "role": "副議長",
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "name": "佐名かよ子",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 3,
-   "name": "作野桂子",
-   "role": "監査委員",
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "name": "酒井一平",
+   "role": null,
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 4,
-   "name": "岩下竜也",
+   "name": "宮川基英",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "faction": "新郷クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 5,
-   "name": "岩村みゆき",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "name": "飯田正志",
+   "role": "副議長",
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 6,
-   "name": "大口司郎",
+   "name": "社本與七",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 7,
-   "name": "岡島政信",
+   "name": "松本佳子",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 8,
-   "name": "熊沢直紀",
+   "name": "江幡満世志",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "faction": "日本共産党大口町議団",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 9,
-   "name": "坂田芳郎",
+   "name": "丹羽勉",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "faction": "鈴和（れいわ）クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   },
   {
    "seat_number": 10,
-   "name": "水野晃",
+   "name": "仙田王一",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/001/171/r07gikai-iinkai-2.pdf"
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
+  },
+  {
+   "seat_number": 11,
+   "name": "藤田敏英",
+   "role": null,
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
+  },
+  {
+   "seat_number": 12,
+   "name": "鈴木和江",
+   "role": null,
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
+  },
+  {
+   "seat_number": 13,
+   "name": "江口昌史",
+   "role": null,
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
+  },
+  {
+   "seat_number": 14,
+   "name": "大竹伸一",
+   "role": null,
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
+  },
+  {
+   "seat_number": 15,
+   "name": "齊木一三",
+   "role": "議長",
+   "faction": "大政クラブ",
+   "source_url": "https://www.town.oguchi.lg.jp/4708.htm"
   }
  ]
 }
