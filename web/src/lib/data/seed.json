@@ -1,2162 +1,3115 @@
 {
-  "sessions": [
-    {
-      "id": "r8-may-extra",
-      "name": "令和8年第2回（5月）臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-22",
-      "ends_on": "2026-05-22",
-      "status": "held",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38278.html",
-      "sort_order": 1,
-      "summary": "2026年5月22日開催。同意1件・承認1件・報告2件の計4件を収録。一般質問はありません（一般質問は定例会のみと公式明記）。"
-    },
-    {
-      "id": "r8-jun",
-      "name": "令和8年6月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-11",
-      "ends_on": "2026-07-01",
-      "status": "held",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38478.html",
-      "sort_order": 2,
-      "summary": "2026年6月11日〜7月1日開催。議案等33件、一般質問10人を収録。意見案第1号（公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書）は原案否決となりました。答弁要旨は議会だよりNo.124に公表済みですが目視転記待ちです。"
-    },
-    {
-      "id": "r8-sep",
-      "name": "令和8年9月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-09-03",
-      "ends_on": "2026-10-06",
-      "status": "held",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39534.html",
-      "sort_order": 3,
-      "summary": "2026年9月3日〜10月6日開催。議案等28件、一般質問7人を収録。請願第2号（高校生世代までの通院医療費の全額助成を求める請願）は不採択、決議案第1号（高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議）は原案可決。認定第1〜8号はすべて原案認定。答弁要旨は議会だよりNo.125に公表済みですが目視転記待ちです。"
-    },
-    {
-      "id": "r8-dec",
-      "name": "令和8年12月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-12-02",
-      "ends_on": "2026-12-23",
-      "status": "held",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "sort_order": 4,
-      "summary": "2026年12月2日〜23日開催。議案等27件、一般質問10人（通告のみ）を収録。審議結果は公式サイトで未公表です（2026年12月23日確認時点。公式日程ページに「会議結果につきましては、定例会終了後にお知らせします」と明記）。"
-    },
-    {
-      "id": "r9-mar",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": "2027-02-24",
-      "ends_on": "2027-03-25",
-      "status": "scheduled",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26283.html",
-      "sort_order": 5,
-      "summary": "開催予定（2027年2月24日〜3月25日、会期及び会議日程（案）として公式公表）。議案等は未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "takahama-r8-may-extra-01",
-      "session_id": "r8-may-extra",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "監査委員の選任について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takahama-r8-may-extra-02",
-      "session_id": "r8-may-extra",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて",
-      "result": "原案承認",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takahama-r8-may-extra-03",
-      "session_id": "r8-may-extra",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takahama-r8-may-extra-04",
-      "session_id": "r8-may-extra",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takahama-r8-jun-01",
-      "session_id": "r8-jun",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦について",
-      "result": "異議ない旨 答申",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takahama-r8-jun-02",
-      "session_id": "r8-jun",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takahama-r8-jun-03",
-      "session_id": "r8-jun",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takahama-r8-jun-04",
-      "session_id": "r8-jun",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takahama-r8-jun-05",
-      "session_id": "r8-jun",
-      "number_label": "同意第8号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "takahama-r8-jun-06",
-      "session_id": "r8-jun",
-      "number_label": "同意第9号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "takahama-r8-jun-07",
-      "session_id": "r8-jun",
-      "number_label": "同意第10号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "takahama-r8-jun-08",
-      "session_id": "r8-jun",
-      "number_label": "同意第11号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "takahama-r8-jun-09",
-      "session_id": "r8-jun",
-      "number_label": "同意第12号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "takahama-r8-jun-10",
-      "session_id": "r8-jun",
-      "number_label": "同意第13号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "takahama-r8-jun-11",
-      "session_id": "r8-jun",
-      "number_label": "同意第14号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "takahama-r8-jun-12",
-      "session_id": "r8-jun",
-      "number_label": "同意第15号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "takahama-r8-jun-13",
-      "session_id": "r8-jun",
-      "number_label": "同意第16号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "takahama-r8-jun-14",
-      "session_id": "r8-jun",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "高浜市税条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "takahama-r8-jun-15",
-      "session_id": "r8-jun",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "高浜市都市計画税条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "takahama-r8-jun-16",
-      "session_id": "r8-jun",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "高浜市国民健康保険税条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "takahama-r8-jun-17",
-      "session_id": "r8-jun",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "高浜市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "takahama-r8-jun-18",
-      "session_id": "r8-jun",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "高浜市介護保険・介護予防の総合的な実施及び推進に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "takahama-r8-jun-19",
-      "session_id": "r8-jun",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "事業契約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "takahama-r8-jun-20",
-      "session_id": "r8-jun",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和8年度高浜市一般会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "takahama-r8-jun-21",
-      "session_id": "r8-jun",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和8年度高浜市一般会計補正予算（第2回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "takahama-r8-jun-22",
-      "session_id": "r8-jun",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "takahama-r8-jun-23",
-      "session_id": "r8-jun",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "損害賠償の額の決定及び和解について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "takahama-r8-jun-24",
-      "session_id": "r8-jun",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "損害賠償の額の決定及び和解について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "takahama-r8-jun-25",
-      "session_id": "r8-jun",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "令和8年度高浜市一般会計補正予算（第3回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "takahama-r8-jun-26",
-      "session_id": "r8-jun",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "権利放棄の報告について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "takahama-r8-jun-27",
-      "session_id": "r8-jun",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "繰越明許費繰越計算書（一般会計）",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "takahama-r8-jun-28",
-      "session_id": "r8-jun",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度高浜市水道事業会計予算の繰越しについて",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "takahama-r8-jun-29",
-      "session_id": "r8-jun",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "令和7年度高浜市下水道事業会計予算の繰越しについて",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "takahama-r8-jun-30",
-      "session_id": "r8-jun",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "令和7年度高浜市土地開発公社の経営状況について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "takahama-r8-jun-31",
-      "session_id": "r8-jun",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "令和7年度高浜市総合サービス株式会社の経営状況について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 31
-    },
-    {
-      "id": "takahama-r8-jun-32",
-      "session_id": "r8-jun",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 32
-    },
-    {
-      "id": "takahama-r8-jun-33",
-      "session_id": "r8-jun",
-      "number_label": "意見案第1号",
-      "kind": "意見案",
-      "title": "公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書",
-      "result": "原案否決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html",
-      "source_is_pdf": false,
-      "sort_order": 33
-    },
-    {
-      "id": "takahama-r8-sep-01",
-      "session_id": "r8-sep",
-      "number_label": "同意第17号",
-      "kind": "同意",
-      "title": "公平委員会委員の選任について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takahama-r8-sep-02",
-      "session_id": "r8-sep",
-      "number_label": "同意第18号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命について",
-      "result": "原案同意",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takahama-r8-sep-03",
-      "session_id": "r8-sep",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "高浜市廃棄物の処理及び清掃に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takahama-r8-sep-04",
-      "session_id": "r8-sep",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takahama-r8-sep-05",
-      "session_id": "r8-sep",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "高浜市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "takahama-r8-sep-06",
-      "session_id": "r8-sep",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "令和8年度高浜市一般会計補正予算（第4回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "takahama-r8-sep-07",
-      "session_id": "r8-sep",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和8年度高浜市国民健康保険事業特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "takahama-r8-sep-08",
-      "session_id": "r8-sep",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和8年度高浜市土地取得費特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "takahama-r8-sep-09",
-      "session_id": "r8-sep",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "令和8年度高浜市公共駐車場事業特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "takahama-r8-sep-10",
-      "session_id": "r8-sep",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "令和8年度高浜市介護保険特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "takahama-r8-sep-11",
-      "session_id": "r8-sep",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度高浜市後期高齢者医療特別会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "takahama-r8-sep-12",
-      "session_id": "r8-sep",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "令和8年度高浜市下水道事業会計補正予算（第1回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "takahama-r8-sep-13",
-      "session_id": "r8-sep",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和8年度高浜市一般会計補正予算（第5回）",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "takahama-r8-sep-14",
-      "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度高浜市一般会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "takahama-r8-sep-15",
-      "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度高浜市国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "takahama-r8-sep-16",
-      "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度高浜市土地取得費特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "takahama-r8-sep-17",
-      "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度高浜市公共駐車場事業特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "takahama-r8-sep-18",
-      "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度高浜市介護保険特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "takahama-r8-sep-19",
-      "session_id": "r8-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度高浜市後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "takahama-r8-sep-20",
-      "session_id": "r8-sep",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度高浜市水道事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "takahama-r8-sep-21",
-      "session_id": "r8-sep",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度高浜市下水道事業会計決算認定について",
-      "result": "原案認定",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "takahama-r8-sep-22",
-      "session_id": "r8-sep",
-      "number_label": "報告第13号",
-      "kind": "報告",
-      "title": "令和7年度健全化判断比率及び公営企業資金不足比率について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "takahama-r8-sep-23",
-      "session_id": "r8-sep",
-      "number_label": "報告第14号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "takahama-r8-sep-24",
-      "session_id": "r8-sep",
-      "number_label": "報告第15号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし（報告。公式会議結果表に掲載なし）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "takahama-r8-sep-25",
-      "session_id": "r8-sep",
-      "number_label": "請願第2号",
-      "kind": "請願",
-      "title": "高校生世代までの通院医療費の全額助成を求める請願",
-      "result": "不採択",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "takahama-r8-sep-26",
-      "session_id": "r8-sep",
-      "number_label": "陳情第1号",
-      "kind": "陳情",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情",
-      "result": "採択",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "takahama-r8-sep-27",
-      "session_id": "r8-sep",
-      "number_label": "意見案第2号",
-      "kind": "意見案",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "takahama-r8-sep-28",
-      "session_id": "r8-sep",
-      "number_label": "決議案第1号",
-      "kind": "決議案",
-      "title": "高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議",
-      "result": "原案可決",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "takahama-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "takahama-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "同意第19号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "takahama-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "高浜市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "takahama-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "高浜市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "takahama-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "高浜市職員の給与に関する条例等の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "takahama-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "高浜市事務分掌条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "takahama-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "組織構造改革に伴う関係条例の整備について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "takahama-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "高浜市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "takahama-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "高浜市使用料及び手数料条例及び高浜市公の施設の指定管理者の利用料金に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "takahama-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "令和８年度高浜市一般会計補正予算（第６回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "takahama-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "令和８年度高浜市一般会計補正予算（第７回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "takahama-r8-dec-12",
-      "session_id": "r8-dec",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和８年度高浜市国民健康保険事業特別会計補正予算（第２回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "takahama-r8-dec-13",
-      "session_id": "r8-dec",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "令和８年度高浜市介護保険特別会計補正予算（第２回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "takahama-r8-dec-14",
-      "session_id": "r8-dec",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "令和８年度高浜市後期高齢者医療特別会計補正予算（第２回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "takahama-r8-dec-15",
-      "session_id": "r8-dec",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "令和８年度高浜市水道事業会計補正予算（第１回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "takahama-r8-dec-16",
-      "session_id": "r8-dec",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "令和８年度高浜市下水道事業会計補正予算（第２回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "takahama-r8-dec-17",
-      "session_id": "r8-dec",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "令和８年度高浜市一般会計補正予算（第８回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "takahama-r8-dec-18",
-      "session_id": "r8-dec",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "令和８年度高浜市国民健康保険事業特別会計補正予算（第３回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "takahama-r8-dec-19",
-      "session_id": "r8-dec",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "令和８年度高浜市介護保険特別会計補正予算（第３回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "takahama-r8-dec-20",
-      "session_id": "r8-dec",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "令和８年度高浜市水道事業会計補正予算（第２回）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "takahama-r8-dec-21",
-      "session_id": "r8-dec",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "調停の成立について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "takahama-r8-dec-22",
-      "session_id": "r8-dec",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "調停の成立について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "takahama-r8-dec-23",
-      "session_id": "r8-dec",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "工事請負契約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "takahama-r8-dec-24",
-      "session_id": "r8-dec",
-      "number_label": "議員提出議案第3号",
-      "kind": "議員提出議案",
-      "title": "高浜市議会の議員の期末手当の支給割合の特例に関する条例の全部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "takahama-r8-dec-25",
-      "session_id": "r8-dec",
-      "number_label": "議員提出議案第4号",
-      "kind": "議員提出議案",
-      "title": "高浜市議会の個人情報の保護に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "takahama-r8-dec-26",
-      "session_id": "r8-dec",
-      "number_label": "報告第16号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "結果は公式サイトで未公表（報告）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "takahama-r8-dec-27",
-      "session_id": "r8-dec",
-      "number_label": "報告第17号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "結果は公式サイトで未公表（報告）",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "takahama-r8-may-extra-01",
-      "level": "normal",
-      "summary": "「監査委員の選任について」（同意第4号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「監査委員の選任について」（同意第4号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
-    },
-    {
-      "bill_id": "takahama-r8-may-extra-02",
-      "level": "normal",
-      "summary": "「専決処分の承認を求めることについて」（承認第2号）は、原案承認となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて」（承認第2号）は、原案承認となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
-    },
-    {
-      "bill_id": "takahama-r8-may-extra-03",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第4号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について」（報告第4号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
-    },
-    {
-      "bill_id": "takahama-r8-may-extra-04",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第5号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について」（報告第5号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/38371.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-01",
-      "level": "normal",
-      "summary": "「人権擁護委員の推薦について」（諮問第1号）は、異議ない旨 答申となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「人権擁護委員の推薦について」（諮問第1号）は、異議ない旨 答申となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-02",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第5号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第5号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-03",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第6号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第6号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-04",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第7号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第7号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-05",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第8号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第8号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-06",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第9号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第9号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-07",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第10号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第10号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-08",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第11号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第11号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-09",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第12号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第12号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-10",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第13号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第13号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-11",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第14号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第14号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-12",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第15号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第15号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-13",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第16号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「農業委員会委員の任命について」（同意第16号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-14",
-      "level": "normal",
-      "summary": "「高浜市税条例の一部改正について」（議案第33号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市税条例の一部改正について」（議案第33号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-15",
-      "level": "normal",
-      "summary": "「高浜市都市計画税条例の一部改正について」（議案第34号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市都市計画税条例の一部改正について」（議案第34号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-16",
-      "level": "normal",
-      "summary": "「高浜市国民健康保険税条例の一部改正について」（議案第35号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市国民健康保険税条例の一部改正について」（議案第35号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-17",
-      "level": "normal",
-      "summary": "「高浜市消防団員等公務災害補償条例の一部改正について」（議案第36号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市消防団員等公務災害補償条例の一部改正について」（議案第36号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-18",
-      "level": "normal",
-      "summary": "「高浜市介護保険・介護予防の総合的な実施及び推進に関する条例の一部改正について」（議案第37号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市介護保険・介護予防の総合的な実施及び推進に関する条例の一部改正について」（議案第37号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-19",
-      "level": "normal",
-      "summary": "「事業契約の変更について」（議案第38号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「事業契約の変更について」（議案第38号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-20",
-      "level": "normal",
-      "summary": "「令和8年度高浜市一般会計補正予算（第1回）」（議案第39号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市一般会計補正予算（第1回）」（議案第39号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-21",
-      "level": "normal",
-      "summary": "「令和8年度高浜市一般会計補正予算（第2回）」（議案第40号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市一般会計補正予算（第2回）」（議案第40号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-22",
-      "level": "normal",
-      "summary": "「工事請負契約の締結について」（議案第41号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「工事請負契約の締結について」（議案第41号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-23",
-      "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解について」（議案第42号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解について」（議案第42号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-24",
-      "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解について」（議案第43号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解について」（議案第43号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-25",
-      "level": "normal",
-      "summary": "「令和8年度高浜市一般会計補正予算（第3回）」（議案第44号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市一般会計補正予算（第3回）」（議案第44号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-26",
-      "level": "normal",
-      "summary": "「権利放棄の報告について」（報告第6号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「権利放棄の報告について」（報告第6号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-27",
-      "level": "normal",
-      "summary": "「繰越明許費繰越計算書（一般会計）」（報告第7号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「繰越明許費繰越計算書（一般会計）」（報告第7号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-28",
-      "level": "normal",
-      "summary": "「令和7年度高浜市水道事業会計予算の繰越しについて」（報告第8号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市水道事業会計予算の繰越しについて」（報告第8号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-29",
-      "level": "normal",
-      "summary": "「令和7年度高浜市下水道事業会計予算の繰越しについて」（報告第9号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市下水道事業会計予算の繰越しについて」（報告第9号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-30",
-      "level": "normal",
-      "summary": "「令和7年度高浜市土地開発公社の経営状況について」（報告第10号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市土地開発公社の経営状況について」（報告第10号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-31",
-      "level": "normal",
-      "summary": "「令和7年度高浜市総合サービス株式会社の経営状況について」（報告第11号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市総合サービス株式会社の経営状況について」（報告第11号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-32",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第12号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について」（報告第12号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-jun-33",
-      "level": "normal",
-      "summary": "「公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書」（意見案第1号）は、原案否決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「公務用車両のカーナビに係るNHK受信料の全額免除措置を求める意見書」（意見案第1号）は、原案否決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/39047.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-01",
-      "level": "normal",
-      "summary": "「公平委員会委員の選任について」（同意第17号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「公平委員会委員の選任について」（同意第17号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-02",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命について」（同意第18号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「教育委員会委員の任命について」（同意第18号）は、原案同意となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-03",
-      "level": "normal",
-      "summary": "「高浜市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第45号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第45号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-04",
-      "level": "normal",
-      "summary": "「市道路線の認定について」（議案第46号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「市道路線の認定について」（議案第46号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-05",
-      "level": "normal",
-      "summary": "「高浜市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第47号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第47号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-06",
-      "level": "normal",
-      "summary": "「令和8年度高浜市一般会計補正予算（第4回）」（議案第48号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市一般会計補正予算（第4回）」（議案第48号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-07",
-      "level": "normal",
-      "summary": "「令和8年度高浜市国民健康保険事業特別会計補正予算（第1回）」（議案第49号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市国民健康保険事業特別会計補正予算（第1回）」（議案第49号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-08",
-      "level": "normal",
-      "summary": "「令和8年度高浜市土地取得費特別会計補正予算（第1回）」（議案第50号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市土地取得費特別会計補正予算（第1回）」（議案第50号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-09",
-      "level": "normal",
-      "summary": "「令和8年度高浜市公共駐車場事業特別会計補正予算（第1回）」（議案第51号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市公共駐車場事業特別会計補正予算（第1回）」（議案第51号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-10",
-      "level": "normal",
-      "summary": "「令和8年度高浜市介護保険特別会計補正予算（第1回）」（議案第52号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市介護保険特別会計補正予算（第1回）」（議案第52号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-11",
-      "level": "normal",
-      "summary": "「令和8年度高浜市後期高齢者医療特別会計補正予算（第1回）」（議案第53号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市後期高齢者医療特別会計補正予算（第1回）」（議案第53号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-12",
-      "level": "normal",
-      "summary": "「令和8年度高浜市下水道事業会計補正予算（第1回）」（議案第54号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市下水道事業会計補正予算（第1回）」（議案第54号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-13",
-      "level": "normal",
-      "summary": "「令和8年度高浜市一般会計補正予算（第5回）」（議案第55号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和8年度高浜市一般会計補正予算（第5回）」（議案第55号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-14",
-      "level": "normal",
-      "summary": "「令和7年度高浜市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-15",
-      "level": "normal",
-      "summary": "「令和7年度高浜市国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-16",
-      "level": "normal",
-      "summary": "「令和7年度高浜市土地取得費特別会計歳入歳出決算認定について」（認定第3号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市土地取得費特別会計歳入歳出決算認定について」（認定第3号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-17",
-      "level": "normal",
-      "summary": "「令和7年度高浜市公共駐車場事業特別会計歳入歳出決算認定について」（認定第4号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市公共駐車場事業特別会計歳入歳出決算認定について」（認定第4号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-18",
-      "level": "normal",
-      "summary": "「令和7年度高浜市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-19",
-      "level": "normal",
-      "summary": "「令和7年度高浜市後期高齢者医療特別会計歳入歳出決算認定について」（認定第6号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市後期高齢者医療特別会計歳入歳出決算認定について」（認定第6号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-20",
-      "level": "normal",
-      "summary": "「令和7年度高浜市水道事業会計決算認定について」（認定第7号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市水道事業会計決算認定について」（認定第7号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-21",
-      "level": "normal",
-      "summary": "「令和7年度高浜市下水道事業会計決算認定について」（認定第8号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度高浜市下水道事業会計決算認定について」（認定第8号）は、原案認定となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-22",
-      "level": "normal",
-      "summary": "「令和7年度健全化判断比率及び公営企業資金不足比率について」（報告第13号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和7年度健全化判断比率及び公営企業資金不足比率について」（報告第13号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-23",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第14号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について」（報告第14号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-24",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第15号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について」（報告第15号）は、議決なし（報告。公式会議結果表に掲載なし）となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-25",
-      "level": "normal",
-      "summary": "「高校生世代までの通院医療費の全額助成を求める請願」（請願第2号）は、不採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高校生世代までの通院医療費の全額助成を求める請願」（請願第2号）は、不採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-26",
-      "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第1号）は、採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情」（陳情第1号）は、採択となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-27",
-      "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見案第2号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見案第2号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-sep-28",
-      "level": "normal",
-      "summary": "「高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議」（決議案第1号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高校生世代の通院医療費助成に関する持続可能な制度設計を求める決議」（決議案第1号）は、原案可決となりました。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40098.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-01",
-      "level": "normal",
-      "summary": "「人権擁護委員の推薦について」（諮問第2号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「人権擁護委員の推薦について」（諮問第2号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-02",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命について」（同意第19号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「教育委員会委員の任命について」（同意第19号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-03",
-      "level": "normal",
-      "summary": "「高浜市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第56号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第56号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-04",
-      "level": "normal",
-      "summary": "「高浜市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第57号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第57号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-05",
-      "level": "normal",
-      "summary": "「高浜市職員の給与に関する条例等の一部改正について」（議案第58号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市職員の給与に関する条例等の一部改正について」（議案第58号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-06",
-      "level": "normal",
-      "summary": "「高浜市事務分掌条例の一部改正について」（議案第59号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市事務分掌条例の一部改正について」（議案第59号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-07",
-      "level": "normal",
-      "summary": "「組織構造改革に伴う関係条例の整備について」（議案第60号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「組織構造改革に伴う関係条例の整備について」（議案第60号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-08",
-      "level": "normal",
-      "summary": "「高浜市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第61号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第61号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-09",
-      "level": "normal",
-      "summary": "「高浜市使用料及び手数料条例及び高浜市公の施設の指定管理者の利用料金に関する条例の一部改正について」（議案第62号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市使用料及び手数料条例及び高浜市公の施設の指定管理者の利用料金に関する条例の一部改正について」（議案第62号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-10",
-      "level": "normal",
-      "summary": "「令和８年度高浜市一般会計補正予算（第６回）」（議案第63号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市一般会計補正予算（第６回）」（議案第63号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-11",
-      "level": "normal",
-      "summary": "「令和８年度高浜市一般会計補正予算（第７回）」（議案第64号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市一般会計補正予算（第７回）」（議案第64号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-12",
-      "level": "normal",
-      "summary": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第２回）」（議案第65号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第２回）」（議案第65号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-13",
-      "level": "normal",
-      "summary": "「令和８年度高浜市介護保険特別会計補正予算（第２回）」（議案第66号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市介護保険特別会計補正予算（第２回）」（議案第66号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-14",
-      "level": "normal",
-      "summary": "「令和８年度高浜市後期高齢者医療特別会計補正予算（第２回）」（議案第67号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市後期高齢者医療特別会計補正予算（第２回）」（議案第67号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-15",
-      "level": "normal",
-      "summary": "「令和８年度高浜市水道事業会計補正予算（第１回）」（議案第68号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市水道事業会計補正予算（第１回）」（議案第68号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-16",
-      "level": "normal",
-      "summary": "「令和８年度高浜市下水道事業会計補正予算（第２回）」（議案第69号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市下水道事業会計補正予算（第２回）」（議案第69号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-17",
-      "level": "normal",
-      "summary": "「令和８年度高浜市一般会計補正予算（第８回）」（議案第70号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市一般会計補正予算（第８回）」（議案第70号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-18",
-      "level": "normal",
-      "summary": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第３回）」（議案第71号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市国民健康保険事業特別会計補正予算（第３回）」（議案第71号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-19",
-      "level": "normal",
-      "summary": "「令和８年度高浜市介護保険特別会計補正予算（第３回）」（議案第72号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市介護保険特別会計補正予算（第３回）」（議案第72号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-20",
-      "level": "normal",
-      "summary": "「令和８年度高浜市水道事業会計補正予算（第２回）」（議案第73号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「令和８年度高浜市水道事業会計補正予算（第２回）」（議案第73号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-21",
-      "level": "normal",
-      "summary": "「調停の成立について」（議案第74号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「調停の成立について」（議案第74号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-22",
-      "level": "normal",
-      "summary": "「調停の成立について」（議案第75号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「調停の成立について」（議案第75号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-23",
-      "level": "normal",
-      "summary": "「工事請負契約の変更について」（議案第76号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「工事請負契約の変更について」（議案第76号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-24",
-      "level": "normal",
-      "summary": "「高浜市議会の議員の期末手当の支給割合の特例に関する条例の全部改正について」（議員提出議案第3号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市議会の議員の期末手当の支給割合の特例に関する条例の全部改正について」（議員提出議案第3号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-25",
-      "level": "normal",
-      "summary": "「高浜市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第4号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「高浜市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第4号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-26",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第16号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について」（報告第16号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    },
-    {
-      "bill_id": "takahama-r8-dec-27",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第17号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "body": "「専決処分の報告について」（報告第17号）の審議結果は公式サイトで未公表です（2026年12月23日確認時点）。公式資料（高浜市議会公式サイト）に基づきます。",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/40472.html"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-jun",
-      "member_name": "今原ゆかり",
-      "faction": "高浜市議会公明党",
-      "topics": [
-        "オーラルフレイル対策について",
-        "投票率の向上と投票環境の改善について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "黒川美克",
-      "faction": "凛々会",
-      "topics": [
-        "高浜市の働き方改革について",
-        "避難行動要支援者対策について",
-        "福祉ボランティアについて",
-        "かわら美術館・図書館・郷土資料について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "福岡里香",
-      "faction": "凛々会",
-      "topics": [
-        "DX推進の実効性と市民サービス向上について",
-        "市営住宅の実態把握と課題への対応について",
-        "契約事務の適正執行と地域防災力の確保について",
-        "子どもの安全に関する情報発信と対応のあり方について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "野々山啓",
-      "faction": "高浜市議会公明党",
-      "topics": [
-        "避難行動要支援者支援の実効性について",
-        "平和行政の継続と次世代への継承について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "倉田利奈",
-      "faction": "高浜市民の会",
-      "topics": [
-        "市長の政治姿勢と政策について",
-        "下水道事業について",
-        "旧刈谷豊田総合病院高浜分院跡地と中央保健センターについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "柴口征寛",
-      "faction": "日本共産党",
-      "topics": [
-        "教育行政について",
-        "平和行政について",
-        "猛暑から市民の命と健康を守る取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "長谷川広昌",
-      "faction": "市政クラブ",
-      "topics": [
-        "カスハラ対策について",
-        "財政運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "橋本友樹",
-      "faction": "市政クラブ",
-      "topics": [
-        "環境行政について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "北川広人",
-      "faction": "市政クラブ",
-      "topics": [
-        "学校給食について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "荒川義孝",
-      "faction": "市政クラブ",
-      "topics": [
-        "開庁時間の短縮について ～フロントヤード改革の観点から考える～"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29476.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "福岡里香",
-      "faction": "凛々会",
-      "topics": [
-        "大規模災害への備えについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "黒川美克",
-      "faction": "凛々会",
-      "topics": [
-        "高浜市の行財政改革について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "柴口征寛",
-      "faction": "日本共産党",
-      "topics": [
-        "18歳年度末までの子ども医療費無料化について",
-        "猛暑・豪雨時の災害から市民の命と暮らしを守る取組について",
-        "誰もが安心して暮らせる多文化共生のまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "長谷川広昌",
-      "faction": "市政クラブ",
-      "topics": [
-        "かわら美術館・図書館の今後の在り方について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "倉田利奈",
-      "faction": "高浜市民の会",
-      "topics": [
-        "内部統制について",
-        "ごみ焼却施設について",
-        "適正な財務会計行為について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "橋本友樹",
-      "faction": "市政クラブ",
-      "topics": [
-        "防災について",
-        "町内会について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "荒川義孝",
-      "faction": "市政クラブ",
-      "topics": [
-        "シンギュラリティ時代における行財政改革について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/29937.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "柴口征寛",
-      "faction": "日本共産党",
-      "topics": [
-        "平和行政について",
-        "高齢者の補聴器購入助成について",
-        "障害者控除対象者認定書の交付について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "野々山啓",
-      "faction": "高浜市議会公明党",
-      "topics": [
-        "豪雨災害に対する本市の対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "倉田利奈",
-      "faction": "高浜市民の会",
-      "topics": [
-        "市政における現状と課題"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "黒川美克",
-      "faction": "凛々会",
-      "topics": [
-        "杉浦市長及び深谷副市長任期中の行政運営と説明責任について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "鈴木勝彦",
-      "faction": "市政クラブ",
-      "topics": [
-        "令和9年度予算編成にあたって",
-        "高浜市行財政改革の推進について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "荒川義孝",
-      "faction": "市政クラブ",
-      "topics": [
-        "令和9年度予算編成にあたって"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "福岡里香",
-      "faction": "凛々会",
-      "topics": [
-        "ふるさと納税の運用体制について",
-        "行政DXと情報管理について",
-        "日本語指導の支援体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "長谷川広昌",
-      "faction": "市政クラブ",
-      "topics": [
-        "令和9年度予算編成にあたって"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "橋本友樹",
-      "faction": "市政クラブ",
-      "topics": [
-        "令和9年度予算編成にあたって",
-        "こども110番のぼりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "北川広人",
-      "faction": "市政クラブ",
-      "topics": [
-        "令和9年度予算編成にあたって"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/30475.pdf",
-      "sort_order": 10
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "橋本友樹",
-      "role": null,
-      "faction": "市政クラブ",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "荒川義孝",
-      "role": "副議長",
-      "faction": "市政クラブ",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "神谷直子",
-      "role": "議長",
-      "faction": "市政クラブ",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "野々山啓",
-      "role": null,
-      "faction": "高浜市議会公明党",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "今原ゆかり",
-      "role": null,
-      "faction": "高浜市議会公明党",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "福岡里香",
-      "role": null,
-      "faction": "凛々会",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "岡田公作",
-      "role": null,
-      "faction": "高志クラブ",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "長谷川広昌",
-      "role": null,
-      "faction": "市政クラブ",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "北川広人",
-      "role": null,
-      "faction": "市政クラブ",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 11,
-      "name": "鈴木勝彦",
-      "role": null,
-      "faction": "市政クラブ",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "柴口征寛",
-      "role": null,
-      "faction": "日本共産党",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "倉田利奈",
-      "role": null,
-      "faction": "高浜市民の会",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "黒川美克",
-      "role": null,
-      "faction": "凛々会",
-      "source_url": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-apr-extra",
+   "name": "令和8年4月臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-04-13",
+   "ends_on": "2026-04-13",
+   "status": "held",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007860.html",
+   "sort_order": 1,
+   "summary": "2026年4月13日開催。議案2件を収録。一般質問はありません。"
+  },
+  {
+   "id": "r8-may-extra",
+   "name": "令和8年5月臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-05-08",
+   "ends_on": "2026-05-12",
+   "status": "held",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007880.html",
+   "sort_order": 2,
+   "summary": "2026年5月8日〜12日開催。議案2件を収録。副議長選挙が行われ片岡健一郎議員が選出されました。一般質問はありません。"
+  },
+  {
+   "id": "r8-jun",
+   "name": "令和8年6月定例会（第2回）",
+   "kind": "定例会",
+   "starts_on": "2026-06-02",
+   "ends_on": "2026-06-22",
+   "status": "held",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 3,
+   "summary": "2026年6月2日〜22日開催。議案等48件（陳情12件含む）、一般質問13人を収録。答弁要旨は市議会だよりNo.256（2026年8月号）に公表済みですが、縦書きPDFのため目視転記待ちです。"
+  },
+  {
+   "id": "r8-jul-extra",
+   "name": "令和8年7月臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-07-17",
+   "ends_on": "2026-07-17",
+   "status": "held",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008007.html",
+   "sort_order": 4,
+   "summary": "2026年7月17日開催。議案1件を収録。一般質問はありません。"
+  },
+  {
+   "id": "r8-sep",
+   "name": "令和8年9月定例会（第3回）",
+   "kind": "定例会",
+   "starts_on": "2026-08-26",
+   "ends_on": "2026-09-18",
+   "status": "held",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 5,
+   "summary": "2026年8月26日〜9月18日開催。議案等35件（陳情は公式確認できていない分を除く収録済み件数）、一般質問14人を収録。答弁要旨は市議会だよりNo.257（2026年11月号）に公表済みですが、縦書きPDFのため目視転記待ちです。"
+  },
+  {
+   "id": "r8-dec",
+   "name": "令和8年12月定例会（第4回）",
+   "kind": "定例会",
+   "starts_on": "2026-12-02",
+   "ends_on": "2026-12-21",
+   "status": "held",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 6,
+   "summary": "2026年12月2日〜21日開催。議案等43件（陳情2件含む）、一般質問13人を収録。審議結果は公式公表済みです。一般質問の答弁要旨は未公表で通告段階です。陳情2件の委員会での扱い結果は公式未確認です。"
+  },
+  {
+   "id": "r9-mar",
+   "name": "令和9年3月定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/category/10-4-14-0-0-0-0-0-0-0.html",
+   "sort_order": 7,
+   "summary": "開催予定。日程は2026年12月23日時点で公式サイトに掲載が確認できていません。議案等は未公表です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "iwakura-r8-apr-extra-01",
+   "session_id": "r8-apr-extra",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "岩倉市税条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.4.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "iwakura-r8-apr-extra-02",
+   "session_id": "r8-apr-extra",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "岩倉市都市計画税条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.4.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "iwakura-r8-may-extra-01",
+   "session_id": "r8-may-extra",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "岩倉南小学校西館・南館大規模改修工事の請負契約について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.5.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "iwakura-r8-may-extra-02",
+   "session_id": "r8-may-extra",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "岩倉市監査委員の選任について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.5.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "iwakura-r8-jun-01",
+   "session_id": "r8-jun",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "庁舎空調設備改修工事の請負契約について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "iwakura-r8-jun-02",
+   "session_id": "r8-jun",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "石仏公園整備工事（土木工事）（3号工）（週休2日）の請負契約について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "iwakura-r8-jun-03",
+   "session_id": "r8-jun",
+   "number_label": "報告第2号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "iwakura-r8-jun-04",
+   "session_id": "r8-jun",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "情報公開及び個人情報保護に関する運営状況の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "iwakura-r8-jun-05",
+   "session_id": "r8-jun",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市一般会計予算継続費の繰越報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "iwakura-r8-jun-06",
+   "session_id": "r8-jun",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市一般会計予算繰越明許費の繰越報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "iwakura-r8-jun-07",
+   "session_id": "r8-jun",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市上水道事業会計予算の繰越報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "iwakura-r8-jun-08",
+   "session_id": "r8-jun",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市公共下水道事業会計予算の繰越報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "iwakura-r8-jun-09",
+   "session_id": "r8-jun",
+   "number_label": "諮問第1号",
+   "kind": "諮問",
+   "title": "人権擁護委員の推薦につき意見を求めることについて",
+   "result": "適任と認める",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "iwakura-r8-jun-10",
+   "session_id": "r8-jun",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "iwakura-r8-jun-11",
+   "session_id": "r8-jun",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "iwakura-r8-jun-12",
+   "session_id": "r8-jun",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "iwakura-r8-jun-13",
+   "session_id": "r8-jun",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "iwakura-r8-jun-14",
+   "session_id": "r8-jun",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "iwakura-r8-jun-15",
+   "session_id": "r8-jun",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "iwakura-r8-jun-16",
+   "session_id": "r8-jun",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "iwakura-r8-jun-17",
+   "session_id": "r8-jun",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "iwakura-r8-jun-18",
+   "session_id": "r8-jun",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "iwakura-r8-jun-19",
+   "session_id": "r8-jun",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "iwakura-r8-jun-20",
+   "session_id": "r8-jun",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "iwakura-r8-jun-21",
+   "session_id": "r8-jun",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "iwakura-r8-jun-22",
+   "session_id": "r8-jun",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "iwakura-r8-jun-23",
+   "session_id": "r8-jun",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "岩倉市農業委員会委員の任命について",
+   "result": "同意",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "iwakura-r8-jun-24",
+   "session_id": "r8-jun",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "岩倉市税条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "iwakura-r8-jun-25",
+   "session_id": "r8-jun",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "岩倉市国民健康保険税条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "iwakura-r8-jun-26",
+   "session_id": "r8-jun",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "岩倉市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び岩倉市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "iwakura-r8-jun-27",
+   "session_id": "r8-jun",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "岩倉市家庭的保育事業等の設備及び運営に関する基準を定める条例及び岩倉市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "iwakura-r8-jun-28",
+   "session_id": "r8-jun",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "岩倉市公共下水道事業の設置等に関する条例及び岩倉市水道事業の設置に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "iwakura-r8-jun-29",
+   "session_id": "r8-jun",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市一般会計補正予算（第1号）",
+   "result": "可決（賛成11・反対3）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "iwakura-r8-jun-30",
+   "session_id": "r8-jun",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市介護保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "iwakura-r8-jun-31",
+   "session_id": "r8-jun",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市上水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "iwakura-r8-jun-32",
+   "session_id": "r8-jun",
+   "number_label": "委員会提出議案第1号",
+   "kind": "委員会提出議案",
+   "title": "岩倉市議会基本条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "iwakura-r8-jun-33",
+   "session_id": "r8-jun",
+   "number_label": "委員会提出議案第2号",
+   "kind": "委員会提出議案",
+   "title": "岩倉市議会会議規則の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 33
+  },
+  {
+   "id": "iwakura-r8-jun-34",
+   "session_id": "r8-jun",
+   "number_label": "議員提出議案第1号",
+   "kind": "議員提出議案（意見書案）",
+   "title": "水道事業に対する防災・安全交付金の採択基準の緩和と財政支援を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 34
+  },
+  {
+   "id": "iwakura-r8-jun-35",
+   "session_id": "r8-jun",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "岩倉市消防団員等公務災害補償条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 35
+  },
+  {
+   "id": "iwakura-r8-jun-36",
+   "session_id": "r8-jun",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市一般会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf",
+   "source_is_pdf": true,
+   "sort_order": 36
+  },
+  {
+   "id": "iwakura-r8-jun-37",
+   "session_id": "r8-jun",
+   "number_label": "陳情第3号",
+   "kind": "陳情",
+   "title": "保育等の公定価格の見直しに向けて国への意見書採択を求める陳情",
+   "result": "聞きおく（厚生・文教常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 37
+  },
+  {
+   "id": "iwakura-r8-jun-38",
+   "session_id": "r8-jun",
+   "number_label": "陳情第4号",
+   "kind": "陳情",
+   "title": "介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情",
+   "result": "聞きおく（厚生・文教常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 38
+  },
+  {
+   "id": "iwakura-r8-jun-39",
+   "session_id": "r8-jun",
+   "number_label": "陳情第5号",
+   "kind": "陳情",
+   "title": "ｍＲＮＡワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
+   "result": "聞きおく（厚生・文教常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 39
+  },
+  {
+   "id": "iwakura-r8-jun-40",
+   "session_id": "r8-jun",
+   "number_label": "陳情第6号",
+   "kind": "陳情",
+   "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
+   "result": "聞きおく（総務・産業建設常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 40
+  },
+  {
+   "id": "iwakura-r8-jun-41",
+   "session_id": "r8-jun",
+   "number_label": "陳情第7号",
+   "kind": "陳情",
+   "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
+   "result": "聞きおく（総務・産業建設常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 41
+  },
+  {
+   "id": "iwakura-r8-jun-42",
+   "session_id": "r8-jun",
+   "number_label": "陳情第8号",
+   "kind": "陳情",
+   "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
+   "result": "聞きおく（総務・産業建設常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 42
+  },
+  {
+   "id": "iwakura-r8-jun-43",
+   "session_id": "r8-jun",
+   "number_label": "陳情第9号",
+   "kind": "陳情",
+   "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
+   "result": "聞きおく（総務・産業建設常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 43
+  },
+  {
+   "id": "iwakura-r8-jun-44",
+   "session_id": "r8-jun",
+   "number_label": "陳情第10号",
+   "kind": "陳情",
+   "title": "地方財政の拡充を求める意見書の提出を求める陳情",
+   "result": "聞きおく（総務・産業建設常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 44
+  },
+  {
+   "id": "iwakura-r8-jun-45",
+   "session_id": "r8-jun",
+   "number_label": "陳情第11号",
+   "kind": "陳情",
+   "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
+   "result": "聞きおく（厚生・文教常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 45
+  },
+  {
+   "id": "iwakura-r8-jun-46",
+   "session_id": "r8-jun",
+   "number_label": "陳情第12号",
+   "kind": "陳情",
+   "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
+   "result": "聞きおく（厚生・文教常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 46
+  },
+  {
+   "id": "iwakura-r8-jun-47",
+   "session_id": "r8-jun",
+   "number_label": "陳情第13号",
+   "kind": "陳情",
+   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
+   "result": "聞きおく（厚生・文教常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 47
+  },
+  {
+   "id": "iwakura-r8-jun-48",
+   "session_id": "r8-jun",
+   "number_label": "陳情第14号",
+   "kind": "陳情",
+   "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+   "result": "聞きおく（厚生・文教常任委員会）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 48
+  },
+  {
+   "id": "iwakura-r8-jul-extra-01",
+   "session_id": "r8-jul-extra",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市一般会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.7.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "iwakura-r8-sep-01",
+   "session_id": "r8-sep",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "iwakura-r8-sep-02",
+   "session_id": "r8-sep",
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市一般会計継続費の精算報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "iwakura-r8-sep-03",
+   "session_id": "r8-sep",
+   "number_label": "報告第10号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市健全化判断比率の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "iwakura-r8-sep-04",
+   "session_id": "r8-sep",
+   "number_label": "報告第11号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市上水道事業資金不足比率の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "iwakura-r8-sep-05",
+   "session_id": "r8-sep",
+   "number_label": "報告第12号",
+   "kind": "報告",
+   "title": "令和7年度岩倉市公共下水道事業資金不足比率の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "iwakura-r8-sep-06",
+   "session_id": "r8-sep",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "岩倉市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "iwakura-r8-sep-07",
+   "session_id": "r8-sep",
+   "number_label": "議案第67号",
+   "kind": "議案",
+   "title": "岩倉市屋外スポーツ施設の設置及び管理に関する条例の一部改正について",
+   "result": "可決（賛成11・反対3）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "iwakura-r8-sep-08",
+   "session_id": "r8-sep",
+   "number_label": "議案第68号",
+   "kind": "議案",
+   "title": "岩倉市児童館の設置及び管理に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "iwakura-r8-sep-09",
+   "session_id": "r8-sep",
+   "number_label": "議案第69号",
+   "kind": "議案",
+   "title": "岩倉市保育園の設置及び管理に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "iwakura-r8-sep-10",
+   "session_id": "r8-sep",
+   "number_label": "議案第70号",
+   "kind": "議案",
+   "title": "岩倉市子ども発達支援施設の設置及び管理に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "iwakura-r8-sep-11",
+   "session_id": "r8-sep",
+   "number_label": "議案第71号",
+   "kind": "議案",
+   "title": "岩倉市廃棄物の減量及び適正処理に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "iwakura-r8-sep-12",
+   "session_id": "r8-sep",
+   "number_label": "議案第72号",
+   "kind": "議案",
+   "title": "岩倉市都市公園条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "iwakura-r8-sep-13",
+   "session_id": "r8-sep",
+   "number_label": "議案第73号",
+   "kind": "議案",
+   "title": "岩倉市火災予防条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "iwakura-r8-sep-14",
+   "session_id": "r8-sep",
+   "number_label": "議案第74号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市一般会計補正予算（第4号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "iwakura-r8-sep-15",
+   "session_id": "r8-sep",
+   "number_label": "議案第75号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市国民健康保険特別会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "iwakura-r8-sep-16",
+   "session_id": "r8-sep",
+   "number_label": "議案第76号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市介護保険特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "iwakura-r8-sep-17",
+   "session_id": "r8-sep",
+   "number_label": "議案第77号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市上水道事業会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "iwakura-r8-sep-18",
+   "session_id": "r8-sep",
+   "number_label": "議案第78号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市公共下水道事業会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "iwakura-r8-sep-19",
+   "session_id": "r8-sep",
+   "number_label": "議案第79号",
+   "kind": "議案",
+   "title": "令和7年度岩倉市一般会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "iwakura-r8-sep-20",
+   "session_id": "r8-sep",
+   "number_label": "議案第80号",
+   "kind": "議案",
+   "title": "令和7年度岩倉市国民健康保険特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "iwakura-r8-sep-21",
+   "session_id": "r8-sep",
+   "number_label": "議案第81号",
+   "kind": "議案",
+   "title": "令和7年度岩倉市土地取得特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "iwakura-r8-sep-22",
+   "session_id": "r8-sep",
+   "number_label": "議案第82号",
+   "kind": "議案",
+   "title": "令和7年度岩倉市介護保険特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "iwakura-r8-sep-23",
+   "session_id": "r8-sep",
+   "number_label": "議案第83号",
+   "kind": "議案",
+   "title": "令和7年度岩倉市後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "認定",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "iwakura-r8-sep-24",
+   "session_id": "r8-sep",
+   "number_label": "議案第84号",
+   "kind": "議案",
+   "title": "令和7年度岩倉市上水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "iwakura-r8-sep-25",
+   "session_id": "r8-sep",
+   "number_label": "議案第85号",
+   "kind": "議案",
+   "title": "令和7年度岩倉市公共下水道事業会計決算認定について",
+   "result": "認定",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "iwakura-r8-sep-26",
+   "session_id": "r8-sep",
+   "number_label": "議案第86号",
+   "kind": "議案",
+   "title": "岩倉市道路線の認定について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "iwakura-r8-sep-27",
+   "session_id": "r8-sep",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書",
+   "result": "採択",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "iwakura-r8-sep-28",
+   "session_id": "r8-sep",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "音声認識スマートグラスを補装具費支給制度等の対象とするよう、国及び関係機関へ意見書の提出を求める請願",
+   "result": "採択",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "iwakura-r8-sep-29",
+   "session_id": "r8-sep",
+   "number_label": "請願第3号",
+   "kind": "請願",
+   "title": "保育に関する包括的な経済負担軽減を求める請願書",
+   "result": "一部採択",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "iwakura-r8-sep-30",
+   "session_id": "r8-sep",
+   "number_label": "請願第4号",
+   "kind": "請願",
+   "title": "岩倉市における、インクルーシブ保育のさらなる推進を求める請願書",
+   "result": "趣旨採択",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "iwakura-r8-sep-31",
+   "session_id": "r8-sep",
+   "number_label": "報告第13号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "iwakura-r8-sep-32",
+   "session_id": "r8-sep",
+   "number_label": "委員会提出議案第3号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "iwakura-r8-sep-33",
+   "session_id": "r8-sep",
+   "number_label": "委員会提出議案第4号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "聴覚障害者に対するコミュニケーション支援機器の給付制度の見直しに関する意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 33
+  },
+  {
+   "id": "iwakura-r8-sep-34",
+   "session_id": "r8-sep",
+   "number_label": "委員会提出議案第5号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "保育に関する包括的な経済負担軽減への補助を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 34
+  },
+  {
+   "id": "iwakura-r8-sep-35",
+   "session_id": "r8-sep",
+   "number_label": "委員会提出議案第6号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "保育に関する包括的な経済負担軽減への補助を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf",
+   "source_is_pdf": true,
+   "sort_order": 35
+  },
+  {
+   "id": "iwakura-r8-dec-01",
+   "session_id": "r8-dec",
+   "number_label": "議案第87号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市一般会計補正予算（第5号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "iwakura-r8-dec-02",
+   "session_id": "r8-dec",
+   "number_label": "議案第88号",
+   "kind": "議案",
+   "title": "岩倉市財政状況の公表に関する条例等の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "iwakura-r8-dec-03",
+   "session_id": "r8-dec",
+   "number_label": "議案第89号",
+   "kind": "議案",
+   "title": "岩倉市子ども医療費支給条例等の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "iwakura-r8-dec-04",
+   "session_id": "r8-dec",
+   "number_label": "議案第90号",
+   "kind": "議案",
+   "title": "岩倉市印鑑条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "iwakura-r8-dec-05",
+   "session_id": "r8-dec",
+   "number_label": "議案第91号",
+   "kind": "議案",
+   "title": "岩倉市下水道条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "iwakura-r8-dec-06",
+   "session_id": "r8-dec",
+   "number_label": "議案第92号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市一般会計補正予算（第6号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "iwakura-r8-dec-07",
+   "session_id": "r8-dec",
+   "number_label": "議案第93号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市国民健康保険特別会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "iwakura-r8-dec-08",
+   "session_id": "r8-dec",
+   "number_label": "議案第94号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市介護保険特別会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "iwakura-r8-dec-09",
+   "session_id": "r8-dec",
+   "number_label": "議案第95号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市上水道事業会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "iwakura-r8-dec-10",
+   "session_id": "r8-dec",
+   "number_label": "議案第96号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市公共下水道事業会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "iwakura-r8-dec-11",
+   "session_id": "r8-dec",
+   "number_label": "議案第97号",
+   "kind": "議案",
+   "title": "岩倉市総合体育文化センターの指定管理者の指定について",
+   "result": "可決（賛成13・反対1）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "iwakura-r8-dec-12",
+   "session_id": "r8-dec",
+   "number_label": "議案第98号",
+   "kind": "議案",
+   "title": "岩倉市屋外スポーツ施設の指定管理者の指定について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "iwakura-r8-dec-13",
+   "session_id": "r8-dec",
+   "number_label": "議案第99号",
+   "kind": "議案",
+   "title": "岩倉市道路線の廃止について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "iwakura-r8-dec-14",
+   "session_id": "r8-dec",
+   "number_label": "議案第100号",
+   "kind": "議案",
+   "title": "岩倉市道路線の認定について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "iwakura-r8-dec-15",
+   "session_id": "r8-dec",
+   "number_label": "議案第101号",
+   "kind": "議案",
+   "title": "岩倉市道路線の廃止について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "iwakura-r8-dec-16",
+   "session_id": "r8-dec",
+   "number_label": "議案第102号",
+   "kind": "議案",
+   "title": "岩倉市道路線の認定について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "iwakura-r8-dec-17",
+   "session_id": "r8-dec",
+   "number_label": "請願第5号",
+   "kind": "請願",
+   "title": "介護・福祉・医療など社会保障の施策拡充についての請願書",
+   "result": "一部採択",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "iwakura-r8-dec-18",
+   "session_id": "r8-dec",
+   "number_label": "請願第6号",
+   "kind": "請願",
+   "title": "iwakura fit DANCE STUDIOの存続及び現在のレッスン環境・管理運営体制の継続に関する請願",
+   "result": "一部採択（賛成13・退席1）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "iwakura-r8-dec-19",
+   "session_id": "r8-dec",
+   "number_label": "陳情第16号",
+   "kind": "陳情",
+   "title": "国に福祉保育現場の職員の人材定着・確保のため「退職共済制度」を維持・拡充することを求める陳情",
+   "result": "結果は公式サイトで未公表（厚生・文教常任委員会へ送付。委員会会議録未公表のため結果未確認）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000008/8130/R8.12hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "iwakura-r8-dec-20",
+   "session_id": "r8-dec",
+   "number_label": "陳情第17号",
+   "kind": "陳情",
+   "title": "陳情書",
+   "result": "結果は公式サイトで未公表（総務・産業建設常任委員会へ送付。委員会会議録未公表のため結果未確認）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000008/8130/R8.12hutakuhyo.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "iwakura-r8-dec-21",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第7号",
+   "kind": "委員会提出議案",
+   "title": "岩倉市議会の個人情報の保護に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "iwakura-r8-dec-22",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第8号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "国民健康保険財政への国庫負担の増額を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "iwakura-r8-dec-23",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第9号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "加齢性難聴者の補聴器購入助成制度の創設等を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "iwakura-r8-dec-24",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第10号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "18歳年度末までの医療費無料制度創設を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "iwakura-r8-dec-25",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第11号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "中学校給食費の無償化の早期実現を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "iwakura-r8-dec-26",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第12号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "加齢性難聴者の補聴器購入助成制度の創設等を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "iwakura-r8-dec-27",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第13号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "子どもの医療費助成制度の18歳年度末までの引き上げを求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  },
+  {
+   "id": "iwakura-r8-dec-28",
+   "session_id": "r8-dec",
+   "number_label": "委員会提出議案第14号",
+   "kind": "委員会提出議案（意見書案）",
+   "title": "学校給食無償化の補助を求める意見書",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 28
+  },
+  {
+   "id": "iwakura-r8-dec-29",
+   "session_id": "r8-dec",
+   "number_label": "報告第14号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告を受けた（議決なし）",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 29
+  },
+  {
+   "id": "iwakura-r8-dec-30",
+   "session_id": "r8-dec",
+   "number_label": "議案第103号",
+   "kind": "議案",
+   "title": "岩倉市特別職の職員の給与の特例に関する条例の制定について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 30
+  },
+  {
+   "id": "iwakura-r8-dec-31",
+   "session_id": "r8-dec",
+   "number_label": "議案第104号",
+   "kind": "議案",
+   "title": "岩倉市一般職の任期付職員の採用等に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 31
+  },
+  {
+   "id": "iwakura-r8-dec-32",
+   "session_id": "r8-dec",
+   "number_label": "議案第105号",
+   "kind": "議案",
+   "title": "岩倉市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 32
+  },
+  {
+   "id": "iwakura-r8-dec-33",
+   "session_id": "r8-dec",
+   "number_label": "議案第106号",
+   "kind": "議案",
+   "title": "地方公務員法第22条の2第1項第1号の会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 33
+  },
+  {
+   "id": "iwakura-r8-dec-34",
+   "session_id": "r8-dec",
+   "number_label": "議案第107号",
+   "kind": "議案",
+   "title": "岩倉市特別職の職員の給与に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 34
+  },
+  {
+   "id": "iwakura-r8-dec-35",
+   "session_id": "r8-dec",
+   "number_label": "議案第108号",
+   "kind": "議案",
+   "title": "岩倉市職員の給与に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 35
+  },
+  {
+   "id": "iwakura-r8-dec-36",
+   "session_id": "r8-dec",
+   "number_label": "議案第109号",
+   "kind": "議案",
+   "title": "地方公務員法第22条の2第1項第2号の会計年度任用職員の給与に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 36
+  },
+  {
+   "id": "iwakura-r8-dec-37",
+   "session_id": "r8-dec",
+   "number_label": "議案第110号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市一般会計補正予算（第7号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 37
+  },
+  {
+   "id": "iwakura-r8-dec-38",
+   "session_id": "r8-dec",
+   "number_label": "議案第111号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市国民健康保険特別会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 38
+  },
+  {
+   "id": "iwakura-r8-dec-39",
+   "session_id": "r8-dec",
+   "number_label": "議案第112号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市介護保険特別会計補正予算（第4号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 39
+  },
+  {
+   "id": "iwakura-r8-dec-40",
+   "session_id": "r8-dec",
+   "number_label": "議案第113号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市上水道事業会計補正予算（第4号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 40
+  },
+  {
+   "id": "iwakura-r8-dec-41",
+   "session_id": "r8-dec",
+   "number_label": "議案第114号",
+   "kind": "議案",
+   "title": "令和8年度岩倉市公共下水道事業会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 41
+  },
+  {
+   "id": "iwakura-r8-dec-42",
+   "session_id": "r8-dec",
+   "number_label": "議案第115号",
+   "kind": "議案",
+   "title": "五条川小学校区統合保育園建設工事請負契約の変更について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 42
+  },
+  {
+   "id": "iwakura-r8-dec-43",
+   "session_id": "r8-dec",
+   "number_label": "議案第116号",
+   "kind": "議案",
+   "title": "石仏公園整備工事（土木工事）（3号工）（週休2日）請負契約の変更について",
+   "result": "可決",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf",
+   "source_is_pdf": true,
+   "sort_order": 43
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "iwakura-r8-apr-extra-01",
+   "level": "normal",
+   "summary": "「岩倉市税条例の一部改正について」（議案第35号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市税条例の一部改正について」（議案第35号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.4.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-apr-extra-02",
+   "level": "normal",
+   "summary": "「岩倉市都市計画税条例の一部改正について」（議案第36号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市都市計画税条例の一部改正について」（議案第36号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.4.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-may-extra-01",
+   "level": "normal",
+   "summary": "「岩倉南小学校西館・南館大規模改修工事の請負契約について」（議案第37号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉南小学校西館・南館大規模改修工事の請負契約について」（議案第37号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.5.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-may-extra-02",
+   "level": "normal",
+   "summary": "「岩倉市監査委員の選任について」（議案第38号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市監査委員の選任について」（議案第38号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.5.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-01",
+   "level": "normal",
+   "summary": "「庁舎空調設備改修工事の請負契約について」（議案第39号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「庁舎空調設備改修工事の請負契約について」（議案第39号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-02",
+   "level": "normal",
+   "summary": "「石仏公園整備工事（土木工事）（3号工）（週休2日）の請負契約について」（議案第40号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「石仏公園整備工事（土木工事）（3号工）（週休2日）の請負契約について」（議案第40号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-03",
+   "level": "normal",
+   "summary": "「専決処分の報告について」（報告第2号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」（報告第2号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-04",
+   "level": "normal",
+   "summary": "「情報公開及び個人情報保護に関する運営状況の報告について」（報告第3号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「情報公開及び個人情報保護に関する運営状況の報告について」（報告第3号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-05",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市一般会計予算継続費の繰越報告について」（報告第4号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市一般会計予算継続費の繰越報告について」（報告第4号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-06",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市一般会計予算繰越明許費の繰越報告について」（報告第5号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市一般会計予算繰越明許費の繰越報告について」（報告第5号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-07",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市上水道事業会計予算の繰越報告について」（報告第6号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市上水道事業会計予算の繰越報告について」（報告第6号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-08",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市公共下水道事業会計予算の繰越報告について」（報告第7号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市公共下水道事業会計予算の繰越報告について」（報告第7号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-09",
+   "level": "normal",
+   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、適任と認めるとなりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、適任と認めるとなりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-10",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第41号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第41号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-11",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第42号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第42号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-12",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第43号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第43号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-13",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第44号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第44号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-14",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第45号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第45号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-15",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第46号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第46号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-16",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第47号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第47号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-17",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第48号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第48号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-18",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第49号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第49号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-19",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第50号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第50号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-20",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第51号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第51号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-21",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第52号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第52号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-22",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第53号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第53号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-23",
+   "level": "normal",
+   "summary": "「岩倉市農業委員会委員の任命について」（議案第54号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市農業委員会委員の任命について」（議案第54号）は、同意となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-24",
+   "level": "normal",
+   "summary": "「岩倉市税条例の一部改正について」（議案第55号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市税条例の一部改正について」（議案第55号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-25",
+   "level": "normal",
+   "summary": "「岩倉市国民健康保険税条例の一部改正について」（議案第56号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市国民健康保険税条例の一部改正について」（議案第56号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-26",
+   "level": "normal",
+   "summary": "「岩倉市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び岩倉市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第57号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び岩倉市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第57号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-27",
+   "level": "normal",
+   "summary": "「岩倉市家庭的保育事業等の設備及び運営に関する基準を定める条例及び岩倉市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第58号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市家庭的保育事業等の設備及び運営に関する基準を定める条例及び岩倉市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第58号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-28",
+   "level": "normal",
+   "summary": "「岩倉市公共下水道事業の設置等に関する条例及び岩倉市水道事業の設置に関する条例の一部改正について」（議案第59号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市公共下水道事業の設置等に関する条例及び岩倉市水道事業の設置に関する条例の一部改正について」（議案第59号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-29",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市一般会計補正予算（第1号）」（議案第60号）は、可決（賛成11・反対3）となりました。反対は塚﨑海緒、木村冬樹、桝谷規子です。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市一般会計補正予算（第1号）」（議案第60号）は、可決（賛成11・反対3）となりました。反対は塚﨑海緒、木村冬樹、桝谷規子です。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-30",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市介護保険特別会計補正予算（第1号）」（議案第61号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市介護保険特別会計補正予算（第1号）」（議案第61号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-31",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市上水道事業会計補正予算（第1号）」（議案第62号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市上水道事業会計補正予算（第1号）」（議案第62号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-32",
+   "level": "normal",
+   "summary": "「岩倉市議会基本条例の一部改正について」（委員会提出議案第1号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市議会基本条例の一部改正について」（委員会提出議案第1号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-33",
+   "level": "normal",
+   "summary": "「岩倉市議会会議規則の一部改正について」（委員会提出議案第2号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市議会会議規則の一部改正について」（委員会提出議案第2号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-34",
+   "level": "normal",
+   "summary": "「水道事業に対する防災・安全交付金の採択基準の緩和と財政支援を求める意見書」（議員提出議案第1号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「水道事業に対する防災・安全交付金の採択基準の緩和と財政支援を求める意見書」（議員提出議案第1号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-35",
+   "level": "normal",
+   "summary": "「岩倉市消防団員等公務災害補償条例の一部改正について」（議案第63号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市消防団員等公務災害補償条例の一部改正について」（議案第63号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-36",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市一般会計補正予算（第2号）」（議案第64号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市一般会計補正予算（第2号）」（議案第64号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.6.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-37",
+   "level": "normal",
+   "summary": "「保育等の公定価格の見直しに向けて国への意見書採択を求める陳情」（陳情第3号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「保育等の公定価格の見直しに向けて国への意見書採択を求める陳情」（陳情第3号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-38",
+   "level": "normal",
+   "summary": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情」（陳情第4号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情」（陳情第4号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-39",
+   "level": "normal",
+   "summary": "「ｍＲＮＡワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」（陳情第5号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「ｍＲＮＡワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」（陳情第5号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-40",
+   "level": "normal",
+   "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第6号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第6号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-41",
+   "level": "normal",
+   "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第7号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第7号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-42",
+   "level": "normal",
+   "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第8号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第8号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-43",
+   "level": "normal",
+   "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第9号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第9号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-44",
+   "level": "normal",
+   "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第10号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第10号）は、聞きおく（総務・産業建設常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-45",
+   "level": "normal",
+   "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第11号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第11号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-46",
+   "level": "normal",
+   "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第12号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第12号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-47",
+   "level": "normal",
+   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第13号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第13号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jun-48",
+   "level": "normal",
+   "summary": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」（陳情第14号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」（陳情第14号）は、聞きおく（厚生・文教常任委員会）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7885/R8.6hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-jul-extra-01",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市一般会計補正予算（第3号）」（議案第65号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市一般会計補正予算（第3号）」（議案第65号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/r8.7.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-01",
+   "level": "normal",
+   "summary": "「専決処分の報告について」（報告第8号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」（報告第8号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-02",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市一般会計継続費の精算報告について」（報告第9号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市一般会計継続費の精算報告について」（報告第9号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-03",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市健全化判断比率の報告について」（報告第10号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市健全化判断比率の報告について」（報告第10号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-04",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市上水道事業資金不足比率の報告について」（報告第11号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市上水道事業資金不足比率の報告について」（報告第11号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-05",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市公共下水道事業資金不足比率の報告について」（報告第12号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市公共下水道事業資金不足比率の報告について」（報告第12号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-06",
+   "level": "normal",
+   "summary": "「岩倉市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第66号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第66号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-07",
+   "level": "normal",
+   "summary": "「岩倉市屋外スポーツ施設の設置及び管理に関する条例の一部改正について」（議案第67号）は、可決（賛成11・反対3）となりました。反対は塚﨑海緒、木村冬樹、桝谷規子です。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市屋外スポーツ施設の設置及び管理に関する条例の一部改正について」（議案第67号）は、可決（賛成11・反対3）となりました。反対は塚﨑海緒、木村冬樹、桝谷規子です。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-08",
+   "level": "normal",
+   "summary": "「岩倉市児童館の設置及び管理に関する条例の一部改正について」（議案第68号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市児童館の設置及び管理に関する条例の一部改正について」（議案第68号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-09",
+   "level": "normal",
+   "summary": "「岩倉市保育園の設置及び管理に関する条例の一部改正について」（議案第69号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市保育園の設置及び管理に関する条例の一部改正について」（議案第69号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-10",
+   "level": "normal",
+   "summary": "「岩倉市子ども発達支援施設の設置及び管理に関する条例の一部改正について」（議案第70号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市子ども発達支援施設の設置及び管理に関する条例の一部改正について」（議案第70号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-11",
+   "level": "normal",
+   "summary": "「岩倉市廃棄物の減量及び適正処理に関する条例の一部改正について」（議案第71号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市廃棄物の減量及び適正処理に関する条例の一部改正について」（議案第71号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-12",
+   "level": "normal",
+   "summary": "「岩倉市都市公園条例の一部改正について」（議案第72号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市都市公園条例の一部改正について」（議案第72号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-13",
+   "level": "normal",
+   "summary": "「岩倉市火災予防条例の一部改正について」（議案第73号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市火災予防条例の一部改正について」（議案第73号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-14",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市一般会計補正予算（第4号）」（議案第74号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市一般会計補正予算（第4号）」（議案第74号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-15",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市国民健康保険特別会計補正予算（第1号）」（議案第75号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市国民健康保険特別会計補正予算（第1号）」（議案第75号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-16",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市介護保険特別会計補正予算（第2号）」（議案第76号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市介護保険特別会計補正予算（第2号）」（議案第76号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-17",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市上水道事業会計補正予算（第2号）」（議案第77号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市上水道事業会計補正予算（第2号）」（議案第77号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-18",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市公共下水道事業会計補正予算（第1号）」（議案第78号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市公共下水道事業会計補正予算（第1号）」（議案第78号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-19",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市一般会計歳入歳出決算認定について」（議案第79号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市一般会計歳入歳出決算認定について」（議案第79号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-20",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市国民健康保険特別会計歳入歳出決算認定について」（議案第80号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市国民健康保険特別会計歳入歳出決算認定について」（議案第80号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-21",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市土地取得特別会計歳入歳出決算認定について」（議案第81号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市土地取得特別会計歳入歳出決算認定について」（議案第81号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-22",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市介護保険特別会計歳入歳出決算認定について」（議案第82号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市介護保険特別会計歳入歳出決算認定について」（議案第82号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-23",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市後期高齢者医療特別会計歳入歳出決算認定について」（議案第83号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市後期高齢者医療特別会計歳入歳出決算認定について」（議案第83号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-24",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市上水道事業会計決算認定について」（議案第84号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市上水道事業会計決算認定について」（議案第84号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-25",
+   "level": "normal",
+   "summary": "「令和7年度岩倉市公共下水道事業会計決算認定について」（議案第85号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和7年度岩倉市公共下水道事業会計決算認定について」（議案第85号）は、認定となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-26",
+   "level": "normal",
+   "summary": "「岩倉市道路線の認定について」（議案第86号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市道路線の認定について」（議案第86号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-27",
+   "level": "normal",
+   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」（請願第1号）は、採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」（請願第1号）は、採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-28",
+   "level": "normal",
+   "summary": "「音声認識スマートグラスを補装具費支給制度等の対象とするよう、国及び関係機関へ意見書の提出を求める請願」（請願第2号）は、採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「音声認識スマートグラスを補装具費支給制度等の対象とするよう、国及び関係機関へ意見書の提出を求める請願」（請願第2号）は、採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-29",
+   "level": "normal",
+   "summary": "「保育に関する包括的な経済負担軽減を求める請願書」（請願第3号）は、一部採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「保育に関する包括的な経済負担軽減を求める請願書」（請願第3号）は、一部採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-30",
+   "level": "normal",
+   "summary": "「岩倉市における、インクルーシブ保育のさらなる推進を求める請願書」（請願第4号）は、趣旨採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市における、インクルーシブ保育のさらなる推進を求める請願書」（請願第4号）は、趣旨採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-31",
+   "level": "normal",
+   "summary": "「専決処分の報告について」（報告第13号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」（報告第13号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-32",
+   "level": "normal",
+   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（委員会提出議案第3号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（委員会提出議案第3号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-33",
+   "level": "normal",
+   "summary": "「聴覚障害者に対するコミュニケーション支援機器の給付制度の見直しに関する意見書」（委員会提出議案第4号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「聴覚障害者に対するコミュニケーション支援機器の給付制度の見直しに関する意見書」（委員会提出議案第4号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-34",
+   "level": "normal",
+   "summary": "「保育に関する包括的な経済負担軽減への補助を求める意見書」（委員会提出議案第5号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「保育に関する包括的な経済負担軽減への補助を求める意見書」（委員会提出議案第5号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-sep-35",
+   "level": "normal",
+   "summary": "「保育に関する包括的な経済負担軽減への補助を求める意見書」（委員会提出議案第6号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「保育に関する包括的な経済負担軽減への補助を求める意見書」（委員会提出議案第6号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.9.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-01",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市一般会計補正予算（第5号）」（議案第87号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市一般会計補正予算（第5号）」（議案第87号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-02",
+   "level": "normal",
+   "summary": "「岩倉市財政状況の公表に関する条例等の一部改正について」（議案第88号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市財政状況の公表に関する条例等の一部改正について」（議案第88号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-03",
+   "level": "normal",
+   "summary": "「岩倉市子ども医療費支給条例等の一部改正について」（議案第89号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市子ども医療費支給条例等の一部改正について」（議案第89号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-04",
+   "level": "normal",
+   "summary": "「岩倉市印鑑条例の一部改正について」（議案第90号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市印鑑条例の一部改正について」（議案第90号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-05",
+   "level": "normal",
+   "summary": "「岩倉市下水道条例の一部改正について」（議案第91号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市下水道条例の一部改正について」（議案第91号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-06",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市一般会計補正予算（第6号）」（議案第92号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市一般会計補正予算（第6号）」（議案第92号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-07",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市国民健康保険特別会計補正予算（第2号）」（議案第93号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市国民健康保険特別会計補正予算（第2号）」（議案第93号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-08",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市介護保険特別会計補正予算（第3号）」（議案第94号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市介護保険特別会計補正予算（第3号）」（議案第94号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-09",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市上水道事業会計補正予算（第3号）」（議案第95号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市上水道事業会計補正予算（第3号）」（議案第95号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-10",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市公共下水道事業会計補正予算（第2号）」（議案第96号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市公共下水道事業会計補正予算（第2号）」（議案第96号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-11",
+   "level": "normal",
+   "summary": "「岩倉市総合体育文化センターの指定管理者の指定について」（議案第97号）は、可決（賛成13・反対1）となりました。反対議員名は公式PDFの表で未読解のため、確認できていません。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市総合体育文化センターの指定管理者の指定について」（議案第97号）は、可決（賛成13・反対1）となりました。反対議員名は公式PDFの表で未読解のため、確認できていません。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-12",
+   "level": "normal",
+   "summary": "「岩倉市屋外スポーツ施設の指定管理者の指定について」（議案第98号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市屋外スポーツ施設の指定管理者の指定について」（議案第98号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-13",
+   "level": "normal",
+   "summary": "「岩倉市道路線の廃止について」（議案第99号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市道路線の廃止について」（議案第99号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-14",
+   "level": "normal",
+   "summary": "「岩倉市道路線の認定について」（議案第100号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市道路線の認定について」（議案第100号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-15",
+   "level": "normal",
+   "summary": "「岩倉市道路線の廃止について」（議案第101号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市道路線の廃止について」（議案第101号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-16",
+   "level": "normal",
+   "summary": "「岩倉市道路線の認定について」（議案第102号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市道路線の認定について」（議案第102号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-17",
+   "level": "normal",
+   "summary": "「介護・福祉・医療など社会保障の施策拡充についての請願書」（請願第5号）は、一部採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「介護・福祉・医療など社会保障の施策拡充についての請願書」（請願第5号）は、一部採択となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-18",
+   "level": "normal",
+   "summary": "「iwakura fit DANCE STUDIOの存続及び現在のレッスン環境・管理運営体制の継続に関する請願」（請願第6号）は、一部採択（賛成13・退席1）となりました。退席議員名は公式PDFの表で未読解のため、確認できていません。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「iwakura fit DANCE STUDIOの存続及び現在のレッスン環境・管理運営体制の継続に関する請願」（請願第6号）は、一部採択（賛成13・退席1）となりました。退席議員名は公式PDFの表で未読解のため、確認できていません。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-19",
+   "level": "normal",
+   "summary": "「国に福祉保育現場の職員の人材定着・確保のため「退職共済制度」を維持・拡充することを求める陳情」（陳情第16号）は、結果は公式サイトで未公表（厚生・文教常任委員会へ送付。委員会会議録未公表のため結果未確認）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「国に福祉保育現場の職員の人材定着・確保のため「退職共済制度」を維持・拡充することを求める陳情」（陳情第16号）は、結果は公式サイトで未公表（厚生・文教常任委員会へ送付。委員会会議録未公表のため結果未確認）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000008/8130/R8.12hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-20",
+   "level": "normal",
+   "summary": "「陳情書」（陳情第17号）は、結果は公式サイトで未公表（総務・産業建設常任委員会へ送付。委員会会議録未公表のため結果未確認）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「陳情書」（陳情第17号）は、結果は公式サイトで未公表（総務・産業建設常任委員会へ送付。委員会会議録未公表のため結果未確認）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000008/8130/R8.12hutakuhyo.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-21",
+   "level": "normal",
+   "summary": "「岩倉市議会の個人情報の保護に関する条例の一部改正について」（委員会提出議案第7号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市議会の個人情報の保護に関する条例の一部改正について」（委員会提出議案第7号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-22",
+   "level": "normal",
+   "summary": "「国民健康保険財政への国庫負担の増額を求める意見書」（委員会提出議案第8号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「国民健康保険財政への国庫負担の増額を求める意見書」（委員会提出議案第8号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-23",
+   "level": "normal",
+   "summary": "「加齢性難聴者の補聴器購入助成制度の創設等を求める意見書」（委員会提出議案第9号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「加齢性難聴者の補聴器購入助成制度の創設等を求める意見書」（委員会提出議案第9号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-24",
+   "level": "normal",
+   "summary": "「18歳年度末までの医療費無料制度創設を求める意見書」（委員会提出議案第10号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「18歳年度末までの医療費無料制度創設を求める意見書」（委員会提出議案第10号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-25",
+   "level": "normal",
+   "summary": "「中学校給食費の無償化の早期実現を求める意見書」（委員会提出議案第11号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「中学校給食費の無償化の早期実現を求める意見書」（委員会提出議案第11号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-26",
+   "level": "normal",
+   "summary": "「加齢性難聴者の補聴器購入助成制度の創設等を求める意見書」（委員会提出議案第12号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「加齢性難聴者の補聴器購入助成制度の創設等を求める意見書」（委員会提出議案第12号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-27",
+   "level": "normal",
+   "summary": "「子どもの医療費助成制度の18歳年度末までの引き上げを求める意見書」（委員会提出議案第13号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「子どもの医療費助成制度の18歳年度末までの引き上げを求める意見書」（委員会提出議案第13号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-28",
+   "level": "normal",
+   "summary": "「学校給食無償化の補助を求める意見書」（委員会提出議案第14号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「学校給食無償化の補助を求める意見書」（委員会提出議案第14号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-29",
+   "level": "normal",
+   "summary": "「専決処分の報告について」（報告第14号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」（報告第14号）は、報告を受けた（議決なし）となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-30",
+   "level": "normal",
+   "summary": "「岩倉市特別職の職員の給与の特例に関する条例の制定について」（議案第103号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市特別職の職員の給与の特例に関する条例の制定について」（議案第103号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-31",
+   "level": "normal",
+   "summary": "「岩倉市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第104号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第104号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-32",
+   "level": "normal",
+   "summary": "「岩倉市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第105号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第105号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-33",
+   "level": "normal",
+   "summary": "「地方公務員法第22条の2第1項第1号の会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第106号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「地方公務員法第22条の2第1項第1号の会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第106号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-34",
+   "level": "normal",
+   "summary": "「岩倉市特別職の職員の給与に関する条例の一部改正について」（議案第107号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市特別職の職員の給与に関する条例の一部改正について」（議案第107号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-35",
+   "level": "normal",
+   "summary": "「岩倉市職員の給与に関する条例の一部改正について」（議案第108号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「岩倉市職員の給与に関する条例の一部改正について」（議案第108号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-36",
+   "level": "normal",
+   "summary": "「地方公務員法第22条の2第1項第2号の会計年度任用職員の給与に関する条例の一部改正について」（議案第109号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「地方公務員法第22条の2第1項第2号の会計年度任用職員の給与に関する条例の一部改正について」（議案第109号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-37",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市一般会計補正予算（第7号）」（議案第110号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市一般会計補正予算（第7号）」（議案第110号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-38",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市国民健康保険特別会計補正予算（第3号）」（議案第111号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市国民健康保険特別会計補正予算（第3号）」（議案第111号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-39",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市介護保険特別会計補正予算（第4号）」（議案第112号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市介護保険特別会計補正予算（第4号）」（議案第112号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-40",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市上水道事業会計補正予算（第4号）」（議案第113号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市上水道事業会計補正予算（第4号）」（議案第113号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-41",
+   "level": "normal",
+   "summary": "「令和8年度岩倉市公共下水道事業会計補正予算（第3号）」（議案第114号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「令和8年度岩倉市公共下水道事業会計補正予算（第3号）」（議案第114号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-42",
+   "level": "normal",
+   "summary": "「五条川小学校区統合保育園建設工事請負契約の変更について」（議案第115号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「五条川小学校区統合保育園建設工事請負契約の変更について」（議案第115号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  },
+  {
+   "bill_id": "iwakura-r8-dec-43",
+   "level": "normal",
+   "summary": "「石仏公園整備工事（土木工事）（3号工）（週休2日）請負契約の変更について」（議案第116号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "body": "「石仏公園整備工事（土木工事）（3号工）（週休2日）請負契約の変更について」（議案第116号）は、可決となりました。公式資料（岩倉市議会公式サイト）に基づきます。",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/cmsfiles/contents/0000007/7863/R8.12.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-jun",
+   "member_name": "梅村均",
+   "faction": "創政会",
+   "topics": [
+    "増加傾向にある本市の外国人転入者への対応は十分か",
+    "桜まつりにおける迷惑駐車対策を",
+    "小中学校教員の働き方改革（負担軽減）を踏まえた学校行事や事務等の変化は適切か",
+    "山車文化の継承に向け、会員募集や行事参加募集の支援が何かできないか"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "関戸郁文",
+   "faction": "創政会",
+   "topics": [
+    "自治体DXにおける業務改善効果と今後の活用について問う",
+    "中東情勢における原料不足により、本市の施策にさまざまな影響があると思うがどのように対応しているのか"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "塚﨑海緒",
+   "faction": "無会派",
+   "topics": [
+    "道路交通法改正を踏まえた自転車の安全利用について問う",
+    "ナフサ不足等による地域経済への影響について問う",
+    "公共施設利用における受益者負担の考え方について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "谷平敬子",
+   "faction": "公明党",
+   "topics": [
+    "RSウイルスワクチンの接種について",
+    "自転車青色切符の導入と安全運転の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "片岡健一郎",
+   "faction": "創政会",
+   "topics": [
+    "岩倉市青少年宿泊研修施設希望の家の跡地利用について",
+    "北部保育園・仙奈保育園の統合及びあゆみの家の複合化に伴う跡地利用について",
+    "岩倉東小学校について市の考えを問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "桝谷規子",
+   "faction": "日本共産党岩倉市議団",
+   "topics": [
+    "あまりにも急な放課後児童クラブの民間委託は子どもにとっても、職員にとっても問題ではないか",
+    "八剱町の開発について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "井上真砂美",
+   "faction": "創政会",
+   "topics": [
+    "岩倉の宝である「史実」を正確に残すことについて",
+    "市観光・イベント「見どころ・名物・歴史」で紹介している「舩橋楽器資料館」の活用について",
+    "SNS使用に関する小中高生等への「生徒指導」について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "鬼頭博和",
+   "faction": "公明党",
+   "topics": [
+    "市としての総合的な「子どもに対する安全政策」について",
+    "個別避難計画の作成推進等について",
+    "住宅の耐震化推進について",
+    "災害関連死を防ぐための対策について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "大野慎治",
+   "faction": "無会派",
+   "topics": [
+    "自転車の交通反則通告制度（青切符）について問う",
+    "クビアカツヤカミキリの被害ついて問う",
+    "県道浅野羽根岩倉線の自然石樹脂舗装されている歩道について問う",
+    "道路の安全性の強化について問う",
+    "公園管理の樹木管理について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "日比野走",
+   "faction": "無会派",
+   "topics": [
+    "令和8年3月に行われたゴミハントについての一般質問の振り返り"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "堀江珠恵",
+   "faction": "無会派",
+   "topics": [
+    "多文化共生における地域ルールと相互理解について",
+    "子どもの命を守る熱中症対策「個人任せ」から「環境整備」について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "水野忠三",
+   "faction": "無会派",
+   "topics": [
+    "本市における外国人に対する生活保護の現状と適正な制度運用に向けた課題について問う",
+    "本市における男女共同参画の考え方について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-jun",
+   "member_name": "木村冬樹",
+   "faction": "日本共産党岩倉市議団",
+   "topics": [
+    "中東情勢の悪化による物価のさらなる高騰と石油由来物資の不足の本市への影響をどう見ているか",
+    "難聴高齢者補聴器購入費助成金の丁寧な周知を求める",
+    "ごみ減量化・資源化、ごみ適正処理における課題をどう考えているか",
+    "尾張地域を「戦争国家づくり」の後方支援の拠点にしてはならない"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007885.html",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "水野忠三",
+   "faction": "無会派",
+   "topics": [
+    "持続可能な岩倉市の都市経営について、財政・人口・都市・産業・福祉の好循環と戦略的投資・行政DX等を中心に問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "井上真砂美",
+   "faction": "創政会",
+   "topics": [
+    "認知症サポーター養成講座を通して",
+    "地域学校協働活動について",
+    "給食試食会について",
+    "防火設備や避難器具について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "木村冬樹",
+   "faction": "日本共産党岩倉市議団",
+   "topics": [
+    "交通権が保障された地域公共交通で誰もが安心して移動できるまちづくりを",
+    "子どもたちの成長・発達を保障し、保護者の就労を支援する放課後児童クラブの役割をどう発展させていくか",
+    "コミュニティ・スクールの役割と意義を考える",
+    "アジア・アジアパラ競技大会への本市の対応はどうか"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "日比野走",
+   "faction": "無会派",
+   "topics": [
+    "各種アンケート対象者の抽出方法について",
+    "不登校支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "谷平敬子",
+   "faction": "公明党",
+   "topics": [
+    "災害時に安心して使えるトイレの確保について",
+    "災害時の生活用水を確保する「防災井戸」への補助制度について",
+    "災害時における妊産婦・乳幼児の専用避難所について",
+    "避難所運営のデジタル化について",
+    "愛知県パーキング・パーミット制度の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "梅村均",
+   "faction": "創政会",
+   "topics": [
+    "課題解決に向けたスポーツ施策を進める上で支援体制は充分か",
+    "中学校部活動の地域連携・地域移行は進んでいるか。（令和10年9月～すべての種目で地域展開を計画）"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "桝谷規子",
+   "faction": "日本共産党岩倉市議団",
+   "topics": [
+    "学校給食無償化の拡大を",
+    "トイレに生理用品の設置を",
+    "自衛隊をめぐる市の対応について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "鬼頭博和",
+   "faction": "公明党",
+   "topics": [
+    "医療的ケア児支援法改正を踏まえた本市の支援体制について",
+    "災害時における応援職員の受入れ体制について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "塚﨑海緒",
+   "faction": "無会派",
+   "topics": [
+    "不登校児童・生徒の学習評価と進路保障について問う",
+    "市役所開庁時間短縮後の検証について問う",
+    "持続可能な有害鳥獣対策について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "関戸郁文",
+   "faction": "創政会",
+   "topics": [
+    "開庁時間短縮における改善効果の目標と今後の業務改善方針について問う",
+    "本市の所有する建物のセキュリティ状況について問う",
+    "本市における保育園の保育の質の向上について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "大野慎治",
+   "faction": "無会派",
+   "topics": [
+    "育休カバー手当（育休応援手当）を創設するべきではないか",
+    "児童遊園の今後のあり方について問う",
+    "高齢者見守り家族支援サービスを充実するべきではないか",
+    "今後の第六児童館のあり方について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "堀江珠恵",
+   "faction": "無会派",
+   "topics": [
+    "女性の健康を向上させる取組について問う",
+    "新型インフルエンザ等対策行動計画について",
+    "成長期の子どもたちの栄養と学校給食について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "伊藤隆信",
+   "faction": "創政会",
+   "topics": [
+    "震度7の熊本地震の被害を教訓にして、本市の地震対策について",
+    "千葉豪雨の被害を教訓にして、本市の豪雨対策について",
+    "有害鳥獣の対策について",
+    "特殊詐欺の対策について",
+    "地球温暖化が市民に及ぼす影響について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-sep",
+   "member_name": "片岡健一郎",
+   "faction": "創政会",
+   "topics": [
+    "災害時応援協定の実効性を高めるための改善策について",
+    "中日ドラゴンズ二軍本拠地誘致について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000007999.html",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "谷平敬子",
+   "faction": "公明党",
+   "topics": [
+    "中学校での「社会保障ゲーム」の活用について",
+    "女性消防団の充実と女性防災リーダーの育成について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "関戸郁文",
+   "faction": "創政会",
+   "topics": [
+    "本市における自治体基幹業務システム統一・標準化の現状について問う",
+    "物価高騰対応重点支援地方創生臨時交付金の活用状況について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "大野慎治",
+   "faction": "無会派",
+   "topics": [
+    "ごみの集積場のカラス等被害の対策について問う",
+    "民生委員・児童委員の今後のあり方について問う",
+    "アデリア総合体育文化センターで実施されているダンス教室（iwakura fit DANCE STUDIO）の継続に向けて問う",
+    "ふるさと住民登録制度への取組は",
+    "ふるさと納税の今後のあり方は",
+    "屋外トイレを洋式化するべきではないか",
+    "白山公園の今後のあり方について（※7については、都合により質問を行っておりません）"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "井上真砂美",
+   "faction": "創政会",
+   "topics": [
+    "都市計画道路一宮春日井線の東への延伸整備状況について",
+    "虐待を早期に気付き止める活動とその後の取組について",
+    "都市と農業を融合させたまちづくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "日比野走",
+   "faction": "無会派",
+   "topics": [
+    "多頭飼育問題の実態について",
+    "防除推進外来種に係る制度見直しについて",
+    "浄化槽の将来的な役割分担について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "塚﨑海緒",
+   "faction": "無会派",
+   "topics": [
+    "子ども・若者の参画による市の情報発信の充実について問う",
+    "職員自身の被災を想定した災害対応体制と心身の健康確保について問う",
+    "情報公開の実効性と公平委員会による職員の権利救済について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "片岡健一郎",
+   "faction": "創政会",
+   "topics": [
+    "認知症になっても活躍できるまちづくりについて",
+    "（都）一宮春日井線の整備を見据えた周辺土地の有効活用について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "堀江珠恵",
+   "faction": "無会派",
+   "topics": [
+    "大地震からの教訓を踏まえた住宅耐震化と避難生活環境の充実について",
+    "学校・家庭・専門職が連携する子どもの問題解決支援体制について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "桝谷規子",
+   "faction": "日本共産党岩倉市議団",
+   "topics": [
+    "いつも美しい五条川に",
+    "安全に渡ることのできる音響式信号機を",
+    "放課後児童クラブの民間委託について問う",
+    "事故のない下水道工事を",
+    "行政主導の婚活事業について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "木村冬樹",
+   "faction": "日本共産党岩倉市議団",
+   "topics": [
+    "AIをどう捉え、どのように対応すべきか",
+    "耐震対策のさらなる充実を求める",
+    "後期高齢者福祉医療の要件見直しを受けて、新たな制度の創設を求める",
+    "第10期介護保険事業計画策定に向けての課題をどう考えているか"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "鬼頭博和",
+   "faction": "公明党",
+   "topics": [
+    "ヤングケアラーの早期発見と支援体制の強化について",
+    "脳脊髄液減少症に対する学校現場の理解と不登校児童生徒への支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "梅村均",
+   "faction": "創政会",
+   "topics": [
+    "シルバーリハビリ体操指導士増加に向けた対策が必要ではないか",
+    "9月8日の豪雨を踏まえ、対策の精査とともに、道路冠水や浸水被害の更なる緩和策はどのようになっているか",
+    "今後の総合計画策定を見据え、「縮充のまちづくり」という概念を周知し、準備してはどうか（兵庫県佐用町の事例より）",
+    "児童館で実施している中高生専用タイム30分は十分か（南部中3年生との意見交換より）"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "水野忠三",
+   "faction": "無会派",
+   "topics": [
+    "外国人住民の増加に伴う生活ルールの徹底と多文化共生施策について問う",
+    "広域連携による都市圏づくりと本市の戦略について問う",
+    "不登校児童生徒への多様な学びの場の確保及びオンライン活用による教育支援の充実について問う",
+    "令和8年12月施行の「こども性暴力防止法」に対する本市の対応について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000008130.html",
+   "sort_order": 13
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "梅村均",
+   "role": null,
+   "faction": "創政会",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "片岡健一郎",
+   "role": "副議長",
+   "faction": "創政会",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "鬼頭博和",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "谷平敬子",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "水野忠三",
+   "role": null,
+   "faction": "無会派",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "堀江珠恵",
+   "role": null,
+   "faction": "無会派",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "大野慎治",
+   "role": null,
+   "faction": "無会派",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "日比野走",
+   "role": null,
+   "faction": "無会派",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "須藤智子",
+   "role": "議長",
+   "faction": "創政会",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "井上真砂美",
+   "role": null,
+   "faction": "創政会",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "伊藤隆信",
+   "role": null,
+   "faction": "創政会",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "関戸郁文",
+   "role": null,
+   "faction": "創政会",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "塚﨑海緒",
+   "role": null,
+   "faction": "無会派",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "木村冬樹",
+   "role": null,
+   "faction": "日本共産党岩倉市議団",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "桝谷規子",
+   "role": null,
+   "faction": "日本共産党岩倉市議団",
+   "source_url": "https://www.city.iwakura.aichi.jp/gikai/0000004431.html"
+  }
+ ]
 }
