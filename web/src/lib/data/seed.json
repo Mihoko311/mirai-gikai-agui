@@ -1,2132 +1,1827 @@
 {
-  "sessions": [
-    {
-      "id": "r8-rinji2",
-      "name": "令和8年第2回議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-08",
-      "ends_on": "2026-05-08",
-      "status": "held",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "sort_order": 1,
-      "summary": "2026年5月8日開催（改選後初）。議案等9件（選挙4・同意1・承認4）を審議。専決処分（国民健康保険税条例改正）の承認は反対1で分かれました。一般質問はありませんでした。"
-    },
-    {
-      "id": "r8-rinji3",
-      "name": "令和8年第3回議会臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-05-21",
-      "ends_on": "2026-05-21",
-      "status": "held",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "sort_order": 2,
-      "summary": "2026年5月21日開催。令和8年清須市一般会計補正予算（第1号）案1件を全員賛成で可決。一般質問はありませんでした。"
-    },
-    {
-      "id": "r8-june",
-      "name": "令和8年6月議会定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-01",
-      "ends_on": "2026-06-25",
-      "status": "held",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 3,
-      "summary": "2026年6月1日〜25日（25日間）。議案等6件（諮問2・議案4）を審議し、動産の取得と介護保険補正予算は反対1で分かれました。一般質問15人、答弁要旨は議会だより第82号掲載分を収録しています。"
-    },
-    {
-      "id": "r8-sept",
-      "name": "令和8年9月議会定例会",
-      "kind": "定例会",
-      "starts_on": "2026-08-26",
-      "ends_on": "2026-09-18",
-      "status": "held",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 4,
-      "summary": "2026年8月26日〜9月18日（24日間）。議案等36件（同意18・認定6・議案11・発議1）を審議。一般会計決算認定は反対3、その他決算認定・税条例改正は反対1で分かれました。一般質問17人、答弁要旨は議会だより第83号掲載分を収録しています。"
-    },
-    {
-      "id": "r8-dec",
-      "name": "令和8年12月議会定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-30",
-      "ends_on": "2026-12-18",
-      "status": "held",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/gikainittei.html",
-      "sort_order": 5,
-      "summary": "2026年11月30日〜12月18日。一般質問は12月2日・3日、議案質疑は12月7日、委員会は12月9日〜11日、採決は12月18日。議案等20件（諮問3・議案16・発議1）を審議し、全件適任・可決となりました（賛否数は公式未確認）。一般質問16人、答弁要旨は未公表のため通告のみ掲載しています。"
-    },
-    {
-      "id": "r9-mar",
-      "name": "令和9年3月議会定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/",
-      "sort_order": 6,
-      "summary": "開催予定です。日程は公式サイトで未公表のため、資料は掲載していません。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "kiyosu-r8-rinji2-01",
-      "session_id": "r8-rinji2",
-      "number_label": "選挙第1号",
-      "kind": "選挙",
-      "title": "議長の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "kiyosu-r8-rinji2-02",
-      "session_id": "r8-rinji2",
-      "number_label": "選挙第2号",
-      "kind": "選挙",
-      "title": "副議長の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "kiyosu-r8-rinji2-03",
-      "session_id": "r8-rinji2",
-      "number_label": "選挙第3号",
-      "kind": "選挙",
-      "title": "西春日井広域事務組合議会議員の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "kiyosu-r8-rinji2-04",
-      "session_id": "r8-rinji2",
-      "number_label": "選挙第4号",
-      "kind": "選挙",
-      "title": "五条広域事務組合議会議員の選挙について",
-      "result": "選挙",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "kiyosu-r8-rinji2-05",
-      "session_id": "r8-rinji2",
-      "number_label": "同意第1号",
-      "kind": "同意",
-      "title": "監査委員の選任について（冨田雄二氏）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "kiyosu-r8-rinji2-06",
-      "session_id": "r8-rinji2",
-      "number_label": "番号は公式未確認",
-      "kind": "承認",
-      "title": "専決処分した事件（令和7年度一般会計補正予算（第10号））の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "kiyosu-r8-rinji2-07",
-      "session_id": "r8-rinji2",
-      "number_label": "番号は公式未確認",
-      "kind": "承認",
-      "title": "専決処分した事件（税条例の一部を改正する条例）の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "kiyosu-r8-rinji2-08",
-      "session_id": "r8-rinji2",
-      "number_label": "番号は公式未確認",
-      "kind": "承認",
-      "title": "専決処分した事件（都市計画税条例の一部を改正する条例）の承認について",
-      "result": "承認",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "kiyosu-r8-rinji2-09",
-      "session_id": "r8-rinji2",
-      "number_label": "番号は公式未確認",
-      "kind": "承認",
-      "title": "専決処分した事件（国民健康保険税条例の一部を改正する条例）の承認について",
-      "result": "承認（反対1）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "kiyosu-r8-rinji3-01",
-      "session_id": "r8-rinji3",
-      "number_label": "議案第20号",
-      "kind": "議案",
-      "title": "令和8年清須市一般会計補正予算（第1号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "kiyosu-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて（伊藤泉三氏）",
-      "result": "適任",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "kiyosu-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて（髙木敦司氏）",
-      "result": "適任",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "kiyosu-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第21号",
-      "kind": "議案",
-      "title": "動産の取得について",
-      "result": "可決（反対1）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "kiyosu-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第22号",
-      "kind": "議案",
-      "title": "財産の処分について",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "kiyosu-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第23号",
-      "kind": "議案",
-      "title": "令和8年度清須市一般会計補正予算（第2号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "kiyosu-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第24号",
-      "kind": "議案",
-      "title": "令和8年度清須市介護保険特別会計補正予算（第1号）案",
-      "result": "可決（反対1）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "kiyosu-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命について（松川育美）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "kiyosu-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（水野格廉）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "kiyosu-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（岩田房喜）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "kiyosu-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（中野浩光）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "kiyosu-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（伊藤正敏）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "kiyosu-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（酒井温司）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "kiyosu-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "同意第8号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（鈴木正）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "kiyosu-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "同意第9号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（丹羽保宏）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "kiyosu-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "同意第10号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（石塚晴郎）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "kiyosu-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "同意第11号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（加藤米美）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "kiyosu-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "同意第12号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（山内昭廣）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "kiyosu-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "同意第13号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（太田好治）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "kiyosu-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "同意第14号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（石原正治）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "kiyosu-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "同意第15号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（丹羽晋治）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "kiyosu-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "同意第16号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（早川恭弘）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "kiyosu-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "同意第17号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について（河村年美）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "kiyosu-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "同意第18号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について（木村哲也）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "kiyosu-r8-sept-18",
-      "session_id": "r8-sept",
-      "number_label": "同意第19号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について（髙山孝治）",
-      "result": "同意",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "kiyosu-r8-sept-19",
-      "session_id": "r8-sept",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度清須市一般会計決算認定について",
-      "result": "認定（反対3）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "kiyosu-r8-sept-20",
-      "session_id": "r8-sept",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度清須市国民健康保険特別会計決算認定について",
-      "result": "認定（反対1）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "kiyosu-r8-sept-21",
-      "session_id": "r8-sept",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度清須市介護保険特別会計決算認定について",
-      "result": "認定（反対1）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "kiyosu-r8-sept-22",
-      "session_id": "r8-sept",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度清須市後期高齢者医療特別会計決算認定について",
-      "result": "認定（反対1）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "kiyosu-r8-sept-23",
-      "session_id": "r8-sept",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度清須市水道事業決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "kiyosu-r8-sept-24",
-      "session_id": "r8-sept",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度清須市下水道事業決算認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "kiyosu-r8-sept-25",
-      "session_id": "r8-sept",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "清須市行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "kiyosu-r8-sept-26",
-      "session_id": "r8-sept",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "清須市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "kiyosu-r8-sept-27",
-      "session_id": "r8-sept",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "清須市税条例の一部を改正する条例案",
-      "result": "可決（反対1）",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "kiyosu-r8-sept-28",
-      "session_id": "r8-sept",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "清須市監査委員条例等の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "kiyosu-r8-sept-29",
-      "session_id": "r8-sept",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "工事請負契約（防災行政無線同報系屋外子局更新工事）の締結について",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "kiyosu-r8-sept-30",
-      "session_id": "r8-sept",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "令和7年度清須市水道事業未処分利益剰余金の処分について",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "kiyosu-r8-sept-31",
-      "session_id": "r8-sept",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "令和8年度清須市一般会計補正予算（第3号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 31
-    },
-    {
-      "id": "kiyosu-r8-sept-32",
-      "session_id": "r8-sept",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "令和8年度清須市国民健康保険特別会計補正予算（第1号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 32
-    },
-    {
-      "id": "kiyosu-r8-sept-33",
-      "session_id": "r8-sept",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "令和8年度清須市介護保険特別会計補正予算（第2号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 33
-    },
-    {
-      "id": "kiyosu-r8-sept-34",
-      "session_id": "r8-sept",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "令和8年度清須市後期高齢者医療特別会計補正予算（第1号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 34
-    },
-    {
-      "id": "kiyosu-r8-sept-35",
-      "session_id": "r8-sept",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "令和8年度清須市下水道事業会計補正予算（第1号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 35
-    },
-    {
-      "id": "kiyosu-r8-sept-36",
-      "session_id": "r8-sept",
-      "number_label": "発議第1号",
-      "kind": "発議",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 36
-    },
-    {
-      "id": "kiyosu-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "諮問第3号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-      "result": "適任",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "kiyosu-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "諮問第4号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-      "result": "適任",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "kiyosu-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "諮問第5号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-      "result": "適任",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "kiyosu-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "清須市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "kiyosu-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "清須市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "kiyosu-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "清須市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "kiyosu-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "清須市職員の給与に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "kiyosu-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "清須市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "kiyosu-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "清須市手数料条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "kiyosu-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "清須市印鑑条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "kiyosu-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "清須市母子・父子家庭医療費支給条例等の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "kiyosu-r8-dec-12",
-      "session_id": "r8-dec",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "公の施設の指定管理者の指定について",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "kiyosu-r8-dec-13",
-      "session_id": "r8-dec",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和8年度清須市一般会計補正予算（第5号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "kiyosu-r8-dec-14",
-      "session_id": "r8-dec",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和8年度清須市国民健康保険特別会計補正予算（第2号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "kiyosu-r8-dec-15",
-      "session_id": "r8-dec",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "令和8年度清須市介護保険特別会計補正予算（第3号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "kiyosu-r8-dec-16",
-      "session_id": "r8-dec",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "令和8年度清須市水道事業会計補正予算（第1号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "kiyosu-r8-dec-17",
-      "session_id": "r8-dec",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和8年度清須市下水道事業会計補正予算（第2号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "kiyosu-r8-dec-18",
-      "session_id": "r8-dec",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "和解することについて",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "kiyosu-r8-dec-19",
-      "session_id": "r8-dec",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "令和8年度清須市一般会計補正予算（第6号）案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "kiyosu-r8-dec-20",
-      "session_id": "r8-dec",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "清須市議会の個人情報の保護に関する条例の一部を改正する条例案",
-      "result": "可決",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "kiyosu-r8-rinji2-01",
-      "level": "normal",
-      "summary": "「議長の選挙について」（選挙第1号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「議長の選挙について」（選挙第1号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-02",
-      "level": "normal",
-      "summary": "「副議長の選挙について」（選挙第2号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「副議長の選挙について」（選挙第2号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-03",
-      "level": "normal",
-      "summary": "「西春日井広域事務組合議会議員の選挙について」（選挙第3号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「西春日井広域事務組合議会議員の選挙について」（選挙第3号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-04",
-      "level": "normal",
-      "summary": "「五条広域事務組合議会議員の選挙について」（選挙第4号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「五条広域事務組合議会議員の選挙について」（選挙第4号）は、選挙となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-05",
-      "level": "normal",
-      "summary": "「監査委員の選任について（冨田雄二氏）」（同意第1号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「監査委員の選任について（冨田雄二氏）」（同意第1号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-06",
-      "level": "normal",
-      "summary": "「専決処分した事件（令和7年度一般会計補正予算（第10号））の承認について」（番号は公式未確認）は、承認となりました。番号は議会だよりに記載がなく公式未確認です。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "body": "「専決処分した事件（令和7年度一般会計補正予算（第10号））の承認について」（番号は公式未確認）は、承認となりました。番号は議会だよりに記載がなく公式未確認です。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-07",
-      "level": "normal",
-      "summary": "「専決処分した事件（税条例の一部を改正する条例）の承認について」（番号は公式未確認）は、承認となりました。番号は議会だよりに記載がなく公式未確認です。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "body": "「専決処分した事件（税条例の一部を改正する条例）の承認について」（番号は公式未確認）は、承認となりました。番号は議会だよりに記載がなく公式未確認です。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-08",
-      "level": "normal",
-      "summary": "「専決処分した事件（都市計画税条例の一部を改正する条例）の承認について」（番号は公式未確認）は、承認となりました。番号は議会だよりに記載がなく公式未確認です。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "body": "「専決処分した事件（都市計画税条例の一部を改正する条例）の承認について」（番号は公式未確認）は、承認となりました。番号は議会だよりに記載がなく公式未確認です。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji2-09",
-      "level": "normal",
-      "summary": "「専決処分した事件（国民健康保険税条例の一部を改正する条例）の承認について」（番号は公式未確認）は、承認（反対1）となりました。番号は議会だよりに記載がなく公式未確認です。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "body": "「専決処分した事件（国民健康保険税条例の一部を改正する条例）の承認について」（番号は公式未確認）は、承認（反対1）となりました。番号は議会だよりに記載がなく公式未確認です。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会だよりの議員賛否一覧）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf"
-    },
-    {
-      "bill_id": "kiyosu-r8-rinji3-01",
-      "level": "normal",
-      "summary": "「令和8年清須市一般会計補正予算（第1号）案」（議案第20号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年清須市一般会計補正予算（第1号）案」（議案第20号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-june-01",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて（伊藤泉三氏）」（諮問第1号）は、適任となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて（伊藤泉三氏）」（諮問第1号）は、適任となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-june-02",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて（髙木敦司氏）」（諮問第2号）は、適任となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて（髙木敦司氏）」（諮問第2号）は、適任となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-june-03",
-      "level": "normal",
-      "summary": "「動産の取得について」（議案第21号）は、可決（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「動産の取得について」（議案第21号）は、可決（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-june-04",
-      "level": "normal",
-      "summary": "「財産の処分について」（議案第22号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「財産の処分について」（議案第22号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-june-05",
-      "level": "normal",
-      "summary": "「令和8年度清須市一般会計補正予算（第2号）案」（議案第23号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市一般会計補正予算（第2号）案」（議案第23号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-june-06",
-      "level": "normal",
-      "summary": "「令和8年度清須市介護保険特別会計補正予算（第1号）案」（議案第24号）は、可決（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市介護保険特別会計補正予算（第1号）案」（議案第24号）は、可決（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-01",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命について（松川育美）」（同意第2号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「教育委員会委員の任命について（松川育美）」（同意第2号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-02",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（水野格廉）」（同意第3号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（水野格廉）」（同意第3号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-03",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（岩田房喜）」（同意第4号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（岩田房喜）」（同意第4号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-04",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（中野浩光）」（同意第5号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（中野浩光）」（同意第5号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-05",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（伊藤正敏）」（同意第6号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（伊藤正敏）」（同意第6号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-06",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（酒井温司）」（同意第7号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（酒井温司）」（同意第7号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-07",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（鈴木正）」（同意第8号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（鈴木正）」（同意第8号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-08",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（丹羽保宏）」（同意第9号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（丹羽保宏）」（同意第9号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-09",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（石塚晴郎）」（同意第10号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（石塚晴郎）」（同意第10号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-10",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（加藤米美）」（同意第11号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（加藤米美）」（同意第11号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-11",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（山内昭廣）」（同意第12号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（山内昭廣）」（同意第12号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-12",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（太田好治）」（同意第13号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（太田好治）」（同意第13号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-13",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（石原正治）」（同意第14号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（石原正治）」（同意第14号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-14",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（丹羽晋治）」（同意第15号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（丹羽晋治）」（同意第15号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-15",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について（早川恭弘）」（同意第16号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「農業委員会委員の任命について（早川恭弘）」（同意第16号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-16",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について（河村年美）」（同意第17号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任について（河村年美）」（同意第17号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-17",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について（木村哲也）」（同意第18号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任について（木村哲也）」（同意第18号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-18",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について（髙山孝治）」（同意第19号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任について（髙山孝治）」（同意第19号）は、同意となりました。氏名は議会だよりによります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-19",
-      "level": "normal",
-      "summary": "「令和7年度清須市一般会計決算認定について」（認定第1号）は、認定（反対3）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和7年度清須市一般会計決算認定について」（認定第1号）は、認定（反対3）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-20",
-      "level": "normal",
-      "summary": "「令和7年度清須市国民健康保険特別会計決算認定について」（認定第2号）は、認定（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和7年度清須市国民健康保険特別会計決算認定について」（認定第2号）は、認定（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-21",
-      "level": "normal",
-      "summary": "「令和7年度清須市介護保険特別会計決算認定について」（認定第3号）は、認定（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和7年度清須市介護保険特別会計決算認定について」（認定第3号）は、認定（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-22",
-      "level": "normal",
-      "summary": "「令和7年度清須市後期高齢者医療特別会計決算認定について」（認定第4号）は、認定（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和7年度清須市後期高齢者医療特別会計決算認定について」（認定第4号）は、認定（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-23",
-      "level": "normal",
-      "summary": "「令和7年度清須市水道事業決算認定について」（認定第5号）は、認定となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和7年度清須市水道事業決算認定について」（認定第5号）は、認定となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-24",
-      "level": "normal",
-      "summary": "「令和7年度清須市下水道事業決算認定について」（認定第6号）は、認定となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和7年度清須市下水道事業決算認定について」（認定第6号）は、認定となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-25",
-      "level": "normal",
-      "summary": "「清須市行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例案」（議案第25号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例案」（議案第25号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-26",
-      "level": "normal",
-      "summary": "「清須市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例案」（議案第26号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例案」（議案第26号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-27",
-      "level": "normal",
-      "summary": "「清須市税条例の一部を改正する条例案」（議案第27号）は、可決（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市税条例の一部を改正する条例案」（議案第27号）は、可決（反対1）となりました。反対数は議会だよりの議員賛否一覧によります。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-28",
-      "level": "normal",
-      "summary": "「清須市監査委員条例等の一部を改正する条例案」（議案第28号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市監査委員条例等の一部を改正する条例案」（議案第28号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-29",
-      "level": "normal",
-      "summary": "「工事請負契約（防災行政無線同報系屋外子局更新工事）の締結について」（議案第29号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「工事請負契約（防災行政無線同報系屋外子局更新工事）の締結について」（議案第29号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-30",
-      "level": "normal",
-      "summary": "「令和7年度清須市水道事業未処分利益剰余金の処分について」（議案第30号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和7年度清須市水道事業未処分利益剰余金の処分について」（議案第30号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-31",
-      "level": "normal",
-      "summary": "「令和8年度清須市一般会計補正予算（第3号）案」（議案第31号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市一般会計補正予算（第3号）案」（議案第31号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-32",
-      "level": "normal",
-      "summary": "「令和8年度清須市国民健康保険特別会計補正予算（第1号）案」（議案第32号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市国民健康保険特別会計補正予算（第1号）案」（議案第32号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-33",
-      "level": "normal",
-      "summary": "「令和8年度清須市介護保険特別会計補正予算（第2号）案」（議案第33号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市介護保険特別会計補正予算（第2号）案」（議案第33号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-34",
-      "level": "normal",
-      "summary": "「令和8年度清須市後期高齢者医療特別会計補正予算（第1号）案」（議案第34号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市後期高齢者医療特別会計補正予算（第1号）案」（議案第34号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-35",
-      "level": "normal",
-      "summary": "「令和8年度清須市下水道事業会計補正予算（第1号）案」（議案第35号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市下水道事業会計補正予算（第1号）案」（議案第35号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-sept-36",
-      "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）」（発議第1号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）」（発議第1号）は、可決となりました。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-01",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」（諮問第3号）は、適任となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」（諮問第3号）は、適任となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-02",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」（諮問第4号）は、適任となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」（諮問第4号）は、適任となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-03",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦につき意見を求めることについて」（諮問第5号）は、適任となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦につき意見を求めることについて」（諮問第5号）は、適任となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-04",
-      "level": "normal",
-      "summary": "「清須市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例案」（議案第36号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例案」（議案第36号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-05",
-      "level": "normal",
-      "summary": "「清須市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例案」（議案第37号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例案」（議案第37号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-06",
-      "level": "normal",
-      "summary": "「清須市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例案」（議案第38号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例案」（議案第38号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-07",
-      "level": "normal",
-      "summary": "「清須市職員の給与に関する条例の一部を改正する条例案」（議案第39号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市職員の給与に関する条例の一部を改正する条例案」（議案第39号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-08",
-      "level": "normal",
-      "summary": "「清須市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案」（議案第40号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案」（議案第40号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-09",
-      "level": "normal",
-      "summary": "「清須市手数料条例の一部を改正する条例案」（議案第41号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市手数料条例の一部を改正する条例案」（議案第41号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-10",
-      "level": "normal",
-      "summary": "「清須市印鑑条例の一部を改正する条例案」（議案第42号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市印鑑条例の一部を改正する条例案」（議案第42号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-11",
-      "level": "normal",
-      "summary": "「清須市母子・父子家庭医療費支給条例等の一部を改正する条例案」（議案第43号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市母子・父子家庭医療費支給条例等の一部を改正する条例案」（議案第43号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-12",
-      "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について」（議案第44号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について」（議案第44号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-13",
-      "level": "normal",
-      "summary": "「令和8年度清須市一般会計補正予算（第5号）案」（議案第45号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市一般会計補正予算（第5号）案」（議案第45号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-14",
-      "level": "normal",
-      "summary": "「令和8年度清須市国民健康保険特別会計補正予算（第2号）案」（議案第46号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市国民健康保険特別会計補正予算（第2号）案」（議案第46号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-15",
-      "level": "normal",
-      "summary": "「令和8年度清須市介護保険特別会計補正予算（第3号）案」（議案第47号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市介護保険特別会計補正予算（第3号）案」（議案第47号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-16",
-      "level": "normal",
-      "summary": "「令和8年度清須市水道事業会計補正予算（第1号）案」（議案第48号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市水道事業会計補正予算（第1号）案」（議案第48号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-17",
-      "level": "normal",
-      "summary": "「令和8年度清須市下水道事業会計補正予算（第2号）案」（議案第49号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市下水道事業会計補正予算（第2号）案」（議案第49号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-18",
-      "level": "normal",
-      "summary": "「和解することについて」（議案第50号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「和解することについて」（議案第50号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-19",
-      "level": "normal",
-      "summary": "「令和8年度清須市一般会計補正予算（第6号）案」（議案第51号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「令和8年度清須市一般会計補正予算（第6号）案」（議案第51号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    },
-    {
-      "bill_id": "kiyosu-r8-dec-20",
-      "level": "normal",
-      "summary": "「清須市議会の個人情報の保護に関する条例の一部を改正する条例案」（発議第2号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "body": "「清須市議会の個人情報の保護に関する条例の一部を改正する条例案」（発議第2号）は、可決となりました。賛否数は公式未確認です。公式資料（清須市議会公式サイト「令和8年 議決結果」）に基づきます。",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/giketsu_kekka/8giketsukekka.html"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "成田義之",
-      "faction": "清政会",
-      "topics": [
-        "西枇杷島会館内飲食店の民事調停事件のその後",
-        "市有地の貸地・借地について"
-      ],
-      "answer_summary": "調停は双方弁護士を通じて丁寧に条件整理し和解成立。行政財産の目的外使用許可で対応してきたが、調停提起により昭和46年の旧西枇杷島町賃貸借契約書の写しを確認するに至り、法的解釈を含め弁護士の力を借りる必要経費だった。賃貸借契約の存在を承知していなかった点は反省すべきで、相手方に申し訳なかった。今後は適切な事務処理に努める。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "高橋哲生",
-      "faction": "清須同盟",
-      "topics": [
-        "中日ドラゴンズ2軍拠点 ドラゴン・ボールパーク実現に向けたアクション",
-        "美濃路と岩倉街道の電線高さ規制について",
-        "はるひ美術館の活性化策について",
-        "清須市のインターネットにおける情報発信について"
-      ],
-      "answer_summary": "ドラゴンボールの著作権・商標権は集英社やカプセルコーポレーションが管理し、一自治体への権利付与は難しいと思われる。過去の関係者との意見交換からも記念館整備や商標利用の実現は困難だと思うが、権利主体に一度確認する。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "齊藤紗綾香",
-      "faction": null,
-      "topics": [
-        "誰もが移動に困らない清須市を実現するための交通政策",
-        "DX推進係の設立に伴う本市の目指すDXについて",
-        "学校施設の防犯対策と校門セキュリティについて"
-      ],
-      "answer_summary": "あしがるバス利用者は増加傾向で高齢者中心だが利用が減っているルートもある。増便・停留所増設要望が多く利便性向上に取り組む。ブルールートJR清洲駅では鉄道利用者が帰宅時にバスを利用しやすいダイヤを導入。デマンド型交通は待機車両の費用対効果や予約制の課題があり継続検討課題だが、令和9年度ルート・ダイヤ改正でも導入予定はない。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "伊藤嘉起",
-      "faction": "清政会",
-      "topics": [
-        "都市計画道路枇杷島小田井線の見直しと周辺道路整備との整合",
-        "一時避難場所としての公園機能強化と福祉避難体制の進捗について"
-      ],
-      "answer_summary": "都市計画道路伏見町線と枇杷島停車場線の整備完了で周辺道路ネットワークの交通需要が変化し、枇杷島小田井線の重要性が高まっている。現行基準では道路幅が不足し都市計画変更と更なる用地買収が必要で大きな課題。今後、愛知県尾張建設事務所の検討内容を基に県と市で都市計画変更（案）を取りまとめ、市都市計画審議会へ諮問し意見を伺いたい。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "土本千亜紀",
-      "faction": "公明党",
-      "topics": [
-        "防災のデジタル化の推進と避難所運営の強化",
-        "暮らしを支える移動手段の充実について"
-      ],
-      "answer_summary": "防災デジタル技術で避難所運営・被災者支援の迅速化や情報共有高度化が期待される。現在は紙媒体基本で停電時も対応可能だが受付時間・手書きミス・情報集約に課題。二次元コード受付は受付時間短縮や迅速集約、避難所状況共有に効果が期待できるが通信障害・停電など課題もあり、国の実証事業結果や先進事例を参考に調査研究する。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "飛永勝次",
-      "faction": "公明党",
-      "topics": [
-        "保育事業の民営化",
-        "こども計画の策定とこどもの権利条例について"
-      ],
-      "answer_summary": "公立保育園運営経費と民間施設型給付の比較では民営化で財政負担軽減が期待でき、施設整備も民間は国補助を活用できる。延長・一時・病児保育等は公立・民間とも実施し、民間へ補助金交付等で供給量確保と多様なサービス拡大を支援。保育士欠員13人で退職増・応募減が主因、要件緩和や10月採用枠新設、カムバック採用導入検討等で解消に取り組む。人員不足で年休取得・時間外縮減が課題、民営化促進で保育士再配置し質向上とニーズ拡大に対応したい。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "野々部享",
-      "faction": "清政会",
-      "topics": [
-        "消防団の現状と課題",
-        "新川防災センターの改築について"
-      ],
-      "answer_summary": "団員数250人で条例定数に対する充足率は厳しい。女性団員3人、外国籍団員2人が後方支援等で活動。団員勧誘に加え市広報・ホームページ・イベントでPRし、今後はラジオやSNS等でも発信し幅広い世代に働きかける。地元企業等との連携は現在ないが、県と合同で愛知医療学院大学にて消防団PRを実施予定。報酬は国の要請で令和4年4月から出動報酬を創設、今後も国基準や他自治体動向を踏まえ適切に対応。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "山内徳彦",
-      "faction": "清政会",
-      "topics": [
-        "熱中症対策としてウォータークーラーを各小・中学校に整備すること"
-      ],
-      "answer_summary": "ウォータークーラーはこまめな水分補給を促し熱中症予防に一定効果が期待できる設備と認識。設置には水の安全性・衛生管理、事故防止、学校ごとの構造・配管状況把握が重要。災害時は避難所の一助になるが停電・断水時に使用できない可能性がある。学校現場の意見を伺いながら設置可能性や課題を整理し調査研究を進める。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "松岡繁知",
-      "faction": "清政会",
-      "topics": [
-        "本市の環境問題"
-      ],
-      "answer_summary": "カラスによるごみ散乱が依然発生しており自治会等を通じてカラス除けネットの正しいかけ方やごみ出しルールを周知する。駅周辺は通勤・通学時間帯中心にたばこ吸い殻等の散乱傾向があり、市広報・ホームページ周知や警告板設置などマナー向上啓発を継続。河川環境美化は市民協力・連携により市内3河川流域で活動しており、自然と共生した清潔で快適なまちづくりの重要な事業と認識。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "石黒正",
-      "faction": null,
-      "topics": [
-        "育児休業取得時における保育継続利用"
-      ],
-      "answer_summary": "令和7年度の退園対象は0歳児2人、1歳児11人の計13人。育休退園制度改善は子育て世帯の負担軽減につながる施策の一つと認識する一方、待機児童が発生しているためまずは保育施設整備や受入枠確保に努める。国や近隣自治体の状況は継続的に確認しており、市への導入可能性を含め調査研究する。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "大塚祥之",
-      "faction": "清須同盟",
-      "topics": [
-        "保育ニーズの将来展望とその対応",
-        "本市における投票率向上について",
-        "カラス対策について"
-      ],
-      "answer_summary": "令和8年4月1日現在、待機児童5名を含め認可保育施設へ利用調整しきれなかった児童は100人ほどで8割が1・2歳児。0〜2歳児を受け入れる小規模保育施設2園を令和9年4月に下小田井駅前と新清洲駅前に開園できるよう進めている。保育士欠員は13人、令和8年度から10月採用枠新設やカムバック採用導入検討等で確保に取り組む。保育施設民営化計画は公共施設総合管理計画・個別施設計画との整合や将来の施設更新・財政負担等を含め総合的視点で必要性を検討。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "佐藤智史",
-      "faction": "清政会",
-      "topics": [
-        "あしがるバスと移動支援"
-      ],
-      "answer_summary": "実証実験のためのバス停増設は他ルート乗り継ぎにも影響するが、市民アンケートや窓口意見、利用状況を踏まえ停車場所見直しを地域公共交通会議で検討し、あしがるバス運行全体最適化を前提に令和9年度ルート・ダイヤ改正に合わせて改善を図る。新たな移動支援は今年度から社会福祉協議会を中心に市役所・市民・企業・ボランティアも参加する協議体を立ち上げ、地域の力を生かした移動支援の具体的方法や財源確保を検討する。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "加藤光則",
-      "faction": null,
-      "topics": [
-        "支援につながらない単身世帯等の実態把握と孤立死予防",
-        "0歳から2歳児の保育需要と公的保育の役割について"
-      ],
-      "answer_summary": "孤立死は地域包括支援センターや警察署等と情報共有し把握に努め、令和5年度36件、令和6年度30件、令和7年度24件を把握。ひとり暮らし高齢者登録制度につながっていない方も民生委員訪問や登録勧奨、包括連携で把握・支援に努める。生活困窮や支援拒否等つながりにくい方へは重層的支援体制整備事業でアウトリーチ支援や関係機関連携を進め、民生委員・児童委員、ボランティア団体、協定民間事業者等との連携を強化する。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "伊藤奈美",
-      "faction": null,
-      "topics": [
-        "須ケ口駅前広場の有効活用",
-        "学校給食の量・質の維持と子どもたちが安心して食べられる給食環境について"
-      ],
-      "answer_summary": "当該広場は区画整理事業で整備された緑地帯として管理し、小学生集合場所や市民憩いの場として利用されていると認識。面積約480㎡と限られ人が滞在・交流するまとまったスペース捻出は困難で、交通渋滞や安全確保の観点からも活用は難しい。既に整備されている現状の施設構成が最適と認識し新たな整備を行う考えはない。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "浅井泰三",
-      "faction": "市清クラブ",
-      "topics": [
-        "部活動の在り方"
-      ],
-      "answer_summary": "改革実行期間の令和13年度までに休日部活動の地域展開を目指し中学校部活動検討委員会で検討を進めている。放課後子ども教室登録者数は4〜6年生376名で問題なく運営。令和11年度以降小学校で部活動未経験の児童が中学生となるため部活動改革や地域クラブ活動について正確な情報発信に努める。指導者確保は県「あいち地域クラブ活動人材バンク」活用を考え、今年度より部活動外部指導員は有償化。今年度アンケート実施を計画し検討委員会で検討を深め、助成金は状況によって出来ることを検討。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori82.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "成田義之",
-      "faction": "清政会",
-      "topics": [
-        "職員の人材確保・育成",
-        "小中一貫校のモデル校の設置について"
-      ],
-      "answer_summary": "「清須市人材育成基本方針」で「目指すべき職員像」を定義し、研修体制整備や人事評価、給与、昇任、人事配置等を組み合わせて適性に合わせたキャリア形成を支援。中途退職者は可能な範囲で理由確認、休職者は身体・精神両面があり病状により時期を判断し確認。課長補佐級以上を管理職とし課長補佐研修を受講させ、前段階の係長級にも新任・現任係長研修を実施するほか日常業務でリーダー経験を積めるよう努める。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "齊藤紗綾香",
-      "faction": null,
-      "topics": [
-        "環境省によるガイドライン改訂にともなう災害時のペット同行避難体制の強化",
-        "DX推進係の役割と予算確保について"
-      ],
-      "answer_summary": "平時からペットとの避難を考え適切な避難行動を取れるよう、来年度改訂予定のハザードマップへの情報掲載を検討。生活環境課と連携し飼い主が適切な同行避難や飼育管理を行えるよう広報紙や窓口チラシ配布など周知を強化。ペット用備蓄品準備、避難ルート確認、しつけや健康管理など日頃の取組が重要で、市としても避難訓練実施を検討し適正に避難できる体制づくりを進める。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "高橋哲生",
-      "faction": "清須同盟",
-      "topics": [
-        "ドラゴン・ボールパーク構想についての名称使用の確認",
-        "中学校の自転車通学について"
-      ],
-      "answer_summary": "6月10日に鳥山明先生に関する著作権を管理している会社へ名称使用についてメールで問い合わせ、電話や東京訪問時にも確認したところ8月19日に「現段階ではお答えできません」との回答を得た。関係者には必死に折衝・相談しているが著作権・版権の問題が大きく乗り越えることは極めて厳しく、関係者との良好な関係維持が重要。鳥山明先生顕彰は集英社、著作権管理会社、ご親族などの了解が必要で相手方意向による。今後のドラゴンズへの2次提案内容や状況は明らかにできないが、2軍拠点誘致に向けて職員と意思統一し全力投球で臨む。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "天野武藏",
-      "faction": null,
-      "topics": [
-        "上条・土田地区の土地開発事業の動向や課題",
-        "「犯罪被害者等支援条例」の制定について"
-      ],
-      "answer_summary": "連携協定締結後、民間開発事業者と共に地権者交渉を行い新たな同意が得られ7月末時点で同意率95.1%となったが、全地権者同意には時間を要すると思われる。既に同意された地権者意向を踏まえ中日側スケジュールも視野に入れ地域課題解決に向け事業を進める必要があり、地権者全員同意が必要な大規模開発のほかに地権者85%以上同意で事業化できる土地区画整理法を活用した開発手法の検討もスピード感をもって行う必要がある。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "石黒正",
-      "faction": null,
-      "topics": [
-        "「誰一人とりこぼさない」教育環境の充実",
-        "個別避難計画100％完成に向けて"
-      ],
-      "answer_summary": "教室・学校復帰を目的にはしていないが校内スペシャルサポートルームでは2名が教室復帰、ふれあい教室では令和6年度から26名が学校復帰しうち9名が完全復帰、17名が遅刻・早退や午前・午後のみ出席。令和9・10年度に未設置の7小学校へ校内スペシャルサポートルームを設置し市内全小・中学校に設置完了予定。支援員は新川ふれあい教室1名、五条川ふれあい教室2名、特別支援教育支援員は各小・中学校1名基本に支援対象者に応じて加配。令和11年度までの4年間で1か月時間外在校等時間45時間以下割合100%、年間平均30時間程度を目標とし必要な予算確保に努める。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "松岡繁知",
-      "faction": "清政会",
-      "topics": [
-        "今後の本市の観光戦略"
-      ],
-      "answer_summary": "清洲城来場者向けアンケートを実施し魅力向上につながる取組を検討。市観光協会ホームページ多言語化で情報発信強化。関係自治体・施設との連携を継続・強化。キッチンカーやマルシェなど民間活力による賑わいを創出しており今後は新たな取組を検討。観光協会には観光情報発信はもちろん観光まちづくり主体となり事業者や地域住民等をつなぐ役割も期待。新規参入を後押しする支援制度に関して調査研究する。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "佐藤智史",
-      "faction": "清政会",
-      "topics": [
-        "保護猫への対応と今後の支援"
-      ],
-      "answer_summary": "道路上などで亡くなった犬猫等の収集は通常委託で、令和7年度収集件数は委託219件、職員37件、委託費794,970円。野良猫によるふんやごみ荒らし相談は多数あり状況に応じて野良猫被害者と地域猫活動団体の橋渡しをしている。傷病猫などは団体に保護等相談。治療費や餌代、里親探しなど金銭・労力負担が生じていると認識。現時点では令和9年度予算化の考えはないが団体が地域生活環境を守る一定役割を担っていると認識し支援のあり方について調査研究する。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "伊藤嘉起",
-      "faction": "清政会",
-      "topics": [
-        "学校避難所の備蓄倉庫と地域主体による迅速な避難所開設",
-        "枇杷島橋架け替えを契機とした歴史資産の保存・活用と清須市の玄関口づくりについて"
-      ],
-      "answer_summary": "自主防災組織等の地域住民を主体とする避難所運営体制構築のため避難者、地域住民、市職員の役割分担を明確化し訓練等で役割確認が必要と認識。地域において避難所運営を含めた防災活動を率先して実施する人材育成講座を継続開催し、過去受講者へ協力意思確認アンケートを実施し協力意向のある方を対象に指定避難所での避難所運営訓練を実施。今後は避難所配備職員や自主防災組織等と合同での避難所運営訓練実施を目指す。誰が見ても分かりやすく見やすい「避難所開設手順書」作成は意義があり作成を検討。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "飛永勝次",
-      "faction": "公明党",
-      "topics": [
-        "副首都の整備に係る施策の推進",
-        "地域こどもの生活支援強化事業について"
-      ],
-      "answer_summary": "令和8年7月24日の関連法案成立後、愛知県と名古屋市が連携して副首都指定に向けた準備を進めることが表明され、本市にできることについて全面的に協力し連携を図る。前期計画の着実な進捗を図ったうえで次期総合計画において副首都指定の趣旨を踏まえ効果を最大限発揮できるよう努める。東京圏一極集中是正に伴う民間企業立地、雇用創出、人口流出抑制・流入といった効果が波及する可能性があり本市にも大きなメリットになり得るがデメリット等も含め見極める。協調した都市基盤整備推進などを求められることが想定され、整備の必要が生じた場合には国や県などと適切に協議し持続可能な財政運営を進める。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "土本千亜紀",
-      "faction": "公明党",
-      "topics": [
-        "人的受援計画の実効性",
-        "物価高騰下における市独自補助制度の見直しについて"
-      ],
-      "answer_summary": "受援担当者選定や執務スペース確保などは整理しており、今後業務継続計画見直し時期に合わせて実効性のある受援計画策定に努める。非常時優先業務を選定し業務優先順位をつけて必要人数を整理。今後受援計画策定を検討する中で定量的基準や災害対策本部による総合判断など具体的判断基準設定について検討。庁内全体の受援統括体制として人事調整担当を人事秘書課、業務資源担当を危機管理課としている。実効性のある受援計画策定に努め、策定後は計画に基づく訓練実施や定期的計画見直しにつなげる。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "山内徳彦",
-      "faction": "清政会",
-      "topics": [
-        "新たな屋内遊び場整備"
-      ],
-      "answer_summary": "屋内の遊び場を整備する予定はないが、本市において整備を検討する際には安全性、財政面、インクルーシブ性、防災、周辺環境への影響など多角的観点が重要と認識。今後他自治体の大型施設利用状況や課題について調査・研究する。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "大塚祥之",
-      "faction": "清須同盟",
-      "topics": [
-        "予防保全の観点からの施設点検",
-        "多言語翻訳・文字表示システムの導入について"
-      ],
-      "answer_summary": "日常点検や定期点検結果を各施設所管課において一元管理し、点検結果や過去の修繕履歴を活用して公共施設個別施設計画改定作業を進めている。地方公共団体を対象にした調査ではないが本市では毎年公共施設個別調査シートで調査を行い保全実態現状把握に努めている。公共施設等総合管理計画および個別施設計画を策定し公共施設老朽化に備え従来の事後保全型から予防保全型管理への転換を進めている。市内で震度5弱以上の地震が発生した際は施設管理者又は避難所配備職員により各施設点検を実施し安全に使用できることを確認して避難所を開設する。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "浅井泰三",
-      "faction": "市清クラブ",
-      "topics": [
-        "文化遺産（長谷院の多宝塔）"
-      ],
-      "answer_summary": "登記簿上では宗教法人長谷院。平成24年文化財保護審議会では歴史的価値は認められるが専門家調査・見解が無い状態での文化的価値判断は難しいとの結論があり、平成24年以降は所有者の保存意向等の意思表示がないため議題となっていない。文化財的価値判断のため専門家による調査についての提案があった。平成24年以降専門家の調査は行われておらず美濃路まちづくり推進協議会との連携も行っていない。多宝塔を市指定文化財として指定するには所有者による当時の姿への修復、同意、申出が必要だが所有者は現状維持が精一杯との回答で現時点では指定は難しい。保管場所も限られ状態の良好なもの、未所蔵のものを厳選して受け入れ、活用については企画展などで資料展示などを通じ郷土の歴史・文化を発信していく。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "林誠",
-      "faction": "市清クラブ",
-      "topics": [
-        "防災・避難所対策及び災害時の入浴・衛生支援",
-        "道路交通法改正を踏まえた自転車及び生活道路の安全対策について"
-      ],
-      "answer_summary": "自衛隊や県からの支援に加え市としても複数の入浴支援における手段を確保しておく必要がある。市内には浴室を備えたアルコ清洲のほか民間の入浴施設もあり、こうした既存施設との災害時の連携について先進自治体の取組を参考に調査していく。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "加藤亮典",
-      "faction": "清政会",
-      "topics": [
-        "持続可能な自治会運営"
-      ],
-      "answer_summary": "本市自治会加入率は令和2年90％から令和8年79.2％へ減少しているが全国平均71.7％と比較すると高い水準。役員負担軽減について近年4件程度の相談があり市政推進委員と自治会長を分けるなどの他自治会取組事例を紹介。デジタル化支援を機にホームページやSNSを活用した情報発信を始めた自治会もあり他の事例と併せて自治会に紹介。自治会等を自主防災組織を形成・運営する共助の中核と位置づけ地域防災リーダー養成講座や防災訓練での防災講話、行政出前講座などを通じ地域と行政の連携に取り組んでいる。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "加藤光則",
-      "faction": null,
-      "topics": [
-        "学校給食費の負担軽減と非喫食児童への支援",
-        "想定を超える災害から市民の命と暮らしを守る防災対策について"
-      ],
-      "answer_summary": "令和8年5月1日時点で給食を停止している児童の実態調査を行っており、不登校や食物アレルギー等で喫食しておらず給付金の対象となる児童・生徒数は38人で全員が申請し給付している。一部喫食の児童は給付金対象外で対象とならない家庭に負担が生じることは認識。また基準日以降に支給要件を満たすこととなった児童・生徒が対象外となることも課題と認識。制度運用の根拠となる要綱の記載内容に一部不十分な点があり現在内容を精査しており、必要な改正を行った上で適正な運用に是正していく。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "伊藤奈美",
-      "faction": null,
-      "topics": [
-        "道路の安全管理における危機管理体制と市民対応"
-      ],
-      "answer_summary": "市管理のカーブミラーは令和7年度末で1,247基あり道路パトロールや市民通報等で状況を把握し職員で現場確認を行って必要な対策を講じている。県道等であっても安全確保のための作業について県の実施予定を確認し時期が合わない場合などは市で対応して安全を確保している。通報者への情報共有は現地での対応や折り返し連絡を行っており、スマレポきよす（LINEによる市民通報システム）による情報提供については市HPで対応状況を報告している。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori83.pdf",
-      "sort_order": 17
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "成田義之",
-      "faction": "清政会",
-      "topics": [
-        "市内の市街化調整区域の活用について",
-        "資源ごみの分別について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "齊藤紗綾香",
-      "faction": null,
-      "topics": [
-        "地域防災の担い手を育む防災教育について",
-        "災害時における避難所・避難場所のトイレ対策と衛生環境の確保について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "伊藤嘉起",
-      "faction": "清政会",
-      "topics": [
-        "本市の歴史文化資産の保存・継承と市指定文化財の新規指定について",
-        "9月8日豪雨における指定避難所開設の検証について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "天野武蔵",
-      "faction": null,
-      "topics": [
-        "企業誘致課のこれまでの取組と成果について",
-        "上条・土田地区の土地開発事業の動向や課題解決に向けた取組について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "石黒正",
-      "faction": null,
-      "topics": [
-        "小中学校における水泳授業の学校外プール活用・外部委託の推進について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "高橋哲生",
-      "faction": "清須同盟",
-      "topics": [
-        "9月8日の豪雨の検証と今後の対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "山内徳彦",
-      "faction": "清政会",
-      "topics": [
-        "自習スペース設置の進捗状況について",
-        "放課後児童クラブにおける昼食提供について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "佐藤智史",
-      "faction": "清政会",
-      "topics": [
-        "ふるさと納税による流出の現状と対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "野々部享",
-      "faction": "清政会",
-      "topics": [
-        "困難な空き家対策について",
-        "防災庁発足から見えてくる本市の対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "土本千亜紀",
-      "faction": "公明党",
-      "topics": [
-        "医療的ケア児等支援法の改正を踏まえた切れ目のない支援体制の構築について",
-        "女性が安心して自分らしく暮らすための健康づくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "飛永勝次",
-      "faction": "公明党",
-      "topics": [
-        "頼れる親族がいない高齢者への支援ついて",
-        "生涯現役地域づくり環境整備事業ついて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "大塚祥之",
-      "faction": "清須同盟",
-      "topics": [
-        "清須げんき商品券の効果検証と高齢者にも利用しやすい商品券制度について",
-        "清洲城周辺整備の今後の方針について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "浅井泰三",
-      "faction": "市清クラブ",
-      "topics": [
-        "安全・安心について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "林誠",
-      "faction": "市清クラブ",
-      "topics": [
-        "学校と保護者等とのより良い関係づくりと教育環境の整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "加藤光則",
-      "faction": null,
-      "topics": [
-        "災害の教訓を生かした実効性のある防災体制の構築について",
-        "桃栄保育園の民営化・認定こども園化と本市の保育の継続・充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "伊藤奈美",
-      "faction": null,
-      "topics": [
-        "予防医療の推進による健康寿命の延伸と持続可能な地域医療体制の構築について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/ippanshitsumon.files/R0812.pdf",
-      "sort_order": 16
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "加藤亮典",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 2,
-      "name": "林誠",
-      "role": null,
-      "faction": "市清クラブ",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 3,
-      "name": "佐藤智史",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 4,
-      "name": "石黒正",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 5,
-      "name": "伊藤奈美",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 6,
-      "name": "浅妻奈々子",
-      "role": "副議長",
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 7,
-      "name": "齊藤紗綾香",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 8,
-      "name": "土本千亜紀",
-      "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 9,
-      "name": "松岡繁知",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "山内徳彦",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 11,
-      "name": "冨田雄二",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 12,
-      "name": "大塚祥之",
-      "role": null,
-      "faction": "清須同盟",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 13,
-      "name": "小﨑進一",
-      "role": "議長",
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 14,
-      "name": "飛永勝次",
-      "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 15,
-      "name": "野々部享",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 16,
-      "name": "加藤光則",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 17,
-      "name": "高橋哲生",
-      "role": null,
-      "faction": "清須同盟",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 18,
-      "name": "伊藤嘉起",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 19,
-      "name": "浅井泰三",
-      "role": null,
-      "faction": "市清クラブ",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 20,
-      "name": "成田義之",
-      "role": null,
-      "faction": "清政会",
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    },
-    {
-      "seat_number": 21,
-      "name": "天野武藏",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-rinji2",
+   "name": "令和8年第2回臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-05-12",
+   "ends_on": "2026-05-12",
+   "status": "held",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "sort_order": 1,
+   "summary": "2026年5月12日開催。議案4件（専決処分の承認1件、教育委員会委員の任命・監査委員の選任への同意3件）を審議し、いずれも承認・原案同意となりました。一般質問はありませんでした。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年第2回定例会",
+   "kind": "定例会",
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-06-24",
+   "status": "held",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "sort_order": 2,
+   "summary": "2026年6月1日〜24日。議案14件と請願1件を審議し、議案はすべて原案可決・原案同意、請願第1号（所得税法第56条の廃止を求める意見書の提出を求める請願）は不採択となりました。代表質問3人と個人質問12人の計15人が質問し、答弁要旨は議会だよりvol.102掲載分を収録しています。"
+  },
+  {
+   "id": "r8-sept",
+   "name": "令和8年第3回定例会",
+   "kind": "定例会",
+   "starts_on": "2026-08-25",
+   "ends_on": "2026-09-18",
+   "status": "held",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "sort_order": 3,
+   "summary": "2026年8月25日〜9月18日（会期25日間）。議案17件を審議し、令和7年度決算7件を認定、補正予算・条例・意見書を原案可決しました。一般会計・国民健康保険・後期高齢者医療の決算認定と下水道事業会計補正予算は賛成多数で分かれました。一般質問16人、答弁要旨は議会だよりvol.103掲載分を収録しています。"
+  },
+  {
+   "id": "r8-rinji3",
+   "name": "令和8年第3回臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-11-17",
+   "ends_on": "2026-11-17",
+   "status": "held",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "sort_order": 4,
+   "summary": "2026年11月17日開催。令和8年度一般会計補正予算（第4号）1件を原案可決しました。一般質問はありませんでした。"
+  },
+  {
+   "id": "r8-dec",
+   "name": "令和8年第4回定例会",
+   "kind": "定例会",
+   "starts_on": "2026-11-30",
+   "ends_on": "2026-12-23",
+   "status": "held",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/index.html",
+   "sort_order": 5,
+   "summary": "2026年11月30日〜12月23日。一般質問は12月10日、委員会は12月14日〜17日、最終日は12月23日。議案21件のうち、11月30日に議決された3件（工事請負契約の変更は原案可決、人権擁護委員候補者の推薦2件は異議なし）のみ結果が公表され、残り18件の結果は公式サイトで未公表です（2026年12月23日時点）。一般質問13人は通告のみ掲載し、答弁要旨は未公表です。"
+  },
+  {
+   "id": "r9-mar",
+   "name": "令和9年第1回定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/index.html",
+   "sort_order": 6,
+   "summary": "開催予定です。日程は公式サイトで未公表のため、資料は掲載していません。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "kitanagoya-r8-rinji2-01",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第27号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて",
+   "result": "承認",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "kitanagoya-r8-rinji2-02",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第28号",
+   "kind": "議案",
+   "title": "北名古屋市教育委員会委員の任命について（岡島秀隆）",
+   "result": "原案同意",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "kitanagoya-r8-rinji2-03",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第29号",
+   "kind": "議案",
+   "title": "北名古屋市監査委員の選任について（吉野修進）",
+   "result": "原案同意",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "kitanagoya-r8-rinji2-04",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第30号",
+   "kind": "議案",
+   "title": "北名古屋市監査委員の選任について（つるたりえ）",
+   "result": "原案同意",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "kitanagoya-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "議案第31号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市一般会計補正予算（第1号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "kitanagoya-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議案第32号",
+   "kind": "議案",
+   "title": "北名古屋市市税条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "kitanagoya-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案第33号",
+   "kind": "議案",
+   "title": "北名古屋市都市計画税条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "kitanagoya-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案第34号",
+   "kind": "議案",
+   "title": "北名古屋市国民健康保険税条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "kitanagoya-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案第35号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市介護保険特別会計補正予算（第1号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "kitanagoya-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "北名古屋市下水道条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "kitanagoya-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "北名古屋市下水道事業の設置等に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "kitanagoya-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "北名古屋市運動広場等の設置及び管理に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "kitanagoya-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "北名古屋市公平委員会委員の選任について（村上 文男）",
+   "result": "原案同意",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "kitanagoya-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "北名古屋市公平委員会委員の選任について（松田 弘一）",
+   "result": "原案同意",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "kitanagoya-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "北名古屋市公平委員会委員の選任について（林 良江）",
+   "result": "原案同意",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "kitanagoya-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市一般会計補正予算（第2号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "kitanagoya-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "財産の取得について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "kitanagoya-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "交通事故等による被害を受けた胎児に係る法整備についての意見書の提出について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "kitanagoya-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "所得税法第56条の廃止を求める意見書の提出を求める請願",
+   "result": "不採択",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "kitanagoya-r8-sept-01",
+   "session_id": "r8-sept",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "令和7年度北名古屋市一般会計決算の認定について",
+   "result": "認定（賛成多数）",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "kitanagoya-r8-sept-02",
+   "session_id": "r8-sept",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "令和7年度北名古屋市土地取得特別会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "kitanagoya-r8-sept-03",
+   "session_id": "r8-sept",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "令和7年度北名古屋市国民健康保険特別会計決算の認定について",
+   "result": "認定（賛成多数）",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "kitanagoya-r8-sept-04",
+   "session_id": "r8-sept",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "令和7年度北名古屋市後期高齢者医療特別会計決算の認定について",
+   "result": "認定（賛成多数）",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "kitanagoya-r8-sept-05",
+   "session_id": "r8-sept",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "令和7年度北名古屋市介護保険特別会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "kitanagoya-r8-sept-06",
+   "session_id": "r8-sept",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "令和7年度北名古屋市北名古屋沖村西部土地区画整理事業特別会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "kitanagoya-r8-sept-07",
+   "session_id": "r8-sept",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "令和7年度北名古屋市下水道事業会計決算の認定について",
+   "result": "認定",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "kitanagoya-r8-sept-08",
+   "session_id": "r8-sept",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市一般会計補正予算（第3号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "kitanagoya-r8-sept-09",
+   "session_id": "r8-sept",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "北名古屋市統合庁舎整備検討委員会条例の制定について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "kitanagoya-r8-sept-10",
+   "session_id": "r8-sept",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "北名古屋市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "kitanagoya-r8-sept-11",
+   "session_id": "r8-sept",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市国民健康保険特別会計補正予算（第1号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "kitanagoya-r8-sept-12",
+   "session_id": "r8-sept",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市後期高齢者医療特別会計補正予算（第1号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "kitanagoya-r8-sept-13",
+   "session_id": "r8-sept",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "北名古屋市印鑑条例の一部改正について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "kitanagoya-r8-sept-14",
+   "session_id": "r8-sept",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市介護保険特別会計補正予算（第2号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "kitanagoya-r8-sept-15",
+   "session_id": "r8-sept",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市北名古屋沖村西部土地区画整理事業特別会計補正予算（第1号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "kitanagoya-r8-sept-16",
+   "session_id": "r8-sept",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市下水道事業会計補正予算（第1号）について",
+   "result": "原案可決（賛成多数）",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "kitanagoya-r8-sept-17",
+   "session_id": "r8-sept",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "kitanagoya-r8-rinji3-01",
+   "session_id": "r8-rinji3",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市一般会計補正予算（第4号）について",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "kitanagoya-r8-dec-01",
+   "session_id": "r8-dec",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "北名古屋市職員の給与に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "kitanagoya-r8-dec-02",
+   "session_id": "r8-dec",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "北名古屋市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "kitanagoya-r8-dec-03",
+   "session_id": "r8-dec",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "北名古屋市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "kitanagoya-r8-dec-04",
+   "session_id": "r8-dec",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "北名古屋市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "kitanagoya-r8-dec-05",
+   "session_id": "r8-dec",
+   "number_label": "議案第67号",
+   "kind": "議案",
+   "title": "北名古屋市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "kitanagoya-r8-dec-06",
+   "session_id": "r8-dec",
+   "number_label": "議案第68号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市一般会計補正予算（第5号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "kitanagoya-r8-dec-07",
+   "session_id": "r8-dec",
+   "number_label": "議案第69号",
+   "kind": "議案",
+   "title": "北名古屋市都市計画税条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "kitanagoya-r8-dec-08",
+   "session_id": "r8-dec",
+   "number_label": "議案第70号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市国民健康保険特別会計補正予算（第2号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "kitanagoya-r8-dec-09",
+   "session_id": "r8-dec",
+   "number_label": "議案第71号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市後期高齢者医療特別会計補正予算（第2号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "kitanagoya-r8-dec-10",
+   "session_id": "r8-dec",
+   "number_label": "議案第72号",
+   "kind": "議案",
+   "title": "令和8年度北名古屋市介護保険特別会計補正予算（第3号）について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "kitanagoya-r8-dec-11",
+   "session_id": "r8-dec",
+   "number_label": "議案第73号",
+   "kind": "議案",
+   "title": "北名古屋市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "kitanagoya-r8-dec-12",
+   "session_id": "r8-dec",
+   "number_label": "議案第74号",
+   "kind": "議案",
+   "title": "北名古屋市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "kitanagoya-r8-dec-13",
+   "session_id": "r8-dec",
+   "number_label": "議案第75号",
+   "kind": "議案",
+   "title": "北名古屋市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "kitanagoya-r8-dec-14",
+   "session_id": "r8-dec",
+   "number_label": "議案第76号",
+   "kind": "議案",
+   "title": "北名古屋市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "kitanagoya-r8-dec-15",
+   "session_id": "r8-dec",
+   "number_label": "議案第77号",
+   "kind": "議案",
+   "title": "北名古屋市保育所条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "kitanagoya-r8-dec-16",
+   "session_id": "r8-dec",
+   "number_label": "議案第78号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について（訓原中学校校舎長寿命化改修工事）",
+   "result": "原案可決",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "kitanagoya-r8-dec-17",
+   "session_id": "r8-dec",
+   "number_label": "議案第79号",
+   "kind": "議案",
+   "title": "人権擁護委員の候補者の推薦について（塚田 佐和子）",
+   "result": "異議なし",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "kitanagoya-r8-dec-18",
+   "session_id": "r8-dec",
+   "number_label": "議案第80号",
+   "kind": "議案",
+   "title": "人権擁護委員の候補者の推薦について（坪内 まゆみ）",
+   "result": "異議なし",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "kitanagoya-r8-dec-19",
+   "session_id": "r8-dec",
+   "number_label": "議案第81号",
+   "kind": "議案",
+   "title": "北名古屋市副市長の選任について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "kitanagoya-r8-dec-20",
+   "session_id": "r8-dec",
+   "number_label": "議案第82号",
+   "kind": "議案",
+   "title": "北名古屋市教育委員会教育長の任命について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "kitanagoya-r8-dec-21",
+   "session_id": "r8-dec",
+   "number_label": "議案第83号",
+   "kind": "議案",
+   "title": "北名古屋市議会個人情報保護条例の一部改正について",
+   "result": "結果は公式サイトで未公表",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "kitanagoya-r8-rinji2-01",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて」（議案第27号）は、令和8年第2回臨時会に5月12日上程され、総務生活常任委員会の審査を経て5月12日に承認となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「専決処分の承認を求めることについて」（議案第27号）は、令和8年第2回臨時会に5月12日上程され、総務生活常任委員会の審査を経て5月12日に承認となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-rinji2-02",
+   "level": "normal",
+   "summary": "「北名古屋市教育委員会委員の任命について（岡島秀隆）」（議案第28号）は、令和8年第2回臨時会に5月12日上程され、委員会への付託はなく5月12日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市教育委員会委員の任命について（岡島秀隆）」（議案第28号）は、令和8年第2回臨時会に5月12日上程され、委員会への付託はなく5月12日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-rinji2-03",
+   "level": "normal",
+   "summary": "「北名古屋市監査委員の選任について（吉野修進）」（議案第29号）は、令和8年第2回臨時会に5月12日上程され、委員会への付託はなく5月12日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市監査委員の選任について（吉野修進）」（議案第29号）は、令和8年第2回臨時会に5月12日上程され、委員会への付託はなく5月12日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-rinji2-04",
+   "level": "normal",
+   "summary": "「北名古屋市監査委員の選任について（つるたりえ）」（議案第30号）は、令和8年第2回臨時会に5月12日上程され、委員会への付託はなく5月12日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市監査委員の選任について（つるたりえ）」（議案第30号）は、令和8年第2回臨時会に5月12日上程され、委員会への付託はなく5月12日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-01",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市一般会計補正予算（第1号）について」（議案第31号）は、令和8年第2回定例会に6月1日上程され、予算決算常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市一般会計補正予算（第1号）について」（議案第31号）は、令和8年第2回定例会に6月1日上程され、予算決算常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-02",
+   "level": "normal",
+   "summary": "「北名古屋市市税条例の一部改正について」（議案第32号）は、令和8年第2回定例会に6月1日上程され、総務生活常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市市税条例の一部改正について」（議案第32号）は、令和8年第2回定例会に6月1日上程され、総務生活常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-03",
+   "level": "normal",
+   "summary": "「北名古屋市都市計画税条例の一部改正について」（議案第33号）は、令和8年第2回定例会に6月1日上程され、総務生活常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市都市計画税条例の一部改正について」（議案第33号）は、令和8年第2回定例会に6月1日上程され、総務生活常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-04",
+   "level": "normal",
+   "summary": "「北名古屋市国民健康保険税条例の一部改正について」（議案第34号）は、令和8年第2回定例会に6月1日上程され、福祉健康常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市国民健康保険税条例の一部改正について」（議案第34号）は、令和8年第2回定例会に6月1日上程され、福祉健康常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-05",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市介護保険特別会計補正予算（第1号）について」（議案第35号）は、令和8年第2回定例会に6月1日上程され、予算決算常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市介護保険特別会計補正予算（第1号）について」（議案第35号）は、令和8年第2回定例会に6月1日上程され、予算決算常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-06",
+   "level": "normal",
+   "summary": "「北名古屋市下水道条例の一部改正について」（議案第36号）は、令和8年第2回定例会に6月1日上程され、建設文教常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市下水道条例の一部改正について」（議案第36号）は、令和8年第2回定例会に6月1日上程され、建設文教常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-07",
+   "level": "normal",
+   "summary": "「北名古屋市下水道事業の設置等に関する条例の一部改正について」（議案第37号）は、令和8年第2回定例会に6月1日上程され、建設文教常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市下水道事業の設置等に関する条例の一部改正について」（議案第37号）は、令和8年第2回定例会に6月1日上程され、建設文教常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-08",
+   "level": "normal",
+   "summary": "「北名古屋市運動広場等の設置及び管理に関する条例の一部改正について」（議案第38号）は、令和8年第2回定例会に6月1日上程され、建設文教常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市運動広場等の設置及び管理に関する条例の一部改正について」（議案第38号）は、令和8年第2回定例会に6月1日上程され、建設文教常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-09",
+   "level": "normal",
+   "summary": "「北名古屋市公平委員会委員の選任について（村上 文男）」（議案第39号）は、令和8年第2回定例会に6月1日上程され、委員会への付託はなく6月1日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市公平委員会委員の選任について（村上 文男）」（議案第39号）は、令和8年第2回定例会に6月1日上程され、委員会への付託はなく6月1日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-10",
+   "level": "normal",
+   "summary": "「北名古屋市公平委員会委員の選任について（松田 弘一）」（議案第40号）は、令和8年第2回定例会に6月1日上程され、委員会への付託はなく6月1日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市公平委員会委員の選任について（松田 弘一）」（議案第40号）は、令和8年第2回定例会に6月1日上程され、委員会への付託はなく6月1日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-11",
+   "level": "normal",
+   "summary": "「北名古屋市公平委員会委員の選任について（林 良江）」（議案第41号）は、令和8年第2回定例会に6月1日上程され、委員会への付託はなく6月1日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市公平委員会委員の選任について（林 良江）」（議案第41号）は、令和8年第2回定例会に6月1日上程され、委員会への付託はなく6月1日に原案同意となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-12",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市一般会計補正予算（第2号）について」（議案第42号）は、令和8年第2回定例会に6月11日上程され、予算決算常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市一般会計補正予算（第2号）について」（議案第42号）は、令和8年第2回定例会に6月11日上程され、予算決算常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-13",
+   "level": "normal",
+   "summary": "「財産の取得について」（議案第43号）は、令和8年第2回定例会に6月11日上程され、総務生活常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「財産の取得について」（議案第43号）は、令和8年第2回定例会に6月11日上程され、総務生活常任委員会の審査を経て6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-14",
+   "level": "normal",
+   "summary": "「交通事故等による被害を受けた胎児に係る法整備についての意見書の提出について」（議案第44号）は、令和8年第2回定例会に6月24日上程され、委員会への付託はなく6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「交通事故等による被害を受けた胎児に係る法整備についての意見書の提出について」（議案第44号）は、令和8年第2回定例会に6月24日上程され、委員会への付託はなく6月24日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-june-15",
+   "level": "normal",
+   "summary": "「所得税法第56条の廃止を求める意見書の提出を求める請願」（請願第1号）は、令和8年第2回定例会に5月21日上程され、総務生活常任委員会の審査を経て6月24日に不採択となりました。意見が分かれた案件で、採択されませんでした。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「所得税法第56条の廃止を求める意見書の提出を求める請願」（請願第1号）は、令和8年第2回定例会に5月21日上程され、総務生活常任委員会の審査を経て6月24日に不採択となりました。意見が分かれた案件で、採択されませんでした。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-01",
+   "level": "normal",
+   "summary": "「令和7年度北名古屋市一般会計決算の認定について」（議案第45号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和7年度北名古屋市一般会計決算の認定について」（議案第45号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-02",
+   "level": "normal",
+   "summary": "「令和7年度北名古屋市土地取得特別会計決算の認定について」（議案第46号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和7年度北名古屋市土地取得特別会計決算の認定について」（議案第46号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-03",
+   "level": "normal",
+   "summary": "「令和7年度北名古屋市国民健康保険特別会計決算の認定について」（議案第47号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和7年度北名古屋市国民健康保険特別会計決算の認定について」（議案第47号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-04",
+   "level": "normal",
+   "summary": "「令和7年度北名古屋市後期高齢者医療特別会計決算の認定について」（議案第48号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和7年度北名古屋市後期高齢者医療特別会計決算の認定について」（議案第48号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-05",
+   "level": "normal",
+   "summary": "「令和7年度北名古屋市介護保険特別会計決算の認定について」（議案第49号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和7年度北名古屋市介護保険特別会計決算の認定について」（議案第49号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-06",
+   "level": "normal",
+   "summary": "「令和7年度北名古屋市北名古屋沖村西部土地区画整理事業特別会計決算の認定について」（議案第50号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和7年度北名古屋市北名古屋沖村西部土地区画整理事業特別会計決算の認定について」（議案第50号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-07",
+   "level": "normal",
+   "summary": "「令和7年度北名古屋市下水道事業会計決算の認定について」（議案第51号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和7年度北名古屋市下水道事業会計決算の認定について」（議案第51号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に認定となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-08",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市一般会計補正予算（第3号）について」（議案第52号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市一般会計補正予算（第3号）について」（議案第52号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-09",
+   "level": "normal",
+   "summary": "「北名古屋市統合庁舎整備検討委員会条例の制定について」（議案第53号）は、令和8年第3回定例会に8月25日上程され、総務生活常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市統合庁舎整備検討委員会条例の制定について」（議案第53号）は、令和8年第3回定例会に8月25日上程され、総務生活常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-10",
+   "level": "normal",
+   "summary": "「北名古屋市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第54号）は、令和8年第3回定例会に8月25日上程され、総務生活常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第54号）は、令和8年第3回定例会に8月25日上程され、総務生活常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-11",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市国民健康保険特別会計補正予算（第1号）について」（議案第55号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市国民健康保険特別会計補正予算（第1号）について」（議案第55号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-12",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市後期高齢者医療特別会計補正予算（第1号）について」（議案第56号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市後期高齢者医療特別会計補正予算（第1号）について」（議案第56号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-13",
+   "level": "normal",
+   "summary": "「北名古屋市印鑑条例の一部改正について」（議案第57号）は、令和8年第3回定例会に8月25日上程され、福祉健康常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市印鑑条例の一部改正について」（議案第57号）は、令和8年第3回定例会に8月25日上程され、福祉健康常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-14",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市介護保険特別会計補正予算（第2号）について」（議案第58号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市介護保険特別会計補正予算（第2号）について」（議案第58号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-15",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市北名古屋沖村西部土地区画整理事業特別会計補正予算（第1号）について」（議案第59号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市北名古屋沖村西部土地区画整理事業特別会計補正予算（第1号）について」（議案第59号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-16",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市下水道事業会計補正予算（第1号）について」（議案第60号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市下水道事業会計補正予算（第1号）について」（議案第60号）は、令和8年第3回定例会に8月25日上程され、予算決算常任委員会の審査を経て9月18日に原案可決（賛成多数）となりました。意見が分かれ、賛成多数で決まりました（議会だよりvol.103）。賛成・反対の人数や議員別賛否は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-sept-17",
+   "level": "normal",
+   "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議案第61号）は、令和8年第3回定例会に9月18日上程され、委員会への付託はなく9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議案第61号）は、令和8年第3回定例会に9月18日上程され、委員会への付託はなく9月18日に原案可決となりました。全員賛成で決まりました（議会だよりvol.103）。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-rinji3-01",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市一般会計補正予算（第4号）について」（議案第62号）は、令和8年第3回臨時会に11月17日上程され、予算決算常任委員会の審査を経て11月17日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市一般会計補正予算（第4号）について」（議案第62号）は、令和8年第3回臨時会に11月17日上程され、予算決算常任委員会の審査を経て11月17日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-01",
+   "level": "normal",
+   "summary": "「北名古屋市職員の給与に関する条例の一部改正について」（議案第63号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市職員の給与に関する条例の一部改正について」（議案第63号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-02",
+   "level": "normal",
+   "summary": "「北名古屋市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第64号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第64号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-03",
+   "level": "normal",
+   "summary": "「北名古屋市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第65号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第65号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-04",
+   "level": "normal",
+   "summary": "「北名古屋市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第66号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第66号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-05",
+   "level": "normal",
+   "summary": "「北名古屋市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について」（議案第67号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について」（議案第67号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-06",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市一般会計補正予算（第5号）について」（議案第68号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市一般会計補正予算（第5号）について」（議案第68号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-07",
+   "level": "normal",
+   "summary": "「北名古屋市都市計画税条例の一部改正について」（議案第69号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市都市計画税条例の一部改正について」（議案第69号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は総務生活常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-08",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市国民健康保険特別会計補正予算（第2号）について」（議案第70号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市国民健康保険特別会計補正予算（第2号）について」（議案第70号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-09",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市後期高齢者医療特別会計補正予算（第2号）について」（議案第71号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市後期高齢者医療特別会計補正予算（第2号）について」（議案第71号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-10",
+   "level": "normal",
+   "summary": "「令和8年度北名古屋市介護保険特別会計補正予算（第3号）について」（議案第72号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「令和8年度北名古屋市介護保険特別会計補正予算（第3号）について」（議案第72号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は予算決算常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-11",
+   "level": "normal",
+   "summary": "「北名古屋市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第73号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第73号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-12",
+   "level": "normal",
+   "summary": "「北名古屋市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（議案第74号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（議案第74号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-13",
+   "level": "normal",
+   "summary": "「北名古屋市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第75号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第75号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-14",
+   "level": "normal",
+   "summary": "「北名古屋市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第76号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第76号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-15",
+   "level": "normal",
+   "summary": "「北名古屋市保育所条例の一部改正について」（議案第77号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市保育所条例の一部改正について」（議案第77号）は、令和8年第4回定例会に11月30日上程されました。付託委員会は福祉健康常任委員会です。2026年12月23日（最終日）時点で、議決日と結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-16",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について（訓原中学校校舎長寿命化改修工事）」（議案第78号）は、令和8年第4回定例会に11月30日上程され、委員会への付託はなく11月30日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「工事請負契約の変更について（訓原中学校校舎長寿命化改修工事）」（議案第78号）は、令和8年第4回定例会に11月30日上程され、委員会への付託はなく11月30日に原案可決となりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-17",
+   "level": "normal",
+   "summary": "「人権擁護委員の候補者の推薦について（塚田 佐和子）」（議案第79号）は、令和8年第4回定例会に11月30日上程され、委員会への付託はなく11月30日に異議なしとなりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「人権擁護委員の候補者の推薦について（塚田 佐和子）」（議案第79号）は、令和8年第4回定例会に11月30日上程され、委員会への付託はなく11月30日に異議なしとなりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-18",
+   "level": "normal",
+   "summary": "「人権擁護委員の候補者の推薦について（坪内 まゆみ）」（議案第80号）は、令和8年第4回定例会に11月30日上程され、委員会への付託はなく11月30日に異議なしとなりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「人権擁護委員の候補者の推薦について（坪内 まゆみ）」（議案第80号）は、令和8年第4回定例会に11月30日上程され、委員会への付託はなく11月30日に異議なしとなりました。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-19",
+   "level": "normal",
+   "summary": "「北名古屋市副市長の選任について」（議案第81号）は、令和8年第4回定例会に12月23日上程されました。付託委員会は公式サイトで未公表です。2026年12月23日（最終日）時点で、付託委員会・議決日・結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市副市長の選任について」（議案第81号）は、令和8年第4回定例会に12月23日上程されました。付託委員会は公式サイトで未公表です。2026年12月23日（最終日）時点で、付託委員会・議決日・結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-20",
+   "level": "normal",
+   "summary": "「北名古屋市教育委員会教育長の任命について」（議案第82号）は、令和8年第4回定例会に12月23日上程されました。付託委員会は公式サイトで未公表です。2026年12月23日（最終日）時点で、付託委員会・議決日・結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市教育委員会教育長の任命について」（議案第82号）は、令和8年第4回定例会に12月23日上程されました。付託委員会は公式サイトで未公表です。2026年12月23日（最終日）時点で、付託委員会・議決日・結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  },
+  {
+   "bill_id": "kitanagoya-r8-dec-21",
+   "level": "normal",
+   "summary": "「北名古屋市議会個人情報保護条例の一部改正について」（議案第83号）は、令和8年第4回定例会に12月23日上程されました。付託委員会は公式サイトで未公表です。2026年12月23日（最終日）時点で、付託委員会・議決日・結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "body": "「北名古屋市議会個人情報保護条例の一部改正について」（議案第83号）は、令和8年第4回定例会に12月23日上程されました。付託委員会は公式サイトで未公表です。2026年12月23日（最終日）時点で、付託委員会・議決日・結果は公式サイトで未公表です。公式資料（北名古屋市公式サイト「令和8年 議案・請願とその審議結果」）に基づきます。",
+   "source_url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "清水晃治",
+   "faction": "市政クラブ",
+   "topics": [
+    "（代表質問）市長所信表明及び施政方針について"
+   ],
+   "answer_summary": "小学校体育館の空調は交付金・地方債の活用を検討し、維持管理費は長期保証契約でコストを抑え計画的に設置する。学校区再配置は課題を共有し市民参加の対話・検討を進めて方針を決め具体像を示す。備蓄は必要数が十分でない衛生用品の充足を早期に図る。農地・水田保全は都市農業振興基本計画に基づき進める。一部事務組合施設は関係自治体と協議する。認知症施策は（仮称）認知症施策推進計画を策定中で、条例制定の検討では実効性のある内容に努める。自治会への実利的支援は公平性に配慮して検討し、DX化は要望に応じて支援する。中日ドラゴンズ二軍本拠地誘致は地権者の約7割から回答があり、うち約8割が前向きで、最適なあり方を検討する。広域連携は資源の相互活用を研究する。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "ひろた幸治",
+   "faction": "共創北名古屋",
+   "topics": [
+    "（代表質問）令和8年度所信表明及び施政方針について"
+   ],
+   "answer_summary": "政策判断は相乗的・複合的効果の最大化が重要で、市民・関係者と対話を重ねる。行財政改革の成果は特に子育て・教育、安全・安心につながる事業に還元したい。学校再配置は地域拠点としての役割等を総合的に勘案し、検討段階から丁寧に情報を共有する。認知症施策は認知症の方の視点に立った見直しを進める。重層的支援は既存の相談支援を活かし包括的に受け止める体制を構築する。公共施設の統廃合・複合化と統合庁舎の必要機能は利用者・地域・外部有識者の意見を聞いて検討する。西春駅周辺は地域交流の場・都市機能集約によるにぎわい創出を目指す。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "間宮文枝",
+   "faction": "公明党",
+   "topics": [
+    "（代表質問）市長所信及び施政方針について"
+   ],
+   "answer_summary": "「ともに」は市民と行政が課題・将来像を共有し、それぞれの立場で未来を形作ること。市民説明会・対話集会を重ね信頼関係を築く。改革は丁寧な対話で一定の理解を得て進められ、財政基盤を活かし市民生活の質向上につなげる。庁舎は統合庁舎整備の基本的な計画策定を目指し、情報発信と対話の場を設ける。公共施設は地域が必要とする機能を聞き取り、将来世代に過度な負担を残さない持続可能なサービスを実現する。子育て施設を維持しつつ複合化等を検討し多世代交流を促す。六反公園は多世代・多様な交流ができる公園を計画する。健康ドームは高齢者だけでなく子育て世帯支援・福祉系の複合施設を目指す。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "神田薫",
+   "faction": "市政クラブ",
+   "topics": [
+    "地域の未来予測に基づく広域連携推進について",
+    "なんでも鑑定団出品を歴史遺産として保存"
+   ],
+   "answer_summary": "「なんでも鑑定団出品を歴史遺産として保存」について、市制20周年特別事業で12月に公開収録が行われる「開運なんでも鑑定団」の出品物の保存を問われ、出張なんでも鑑定団は市民交流と歴史・文化への関心を高める機会であり、歴史資料の収集・保存は歴史的価値・希少性・保存状態を専門的視点で評価し、保管場所・維持管理費も考慮する必要がある。出品物の中に本市の歴史に深く関わる資料が確認された場合は、価値や保存の必要性を見極めながら慎重に判断すると答弁しました。（議会だよりvol.102掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "桂川将典",
+   "faction": "市政クラブ",
+   "topics": [
+    "地域コミュニティの再構築と行政が起こすべき変革"
+   ],
+   "answer_summary": "電子回覧板モデル事業は効率化・迅速化の効果があったが、従来事務との併用負担やシステム利用料負担から現在はどの自治会も使用していない。情報発信は公式LINEや広報など複層的に行い、未加入世帯を含む全市民への到達を目指す。行政協力業務は委員推薦の任意化や回覧板等への掲示依頼削減など効率化を進め、今後も負担軽減に全庁的に取り組む。学校は多様な主体による地域運営組織の活動拠点となり得るため、指定地域共同活動団体制度の活用など他自治体事例も参考に研究すると答弁しました。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "三輪真由美",
+   "faction": "市政クラブ",
+   "topics": [
+    "カラスによるゴミの散乱被害対策について"
+   ],
+   "answer_summary": "全戸戸別収集への移行は、一般廃棄物処理基本計画で路線収集と定めており、狭あい道路用車両の確保等の考慮が必要なため現在の体制を継続したい。ネットからかごへの転換は、集積所の大半が道路上でBOX設置が困難なため、先進地の取組を研究したい。カラス被害対策の組織は審議会での議題にすることを検討したい。ごみのカラス被害のお知らせ制度は連絡手段や収集業者の対応方法等に問題があり実現は困難と答弁しました。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "森下まゆみ",
+   "faction": "共創北名古屋",
+   "topics": [
+    "交通事故等で死亡の犬猫に対する確認行為等について"
+   ],
+   "answer_summary": "路上死亡動物は令和5年度127件768,350円、令和6年度249件1,506,450円、令和7年度242件1,464,100円。マイクロチップ読み取りをしない理由は、災害時・迷子時の活用という認識で、委託業者の業務量・費用増加や国道・県道管理者との協議が必要なため。リーダーは1基数千円で入手可能だが費用対効果は調査・研究する。飼い主特定時の費用徴収は公平性・平等性が確保できる制度設計が必須で、先進地事例等を参考に運用改善に向け調査・研究を行うと答弁しました。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "和田たかし",
+   "faction": "公明党",
+   "topics": [
+    "カラスによる飛散ごみ防止対策について",
+    "市指定ごみ袋の規格見直しについて"
+   ],
+   "answer_summary": "「カラスによる飛散ごみ防止対策について」について、飛散対応で通常業務と比較し1時間程度、繁忙期は1〜2時間の遅延が生じる可能性があると把握している。可視化・啓発の重要性は認識するが、出動理由や遅延原因が多岐にわたり数値化は困難で、ごみ減量が有効なため市民に協力を呼び掛ける。生ごみ処理機補助は既存利用者との公平性・平等性から上限額引上げは難しいが対象拡大は検討する。集積所整備補助金やモデル地区での試験導入は先進事例などの調査・研究に取り組むと答弁しました。（議会だよりvol.102掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "古市大輔",
+   "faction": "市政クラブ",
+   "topics": [
+    "自転車のルール違反削減に向けた周知・教育の強化",
+    "自転車ルール違反削減に資するインフラ整備",
+    "自転車ルール違反削減に向けた警察連携とデータ活用"
+   ],
+   "answer_summary": "「自転車のルール違反削減に向けた周知・教育の強化」について、2026年4月からの自転車の交通反則通告制度（青切符）導入を踏まえ、広報・ホームページ掲載に加え西春駅周辺の自転車駐車場へのポスター掲出、警察・企業・関係団体と協力したキャンペーンを実施している。高齢者には出前講座に加え免許返納・ヘルメット購入費補助の申請窓口で啓発チラシを配布し、子どもには小学校3年生対象の自転車教室に加え中学校でも交通安全教育を開始した。引き続き周知啓発・教育に取り組むと答弁しました。（議会だよりvol.102掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "樋口由訓",
+   "faction": "市政クラブ",
+   "topics": [
+    "『もえの丘』の緊急暑さ対策と今後の市民対話"
+   ],
+   "answer_summary": "空調故障・雨漏り等で老朽化が深刻なもえの丘について、昨年度スポットクーラー・冷風発生機の導入を検討したが効果が得られず迷惑を掛けた。今後は故障している2階休養室・福祉団体活動室等の空調更新工事の予算確保や利用しやすい環境整備に努める。今年度、市と社会福祉協議会で地域福祉推進協議会を立ち上げ、社協のあり方・もえの丘について協議中であり、機能移転・複合化の一定の方針が決まれば、市民・熊之庄地区への説明やワークショップ等の対話の場を通じて進めたいと答弁しました。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "村上悠大",
+   "faction": "共創北名古屋",
+   "topics": [
+    "原油価格高騰等を踏まえたゴミ処理体制",
+    "はしか対策の強化"
+   ],
+   "answer_summary": "「原油価格高騰等を踏まえたゴミ処理体制」について、指定ごみ袋は過去実績等を考慮し製造を直接業者と契約しており、契約業者からは今のところ特に問題ない旨の回答を得ている。取扱店からの注文時に売れ行き状況等を聞き取り、適正な販売量確認や過剰発注防止など情報連携体制を構築している。品薄・買い占め時の対応は名古屋市と協議体制を確認している。ごみ処理は名古屋市に委託し処理量に応じ費用を負担しており、有料化は慎重に判断する必要があると答弁しました。（議会だよりvol.102掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "渡邉麻衣子",
+   "faction": null,
+   "topics": [
+    "市民の暮らしを支える市政を",
+    "学校統廃合における基本的観点について"
+   ],
+   "answer_summary": "「市民の暮らしを支える市政を」について、物価高騰等の市民生活への影響は認識しているが、継続的な独自施策は財政状況と持続可能性を踏まえた慎重な判断が必要で、国・県の動向を注視し交付金等を活用し財源を確保しつつ対応する。頑張った人が報われる社会が大切だが、頑張っても難しい人も救わなければならず、バランスよくやっていく。福祉施策だけでなくあらゆることを総合的に考えていくと答弁しました。（議会だよりvol.102掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "高柳正裕",
+   "faction": null,
+   "topics": [
+    "五条川河川敷の枯草火災の危険の除去の方途について",
+    "リサイクル分別作業および収集場所と自治会の問題",
+    "ゴミ置き場の管理の問題"
+   ],
+   "answer_summary": "「五条川河川敷の枯草火災の危険の除去の方途について」について、米野・徳重・鍜治ケ一色地区の河川敷の枯れたススキによる火災の危険を問われ、維持管理は河川管理者の愛知県が行い、市は適切な管理を依頼する立場である。県は河川機能維持を優先し河川敷管理は要望に十分対応できていない現状だが、枯草による火災危険の除去は市として取り組むべき課題と認識しており、愛知県と抜本的な対策について継続的に協議していくと答弁しました。（議会だよりvol.102掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "渡邉陽",
+   "faction": null,
+   "topics": [
+    "これからの地域のつながりについて"
+   ],
+   "answer_summary": "自治会加入率が合併当初の約95％から現在70％未満まで低下していることを踏まえ、共働き世帯増等により役員をやれない・やりたくないから入らない事例や、活躍世代が高齢になっても働いていること等の積み重ねと分析している。デジタル活用による効率化や外部委託による省力化、役割分担による負担軽減が参加しやすさにつながる。防災アプリを使った情報共有など「できる人が・できることを・できる範囲で」参加しやすい雰囲気づくりなど、地域課題に合わせた支援に取り組む。本年度、自治会長意見交換会を4回実施すると答弁しました。（議会だよりvol.102掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "太田賢宏",
+   "faction": null,
+   "topics": [
+    "共働き社会の制度設計の認識について",
+    "人口減少に向けての対策",
+    "教育環境の充実について"
+   ],
+   "answer_summary": "「共働き社会の制度設計の認識について」について、女性就業率の上昇・共働き世帯の増加・保育ニーズの多様化を背景に子育て環境整備を進めてきたが、共働き社会を前提とした制度設計ではなく、就労の有無を問わず全ての子ども・子育て世帯など多様な働き方・ライフスタイルを対象に「こどもの最善の利益」が実現できるよう必要な支援の充実に努めている。少子化対策は、今ある子育て支援事業を推進させることで充実した環境を整備することが重要との考えで進めていると答弁しました。（議会だよりvol.102掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol102.pdf",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "神田薫",
+   "faction": "市政クラブ",
+   "topics": [
+    "火葬需要の現状と広域連携について"
+   ],
+   "answer_summary": "市営火葬場がなく近隣施設を利用している現状について、単独整備は立地条件や莫大な建設費・維持管理費など財政的課題が大きな壁で、広域連携の模索は重要だが各自治体の課題がありタイミングが大切である。県主催の担当者会議での情報収集に加え、本市を含む5市1町の火葬場未設置自治体による意見交換会を2回ほど実施し情報を共有しており、今後も継続する。火葬場運用情報の収集、未設置自治体との情報共有の継続、火葬場を有する自治体等との友好的な関係の継続に取り組むと答弁しました。（議会だよりvol.103掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "清水晃治",
+   "faction": "市政クラブ",
+   "topics": [
+    "庁舎統合における各種計画との一体的検討について"
+   ],
+   "answer_summary": "公共施設適正配置計画や地域防災計画と整合した一体的検討について、様々な選択肢の可能性があると認識しており、総合庁舎整備基本構想の策定には市民の利便性・交通事情・他施設との関係を考慮し、庁内横断的な連携・調整を図り、市民の意見を聞き大きな方向性を決めていく。既存公共施設や民間施設の活用、他施設との複合化などあらゆる可能性を排除せず幅広く検討する。市民アンケート、ワークショップ、パブリックコメントを実施し、基本構想策定後に市民説明会を開催し、広報・ホームページ等で積極的に情報発信すると答弁しました。（議会だよりvol.103掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "魚住しょうぞう",
+   "faction": "市政クラブ",
+   "topics": [
+    "中学生の放課後『校内学習スペース』の開放について"
+   ],
+   "answer_summary": "テスト週間中に中学校の視聴覚室・図書室・空き教室等を学習スペースとして開放する提案について、利用希望生徒数の把握に努め結果を踏まえた対策を講じ、対象時間は教員の勤務時間を踏まえ検討する。各中学校で生徒の意向調査を実施し、10月中旬のテスト期間に対応できるよう小中学校長会と調整する。生徒には担任から直接説明し、保護者へは学校の連絡用アプリにより周知したい。学校の働き方改革を進める中で生徒ニーズを把握し、学校施設を含む公共施設の有効活用について創意工夫を図ると答弁しました。（議会だよりvol.103掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "ひろた幸治",
+   "faction": "共創北名古屋",
+   "topics": [
+    "補助教材及び学用品の保護者の負担軽減",
+    "共同親権制度施行後の市の対応",
+    "第10期介護保険事業計画の実効性",
+    "介護従事者の安全確保"
+   ],
+   "answer_summary": "「介護従事者の安全確保」について、在宅介護従事者が直面する支援困難事例は個々のケースで状況が異なるため一律の基準を設けていない。把握した場合は地域包括支援センターの専門職で対応を協議し、必要に応じて助言や同行訪問を実施し、対応困難な場合はセンターと市が協議し解決を図る体制である。センターには支援困難事例を側面的・積極的にサポートする体制があり、関係機関が多岐にわたる事例は重層的支援体制につなぐことも視野に入れ支援を実施していくと答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "森下まゆみ",
+   "faction": "共創北名古屋",
+   "topics": [
+    "蛍光管・乾電池の回収体制について"
+   ],
+   "answer_summary": "持ち込み前提の回収が高齢者等の負担になっていることについて、持ち込み困難な市民とはどのような市民を想定するかが課題と認識している。真にお困りの方を取り残さないよう先進地事例を参考に本市に合う方法を研究したい。職員の安全確保にリスクがあるため人目につきやすい市役所東西庁舎での回収としており、回収場所・方法の拡大が利便性向上につながることは理解するが、現時点では現在の回収方法に理解を賜りたいと答弁しました。（議会だよりvol.103掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "間宮文枝",
+   "faction": "公明党",
+   "topics": [
+    "避難所に住民の命を守る改善策を",
+    "福祉避難所における物品管理や個別支援体制の強化",
+    "認知症の方の外出時の安心について"
+   ],
+   "answer_summary": "「福祉避難所における物品管理や個別支援体制の強化」について、避難行動要支援者名簿・個別支援計画では、名簿登録申請書の特記事項欄に疾患名や必要な援助の観点から情報を記載するもので、個別に必要な支援物資や医療的ケアの内容は任意記入となっている。避難所にはポータブルバッテリーや発電機が配備されているが医療的ケア児の電源は自助として準備いただくところで、給付対象として検討している。今後検討するバッテリーは自家発電機・外部バッテリー・ポータブル電源で負担については検討していく。医療的ケア児支援は地方公共団体の責務であるので努力していくと答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "三輪真由美",
+   "faction": "市政クラブ",
+   "topics": [
+    "地域防災を担う人材育成と継続的な学びについて"
+   ],
+   "answer_summary": "正しい知識や防災活動の技術を習得した方を防災リーダーとして登録しており、今後、防災リーダーの役割と地区別登録者数を市ホームページで周知する。新たな知識・情報を取得するための研修会を実施し、防災士資格を有した職員による防災講話への参加を呼び掛ける。新たな人材の確保・育成が重要と認識しており、他自治体事例を参考に自主防災会と防災に関わる方々との連携を進め、自主防災訓練の企画・運営への参加や総合防災訓練等への参加を呼び掛けると答弁しました。（議会だよりvol.103掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "古市大輔",
+   "faction": "市政クラブ",
+   "topics": [
+    "災害時における避難所環境の整備について",
+    "障がい者を含む要配慮者への避難支援について"
+   ],
+   "answer_summary": "「障がい者を含む要配慮者への避難支援について」について、個別避難計画の対象者数は4月1日現在1,031名、うち策定済みは38人で策定率は3.7％。毎年度、策定対象者全員に意向調査を行っているが策定に至っていないケースが多く課題である。名簿と計画は平時は自主防災会・民生委員児童委員と情報共有し、有事には必要に応じて消防等に情報提供し支援に活用する。今年度、危機管理課では災害ケースマネジメント構築を目指し人材養成研修を社会福祉協議会と協働実施する予定で、計画の検証・見直しは総合防災訓練等を通じて行うと答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "樋口由訓",
+   "faction": "市政クラブ",
+   "topics": [
+    "これからの学校教育のあり方について",
+    "不登校の児童生徒等の新たな居場所づくりについて"
+   ],
+   "answer_summary": "「不登校の児童生徒等の新たな居場所づくりについて」について、NPO団体が指定管理者として運営する「陽だまりハウス」の活用を提案され、不登校対策を喫緊の課題として捉え関係者で検討を重ねている。陽だまりハウスにおいても児童館と学校のような連携が取れるのではないかと考えており、お手伝いのような関わりの中でスモールステップを積み重ね自己肯定感を高め社会性を身に付けられる場として選択肢が広がるのではないかと期待している。顕在化していない課題を整理する必要もあるが新たなアプローチの必要性を認識しており、福祉こども部と連携を図りながら今後の対応を研究していくと答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "村上悠大",
+   "faction": "共創北名古屋",
+   "topics": [
+    "学校現場における公用スマートフォンの導入について",
+    "不登校児童生徒の学習保障について"
+   ],
+   "answer_summary": "「学校現場における公用スマートフォンの導入について」について、各小中学校に公用携帯電話が1台のみの現状を問われ、各学校の携帯電話は学校外教育活動や緊急時連絡手段として活用しており基本的な連絡手段は一定程度確保できていると考えるが、利用が重なる場合は確保が難しい場面もあると認識している。教職員が携行する公用タブレット端末で通信環境を確保し連絡を行う取組も始まっており、既存機器を活用しながら連絡手段確保に努めている。今後も他市町の導入状況・活用事例を研究し、本市に適した連絡手段の確保について検討していくと答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "古屋のりえ",
+   "faction": "共創北名古屋",
+   "topics": [
+    "一般不妊治療における自己負担分の助成",
+    "新型インフルエンザ等対策行動計画の実効性",
+    "子育ての負担を支える一時保育の利用促進"
+   ],
+   "answer_summary": "「一般不妊治療における自己負担分の助成」について、一般不妊治療や生殖補助医療が広く保険適用となり経済的負担も軽減されたと認識している。一方で保険適用と併用して実施される先進医療は全額自己負担のため、まずは先進医療における不妊治療への経済的負担軽減を図ることが重要と考え支援拡充の準備を進めている。一般不妊治療における自己負担分の助成は他市町の実施状況や効果等を調査研究していきたいと答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "和田たかし",
+   "faction": "公明党",
+   "topics": [
+    "災害時における応援職員の受入れ体制について"
+   ],
+   "answer_summary": "受援計画は令和9年3月の策定を予定しており、関係各課に趣旨・要点などの説明会を実施し意見を調整し計画案に反映する。人的応援要請は地域防災計画に基づき県及び災害時相互応援協定先の自治体に対し行い、被災市町村広域応援の実施に関する協定に基づく応援も県・県市長会・県町村会及び他の市町村と調整・連携し実施する。協定先とは毎年担当部局と連絡先を交換しており策定する受援計画にも反映する。訓練の実施は重要と考え、訓練を通し必要に応じて計画の更新を図ると答弁しました。（議会だよりvol.103掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "渡邉麻衣子",
+   "faction": null,
+   "topics": [
+    "きたバス・公共交通の充実を",
+    "来年度以降も給食の全額無償化を",
+    "児童クラブの育休退所の見直しについて"
+   ],
+   "answer_summary": "「きたバス・公共交通の充実を」について、便数・バス停の大幅削減を踏まえた質問に対し、移動環境の整備は公共空間のバリアフリー化や福祉施策、ボランティア団体等による支援も含め社会全体で総合的に取り組まれている。きたバスの課題は安全で安定した運行と利便性の両立で、限られた財源と人的資源を活用し公共交通の質を高めていく。運転手待遇改善の支援策は運行事業者と対話を重ねて検討し、国への要望は関係機関と連携し検討する。デマンド交通や集合タクシーなど新たな移動手段は必要性を認識しすでに検討に着手している。きたバスを利用したイベントやワークショップを行う団体とも連携し、市民の主体的・自発的な取組を推進すると答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "高柳正裕",
+   "faction": null,
+   "topics": [
+    "『ひきこもり』問題の『現状』と『今後』について"
+   ],
+   "answer_summary": "市内のひきこもりの方は、本人や家族から相談があったケースなど市の支援につながった方を把握しており、年齢は若年層に限らず幅広い年代が対象のため、相談につながった方について整理しながら実態把握に努める。個別訪問支援は慎重かつ丁寧な事前準備が必要で、本人が相談窓口に来ることが難しい場合はまず家族からの相談を受けるなど信頼関係を築きながら継続的に関わっていくことが重要である。例年、担当職員が発達障害の研修を受講しているが継続的な研修の実施には至っておらず、平成27年度以降毎年度、発達障害児（者）への理解促進普及啓発事業を実施している。相談内容に応じて必要な部署や関係機関と情報共有を図りながら対応していると答弁しました。（議会だよりvol.103掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "渡邉陽",
+   "faction": null,
+   "topics": [
+    "誰もがスポーツを始め続けられる環境について",
+    "きたバス改定後の検証と地域公共交通について"
+   ],
+   "answer_summary": "「誰もがスポーツを始め続けられる環境について」について、スポーツは体力向上や健康の維持・増進、生きがいや社会的つながりなど重要な役割と認識している。中学校部活動の地域展開では、地域の活動に参加しない生徒や保護者の意向把握に努めており、結果を踏まえた対策を講じながら継続的にスポーツ等に親しむ機会を確保・充実させていく。経済的困窮世帯への参加費等支援は令和9年度から支援できるよう検討している。高齢者のスポーツ継続は身体機能だけでなく地域への愛着や一体感を育むことができ、運動施設再編に際し現在活動されている高齢者の方々が納得できる条件がすべて整わない場合も想定されるが、丁寧な対応に努めていくと答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "太田賢宏",
+   "faction": null,
+   "topics": [
+    "兄弟姉妹が同じ保育園に通える環境整備について",
+    "図書館のWi-Fi環境整備について"
+   ],
+   "answer_summary": "「兄弟姉妹が同じ保育園に通える環境整備について」について、入園選考は児童福祉法の規定に基づき利用調整を実施し、公平性の観点から保育の必要性を客観的に数値化し決定している。施設により受け入れ条件が異なるため無条件での入園は困難である。基礎点数を柱にしているため兄弟加点を高く設定すると基礎点数の差が覆り、保育の必要性が高いのに入園できないという不公平が生じる恐れがある。利用調整基準表は毎年点検を実施し必要に応じて見直しを行っており、兄弟については指数調整で加点し、同点となった場合も兄弟と同一施設への利用が見込める場合を優先順位で1番目としている。現状の点数バランスは一定の妥当性があると考えていると答弁しました。（議会だよりvol.103掲載の要旨）その他の質問は議会だよりに題目のみ掲載され、答弁要旨は公表されていません。",
+   "notice_only": false,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/518/gikaidayorivol103.pdf",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "神田薫",
+   "faction": "市政クラブ",
+   "topics": [
+    "市制20周年を起点にこれからの街づくりについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "桂川将典",
+   "faction": "市政クラブ",
+   "topics": [
+    "地域社会の枠組みの再構築について",
+    "自治体の全庁的AXの推進",
+    "AXに向けた情報基盤の整備方針"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "魚住しょうぞう",
+   "faction": "市政クラブ",
+   "topics": [
+    "近年の市内の道路路面事情について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "ひろた幸治",
+   "faction": "共創北名古屋",
+   "topics": [
+    "妊産婦の医療費無料の実現",
+    "乳がん検診における乳房構成通知への対応",
+    "母子保健DXへの対応",
+    "働く女性の健康支援と就業継続",
+    "市の女性職員の健康支援と就業継続"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "間宮文枝",
+   "faction": "公明党",
+   "topics": [
+    "5歳児健康診査の導入に向けた取組",
+    "買い物困難者に対する食品アクセスの向上"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "古市大輔",
+   "faction": "市政クラブ",
+   "topics": [
+    "子ども会の活性化と運営体制の見直しについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "樋口由訓",
+   "faction": "市政クラブ",
+   "topics": [
+    "“新たな教育”を見据えた新たな学校づくりの検討"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "村上悠大",
+   "faction": "共創北名古屋",
+   "topics": [
+    "電子投票の導入検討"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "和田たかし",
+   "faction": "公明党",
+   "topics": [
+    "防災意識向上のための施策について",
+    "防災教育について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "渡邉麻衣子",
+   "faction": null,
+   "topics": [
+    "教育長のハラスメントによる辞職について",
+    "医療的ケア児の保育受け入れを3歳未満児にも"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "高柳正裕",
+   "faction": null,
+   "topics": [
+    "ハラスメント条例制定問題（教育長事案を受けて）",
+    "小中学校の不登校児童生徒の現状と対応について",
+    "小中学校不登校対策と引きこもり対策の連携について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "渡邉陽",
+   "faction": null,
+   "topics": [
+    "地域回想法事業の目標と改善について",
+    "歴史民俗資料館と地域回想法のあらたな舞台"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "太田賢宏",
+   "faction": null,
+   "topics": [
+    "防災備蓄の充実と家庭での備え",
+    "市制20周年に若者と描く北名古屋市の未来"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/491/r0812hatsugenjun.pdf",
+   "sort_order": 13
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "古屋のりえ",
+   "role": null,
+   "faction": "共創北名古屋",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 2,
+   "name": "村上悠大",
+   "role": null,
+   "faction": "共創北名古屋",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 3,
+   "name": "太田賢宏",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 4,
+   "name": "和田たかし",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 5,
+   "name": "渡邉陽",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 6,
+   "name": "樋口由訓",
+   "role": null,
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 7,
+   "name": "森下まゆみ",
+   "role": null,
+   "faction": "共創北名古屋",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "古市大輔",
+   "role": null,
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 9,
+   "name": "三輪真由美",
+   "role": null,
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 10,
+   "name": "魚住しょうぞう",
+   "role": null,
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 11,
+   "name": "高柳正裕",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 12,
+   "name": "ひろた幸治",
+   "role": null,
+   "faction": "共創北名古屋",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 13,
+   "name": "つるたりえ",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 14,
+   "name": "清水晃治",
+   "role": null,
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 15,
+   "name": "井上一男",
+   "role": "議長",
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 16,
+   "name": "渡邉麻衣子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 17,
+   "name": "間宮文枝",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 18,
+   "name": "桂川将典",
+   "role": null,
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 19,
+   "name": "上野雅美",
+   "role": "副議長",
+   "faction": null,
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  },
+  {
+   "seat_number": 20,
+   "name": "神田薫",
+   "role": null,
+   "faction": "市政クラブ",
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/519/gikaidayorivol101.pdf"
+  }
+ ]
 }
