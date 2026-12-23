@@ -1,2136 +1,2428 @@
 {
   "sessions": [
     {
-      "id": "r8-jun",
-      "name": "令和8年第3回定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-15",
-      "ends_on": "2026-06-29",
+      "id": "r8-may-extra",
+      "name": "令和8年5月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-08",
+      "ends_on": "2026-05-08",
       "status": "held",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf",
       "sort_order": 1,
-      "summary": "2026年6月15日〜29日開催。議案5件・諮問1件・報告5件・同意12件・議員派遣1件の計24件を収録しました。全件全員一致（報告は受理）でした。一般質問は11人・16項目で、答弁要旨はちた市議会だより第201号に公表済みですが目視転記待ちです。"
+      "summary": "2026年5月8日開催。承認1件・同意1件・議案3件の計5件を収録し、全て承認・同意・可決でした。一般質問の通告一覧は公式サイトで確認できませんでした。"
+    },
+    {
+      "id": "r8-jun",
+      "name": "令和8年6月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-04",
+      "ends_on": "2026-06-25",
+      "status": "held",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "sort_order": 2,
+      "summary": "2026年6月4日〜25日開催（改選前の旧構成19人）。報告6件・同意15件・議案8件の計29件を収録し、同意・議案は全て原案同意・原案可決でした。一般質問は17人で、議会だより126号には質問項目のみ掲載され、答弁要旨と会議録は未公表のため通告段階として掲載しています。"
+    },
+    {
+      "id": "r8-aug-extra",
+      "name": "令和8年8月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-08-26",
+      "ends_on": "2026-08-26",
+      "status": "held",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf",
+      "sort_order": 3,
+      "summary": "2026年8月26日、改選後の役員改選のため開催。議長 中島清志、副議長 神谷文明が選出されました。議員提出議案2件・同意1件・その他3件の計6件を収録し、全て可決・同意でした。知立駅周辺整備事業に関する調査特別委員会と、くらたまゆみ議員に対する懲罰特別委員会の設置が可決されました。一般質問の通告一覧は公式サイトで確認できませんでした。"
     },
     {
       "id": "r8-sep",
-      "name": "令和8年第4回定例会（9月）",
+      "name": "令和8年9月定例会",
       "kind": "定例会",
-      "starts_on": "2026-08-28",
-      "ends_on": "2026-09-18",
+      "starts_on": "2026-09-07",
+      "ends_on": "2026-10-16",
       "status": "held",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "sort_order": 2,
-      "summary": "2026年8月28日〜9月18日開催。議案15件・報告2件・認定5件・同意1件・意見書2件・議員派遣1件の計26件を収録しました。令和7年度一般会計決算認定は賛成15・反対2で認定され、その他は全員一致でした。一般質問は8人・12項目で、答弁要旨はちた市議会だより第202号に公表済みですが目視転記待ちです。"
-    },
-    {
-      "id": "r8-nov-extra",
-      "name": "令和8年第5回臨時会（11月）",
-      "kind": "臨時会",
-      "starts_on": "2026-11-04",
-      "ends_on": "2026-11-04",
-      "status": "held",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "sort_order": 3,
-      "summary": "2026年11月4日開催。議案3件・報告2件の計5件を収録しました。全件全員一致（報告は受理）でした。一般質問はありませんでした。"
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "sort_order": 4,
+      "summary": "2026年9月7日〜10月16日開催（アジア競技大会期間の長期休会含む）。報告4件・議案12件・認定7件・請願2件・議員提出議案2件・その他2件の計29件を収録しました。決算認定5件は賛成16・反対2で認定、請願第2号は不採択（賛成0・反対17）、くらたまゆみ議員に対する懲罰（戒告）は可決されました。一般質問は15人で、答弁要旨と会議録は未公表のため通告段階として掲載しています。"
     },
     {
       "id": "r8-dec",
-      "name": "令和8年第6回定例会（12月）",
+      "name": "令和8年12月定例会",
       "kind": "定例会",
-      "starts_on": "2026-12-04",
-      "ends_on": "2026-12-18",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-22",
       "status": "held",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "sort_order": 4,
-      "summary": "2026年12月4日〜18日開催。議案29件・報告1件・同意3件の計33件を収録しました。審議結果は公式公表済みで、議員報酬等条例改正・常勤特別職給与条例改正は各賛成15・反対2、使用料・手数料条例改正は賛成16・反対1、保育所条例改正（寺本保育園廃止）は賛成17・反対1で可決されました。一般質問は10人・12項目で、答弁要旨は未公表のため通告のみを掲載しています。"
+      "source_url": "https://www.city.chiryu.aichi.jp/soshiki/gikai/giji/gyomu/bills/reiwa8/20438.html",
+      "sort_order": 5,
+      "summary": "2026年12月2日〜22日開催。同意1件・諮問1件・議案17件・議員提出議案1件の計20件を収録しました。請願はありません。審議結果は2026年12月23日時点で公式サイトで未公表です。一般質問は17人で通告段階、答弁要旨は未公表です。"
     },
     {
       "id": "r9-mar",
       "name": "令和9年3月定例会（開催予定）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2027-02-22",
+      "ends_on": "2027-03-17",
       "status": "scheduled",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014032800123/",
-      "sort_order": 5,
-      "summary": "開催予定です。公式日程と議案は2026年12月23日時点で未公表のため、資料は掲載していません。"
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/R8kaikinitteian2.pdf",
+      "sort_order": 6,
+      "summary": "2027年2月22日〜3月17日に開催予定（会期日程（案）による）。議案は未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "chita-r8-jun-01",
-      "session_id": "r8-jun",
-      "number_label": "議案第24号",
-      "kind": "議案",
-      "title": "知多市消防団員等公務災害補償条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-may-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（知立市税条例の一部を改正する条例）",
+      "result": "原案承認",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf",
+      "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "chita-r8-jun-02",
-      "session_id": "r8-jun",
-      "number_label": "議案第25号",
-      "kind": "議案",
-      "title": "財産の取得について（学校給食調理機器・スチームコンベクションオーブン）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-may-02",
+      "session_id": "r8-may-extra",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "知立市固定資産評価員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf",
+      "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "chita-r8-jun-03",
-      "session_id": "r8-jun",
-      "number_label": "議案第26号",
+      "id": "chiryu-r8-may-03",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第28号",
       "kind": "議案",
-      "title": "橋りょう新設改良工事請負契約について（三ツ又橋移設整備）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf",
+      "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "chita-r8-jun-04",
-      "session_id": "r8-jun",
-      "number_label": "議案第27号",
+      "id": "chiryu-r8-may-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第29号",
       "kind": "議案",
-      "title": "令和８年度知多市一般会計補正予算（第１号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf",
+      "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "chita-r8-jun-05",
-      "session_id": "r8-jun",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の候補者の推薦につき意見を求めることについて（吉川秀美氏）",
-      "result": "適任（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-may-05",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（校舎長寿命化改良工事）",
+      "result": "原案可決",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf",
+      "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "chita-r8-jun-06",
+      "id": "chiryu-r8-jun-01",
+      "session_id": "r8-jun",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度知立市土地開発公社決算について",
+      "result": "議決なし",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "chiryu-r8-jun-02",
       "session_id": "r8-jun",
       "number_label": "報告第4号",
       "kind": "報告",
-      "title": "令和７年度知多市一般会計繰越明許費繰越計算書の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 6
+      "title": "繰越明許費繰越計算書について（令和7年度知立市一般会計）",
+      "result": "議決なし",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
     },
     {
-      "id": "chita-r8-jun-07",
+      "id": "chiryu-r8-jun-03",
       "session_id": "r8-jun",
       "number_label": "報告第5号",
       "kind": "報告",
-      "title": "令和７年度知多市水道事業会計予算繰越計算書の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 7
+      "title": "継続費繰越計算書について（令和7年度知立市水道事業会計）",
+      "result": "議決なし",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
     },
     {
-      "id": "chita-r8-jun-08",
+      "id": "chiryu-r8-jun-04",
       "session_id": "r8-jun",
       "number_label": "報告第6号",
       "kind": "報告",
-      "title": "令和７年度知多市下水道事業会計予算繰越計算書の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 8
+      "title": "繰越計算書について（令和7年度知立市水道事業会計）",
+      "result": "議決なし",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     },
     {
-      "id": "chita-r8-jun-09",
+      "id": "chiryu-r8-jun-05",
       "session_id": "r8-jun",
       "number_label": "報告第7号",
       "kind": "報告",
-      "title": "市長専決処分事項の承認を求めることについて（専決第3号 知多市税条例及び知多市都市計画税条例の一部を改正する条例／専決第4号 知多市国民健康保険税条例の一部を改正する条例、いずれも令和8年3月31日専決）",
-      "result": "専決第3号 承認（全員）／専決第4号 承認（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 9
+      "title": "繰越計算書について（令和7年度知立市下水道事業会計）",
+      "result": "議決なし",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
     },
     {
-      "id": "chita-r8-jun-10",
+      "id": "chiryu-r8-jun-06",
       "session_id": "r8-jun",
       "number_label": "報告第8号",
       "kind": "報告",
-      "title": "市長専決処分事項の報告について（専決第5号 損害賠償の額の決定及び和解について）",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 10
+      "title": "専決処分の報告について（道路事故に関する損害賠償の額の決定及び和解）",
+      "result": "議決なし",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
     },
     {
-      "id": "chita-r8-jun-11",
-      "session_id": "r8-jun",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "令和８年度知多市一般会計補正予算（第２号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "chita-r8-jun-12",
-      "session_id": "r8-jun",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について（加古和平氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "chita-r8-jun-13",
+      "id": "chiryu-r8-jun-07",
       "session_id": "r8-jun",
       "number_label": "同意第4号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（加藤誠氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 13
+      "title": "知立市固定資産評価審査委員会委員の選任について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
     },
     {
-      "id": "chita-r8-jun-14",
+      "id": "chiryu-r8-jun-08",
       "session_id": "r8-jun",
       "number_label": "同意第5号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（加藤瀧治氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 14
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
     },
     {
-      "id": "chita-r8-jun-15",
+      "id": "chiryu-r8-jun-09",
       "session_id": "r8-jun",
       "number_label": "同意第6号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（加藤郁由氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 15
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
     },
     {
-      "id": "chita-r8-jun-16",
+      "id": "chiryu-r8-jun-10",
       "session_id": "r8-jun",
       "number_label": "同意第7号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（竹澤周吉氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 16
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
     },
     {
-      "id": "chita-r8-jun-17",
+      "id": "chiryu-r8-jun-11",
       "session_id": "r8-jun",
       "number_label": "同意第8号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（永井右夫氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 17
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
     },
     {
-      "id": "chita-r8-jun-18",
+      "id": "chiryu-r8-jun-12",
       "session_id": "r8-jun",
       "number_label": "同意第9号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（細川直次氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 18
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
     },
     {
-      "id": "chita-r8-jun-19",
+      "id": "chiryu-r8-jun-13",
       "session_id": "r8-jun",
       "number_label": "同意第10号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（青木威氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 19
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
     },
     {
-      "id": "chita-r8-jun-20",
+      "id": "chiryu-r8-jun-14",
       "session_id": "r8-jun",
       "number_label": "同意第11号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（鈴木信孝氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 20
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
     },
     {
-      "id": "chita-r8-jun-21",
+      "id": "chiryu-r8-jun-15",
       "session_id": "r8-jun",
       "number_label": "同意第12号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（石井由衛氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 21
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
     },
     {
-      "id": "chita-r8-jun-22",
+      "id": "chiryu-r8-jun-16",
       "session_id": "r8-jun",
       "number_label": "同意第13号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（石井信男氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 22
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
     },
     {
-      "id": "chita-r8-jun-23",
+      "id": "chiryu-r8-jun-17",
       "session_id": "r8-jun",
       "number_label": "同意第14号",
       "kind": "同意",
-      "title": "農業委員会委員の任命について（横井和美氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "chita-r8-jun-24",
-      "session_id": "r8-jun",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員派遣について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "chita-r8-sep-01",
-      "session_id": "r8-sep",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "知多市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "chita-r8-sep-02",
-      "session_id": "r8-sep",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "知多市職員の特殊勤務手当に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "chita-r8-sep-03",
-      "session_id": "r8-sep",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "知多市長等の損害賠償責任の一部免責に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "chita-r8-sep-04",
-      "session_id": "r8-sep",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "財産の取得について（防火衣）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "chita-r8-sep-05",
-      "session_id": "r8-sep",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "財産の取得について（高規格救急自動車）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "chita-r8-sep-06",
-      "session_id": "r8-sep",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "知多市廃棄物の処理及び清掃に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "chita-r8-sep-07",
-      "session_id": "r8-sep",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "知多市知多墓園の設置及び管理に関する条例の一部改正について（合葬式墓地の設置）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "chita-r8-sep-08",
-      "session_id": "r8-sep",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "知多市産業立地促進条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "chita-r8-sep-09",
-      "session_id": "r8-sep",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "知多市水道事業の設置等に関する条例及び知多市下水道事業の設置等に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "chita-r8-sep-10",
-      "session_id": "r8-sep",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "市道路線の変更について（市道南大平地線）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "chita-r8-sep-11",
-      "session_id": "r8-sep",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "chita-r8-sep-12",
-      "session_id": "r8-sep",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和８年度知多市一般会計補正予算（第３号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "chita-r8-sep-13",
-      "session_id": "r8-sep",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "令和８年度知多市国民健康保険事業特別会計補正予算（第１号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "chita-r8-sep-14",
-      "session_id": "r8-sep",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "令和８年度知多市後期高齢者医療事業特別会計補正予算（第１号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "chita-r8-sep-15",
-      "session_id": "r8-sep",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "市長専決処分事項の報告について（専決第6号 損害賠償の額の決定及び和解について）",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "chita-r8-sep-16",
-      "session_id": "r8-sep",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "令和７年度健全化判断比率及び資金不足比率の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "chita-r8-sep-17",
-      "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和７年度知多市一般会計歳入歳出決算認定について",
-      "result": "認定（多数）賛成15・反対2（反対: 久野たき、川脇裕之）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "chita-r8-sep-18",
-      "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和７年度知多市国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "認定（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "chita-r8-sep-19",
-      "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和７年度知多市後期高齢者医療事業特別会計歳入歳出決算認定について",
-      "result": "認定（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "chita-r8-sep-20",
-      "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和７年度知多市水道事業会計利益の処分及び決算認定について",
-      "result": "可決及び認定（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "chita-r8-sep-21",
-      "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和７年度知多市下水道事業会計利益の処分及び決算認定について",
-      "result": "可決及び認定（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "chita-r8-sep-22",
-      "session_id": "r8-sep",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "令和８年度知多市一般会計補正予算（第４号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "chita-r8-sep-23",
-      "session_id": "r8-sep",
+      "id": "chiryu-r8-jun-18",
+      "session_id": "r8-jun",
       "number_label": "同意第15号",
       "kind": "同意",
-      "title": "教育委員会委員の任命について（岡本一美氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "chita-r8-sep-24",
-      "session_id": "r8-sep",
-      "number_label": "意見書第1号",
-      "kind": "意見書",
-      "title": "安心安全な学校給食を提供する衛生的な調理施設整備のための基準面積の見直し及び附帯施設に対する財政措置の拡充を求める意見書について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "chita-r8-sep-25",
-      "session_id": "r8-sep",
-      "number_label": "意見書第2号",
-      "kind": "意見書",
-      "title": "新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "chita-r8-sep-26",
-      "session_id": "r8-sep",
-      "number_label": "その他",
-      "kind": "その他",
-      "title": "議員派遣について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "chita-r8-nov-extra-01",
-      "session_id": "r8-nov-extra",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "新庁舎建設工事請負契約の変更について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "chita-r8-nov-extra-02",
-      "session_id": "r8-nov-extra",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "損害賠償の額の決定及び和解について（学校施設管理瑕疵による事故）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "chita-r8-nov-extra-03",
-      "session_id": "r8-nov-extra",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "朝倉駅前駐車場設計施工請負契約の変更について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "chita-r8-nov-extra-04",
-      "session_id": "r8-nov-extra",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "市長専決処分事項の報告について（専決第7号 損害賠償の額の決定及び和解について）",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "chita-r8-nov-extra-05",
-      "session_id": "r8-nov-extra",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "市長専決処分事項の報告について（専決第8号 損害賠償の額の決定及び和解について）",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "chita-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "知多市事務分掌条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "chita-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "知多市印鑑条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "chita-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "知多市職員の給与に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "chita-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "知多市一般職の任期付職員の採用等に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "chita-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "知多市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "可決（多数）賛成15・反対2（久野たき、川脇裕之）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "chita-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "知多市パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "chita-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "知多市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
-      "result": "可決（多数）賛成15・反対2（久野たき、川脇裕之）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "chita-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "知多市使用料及び手数料条例の一部改正について（新庁舎来庁者駐車場・多目的ホール使用料）",
-      "result": "可決（多数）賛成16・反対1（川脇裕之）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "chita-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "財産の取得（窓口カウンター等）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "chita-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "財産の取得（応接家具等）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "chita-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "財産の取得（事務椅子）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "chita-r8-dec-12",
-      "session_id": "r8-dec",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "財産の取得（事務収納庫）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "chita-r8-dec-13",
-      "session_id": "r8-dec",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "財産の取得（事務机）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "chita-r8-dec-14",
-      "session_id": "r8-dec",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "指定管理者の指定（まちづくりセンター）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "chita-r8-dec-15",
-      "session_id": "r8-dec",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "指定管理者の指定（市民活動センター）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "chita-r8-dec-16",
-      "session_id": "r8-dec",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "知多市保育所の設置及び管理に関する条例の一部改正について（寺本保育園の廃止）",
-      "result": "可決（多数）賛成17・反対1（久野たき）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "chita-r8-dec-17",
-      "session_id": "r8-dec",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "知多市在宅ケアセンター事業に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "chita-r8-dec-18",
-      "session_id": "r8-dec",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "知多市老人福祉施設の設置及び管理に関する条例の廃止について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "chita-r8-dec-19",
-      "session_id": "r8-dec",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "指定管理者の指定（知多市民体育館等）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-jun-19",
+      "session_id": "r8-jun",
+      "number_label": "同意第16号",
+      "kind": "同意",
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "chita-r8-dec-20",
-      "session_id": "r8-dec",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "知多市水道事業の設置等に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-jun-20",
+      "session_id": "r8-jun",
+      "number_label": "同意第17号",
+      "kind": "同意",
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "chita-r8-dec-21",
-      "session_id": "r8-dec",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "指定管理者の指定（知多斎場等）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-jun-21",
+      "session_id": "r8-jun",
+      "number_label": "同意第18号",
+      "kind": "同意",
+      "title": "知立市農業委員会委員の任命について",
+      "result": "原案同意",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "chita-r8-dec-22",
-      "session_id": "r8-dec",
-      "number_label": "議案第68号",
+      "id": "chiryu-r8-jun-22",
+      "session_id": "r8-jun",
+      "number_label": "議案第31号",
       "kind": "議案",
-      "title": "指定管理者の指定（有料駐車場）について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市税条例等の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "chita-r8-dec-23",
-      "session_id": "r8-dec",
-      "number_label": "議案第69号",
+      "id": "chiryu-r8-jun-23",
+      "session_id": "r8-jun",
+      "number_label": "議案第32号",
       "kind": "議案",
-      "title": "令和８年度知多市一般会計補正予算（第５号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市都市計画税条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "chita-r8-dec-24",
-      "session_id": "r8-dec",
-      "number_label": "議案第70号",
+      "id": "chiryu-r8-jun-24",
+      "session_id": "r8-jun",
+      "number_label": "議案第33号",
       "kind": "議案",
-      "title": "令和８年度知多市国民健康保険事業特別会計補正予算（第２号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市犯罪被害者等支援条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "chita-r8-dec-25",
-      "session_id": "r8-dec",
-      "number_label": "議案第71号",
+      "id": "chiryu-r8-jun-25",
+      "session_id": "r8-jun",
+      "number_label": "議案第34号",
       "kind": "議案",
-      "title": "令和８年度知多市後期高齢者医療事業特別会計補正予算（第２号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "chita-r8-dec-26",
-      "session_id": "r8-dec",
-      "number_label": "議案第72号",
+      "id": "chiryu-r8-jun-26",
+      "session_id": "r8-jun",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "令和８年度知多市下水道事業会計補正予算（第１号）",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "title": "知立市水道事業の設置に関する条例及び知立市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "chita-r8-dec-27",
-      "session_id": "r8-dec",
-      "number_label": "報告第13号",
-      "kind": "報告",
-      "title": "市長専決処分事項の報告について（専決第9号 損害賠償の額の決定及び和解について）",
-      "result": "受理",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-jun-27",
+      "session_id": "r8-jun",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "工事請負契約の一部を変更する契約の締結について（校舎長寿命化改良工事）",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "chita-r8-dec-28",
-      "session_id": "r8-dec",
-      "number_label": "同意第16号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について（江見由布子氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-jun-28",
+      "session_id": "r8-jun",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "令和8年度知立市一般会計補正予算（第2号）",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "chita-r8-dec-29",
-      "session_id": "r8-dec",
-      "number_label": "同意第17号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について（竹内孝次氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
+      "id": "chiryu-r8-jun-29",
+      "session_id": "r8-jun",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "財産の取得について（消防ポンプ自動車）",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf",
+      "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "chita-r8-dec-30",
-      "session_id": "r8-dec",
-      "number_label": "同意第18号",
+      "id": "chiryu-r8-aug-01",
+      "session_id": "r8-aug-extra",
+      "number_label": "議員提出議案第2号",
+      "kind": "議員提出議案",
+      "title": "知立駅周辺整備事業に関する調査特別委員会の設置について",
+      "result": "原案可決（賛成18・反対0、くらたまゆみ議員は退席）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "chiryu-r8-aug-02",
+      "session_id": "r8-aug-extra",
+      "number_label": "議員提出議案第3号",
+      "kind": "議員提出議案",
+      "title": "くらたまゆみ議員に対する懲罰特別委員会の設置について",
+      "result": "原案可決（賛成18・反対0、くらたまゆみ議員は退席）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "chiryu-r8-aug-03",
+      "session_id": "r8-aug-extra",
+      "number_label": "同意第19号",
       "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について（平岩資久氏）",
-      "result": "同意（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 30
+      "title": "固定資産評価審査委員会委員の選任について",
+      "result": "原案同意（賛成17・反対0、除斥・退席あり）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
     },
     {
-      "id": "chita-r8-dec-31",
-      "session_id": "r8-dec",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "知多市議会基本条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 31
+      "id": "chiryu-r8-aug-04",
+      "session_id": "r8-aug-extra",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "委員会の閉会中の継続調査の件",
+      "result": "可決",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
     },
     {
-      "id": "chita-r8-dec-32",
-      "session_id": "r8-dec",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "知多市議会会議規則の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 32
+      "id": "chiryu-r8-aug-05",
+      "session_id": "r8-aug-extra",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "くらたまゆみ議員に対する懲罰の継続審査申出の件",
+      "result": "可決",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
     },
     {
-      "id": "chita-r8-dec-33",
-      "session_id": "r8-dec",
-      "number_label": "議案第75号",
+      "id": "chiryu-r8-aug-06",
+      "session_id": "r8-aug-extra",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "懲罰特別委員会の閉会中の継続調査の件",
+      "result": "可決",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "chiryu-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度知立市一般会計継続費精算報告書について",
+      "result": "受理",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "chiryu-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和7年度知立市水道事業会計継続費精算報告書について",
+      "result": "受理",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "chiryu-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度知立市下水道事業会計継続費精算報告書について",
+      "result": "受理",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "chiryu-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく知立市健全化判断比率及び資金不足比率について",
+      "result": "受理",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "chiryu-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "知多市議会の個人情報の保護に関する条例の一部改正について",
-      "result": "可決（全員）",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/",
-      "source_is_pdf": false,
-      "sort_order": 33
+      "title": "令和8年度知立市一般会計補正予算（第3号）",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "chiryu-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "知立市認可地縁団体印鑑の登録及び証明に関する条例の制定について",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "chiryu-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "知立市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "chiryu-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "知立市児童クラブの設置及び管理に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "chiryu-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "知立市廃棄物の減量及び適正処理に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "chiryu-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "知立市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "chiryu-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "調停の申立てについて",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "chiryu-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和7年度知立市水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "chiryu-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和8年度知立市一般会計補正予算（第4号）",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "chiryu-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和8年度知立市国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "chiryu-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和8年度知立市介護保険特別会計補正予算（第1号）",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "chiryu-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度知立市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "chiryu-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度知立市一般会計歳入歳出決算認定について",
+      "result": "原案認定（賛成16・反対2）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "chiryu-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度知立市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成16・反対2）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "chiryu-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度知立市土地取得特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "chiryu-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度知立市介護保険特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成16・反対2）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "chiryu-r8-sep-21",
+      "session_id": "r8-sep",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度知立市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "原案認定（賛成16・反対2）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "chiryu-r8-sep-22",
+      "session_id": "r8-sep",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度知立市水道事業会計決算認定について",
+      "result": "原案認定（賛成16・反対2）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "chiryu-r8-sep-23",
+      "session_id": "r8-sep",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度知立市下水道事業会計決算認定について",
+      "result": "原案認定（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "chiryu-r8-sep-24",
+      "session_id": "r8-sep",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」",
+      "result": "採択（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "chiryu-r8-sep-25",
+      "session_id": "r8-sep",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "知立南中学校における花火事業等の会計及び元校長の関与・確認の経緯を求める請願書",
+      "result": "不採択（賛成0・反対17）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "chiryu-r8-sep-26",
+      "session_id": "r8-sep",
+      "number_label": "議員提出議案第4号",
+      "kind": "議員提出議案",
+      "title": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "chiryu-r8-sep-27",
+      "session_id": "r8-sep",
+      "number_label": "議員提出議案第5号",
+      "kind": "議員提出議案",
+      "title": "知立市議会会議規則の一部を改正する規則",
+      "result": "原案可決（賛成18・反対0）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "chiryu-r8-sep-28",
+      "session_id": "r8-sep",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "くらたまゆみ議員に対する懲罰について",
+      "result": "可決（賛成18・反対0。戒告）",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "chiryu-r8-sep-29",
+      "session_id": "r8-sep",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "議員派遣の件",
+      "result": "原案可決",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "chiryu-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "同意第20号",
+      "kind": "同意",
+      "title": "知立市農業委員会委員の任命について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "chiryu-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "chiryu-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "第4次知立市地域福祉計画の策定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "chiryu-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "第5期知立市障がい者計画の策定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "chiryu-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "第4次知立市一般廃棄物処理基本計画の策定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "chiryu-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "知立市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "chiryu-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "知立市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "chiryu-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "知立市職員の給与に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "chiryu-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "知立市職員旅費条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "chiryu-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "知立市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "chiryu-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "知立市税条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "chiryu-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "知立市下水道条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "chiryu-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "知立市有料駐車場の指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "chiryu-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "令和8年度知立市一般会計補正予算（第5号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "chiryu-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "令和8年度知立市国民健康保険特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "chiryu-r8-dec-16",
+      "session_id": "r8-dec",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "令和8年度知立市介護保険特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "chiryu-r8-dec-17",
+      "session_id": "r8-dec",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "令和8年度知立市水道事業会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "chiryu-r8-dec-18",
+      "session_id": "r8-dec",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "令和8年度知立市下水道事業会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "chiryu-r8-dec-19",
+      "session_id": "r8-dec",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "令和8年度知立市一般会計補正予算（第6号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "chiryu-r8-dec-20",
+      "session_id": "r8-dec",
+      "number_label": "議員提出議案第6号",
+      "kind": "議員提出議案",
+      "title": "知立市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "chita-r8-jun-01",
+      "bill_id": "chiryu-r8-may-01",
       "level": "normal",
-      "summary": "「知多市消防団員等公務災害補償条例の一部改正について」（議案第24号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市消防団員等公務災害補償条例の一部改正について」（議案第24号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「専決処分の承認を求めることについて（知立市税条例の一部を改正する条例）」（承認第2号）は、原案承認となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（知立市税条例の一部を改正する条例）」（承認第2号）は、原案承認となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-02",
+      "bill_id": "chiryu-r8-may-02",
       "level": "normal",
-      "summary": "「財産の取得について（学校給食調理機器・スチームコンベクションオーブン）」（議案第25号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得について（学校給食調理機器・スチームコンベクションオーブン）」（議案第25号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市固定資産評価員の選任について」（同意第3号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市固定資産評価員の選任について」（同意第3号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-03",
+      "bill_id": "chiryu-r8-may-03",
       "level": "normal",
-      "summary": "「橋りょう新設改良工事請負契約について（三ツ又橋移設整備）」（議案第26号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「橋りょう新設改良工事請負契約について（三ツ又橋移設整備）」（議案第26号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市介護保険条例の一部を改正する条例」（議案第28号）は、原案可決となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市介護保険条例の一部を改正する条例」（議案第28号）は、原案可決となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-04",
+      "bill_id": "chiryu-r8-may-04",
       "level": "normal",
-      "summary": "「令和８年度知多市一般会計補正予算（第１号）」（議案第27号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市一般会計補正予算（第１号）」（議案第27号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市国民健康保険税条例の一部を改正する条例」（議案第29号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市国民健康保険税条例の一部を改正する条例」（議案第29号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-05",
+      "bill_id": "chiryu-r8-may-05",
       "level": "normal",
-      "summary": "「人権擁護委員の候補者の推薦につき意見を求めることについて（吉川秀美氏）」（諮問第1号）は、適任（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「人権擁護委員の候補者の推薦につき意見を求めることについて（吉川秀美氏）」（諮問第1号）は、適任（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「工事請負契約の締結について（校舎長寿命化改良工事）」（議案第30号）は、原案可決となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結について（校舎長寿命化改良工事）」（議案第30号）は、原案可決となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202605giketukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-06",
+      "bill_id": "chiryu-r8-jun-01",
       "level": "normal",
-      "summary": "「令和７年度知多市一般会計繰越明許費繰越計算書の報告について」（報告第4号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度知多市一般会計繰越明許費繰越計算書の報告について」（報告第4号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市土地開発公社決算について」（報告第3号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「令和7年度知立市土地開発公社決算について」（報告第3号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-07",
+      "bill_id": "chiryu-r8-jun-02",
       "level": "normal",
-      "summary": "「令和７年度知多市水道事業会計予算繰越計算書の報告について」（報告第5号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度知多市水道事業会計予算繰越計算書の報告について」（報告第5号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「繰越明許費繰越計算書について（令和7年度知立市一般会計）」（報告第4号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「繰越明許費繰越計算書について（令和7年度知立市一般会計）」（報告第4号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-08",
+      "bill_id": "chiryu-r8-jun-03",
       "level": "normal",
-      "summary": "「令和７年度知多市下水道事業会計予算繰越計算書の報告について」（報告第6号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度知多市下水道事業会計予算繰越計算書の報告について」（報告第6号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「継続費繰越計算書について（令和7年度知立市水道事業会計）」（報告第5号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「継続費繰越計算書について（令和7年度知立市水道事業会計）」（報告第5号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-09",
+      "bill_id": "chiryu-r8-jun-04",
       "level": "normal",
-      "summary": "「市長専決処分事項の承認を求めることについて（専決第3号 知多市税条例及び知多市都市計画税条例の一部を改正する条例／専決第4号 知多市国民健康保険税条例の一部を改正する条例、いずれも令和8年3月31日専決）」（報告第7号）は、専決第3号 承認（全員）／専決第4号 承認（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市長専決処分事項の承認を求めることについて（専決第3号 知多市税条例及び知多市都市計画税条例の一部を改正する条例／専決第4号 知多市国民健康保険税条例の一部を改正する条例、いずれも令和8年3月31日専決）」（報告第7号）は、専決第3号 承認（全員）／専決第4号 承認（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「繰越計算書について（令和7年度知立市水道事業会計）」（報告第6号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「繰越計算書について（令和7年度知立市水道事業会計）」（報告第6号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-10",
+      "bill_id": "chiryu-r8-jun-05",
       "level": "normal",
-      "summary": "「市長専決処分事項の報告について（専決第5号 損害賠償の額の決定及び和解について）」（報告第8号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市長専決処分事項の報告について（専決第5号 損害賠償の額の決定及び和解について）」（報告第8号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「繰越計算書について（令和7年度知立市下水道事業会計）」（報告第7号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「繰越計算書について（令和7年度知立市下水道事業会計）」（報告第7号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-11",
+      "bill_id": "chiryu-r8-jun-06",
       "level": "normal",
-      "summary": "「令和８年度知多市一般会計補正予算（第２号）」（議案第28号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市一般会計補正予算（第２号）」（議案第28号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「専決処分の報告について（道路事故に関する損害賠償の額の決定及び和解）」（報告第8号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「専決処分の報告について（道路事故に関する損害賠償の額の決定及び和解）」（報告第8号）は、議決なしとなりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-12",
+      "bill_id": "chiryu-r8-jun-07",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（加古和平氏）」（同意第3号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（加古和平氏）」（同意第3号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市固定資産評価審査委員会委員の選任について」（同意第4号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市固定資産評価審査委員会委員の選任について」（同意第4号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-13",
+      "bill_id": "chiryu-r8-jun-08",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（加藤誠氏）」（同意第4号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（加藤誠氏）」（同意第4号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第5号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第5号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-14",
+      "bill_id": "chiryu-r8-jun-09",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（加藤瀧治氏）」（同意第5号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（加藤瀧治氏）」（同意第5号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第6号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第6号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-15",
+      "bill_id": "chiryu-r8-jun-10",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（加藤郁由氏）」（同意第6号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（加藤郁由氏）」（同意第6号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第7号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第7号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-16",
+      "bill_id": "chiryu-r8-jun-11",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（竹澤周吉氏）」（同意第7号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（竹澤周吉氏）」（同意第7号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第8号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第8号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-17",
+      "bill_id": "chiryu-r8-jun-12",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（永井右夫氏）」（同意第8号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（永井右夫氏）」（同意第8号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第9号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第9号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-18",
+      "bill_id": "chiryu-r8-jun-13",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（細川直次氏）」（同意第9号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（細川直次氏）」（同意第9号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第10号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第10号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-19",
+      "bill_id": "chiryu-r8-jun-14",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（青木威氏）」（同意第10号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（青木威氏）」（同意第10号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第11号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第11号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-20",
+      "bill_id": "chiryu-r8-jun-15",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（鈴木信孝氏）」（同意第11号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（鈴木信孝氏）」（同意第11号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第12号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第12号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-21",
+      "bill_id": "chiryu-r8-jun-16",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（石井由衛氏）」（同意第12号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（石井由衛氏）」（同意第12号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第13号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第13号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-22",
+      "bill_id": "chiryu-r8-jun-17",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（石井信男氏）」（同意第13号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（石井信男氏）」（同意第13号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第14号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第14号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-23",
+      "bill_id": "chiryu-r8-jun-18",
       "level": "normal",
-      "summary": "「農業委員会委員の任命について（横井和美氏）」（同意第14号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「農業委員会委員の任命について（横井和美氏）」（同意第14号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第15号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第15号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-jun-24",
+      "bill_id": "chiryu-r8-jun-19",
       "level": "normal",
-      "summary": "「議員派遣について」（その他）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「議員派遣について」（その他）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第16号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第16号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-01",
+      "bill_id": "chiryu-r8-jun-20",
       "level": "normal",
-      "summary": "「知多市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第29号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第29号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第17号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第17号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-02",
+      "bill_id": "chiryu-r8-jun-21",
       "level": "normal",
-      "summary": "「知多市職員の特殊勤務手当に関する条例の一部改正について」（議案第30号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市職員の特殊勤務手当に関する条例の一部改正について」（議案第30号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第18号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市農業委員会委員の任命について」（同意第18号）は、原案同意となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-03",
+      "bill_id": "chiryu-r8-jun-22",
       "level": "normal",
-      "summary": "「知多市長等の損害賠償責任の一部免責に関する条例の一部改正について」（議案第31号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市長等の損害賠償責任の一部免責に関する条例の一部改正について」（議案第31号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市税条例等の一部を改正する条例」（議案第31号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市税条例等の一部を改正する条例」（議案第31号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-04",
+      "bill_id": "chiryu-r8-jun-23",
       "level": "normal",
-      "summary": "「財産の取得について（防火衣）」（議案第32号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得について（防火衣）」（議案第32号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市都市計画税条例の一部を改正する条例」（議案第32号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市都市計画税条例の一部を改正する条例」（議案第32号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-05",
+      "bill_id": "chiryu-r8-jun-24",
       "level": "normal",
-      "summary": "「財産の取得について（高規格救急自動車）」（議案第33号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得について（高規格救急自動車）」（議案第33号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市犯罪被害者等支援条例」（議案第33号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市犯罪被害者等支援条例」（議案第33号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-06",
+      "bill_id": "chiryu-r8-jun-25",
       "level": "normal",
-      "summary": "「知多市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第34号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第34号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市消防団員等公務災害補償条例の一部を改正する条例」（議案第34号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市消防団員等公務災害補償条例の一部を改正する条例」（議案第34号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-07",
+      "bill_id": "chiryu-r8-jun-26",
       "level": "normal",
-      "summary": "「知多市知多墓園の設置及び管理に関する条例の一部改正について（合葬式墓地の設置）」（議案第35号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市知多墓園の設置及び管理に関する条例の一部改正について（合葬式墓地の設置）」（議案第35号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市水道事業の設置に関する条例及び知立市下水道事業の設置等に関する条例の一部を改正する条例」（議案第35号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「知立市水道事業の設置に関する条例及び知立市下水道事業の設置等に関する条例の一部を改正する条例」（議案第35号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-08",
+      "bill_id": "chiryu-r8-jun-27",
       "level": "normal",
-      "summary": "「知多市産業立地促進条例の一部改正について」（議案第36号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市産業立地促進条例の一部改正について」（議案第36号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「工事請負契約の一部を変更する契約の締結について（校舎長寿命化改良工事）」（議案第36号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「工事請負契約の一部を変更する契約の締結について（校舎長寿命化改良工事）」（議案第36号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-09",
+      "bill_id": "chiryu-r8-jun-28",
       "level": "normal",
-      "summary": "「知多市水道事業の設置等に関する条例及び知多市下水道事業の設置等に関する条例の一部改正について」（議案第37号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市水道事業の設置等に関する条例及び知多市下水道事業の設置等に関する条例の一部改正について」（議案第37号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市一般会計補正予算（第2号）」（議案第37号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「令和8年度知立市一般会計補正予算（第2号）」（議案第37号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-10",
+      "bill_id": "chiryu-r8-jun-29",
       "level": "normal",
-      "summary": "「市道路線の変更について（市道南大平地線）」（議案第38号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市道路線の変更について（市道南大平地線）」（議案第38号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「財産の取得について（消防ポンプ自動車）」（議案第38号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "body": "「財産の取得について（消防ポンプ自動車）」（議案第38号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイト）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606giketukekka.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-11",
+      "bill_id": "chiryu-r8-aug-01",
       "level": "normal",
-      "summary": "「市道路線の認定について」（議案第39号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市道路線の認定について」（議案第39号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立駅周辺整備事業に関する調査特別委員会の設置について」（議員提出議案第2号）は、原案可決（賛成18・反対0、くらたまゆみ議員は退席）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立駅周辺整備事業に関する調査特別委員会の設置について」（議員提出議案第2号）は、原案可決（賛成18・反対0、くらたまゆみ議員は退席）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-12",
+      "bill_id": "chiryu-r8-aug-02",
       "level": "normal",
-      "summary": "「令和８年度知多市一般会計補正予算（第３号）」（議案第40号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市一般会計補正予算（第３号）」（議案第40号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「くらたまゆみ議員に対する懲罰特別委員会の設置について」（議員提出議案第3号）は、原案可決（賛成18・反対0、くらたまゆみ議員は退席）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「くらたまゆみ議員に対する懲罰特別委員会の設置について」（議員提出議案第3号）は、原案可決（賛成18・反対0、くらたまゆみ議員は退席）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-13",
+      "bill_id": "chiryu-r8-aug-03",
       "level": "normal",
-      "summary": "「令和８年度知多市国民健康保険事業特別会計補正予算（第１号）」（議案第41号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市国民健康保険事業特別会計補正予算（第１号）」（議案第41号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「固定資産評価審査委員会委員の選任について」（同意第19号）は、原案同意（賛成17・反対0、除斥・退席あり）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任について」（同意第19号）は、原案同意（賛成17・反対0、除斥・退席あり）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-14",
+      "bill_id": "chiryu-r8-aug-04",
       "level": "normal",
-      "summary": "「令和８年度知多市後期高齢者医療事業特別会計補正予算（第１号）」（議案第42号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市後期高齢者医療事業特別会計補正予算（第１号）」（議案第42号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「委員会の閉会中の継続調査の件」（番号なし）は、可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「委員会の閉会中の継続調査の件」（番号なし）は、可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-15",
+      "bill_id": "chiryu-r8-aug-05",
       "level": "normal",
-      "summary": "「市長専決処分事項の報告について（専決第6号 損害賠償の額の決定及び和解について）」（報告第9号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市長専決処分事項の報告について（専決第6号 損害賠償の額の決定及び和解について）」（報告第9号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「くらたまゆみ議員に対する懲罰の継続審査申出の件」（番号なし）は、可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「くらたまゆみ議員に対する懲罰の継続審査申出の件」（番号なし）は、可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-16",
+      "bill_id": "chiryu-r8-aug-06",
       "level": "normal",
-      "summary": "「令和７年度健全化判断比率及び資金不足比率の報告について」（報告第10号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度健全化判断比率及び資金不足比率の報告について」（報告第10号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「懲罰特別委員会の閉会中の継続調査の件」（番号なし）は、可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「懲罰特別委員会の閉会中の継続調査の件」（番号なし）は、可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202608giketukekkaichiranhyou.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-17",
+      "bill_id": "chiryu-r8-sep-01",
       "level": "normal",
-      "summary": "「令和７年度知多市一般会計歳入歳出決算認定について」（認定第1号）は、認定（多数）賛成15・反対2（反対: 久野たき、川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度知多市一般会計歳入歳出決算認定について」（認定第1号）は、認定（多数）賛成15・反対2（反対: 久野たき、川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市一般会計継続費精算報告書について」（報告第9号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市一般会計継続費精算報告書について」（報告第9号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-18",
+      "bill_id": "chiryu-r8-sep-02",
       "level": "normal",
-      "summary": "「令和７年度知多市国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度知多市国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市水道事業会計継続費精算報告書について」（報告第10号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市水道事業会計継続費精算報告書について」（報告第10号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-19",
+      "bill_id": "chiryu-r8-sep-03",
       "level": "normal",
-      "summary": "「令和７年度知多市後期高齢者医療事業特別会計歳入歳出決算認定について」（認定第3号）は、認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。公式ページ抽出では件名の一部が文字化けしており、該当字は公式資料で未確認です。",
-      "body": "「令和７年度知多市後期高齢者医療事業特別会計歳入歳出決算認定について」（認定第3号）は、認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。公式ページ抽出では件名の一部が文字化けしており、該当字は公式資料で未確認です。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市下水道事業会計継続費精算報告書について」（報告第11号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市下水道事業会計継続費精算報告書について」（報告第11号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-20",
+      "bill_id": "chiryu-r8-sep-04",
       "level": "normal",
-      "summary": "「令和７年度知多市水道事業会計利益の処分及び決算認定について」（認定第4号）は、可決及び認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度知多市水道事業会計利益の処分及び決算認定について」（認定第4号）は、可決及び認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度決算に基づく知立市健全化判断比率及び資金不足比率について」（報告第12号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度決算に基づく知立市健全化判断比率及び資金不足比率について」（報告第12号）は、受理となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-21",
+      "bill_id": "chiryu-r8-sep-05",
       "level": "normal",
-      "summary": "「令和７年度知多市下水道事業会計利益の処分及び決算認定について」（認定第5号）は、可決及び認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和７年度知多市下水道事業会計利益の処分及び決算認定について」（認定第5号）は、可決及び認定（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市一般会計補正予算（第3号）」（議案第39号）は、原案可決（賛成19・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和8年度知立市一般会計補正予算（第3号）」（議案第39号）は、原案可決（賛成19・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-22",
+      "bill_id": "chiryu-r8-sep-06",
       "level": "normal",
-      "summary": "「令和８年度知多市一般会計補正予算（第４号）」（議案第43号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市一般会計補正予算（第４号）」（議案第43号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市認可地縁団体印鑑の登録及び証明に関する条例の制定について」（議案第40号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立市認可地縁団体印鑑の登録及び証明に関する条例の制定について」（議案第40号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-23",
+      "bill_id": "chiryu-r8-sep-07",
       "level": "normal",
-      "summary": "「教育委員会委員の任命について（岡本一美氏）」（同意第15号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「教育委員会委員の任命について（岡本一美氏）」（同意第15号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例」（議案第41号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例」（議案第41号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-24",
+      "bill_id": "chiryu-r8-sep-08",
       "level": "normal",
-      "summary": "「安心安全な学校給食を提供する衛生的な調理施設整備のための基準面積の見直し及び附帯施設に対する財政措置の拡充を求める意見書について」（意見書第1号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「安心安全な学校給食を提供する衛生的な調理施設整備のための基準面積の見直し及び附帯施設に対する財政措置の拡充を求める意見書について」（意見書第1号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市児童クラブの設置及び管理に関する条例の一部を改正する条例」（議案第42号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立市児童クラブの設置及び管理に関する条例の一部を改正する条例」（議案第42号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-25",
+      "bill_id": "chiryu-r8-sep-09",
       "level": "normal",
-      "summary": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について」（意見書第2号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について」（意見書第2号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市廃棄物の減量及び適正処理に関する条例の一部を改正する条例」（議案第43号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立市廃棄物の減量及び適正処理に関する条例の一部を改正する条例」（議案第43号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-sep-26",
+      "bill_id": "chiryu-r8-sep-10",
       "level": "normal",
-      "summary": "「議員派遣について」（その他）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「議員派遣について」（その他）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例」（議案第44号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立市地区計画の区域内における建築物等の制限に関する条例の一部を改正する条例」（議案第44号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-nov-extra-01",
+      "bill_id": "chiryu-r8-sep-11",
       "level": "normal",
-      "summary": "「新庁舎建設工事請負契約の変更について」（議案第44号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「新庁舎建設工事請負契約の変更について」（議案第44号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「調停の申立てについて」（議案第45号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「調停の申立てについて」（議案第45号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-nov-extra-02",
+      "bill_id": "chiryu-r8-sep-12",
       "level": "normal",
-      "summary": "「損害賠償の額の決定及び和解について（学校施設管理瑕疵による事故）」（議案第45号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「損害賠償の額の決定及び和解について（学校施設管理瑕疵による事故）」（議案第45号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市水道事業会計未処分利益剰余金の処分について」（議案第46号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市水道事業会計未処分利益剰余金の処分について」（議案第46号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-nov-extra-03",
+      "bill_id": "chiryu-r8-sep-13",
       "level": "normal",
-      "summary": "「朝倉駅前駐車場設計施工請負契約の変更について」（議案第46号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「朝倉駅前駐車場設計施工請負契約の変更について」（議案第46号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市一般会計補正予算（第4号）」（議案第47号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和8年度知立市一般会計補正予算（第4号）」（議案第47号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-nov-extra-04",
+      "bill_id": "chiryu-r8-sep-14",
       "level": "normal",
-      "summary": "「市長専決処分事項の報告について（専決第7号 損害賠償の額の決定及び和解について）」（報告第11号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市長専決処分事項の報告について（専決第7号 損害賠償の額の決定及び和解について）」（報告第11号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市国民健康保険特別会計補正予算（第1号）」（議案第48号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和8年度知立市国民健康保険特別会計補正予算（第1号）」（議案第48号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-nov-extra-05",
+      "bill_id": "chiryu-r8-sep-15",
       "level": "normal",
-      "summary": "「市長専決処分事項の報告について（専決第8号 損害賠償の額の決定及び和解について）」（報告第12号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市長専決処分事項の報告について（専決第8号 損害賠償の額の決定及び和解について）」（報告第12号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市介護保険特別会計補正予算（第1号）」（議案第49号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和8年度知立市介護保険特別会計補正予算（第1号）」（議案第49号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-01",
+      "bill_id": "chiryu-r8-sep-16",
       "level": "normal",
-      "summary": "「知多市事務分掌条例の一部改正について」（議案第47号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市事務分掌条例の一部改正について」（議案第47号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市後期高齢者医療特別会計補正予算（第1号）」（議案第50号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和8年度知立市後期高齢者医療特別会計補正予算（第1号）」（議案第50号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-02",
+      "bill_id": "chiryu-r8-sep-17",
       "level": "normal",
-      "summary": "「知多市印鑑条例の一部改正について」（議案第48号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市印鑑条例の一部改正について」（議案第48号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市一般会計歳入歳出決算認定について」（認定第1号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-03",
+      "bill_id": "chiryu-r8-sep-18",
       "level": "normal",
-      "summary": "「知多市職員の給与に関する条例の一部改正について」（議案第49号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市職員の給与に関する条例の一部改正について」（議案第49号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-04",
+      "bill_id": "chiryu-r8-sep-19",
       "level": "normal",
-      "summary": "「知多市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第50号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第50号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市土地取得特別会計歳入歳出決算認定について」（認定第3号）は、原案認定（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市土地取得特別会計歳入歳出決算認定について」（認定第3号）は、原案認定（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-05",
+      "bill_id": "chiryu-r8-sep-20",
       "level": "normal",
-      "summary": "「知多市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第51号）は、可決（多数）賛成15・反対2（久野たき、川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第51号）は、可決（多数）賛成15・反対2（久野たき、川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市介護保険特別会計歳入歳出決算認定について」（認定第4号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市介護保険特別会計歳入歳出決算認定について」（認定第4号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-06",
+      "bill_id": "chiryu-r8-sep-21",
       "level": "normal",
-      "summary": "「知多市パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第52号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第52号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市後期高齢者医療特別会計歳入歳出決算認定について」（認定第5号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市後期高齢者医療特別会計歳入歳出決算認定について」（認定第5号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-07",
+      "bill_id": "chiryu-r8-sep-22",
       "level": "normal",
-      "summary": "「知多市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第53号）は、可決（多数）賛成15・反対2（久野たき、川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について」（議案第53号）は、可決（多数）賛成15・反対2（久野たき、川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市水道事業会計決算認定について」（認定第6号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市水道事業会計決算認定について」（認定第6号）は、原案認定（賛成16・反対2）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-08",
+      "bill_id": "chiryu-r8-sep-23",
       "level": "normal",
-      "summary": "「知多市使用料及び手数料条例の一部改正について（新庁舎来庁者駐車場・多目的ホール使用料）」（議案第54号）は、可決（多数）賛成16・反対1（川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市使用料及び手数料条例の一部改正について（新庁舎来庁者駐車場・多目的ホール使用料）」（議案第54号）は、可決（多数）賛成16・反対1（川脇裕之）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和7年度知立市下水道事業会計決算認定について」（認定第7号）は、原案認定（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「令和7年度知立市下水道事業会計決算認定について」（認定第7号）は、原案認定（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-09",
+      "bill_id": "chiryu-r8-sep-24",
       "level": "normal",
-      "summary": "「財産の取得（窓口カウンター等）について」（議案第55号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得（窓口カウンター等）について」（議案第55号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」」（請願第1号）は、採択（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」」（請願第1号）は、採択（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-10",
+      "bill_id": "chiryu-r8-sep-25",
       "level": "normal",
-      "summary": "「財産の取得（応接家具等）について」（議案第56号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得（応接家具等）について」（議案第56号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立南中学校における花火事業等の会計及び元校長の関与・確認の経緯を求める請願書」（請願第2号）は、不採択（賛成0・反対17）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立南中学校における花火事業等の会計及び元校長の関与・確認の経緯を求める請願書」（請願第2号）は、不採択（賛成0・反対17）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-11",
+      "bill_id": "chiryu-r8-sep-26",
       "level": "normal",
-      "summary": "「財産の取得（事務椅子）について」（議案第57号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得（事務椅子）について」（議案第57号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」」（議員提出議案第4号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」」（議員提出議案第4号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-12",
+      "bill_id": "chiryu-r8-sep-27",
       "level": "normal",
-      "summary": "「財産の取得（事務収納庫）について」（議案第58号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得（事務収納庫）について」（議案第58号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市議会会議規則の一部を改正する規則」（議員提出議案第5号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「知立市議会会議規則の一部を改正する規則」（議員提出議案第5号）は、原案可決（賛成18・反対0）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-13",
+      "bill_id": "chiryu-r8-sep-28",
       "level": "normal",
-      "summary": "「財産の取得（事務机）について」（議案第59号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「財産の取得（事務机）について」（議案第59号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「くらたまゆみ議員に対する懲罰について」（番号なし）は、可決（賛成18・反対0。戒告）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「くらたまゆみ議員に対する懲罰について」（番号なし）は、可決（賛成18・反対0。戒告）となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-14",
+      "bill_id": "chiryu-r8-sep-29",
       "level": "normal",
-      "summary": "「指定管理者の指定（まちづくりセンター）について」（議案第60号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「指定管理者の指定（まちづくりセンター）について」（議案第60号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「議員派遣の件」（番号なし）は、原案可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "body": "「議員派遣の件」（番号なし）は、原案可決となりました。公式資料（知立市議会公式サイトの議決結果一覧表・賛否一覧）に基づきます。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609giketsukekkaichiran.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-15",
+      "bill_id": "chiryu-r8-dec-01",
       "level": "normal",
-      "summary": "「指定管理者の指定（市民活動センター）について」（議案第61号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「指定管理者の指定（市民活動センター）について」（議案第61号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市農業委員会委員の任命について」（同意第20号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市農業委員会委員の任命について」（同意第20号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-16",
+      "bill_id": "chiryu-r8-dec-02",
       "level": "normal",
-      "summary": "「知多市保育所の設置及び管理に関する条例の一部改正について（寺本保育園の廃止）」（議案第62号）は、可決（多数）賛成17・反対1（久野たき）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市保育所の設置及び管理に関する条例の一部改正について（寺本保育園の廃止）」（議案第62号）は、可決（多数）賛成17・反対1（久野たき）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「人権擁護委員候補者の推薦について」（諮問第1号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「人権擁護委員候補者の推薦について」（諮問第1号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-17",
+      "bill_id": "chiryu-r8-dec-03",
       "level": "normal",
-      "summary": "「知多市在宅ケアセンター事業に関する条例の一部改正について」（議案第63号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市在宅ケアセンター事業に関する条例の一部改正について」（議案第63号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「第4次知立市地域福祉計画の策定について」（議案第51号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「第4次知立市地域福祉計画の策定について」（議案第51号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-18",
+      "bill_id": "chiryu-r8-dec-04",
       "level": "normal",
-      "summary": "「知多市老人福祉施設の設置及び管理に関する条例の廃止について」（議案第64号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市老人福祉施設の設置及び管理に関する条例の廃止について」（議案第64号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「第5期知立市障がい者計画の策定について」（議案第52号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「第5期知立市障がい者計画の策定について」（議案第52号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-19",
+      "bill_id": "chiryu-r8-dec-05",
       "level": "normal",
-      "summary": "「指定管理者の指定（知多市民体育館等）について」（議案第65号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「指定管理者の指定（知多市民体育館等）について」（議案第65号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「第4次知立市一般廃棄物処理基本計画の策定について」（議案第53号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「第4次知立市一般廃棄物処理基本計画の策定について」（議案第53号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-20",
+      "bill_id": "chiryu-r8-dec-06",
       "level": "normal",
-      "summary": "「知多市水道事業の設置等に関する条例の一部改正について」（議案第66号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市水道事業の設置等に関する条例の一部改正について」（議案第66号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」（議案第54号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」（議案第54号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-21",
+      "bill_id": "chiryu-r8-dec-07",
       "level": "normal",
-      "summary": "「指定管理者の指定（知多斎場等）について」（議案第67号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「指定管理者の指定（知多斎場等）について」（議案第67号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例」（議案第55号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市特別職の職員で常勤のものの給与に関する条例の一部を改正する条例」（議案第55号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-22",
+      "bill_id": "chiryu-r8-dec-08",
       "level": "normal",
-      "summary": "「指定管理者の指定（有料駐車場）について」（議案第68号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「指定管理者の指定（有料駐車場）について」（議案第68号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市職員の給与に関する条例の一部を改正する条例」（議案第56号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市職員の給与に関する条例の一部を改正する条例」（議案第56号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-23",
+      "bill_id": "chiryu-r8-dec-09",
       "level": "normal",
-      "summary": "「令和８年度知多市一般会計補正予算（第５号）」（議案第69号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市一般会計補正予算（第５号）」（議案第69号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市職員旅費条例の一部を改正する条例」（議案第57号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市職員旅費条例の一部を改正する条例」（議案第57号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-24",
+      "bill_id": "chiryu-r8-dec-10",
       "level": "normal",
-      "summary": "「令和８年度知多市国民健康保険事業特別会計補正予算（第２号）」（議案第70号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市国民健康保険事業特別会計補正予算（第２号）」（議案第70号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例」（議案第58号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例」（議案第58号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-25",
+      "bill_id": "chiryu-r8-dec-11",
       "level": "normal",
-      "summary": "「令和８年度知多市後期高齢者医療事業特別会計補正予算（第２号）」（議案第71号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市後期高齢者医療事業特別会計補正予算（第２号）」（議案第71号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市税条例の一部を改正する条例」（議案第59号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市税条例の一部を改正する条例」（議案第59号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-26",
+      "bill_id": "chiryu-r8-dec-12",
       "level": "normal",
-      "summary": "「令和８年度知多市下水道事業会計補正予算（第１号）」（議案第72号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「令和８年度知多市下水道事業会計補正予算（第１号）」（議案第72号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市下水道条例の一部を改正する条例」（議案第60号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市下水道条例の一部を改正する条例」（議案第60号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-27",
+      "bill_id": "chiryu-r8-dec-13",
       "level": "normal",
-      "summary": "「市長専決処分事項の報告について（専決第9号 損害賠償の額の決定及び和解について）」（報告第13号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「市長専決処分事項の報告について（専決第9号 損害賠償の額の決定及び和解について）」（報告第13号）は、受理となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「知立市有料駐車場の指定管理者の指定について」（議案第61号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市有料駐車場の指定管理者の指定について」（議案第61号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-28",
+      "bill_id": "chiryu-r8-dec-14",
       "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について（江見由布子氏）」（同意第16号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任について（江見由布子氏）」（同意第16号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市一般会計補正予算（第5号）」（議案第62号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「令和8年度知立市一般会計補正予算（第5号）」（議案第62号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-29",
+      "bill_id": "chiryu-r8-dec-15",
       "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について（竹内孝次氏）」（同意第17号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。委員会結果欄は公式ページ抽出で文字化けのため公式資料で未確認です。本会議結果は同意（全員）と確認できます。",
-      "body": "「固定資産評価審査委員会委員の選任について（竹内孝次氏）」（同意第17号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。委員会結果欄は公式ページ抽出で文字化けのため公式資料で未確認です。本会議結果は同意（全員）と確認できます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市国民健康保険特別会計補正予算（第2号）」（議案第63号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「令和8年度知立市国民健康保険特別会計補正予算（第2号）」（議案第63号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-30",
+      "bill_id": "chiryu-r8-dec-16",
       "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について（平岩資久氏）」（同意第18号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「固定資産評価審査委員会委員の選任について（平岩資久氏）」（同意第18号）は、同意（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市介護保険特別会計補正予算（第2号）」（議案第64号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「令和8年度知立市介護保険特別会計補正予算（第2号）」（議案第64号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-31",
+      "bill_id": "chiryu-r8-dec-17",
       "level": "normal",
-      "summary": "「知多市議会基本条例の一部改正について」（議案第73号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市議会基本条例の一部改正について」（議案第73号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市水道事業会計補正予算（第1号）」（議案第65号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「令和8年度知立市水道事業会計補正予算（第1号）」（議案第65号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-32",
+      "bill_id": "chiryu-r8-dec-18",
       "level": "normal",
-      "summary": "「知多市議会会議規則の一部改正について」（議案第74号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市議会会議規則の一部改正について」（議案第74号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市下水道事業会計補正予算（第1号）」（議案第66号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「令和8年度知立市下水道事業会計補正予算（第1号）」（議案第66号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     },
     {
-      "bill_id": "chita-r8-dec-33",
+      "bill_id": "chiryu-r8-dec-19",
       "level": "normal",
-      "summary": "「知多市議会の個人情報の保護に関する条例の一部改正について」（議案第75号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "body": "「知多市議会の個人情報の保護に関する条例の一部改正について」（議案第75号）は、可決（全員）となりました。公式資料（知多市議会公式サイトの議案内容・審議結果ページ）に基づきます。",
-      "source_url": "https://www.city.chita.lg.jp/docs/2026012100024/"
+      "summary": "「令和8年度知立市一般会計補正予算（第6号）」（議案第67号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「令和8年度知立市一般会計補正予算（第6号）」（議案第67号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
+    },
+    {
+      "bill_id": "chiryu-r8-dec-20",
+      "level": "normal",
+      "summary": "「知立市議会の個人情報の保護に関する条例の一部を改正する条例」（議員提出議案第6号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "body": "「知立市議会の個人情報の保護に関する条例の一部を改正する条例」（議員提出議案第6号）は、結果は公式サイトで未公表です。付議案件として公式資料に掲載されています。",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612hugiankenichiranhyo.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-jun",
-      "member_name": "竹内祥浩",
-      "faction": "創政会",
+      "member_name": "中島清志",
+      "faction": "篤心会",
       "topics": [
-        "避難所の環境改善について"
+        "知立市南部地域のまちづくりと都市戦略"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-jun",
-      "member_name": "小浦智夫",
-      "faction": "公明党議員団",
+      "member_name": "神谷定雄",
+      "faction": "篤心会",
       "topics": [
-        "認知症施策の充実について"
+        "災害に強い水道づくりと南部地域の水守りについて",
+        "電子投開票システム「デジ選」導入による選挙DXの推進について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-jun",
-      "member_name": "髙橋至",
-      "faction": "創政会",
+      "member_name": "中島孝之",
+      "faction": "日本共産党知立市議団",
       "topics": [
-        "保育園民営化について"
+        "知立市地球温暖化対策の現状と課題",
+        "昭和老人憩いの家を地域コミュニティーセンターとして建て替えを"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-jun",
-      "member_name": "泉清秀",
-      "faction": "公明党議員団",
+      "member_name": "三浦美香",
+      "faction": "篤心会",
       "topics": [
-        "学校におけるいじめ防止対策について"
+        "知立まつりを活かした地域文化の継承と郷土教育について",
+        "逢妻浄苑の再整備について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-jun",
-      "member_name": "藤井貴範",
-      "faction": "市民クラブ",
+      "member_name": "柴田勝",
+      "faction": "池鯉鮒クラブ",
       "topics": [
-        "都市計画道路知多刈谷線整備事業及び関連事業について",
-        "投票率向上に向けた取組について"
+        "暮らしやすい知立を問う"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-jun",
-      "member_name": "石濵隼人",
-      "faction": "創政会",
+      "member_name": "山崎りょうじ",
+      "faction": "篤心会",
       "topics": [
-        "市役所組織の見直しについて（新庁舎開庁にあわせた市役所組織の見直しについて）",
-        "新庁舎整備の見通しについて"
+        "市民要望を踏まえた地域課題について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-jun",
-      "member_name": "深谷珠江",
-      "faction": "たいわみらい",
+      "member_name": "小林昭弌",
+      "faction": "篤心会",
       "topics": [
-        "緑園都市らしい循環型のまちづくりについて（公園内の剪定枝、伐採木及び伐採竹の処分方法及び利活用について）",
-        "有機的な農業の推進について"
+        "まちづくりにおける当面の諸課題について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-jun",
-      "member_name": "中山貴弘",
-      "faction": "市民クラブ",
+      "member_name": "岩城道雄",
+      "faction": "篤心会",
       "topics": [
-        "中学校部活動の地域展開について"
+        "クラブ活動の地域展開について",
+        "教育活動の検証について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-jun",
-      "member_name": "髙橋直之",
-      "faction": "創政会",
+      "member_name": "久世泰男",
+      "faction": "池鯉鮒クラブ",
       "topics": [
-        "朝倉駅周辺整備事業における北街区の整備方針について",
-        "大草公園及び大草城址について"
+        "知立市の諸課題について",
+        "知立駅周辺整備事業について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-jun",
-      "member_name": "川脇裕之",
-      "faction": "新緑知多",
+      "member_name": "川合正彦",
+      "faction": "正和会",
       "topics": [
-        "公共施設の維持管理について",
-        "遊歩道の維持管理について"
+        "鉄道駅を核としたまちづくりについて"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-jun",
-      "member_name": "冨田一太郎",
-      "faction": "松風会",
+      "member_name": "兼子義信",
+      "faction": "公明党",
       "topics": [
-        "大草城址を活用した観光振興の推進について"
+        "知立駅の回遊性とにぎわいのあるまちづくりについて",
+        "買い物・通院支援と地域公共交通について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/201gou.pdf",
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "中野智基",
+      "faction": "篤心会",
+      "topics": [
+        "生まれ変わる知立のまちに、支え合う人づくりを"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "那須幸子",
+      "faction": "公明党",
+      "topics": [
+        "命を守る取り組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "大崎あつし",
+      "faction": null,
+      "topics": [
+        "照会・確認業務の見える化による市民負担軽減と業務改善"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "嶋田義雄",
+      "faction": "池鯉鮒クラブ",
+      "topics": [
+        "mRNAワクチン接種について",
+        "主食米の安心・安全について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "杉浦弘一",
+      "faction": "民友クラブ",
+      "topics": [
+        "今期の一般質問の振り返り"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "佐藤修",
+      "faction": "日本共産党知立市議団",
+      "topics": [
+        "懸案事項について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202606ippansitumonichiranhyou.pdf",
+      "sort_order": 17
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "樋口貴彦",
+      "faction": "篤心会",
+      "topics": [
+        "八橋かきつばた園の継続的な改善について",
+        "知立市のホームページについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "神谷定雄",
+      "faction": "篤心会",
+      "topics": [
+        "知立市議会議員選挙の運営とデジタル化について",
+        "小中学校の教室の暑さ対策と学習環境の改善について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "山崎りょうじ",
+      "faction": "篤心会",
+      "topics": [
+        "市民要望を踏まえた地域課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "小川和之",
+      "faction": "公明党",
+      "topics": [
+        "知立市の災害時受援計画を「実際に動く計画」へ"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "中野智基",
+      "faction": "篤心会",
+      "topics": [
+        "移動の自由を支える地域公共交通のあり方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "大崎あつし",
+      "faction": null,
+      "topics": [
+        "デジタル時代における教育環境の充実と今後の展望"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "佐藤ゆうし",
+      "faction": "日本共産党知立市議団",
+      "topics": [
+        "給食費無償化等の諸課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "永田たつや",
+      "faction": "篤心会",
+      "topics": [
+        "人口減少社会を見据えた持続可能なまちづくり",
+        "学校及び社会教育施設の機能強化に向けた施策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "細井晴代",
+      "faction": "篤心会",
+      "topics": [
+        "小学生の早朝の居場所づくりについて",
+        "非行・犯罪に巻き込まれるおそれのある子どもへの早期支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "兼子義信",
+      "faction": "公明党",
+      "topics": [
+        "猛暑の夏休み中の子どもたちの居場所づくりについて",
+        "中小企業の人材確保・定着への共同福利厚生制度について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "川合正彦",
+      "faction": "正和会",
+      "topics": [
+        "中学校部活動の地域展開について",
+        "西新地地区市街地再開発事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-sep",
-      "member_name": "小浦智夫",
-      "faction": "公明党議員団",
+      "member_name": "福井信也",
+      "faction": "篤心会",
       "topics": [
-        "高齢者のごみ出しについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "久野たき",
-      "faction": "日本共産党議員団",
-      "topics": [
-        "生活保護世帯の熱中症対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "藤井貴範",
-      "faction": "市民クラブ",
-      "topics": [
-        "乳幼児及び妊産婦に配慮した災害への備えについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "髙橋至",
-      "faction": "創政会",
-      "topics": [
-        "新庁舎における交流機能及び人にやさしい空間について",
-        "金沢インターチェンジ（仮称）周辺の広域交流拠点について",
-        "ベティさんの家旭公園について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "川脇裕之",
-      "faction": "新緑知多",
-      "topics": [
-        "地域公共交通バスの持続可能な運営及び利便性向上について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "安島崇展",
-      "faction": "創政会",
-      "topics": [
-        "新学校給食センターの整備について",
-        "精神障害者保健福祉手帳の更新について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "中山貴弘",
-      "faction": "市民クラブ",
-      "topics": [
-        "ゼロカーボンシティちたの実現に向けた持続可能なまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "泉清秀",
-      "faction": "公明党議員団",
-      "topics": [
-        "献血の推進について",
-        "プレコンセプションケアについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000115/file_contents/202gou.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "髙橋至",
-      "faction": "創政会",
-      "topics": [
-        "大規模災害発生時における対応のデジタル化について"
+        "コミュニティ・スクールの進捗状況について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "中島孝之",
+      "faction": "日本共産党知立市議団",
+      "topics": [
+        "知立駅周辺整備どうなる、どうする",
+        "大規模地震への備えについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "永坂えりこ",
+      "faction": "減税日本ちりゅう",
+      "topics": [
+        "ひとりの子も死なせない知立市"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "三浦美香",
+      "faction": "篤心会",
+      "topics": [
+        "児童クラブについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202609ippansitumonichiranhyou.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "山崎りょうじ",
+      "faction": "篤心会",
+      "topics": [
+        "市民要望を踏まえた地域課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-dec",
-      "member_name": "小浦智夫",
-      "faction": "公明党議員団",
+      "member_name": "大崎あつし",
+      "faction": null,
       "topics": [
-        "医療的ケア児の支援拡充について"
+        "市立小中学校における教職員の働き方改革と今後の展望"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-dec",
-      "member_name": "安島崇展",
-      "faction": "創政会",
+      "member_name": "永坂えりこ",
+      "faction": "減税日本ちりゅう",
       "topics": [
-        "地域懇話会について"
+        "市民の命と健康を守る交通手段"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-dec",
-      "member_name": "髙橋直之",
-      "faction": "創政会",
+      "member_name": "福井信也",
+      "faction": "篤心会",
       "topics": [
-        "9月8日の大雨における市内の冠水等への対応について",
-        "愛知県スタートアップ活用まちづくり支援事業について"
+        "豪雨における市の対応について",
+        "子どもを取り巻く諸課題について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-dec",
-      "member_name": "中山貴弘",
-      "faction": "市民クラブ",
+      "member_name": "佐藤ゆうし",
+      "faction": "日本共産党知立市議団",
       "topics": [
-        "市民の安全安心を守る交通環境づくりの推進について",
-        "誰もが安心して暮らし続けられる安全な地域社会の実現について"
+        "ひとりひとりが大切にされる市政をめざして"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-dec",
-      "member_name": "早川徳彦",
-      "faction": "創政会",
+      "member_name": "永田たつや",
+      "faction": "篤心会",
       "topics": [
-        "資源回収の現状及び課題について"
+        "安心・安全なまちづくりに向けた防犯対策の強化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-dec",
-      "member_name": "深谷珠江",
-      "faction": "たいわみらい",
+      "member_name": "川合正彦",
+      "faction": "正和会",
       "topics": [
-        "空き家対策を通じた魅力あるまちづくりについて"
+        "地域コミュニティの活性化について",
+        "鉄道駅の安全性と利便性について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-dec",
-      "member_name": "川脇裕之",
-      "faction": "新緑知多",
+      "member_name": "中島孝之",
+      "faction": "日本共産党知立市議団",
       "topics": [
-        "市役所新庁舎駐車場の整備及び管理運営について"
+        "知立市水道事業経営戦略を見直して、浄水場更新を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-dec",
-      "member_name": "冨田一太郎",
-      "faction": "松風会",
+      "member_name": "小川和之",
+      "faction": "公明党",
       "topics": [
-        "名古屋港南5区について"
+        "内水氾濫対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-dec",
-      "member_name": "泉清秀",
-      "faction": "公明党議員団",
+      "member_name": "小林昭弌",
+      "faction": "篤心会",
       "topics": [
-        "災害時の人的受援計画について"
+        "まちづくりと開発における当面の諸問題"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.chita.lg.jp/docs/2026022700016/file_contents/0812ippan.pdf",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
       "sort_order": 10
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "兼子義信",
+      "faction": "公明党",
+      "topics": [
+        "子どもたちの暮らしと健康を守る"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "細井晴代",
+      "faction": "篤心会",
+      "topics": [
+        "町内会の存続のために",
+        "体育館トイレの改修について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "中野智基",
+      "faction": "篤心会",
+      "topics": [
+        "法人市民税の超過課税を一部財源とする商工業活性化補助金の運用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "神谷定雄",
+      "faction": "篤心会",
+      "topics": [
+        "水道管の耐震化と地域で取り組む事前防災について",
+        "災害時におけるマンション管理と地域防災体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "神谷文明",
+      "faction": "民友クラブ",
+      "topics": [
+        "カスハラ防止条例について",
+        "八橋売茶翁没後200年祭について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "樋口貴彦",
+      "faction": "篤心会",
+      "topics": [
+        "移動販売車について",
+        "知立駅周辺整備事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "杉浦弘一",
+      "faction": "民友クラブ",
+      "topics": [
+        "市長公約72の政策の進捗確認と今後の進め方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/202612ippansitumonichiranhyo.pdf",
+      "sort_order": 17
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "早川徳彦",
+      "name": "くらたまゆみ",
       "role": null,
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": null,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 2,
-      "name": "深谷珠江",
+      "name": "永坂えりこ",
       "role": null,
-      "faction": "たいわみらい",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "減税日本ちりゅう",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 3,
-      "name": "髙橋至",
+      "name": "大崎あつし",
       "role": null,
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": null,
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 4,
-      "name": "竹内祥浩",
+      "name": "樋口貴彦",
       "role": null,
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 5,
-      "name": "髙橋直之",
+      "name": "細井晴代",
       "role": null,
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 6,
-      "name": "小浦智夫",
+      "name": "福井信也",
       "role": null,
-      "faction": "公明党議員団",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 7,
-      "name": "安島崇展",
+      "name": "小川和之",
       "role": null,
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "公明党",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 8,
-      "name": "中山貴弘",
+      "name": "兼子義信",
       "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "公明党",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 9,
-      "name": "伊藤正明",
+      "name": "川合正彦",
       "role": null,
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "正和会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 10,
-      "name": "石濵隼人",
+      "name": "佐藤ゆうし",
       "role": null,
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "日本共産党知立市議団",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 11,
-      "name": "藤沢巌",
-      "role": "副議長",
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "name": "中島孝之",
+      "role": null,
+      "faction": "日本共産党知立市議団",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 12,
-      "name": "川脇裕之",
+      "name": "三浦美香",
       "role": null,
-      "faction": "新緑知多",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 13,
-      "name": "林正則",
-      "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "name": "中島清志",
+      "role": "議長",
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 14,
-      "name": "泉清秀",
+      "name": "神谷定雄",
       "role": null,
-      "faction": "公明党議員団",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 15,
-      "name": "藤井貴範",
+      "name": "杉浦弘一",
       "role": null,
-      "faction": "市民クラブ",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "民友クラブ",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 16,
-      "name": "久野たき",
-      "role": null,
-      "faction": "日本共産党議員団",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "name": "神谷文明",
+      "role": "副議長",
+      "faction": "民友クラブ",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 17,
-      "name": "渡邉眞弓",
-      "role": "議長",
-      "faction": "創政会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "name": "山崎りょうじ",
+      "role": null,
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     },
     {
       "seat_number": 18,
-      "name": "冨田一太郎",
+      "name": "中野智基",
       "role": null,
-      "faction": "松風会",
-      "source_url": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
+    },
+    {
+      "seat_number": 19,
+      "name": "小林昭弌",
+      "role": null,
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
+    },
+    {
+      "seat_number": 20,
+      "name": "永田たつや",
+      "role": null,
+      "faction": "篤心会",
+      "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/29/kaihameibo08826.pdf"
     }
   ]
 }
