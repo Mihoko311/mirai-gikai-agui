@@ -1,2846 +1,2320 @@
 {
   "sessions": [
     {
-      "id": "r8-jun",
-      "name": "令和8年第2回定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-01",
-      "ends_on": "2026-06-24",
+      "id": "r8-apr-extra",
+      "name": "令和8年第2回臨時会（4月）",
+      "kind": "臨時会",
+      "starts_on": "2026-04-09",
+      "ends_on": "2026-04-09",
       "status": "held",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005600.html",
       "sort_order": 1,
-      "summary": "2026年6月1日〜24日開催。議案26件を収録し、全件可決・承認・同意となりました。市税条例の一部改正は賛成21・反対3で意見が分かれました。一般質問は18名・31項目で、答弁要旨は公式会議録から要約しています。"
+      "summary": "2026年4月9日開催。議案2件（市税条例・都市計画税条例の一部改正）を収録し、いずれも全会一致で可決されました。一般質問はありませんでした。"
     },
     {
-      "id": "r8-jul-extra",
-      "name": "令和8年第1回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-07-21",
-      "ends_on": "2026-07-21",
+      "id": "r8-jun",
+      "name": "令和8年第3回定例会（6月）",
+      "kind": "定例会",
+      "starts_on": "2026-06-12",
+      "ends_on": "2026-06-30",
       "status": "held",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52232.html",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "sort_order": 2,
-      "summary": "2026年7月21日開催。令和8年度一般会計補正予算（第2号）1件を収録し、全員一致で可決となりました。一般質問はありません。"
-    },
-    {
-      "id": "r8-aug-extra",
-      "name": "令和8年第2回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-08-05",
-      "ends_on": "2026-08-05",
-      "status": "held",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52326.html",
-      "sort_order": 3,
-      "summary": "2026年8月5日開催。米野小学校改築工事の請負契約2件と一般会計補正予算（第3号）の計3件を収録し、全件全員一致で可決となりました。一般質問はありません。"
+      "summary": "2026年6月12日〜30日開催。議案・報告・請願あわせて28件を収録しました。5件が賛成21・反対2で可決され、消費税率一律5％減税を求める請願は賛成2・反対21で不採択となりました。一般質問は12名で、答弁要旨は議会だより第211号掲載分を要約しています（掲載は議員ごとに一部のみ）。"
     },
     {
       "id": "r8-sep",
-      "name": "令和8年第3回定例会（9月）",
+      "name": "令和8年第4回定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-08-25",
-      "ends_on": "2026-10-05",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-30",
       "status": "held",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "sort_order": 4,
-      "summary": "2026年8月25日〜10月5日開催。議案42件と請願2件の計44件を収録しました。令和7年度決算は全件認定され、否決・不認定はありませんでした。一般会計・国民健康保険事業・後期高齢者医療・下水道事業の決算など7件は賛成多数で意見が分かれました。請願は定数改善計画・義務教育費国庫負担を求める1件が採択され、東部地区の学校再編計画の延期を求める1件は不採択となりました。会期中に議長が交代し、新議長は加藤晶子議員、副議長は小沢国大議員となりました。一般質問は20名・33項目で、答弁要旨は議会だよりNo.216掲載済みですが目視転記待ちです。"
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "sort_order": 3,
+      "summary": "2026年9月3日〜30日開催。議案・認定・同意案・報告・請願・意見書案あわせて35件を収録しました。廃棄物条例の改正が賛成21・反対2で可決され、定数改善計画と義務教育費国庫負担を求める請願は全会一致で採択されました。令和7年度決算の認定9件は継続審査となり、最終結果は公式サイトで未公表です。一般質問は12名で、答弁要旨は議会だより第212号掲載分を要約しています（掲載は議員ごとに一部のみ）。会期中に議長・副議長が改選されました。"
     },
     {
       "id": "r8-dec",
-      "name": "令和8年第4回定例会（12月）",
+      "name": "令和8年第5回定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-12-01",
-      "ends_on": "2026-12-21",
+      "starts_on": "2026-12-07",
+      "ends_on": "2026-12-23",
       "status": "held",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "sort_order": 5,
-      "summary": "2026年12月1日〜21日開催。議案31件を収録し、審議結果は公式公表済みで全件可決・同意となりました。特別職給与・議員報酬条例の一部改正、市立図書館条例等の一部改正、一般会計補正予算（第5号）の3件は賛成多数で、賛成・反対数は公式サイトで未公表です。12月の請願・陳情・報告等の有無も公式サイトで未公表です。一般質問は15名・27項目（通告のみ収録、答弁要旨は未公表）。"
-    },
-    {
-      "id": "r8-dec-extra",
-      "name": "令和8年第3回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-12-24",
-      "ends_on": "2026-12-24",
-      "status": "scheduled",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53320.html",
-      "sort_order": 6,
-      "summary": "2026年12月24日開催予定の臨時会です。提出予定議案1件（米野小学校改築工事の建築工事請負変更契約）を収録しています。結果は公式サイトで未公表です。"
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
+      "sort_order": 4,
+      "summary": "2026年12月7日〜23日開催。提出案件22件（議案21件・報告1件）を収録しましたが、審議結果は2026年12月23日時点で公式サイトで未公表です。一般質問は15名で、答弁要旨は未公表のため通告のみを掲載しています。"
     },
     {
       "id": "r9-mar",
-      "name": "令和9年第1回定例会",
+      "name": "令和9年第1回定例会（3月）",
       "kind": "定例会",
-      "starts_on": "2027-02-22",
-      "ends_on": "2027-03-18",
+      "starts_on": null,
+      "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.city.komaki.aichi.jp/material/files/group/60/HP-R8nenkannyoteihyou.pdf",
-      "sort_order": 7,
-      "summary": "2027年2月22日招集〜3月18日最終日の予定で開催予定の定例会です。未開催のため開催予定のみを掲載しています。議案等は未公表です。"
+      "source_url": "https://www.city.inazawa.aichi.jp/category/9-5-0-0-0-0-0-0-0-0.html",
+      "sort_order": 5,
+      "summary": "開催予定の定例会です。日程・議案は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "komaki-r8-jun-01",
+      "id": "inazawa-r8-apr-extra-01",
+      "session_id": "r8-apr-extra",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "稲沢市税条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005600.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "inazawa-r8-apr-extra-02",
+      "session_id": "r8-apr-extra",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "稲沢市都市計画税条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005600.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "inazawa-r8-jun-01",
+      "session_id": "r8-jun",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "稲沢市国民健康保険税条例の一部を改正する条例について",
+      "result": "可決（賛成21・反対2）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "inazawa-r8-jun-02",
       "session_id": "r8-jun",
       "number_label": "議案第54号",
       "kind": "議案",
-      "title": "小牧市行政手続条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "稲沢市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決（賛成21・反対2）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 1
+      "sort_order": 2
     },
     {
-      "id": "komaki-r8-jun-02",
+      "id": "inazawa-r8-jun-03",
       "session_id": "r8-jun",
       "number_label": "議案第55号",
       "kind": "議案",
-      "title": "小牧市市税条例の一部を改正する条例の制定について",
-      "result": "可決（賛成多数）（賛成21・反対3（議長不参加））",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "稲沢市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "可決（賛成21・反対2）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 2
+      "sort_order": 3
     },
     {
-      "id": "komaki-r8-jun-03",
+      "id": "inazawa-r8-jun-04",
       "session_id": "r8-jun",
       "number_label": "議案第56号",
       "kind": "議案",
-      "title": "小牧市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "稲沢市病院事業の設置等に関する条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 3
+      "sort_order": 4
     },
     {
-      "id": "komaki-r8-jun-04",
+      "id": "inazawa-r8-jun-05",
       "session_id": "r8-jun",
       "number_label": "議案第57号",
       "kind": "議案",
-      "title": "小牧市沿道区域の指定の基準を定める条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "稲沢市水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 4
+      "sort_order": 5
     },
     {
-      "id": "komaki-r8-jun-05",
+      "id": "inazawa-r8-jun-06",
       "session_id": "r8-jun",
       "number_label": "議案第58号",
       "kind": "議案",
-      "title": "水槽車の取得について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "稲沢市公共下水道事業の設置等に関する条例及び稲沢市集落排水事業の設置等に関する条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 5
+      "sort_order": 6
     },
     {
-      "id": "komaki-r8-jun-06",
+      "id": "inazawa-r8-jun-07",
       "session_id": "r8-jun",
       "number_label": "議案第59号",
       "kind": "議案",
-      "title": "高規格救急自動車の取得について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "損害賠償の額を定めることについて",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 6
+      "sort_order": 7
     },
     {
-      "id": "komaki-r8-jun-07",
+      "id": "inazawa-r8-jun-08",
       "session_id": "r8-jun",
       "number_label": "議案第60号",
       "kind": "議案",
-      "title": "蒸気回転釜の取得について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "電話交換機の物品供給契約の締結について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 7
+      "sort_order": 8
     },
     {
-      "id": "komaki-r8-jun-08",
+      "id": "inazawa-r8-jun-09",
       "session_id": "r8-jun",
       "number_label": "議案第61号",
       "kind": "議案",
-      "title": "専決処分の承認について（議会だよりでは市税条例の一部を改正する条例の制定）",
-      "result": "承認（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "高御堂中央保育園改修工事の請負契約の締結について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 8
+      "sort_order": 9
     },
     {
-      "id": "komaki-r8-jun-09",
+      "id": "inazawa-r8-jun-10",
       "session_id": "r8-jun",
       "number_label": "議案第62号",
       "kind": "議案",
-      "title": "専決処分の承認について（議会だよりでは国民健康保険税条例等の一部を改正する条例の制定）",
-      "result": "承認（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "赤池調整池整備工事の請負契約の変更について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 9
+      "sort_order": 10
     },
     {
-      "id": "komaki-r8-jun-10",
+      "id": "inazawa-r8-jun-11",
       "session_id": "r8-jun",
       "number_label": "議案第63号",
       "kind": "議案",
-      "title": "令和8年度小牧市一般会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "災害用トイレカーの物品供給契約の締結について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 10
+      "sort_order": 11
     },
     {
-      "id": "komaki-r8-jun-11",
+      "id": "inazawa-r8-jun-12",
       "session_id": "r8-jun",
       "number_label": "議案第64号",
       "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "大里東小学校児童用机・椅子ほかの物品供給契約の締結について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 11
+      "sort_order": 12
     },
     {
-      "id": "komaki-r8-jun-12",
+      "id": "inazawa-r8-jun-13",
       "session_id": "r8-jun",
       "number_label": "議案第65号",
       "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "令和8年度稲沢市一般会計補正予算（第1号）",
+      "result": "可決（賛成21・反対2）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 12
+      "sort_order": 13
     },
     {
-      "id": "komaki-r8-jun-13",
+      "id": "inazawa-r8-jun-14",
       "session_id": "r8-jun",
       "number_label": "議案第66号",
       "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "令和8年度稲沢市介護保険特別会計補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 13
+      "sort_order": 14
     },
     {
-      "id": "komaki-r8-jun-14",
+      "id": "inazawa-r8-jun-15",
       "session_id": "r8-jun",
       "number_label": "議案第67号",
       "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "令和8年度稲沢市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
-      "sort_order": 14
+      "sort_order": 15
     },
     {
-      "id": "komaki-r8-jun-15",
+      "id": "inazawa-r8-jun-16",
       "session_id": "r8-jun",
       "number_label": "議案第68号",
       "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "komaki-r8-jun-16",
-      "session_id": "r8-jun",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
+      "title": "令和8年度稲沢市一般会計補正予算（第2号）",
+      "result": "可決（賛成21・反対2）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "komaki-r8-jun-17",
+      "id": "inazawa-r8-jun-17",
       "session_id": "r8-jun",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "komaki-r8-jun-18",
+      "id": "inazawa-r8-jun-18",
       "session_id": "r8-jun",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度稲沢市一般会計継続費繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "komaki-r8-jun-19",
+      "id": "inazawa-r8-jun-19",
       "session_id": "r8-jun",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度稲沢市一般会計繰越明許費繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "komaki-r8-jun-20",
+      "id": "inazawa-r8-jun-20",
       "session_id": "r8-jun",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "令和7年度稲沢市一般会計事故繰越繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "komaki-r8-jun-21",
+      "id": "inazawa-r8-jun-21",
       "session_id": "r8-jun",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度稲沢市水道事業会計継続費繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "komaki-r8-jun-22",
+      "id": "inazawa-r8-jun-22",
       "session_id": "r8-jun",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度稲沢市水道事業会計予算繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "komaki-r8-jun-23",
+      "id": "inazawa-r8-jun-23",
       "session_id": "r8-jun",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度稲沢市公共下水道事業会計予算繰越計算書の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "komaki-r8-jun-24",
+      "id": "inazawa-r8-jun-24",
       "session_id": "r8-jun",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "小牧市農業委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "令和7年度稲沢市土地開発公社決算の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "komaki-r8-jun-25",
+      "id": "inazawa-r8-jun-25",
       "session_id": "r8-jun",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "小牧市立第二保育園改築工事のうち建築工事請負契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "令和8年度稲沢市土地開発公社資金計画及び予算の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "komaki-r8-jun-26",
+      "id": "inazawa-r8-jun-26",
       "session_id": "r8-jun",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "備蓄用非常食の取得について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html",
-      "source_is_pdf": false,
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "令和7年度一般財団法人稲沢市文化振興財団事業報告及び収支決算の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "komaki-r8-jul-extra-01",
-      "session_id": "r8-jul-extra",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "令和8年度小牧市一般会計補正予算（第2号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52232.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "komaki-r8-aug-extra-01",
-      "session_id": "r8-aug-extra",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "小牧市立米野小学校改築工事のうち建築工事請負契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52326.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "komaki-r8-aug-extra-02",
-      "session_id": "r8-aug-extra",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "小牧市立米野小学校改築工事のうち機械設備工事請負契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52326.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "komaki-r8-aug-extra-03",
-      "session_id": "r8-aug-extra",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "令和8年度小牧市一般会計補正予算（第3号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52326.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "komaki-r8-sep-01",
-      "session_id": "r8-sep",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "令和7年度小牧市一般会計歳入歳出決算",
-      "result": "認定（賛成多数）（賛成21・反対3（議長不参加））",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "komaki-r8-sep-02",
-      "session_id": "r8-sep",
-      "number_label": "議案第85号",
-      "kind": "議案",
-      "title": "令和7年度小牧市土地取得特別会計歳入歳出決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "komaki-r8-sep-03",
-      "session_id": "r8-sep",
-      "number_label": "議案第86号",
-      "kind": "議案",
-      "title": "令和7年度小牧市国民健康保険事業特別会計歳入歳出決算",
-      "result": "認定（賛成多数）（賛成21・反対3）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "komaki-r8-sep-04",
-      "session_id": "r8-sep",
-      "number_label": "議案第87号",
-      "kind": "議案",
-      "title": "令和7年度尾張都市計画事業小牧文津土地区画整理事業特別会計歳入歳出決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "komaki-r8-sep-05",
-      "session_id": "r8-sep",
-      "number_label": "議案第88号",
-      "kind": "議案",
-      "title": "令和7年度尾張都市計画事業小牧岩崎山前土地区画整理事業特別会計歳入歳出決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "komaki-r8-sep-06",
-      "session_id": "r8-sep",
-      "number_label": "議案第89号",
-      "kind": "議案",
-      "title": "令和7年度尾張都市計画事業小牧南土地区画整理事業特別会計歳入歳出決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "komaki-r8-sep-07",
-      "session_id": "r8-sep",
-      "number_label": "議案第90号",
-      "kind": "議案",
-      "title": "令和7年度尾張都市計画事業小牧本庄土地区画整理事業特別会計歳入歳出決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "komaki-r8-sep-08",
-      "session_id": "r8-sep",
-      "number_label": "議案第91号",
-      "kind": "議案",
-      "title": "令和7年度小牧市介護保険事業特別会計歳入歳出決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "komaki-r8-sep-09",
-      "session_id": "r8-sep",
-      "number_label": "議案第92号",
-      "kind": "議案",
-      "title": "令和7年度小牧市後期高齢者医療特別会計歳入歳出決算",
-      "result": "認定（賛成多数）（賛成21・反対3）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "komaki-r8-sep-10",
-      "session_id": "r8-sep",
-      "number_label": "議案第93号",
-      "kind": "議案",
-      "title": "令和7年度小牧市病院事業決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "komaki-r8-sep-11",
-      "session_id": "r8-sep",
-      "number_label": "議案第94号",
-      "kind": "議案",
-      "title": "令和7年度小牧市水道事業決算",
-      "result": "認定（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 11
-    },
-    {
-      "id": "komaki-r8-sep-12",
-      "session_id": "r8-sep",
-      "number_label": "議案第95号",
-      "kind": "議案",
-      "title": "令和7年度小牧市下水道事業決算",
-      "result": "認定（賛成多数）（賛成21・反対3）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 12
-    },
-    {
-      "id": "komaki-r8-sep-13",
-      "session_id": "r8-sep",
-      "number_label": "議案第96号",
-      "kind": "議案",
-      "title": "小牧市職員等のハラスメントの防止等に関する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 13
-    },
-    {
-      "id": "komaki-r8-sep-14",
-      "session_id": "r8-sep",
-      "number_label": "議案第97号",
-      "kind": "議案",
-      "title": "小牧市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 14
-    },
-    {
-      "id": "komaki-r8-sep-15",
-      "session_id": "r8-sep",
-      "number_label": "議案第98号",
-      "kind": "議案",
-      "title": "小牧市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 15
-    },
-    {
-      "id": "komaki-r8-sep-16",
-      "session_id": "r8-sep",
-      "number_label": "議案第99号",
-      "kind": "議案",
-      "title": "小牧市印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 16
-    },
-    {
-      "id": "komaki-r8-sep-17",
-      "session_id": "r8-sep",
-      "number_label": "議案第100号",
-      "kind": "議案",
-      "title": "小牧市立保育園の設置及び管理に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 17
-    },
-    {
-      "id": "komaki-r8-sep-18",
-      "session_id": "r8-sep",
-      "number_label": "議案第101号",
-      "kind": "議案",
-      "title": "小牧市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "可決（賛成多数）（賛成21・反対2・退席1（議長不参加））",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 18
-    },
-    {
-      "id": "komaki-r8-sep-19",
-      "session_id": "r8-sep",
-      "number_label": "議案第102号",
-      "kind": "議案",
-      "title": "小牧市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "可決（賛成多数）（賛成21・反対2・退席1）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 19
-    },
-    {
-      "id": "komaki-r8-sep-20",
-      "session_id": "r8-sep",
-      "number_label": "議案第103号",
-      "kind": "議案",
-      "title": "小牧市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 20
-    },
-    {
-      "id": "komaki-r8-sep-21",
-      "session_id": "r8-sep",
-      "number_label": "議案第104号",
-      "kind": "議案",
-      "title": "小牧市立こども園の設置及び管理に関する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 21
-    },
-    {
-      "id": "komaki-r8-sep-22",
-      "session_id": "r8-sep",
-      "number_label": "議案第105号",
-      "kind": "議案",
-      "title": "小牧市市立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例及び小牧市特定教育・保育施設等における重大事故検証委員会条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 22
-    },
-    {
-      "id": "komaki-r8-sep-23",
-      "session_id": "r8-sep",
-      "number_label": "議案第106号",
-      "kind": "議案",
-      "title": "小牧市病院事業の設置等に関する条例及び小牧市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "komaki-r8-sep-24",
-      "session_id": "r8-sep",
-      "number_label": "議案第107号",
-      "kind": "議案",
-      "title": "小牧市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "komaki-r8-sep-25",
-      "session_id": "r8-sep",
-      "number_label": "議案第108号",
-      "kind": "議案",
-      "title": "小牧市景観条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "komaki-r8-sep-26",
-      "session_id": "r8-sep",
-      "number_label": "議案第109号",
-      "kind": "議案",
-      "title": "小牧市下水道事業受益者負担に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "komaki-r8-sep-27",
-      "session_id": "r8-sep",
-      "number_label": "議案第110号",
-      "kind": "議案",
-      "title": "小牧市公共下水道区域外流入受益者分担金に関する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
+      "id": "inazawa-r8-jun-27",
+      "session_id": "r8-jun",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "令和8年度一般財団法人稲沢市文化振興財団事業計画及び収支予算の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
+      "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "komaki-r8-sep-28",
-      "session_id": "r8-sep",
-      "number_label": "議案第111号",
-      "kind": "議案",
-      "title": "小牧市市立学校設置条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "id": "inazawa-r8-jun-28",
+      "session_id": "r8-jun",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "「消費税率一律5％減税を求める意見書」を国に送付するよう求める請願",
+      "result": "不採択（賛成2・反対21）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html",
       "source_is_pdf": false,
       "sort_order": 28
     },
     {
-      "id": "komaki-r8-sep-29",
+      "id": "inazawa-r8-sep-01",
       "session_id": "r8-sep",
-      "number_label": "議案第112号",
+      "number_label": "議案第69号",
       "kind": "議案",
-      "title": "雨水貯留施設整備工事請負契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "title": "令和8年度稲沢市一般会計補正予算（第3号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "inazawa-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "稲沢市職員退職手当支給条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "inazawa-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "稲沢市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "inazawa-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "稲沢市子どものための教育・保育給付等に係る利用者負担等に関する条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "inazawa-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "稲沢市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例について",
+      "result": "可決（賛成21・反対2）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "inazawa-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "稲沢市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "inazawa-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "稲沢市消防団員等公務災害補償条例の一部を改正する条例について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "inazawa-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "大里東小学校改築工事の請負契約の変更について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "inazawa-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "稲沢市道路線の廃止について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "inazawa-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "稲沢市道路線の認定について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "inazawa-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "令和7年度稲沢市水道事業会計利益の処分について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "inazawa-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "令和7年度稲沢市公共下水道事業会計利益の処分について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "inazawa-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "令和8年度稲沢市一般会計補正予算（第4号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "inazawa-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "令和8年度稲沢市国民健康保険特別会計補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "inazawa-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "令和8年度稲沢市介護保険特別会計補正予算（第2号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "inazawa-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "令和8年度稲沢市後期高齢者医療特別会計補正予算（第2号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "inazawa-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "令和8年度稲沢市病院事業会計補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "inazawa-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市一般会計歳入歳出決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "inazawa-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "inazawa-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市介護保険特別会計歳入歳出決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "inazawa-r8-sep-21",
+      "session_id": "r8-sep",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "inazawa-r8-sep-22",
+      "session_id": "r8-sep",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度尾張都市計画事業稲沢西土地区画整理事業特別会計歳入歳出決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "inazawa-r8-sep-23",
+      "session_id": "r8-sep",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市病院事業会計決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "inazawa-r8-sep-24",
+      "session_id": "r8-sep",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市水道事業会計決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "inazawa-r8-sep-25",
+      "session_id": "r8-sep",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市公共下水道事業会計決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "inazawa-r8-sep-26",
+      "session_id": "r8-sep",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和7年度稲沢市集落排水事業会計決算認定について",
+      "result": "継続審査（最終結果は公式サイトで未公表）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "inazawa-r8-sep-27",
+      "session_id": "r8-sep",
+      "number_label": "報告第13号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく健全化判断比率の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "inazawa-r8-sep-28",
+      "session_id": "r8-sep",
+      "number_label": "報告第14号",
+      "kind": "報告",
+      "title": "令和7年度決算に基づく資金不足比率の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
+      "source_is_pdf": false,
+      "sort_order": 28
+    },
+    {
+      "id": "inazawa-r8-sep-29",
+      "session_id": "r8-sep",
+      "number_label": "報告第15号",
+      "kind": "報告",
+      "title": "債権放棄の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
       "source_is_pdf": false,
       "sort_order": 29
     },
     {
-      "id": "komaki-r8-sep-30",
+      "id": "inazawa-r8-sep-30",
       "session_id": "r8-sep",
-      "number_label": "議案第113号",
-      "kind": "議案",
-      "title": "小牧岩崎山前調整池整備工事請負契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "number_label": "報告第16号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
       "source_is_pdf": false,
       "sort_order": 30
     },
     {
-      "id": "komaki-r8-sep-31",
+      "id": "inazawa-r8-sep-31",
       "session_id": "r8-sep",
-      "number_label": "議案第114号",
-      "kind": "議案",
-      "title": "小牧市農業公園の指定管理者の指定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "number_label": "同意案第2号",
+      "kind": "同意案",
+      "title": "人権擁護委員の推薦について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
       "source_is_pdf": false,
       "sort_order": 31
     },
     {
-      "id": "komaki-r8-sep-32",
+      "id": "inazawa-r8-sep-32",
       "session_id": "r8-sep",
-      "number_label": "議案第115号",
-      "kind": "議案",
-      "title": "令和8年度小牧市一般会計補正予算（第4号）",
-      "result": "可決（賛成多数）（賛成21・反対3）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "number_label": "同意案第3号",
+      "kind": "同意案",
+      "title": "教育委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
       "source_is_pdf": false,
       "sort_order": 32
     },
     {
-      "id": "komaki-r8-sep-33",
+      "id": "inazawa-r8-sep-33",
       "session_id": "r8-sep",
-      "number_label": "議案第116号",
-      "kind": "議案",
-      "title": "令和8年度尾張都市計画事業小牧文津土地区画整理事業特別会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "number_label": "同意案第4号",
+      "kind": "同意案",
+      "title": "監査委員の選任について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
       "source_is_pdf": false,
       "sort_order": 33
     },
     {
-      "id": "komaki-r8-sep-34",
+      "id": "inazawa-r8-sep-34",
       "session_id": "r8-sep",
-      "number_label": "議案第117号",
-      "kind": "議案",
-      "title": "令和8年度小牧市介護保険事業特別会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "number_label": "請願第2号",
+      "kind": "請願",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願",
+      "result": "採択（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
       "source_is_pdf": false,
       "sort_order": 34
     },
     {
-      "id": "komaki-r8-sep-35",
+      "id": "inazawa-r8-sep-35",
       "session_id": "r8-sep",
-      "number_label": "議案第118号",
-      "kind": "議案",
-      "title": "令和8年度小牧市下水道事業会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
+      "number_label": "意見書案第1号",
+      "kind": "意見書案",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html",
       "source_is_pdf": false,
       "sort_order": 35
     },
     {
-      "id": "komaki-r8-sep-36",
-      "session_id": "r8-sep",
-      "number_label": "議案第119号",
-      "kind": "議案",
-      "title": "小牧市教育委員会委員の任命について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 36
-    },
-    {
-      "id": "komaki-r8-sep-37",
-      "session_id": "r8-sep",
-      "number_label": "議案第120号",
-      "kind": "議案",
-      "title": "小牧市公平委員会委員の選任について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 37
-    },
-    {
-      "id": "komaki-r8-sep-38",
-      "session_id": "r8-sep",
-      "number_label": "議案第121号",
-      "kind": "議案",
-      "title": "小牧市立米野小学校改築工事のうち電気設備工事請負契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 38
-    },
-    {
-      "id": "komaki-r8-sep-39",
-      "session_id": "r8-sep",
-      "number_label": "議案第122号",
-      "kind": "議案",
-      "title": "「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 39
-    },
-    {
-      "id": "komaki-r8-sep-40",
-      "session_id": "r8-sep",
-      "number_label": "議案第123号",
-      "kind": "議案",
-      "title": "広報広聴委員会の委員の定数の変更について",
-      "result": "可決（出席者全員一致、欠席1名）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 40
-    },
-    {
-      "id": "komaki-r8-sep-41",
-      "session_id": "r8-sep",
-      "number_label": "議案第124号",
-      "kind": "議案",
-      "title": "令和8年度小牧市病院事業会計補正予算（第1号）",
-      "result": "可決（出席者全員一致、欠席1名）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 41
-    },
-    {
-      "id": "komaki-r8-sep-42",
-      "session_id": "r8-sep",
-      "number_label": "議案第125号",
-      "kind": "議案",
-      "title": "小牧市監査委員の選任について",
-      "result": "同意（出席者全員一致、欠席1名）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html",
-      "source_is_pdf": false,
-      "sort_order": 42
-    },
-    {
-      "id": "komaki-r8-sep-43",
-      "session_id": "r8-sep",
-      "number_label": "請願",
-      "kind": "請願",
-      "title": "「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書",
-      "result": "採択（意見書を提出＝議案第122号）（賛成・反対数は公式サイトで未公表）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/6/1/52707.html",
-      "source_is_pdf": false,
-      "sort_order": 43
-    },
-    {
-      "id": "komaki-r8-sep-44",
-      "session_id": "r8-sep",
-      "number_label": "請願",
-      "kind": "請願",
-      "title": "小牧市東部地区の学校再編計画に関する拙速な実施の延期を求める請願書",
-      "result": "不採択（賛成・反対数は公式サイトで未公表）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/6/1/52707.html",
-      "source_is_pdf": false,
-      "sort_order": 44
-    },
-    {
-      "id": "komaki-r8-dec-01",
+      "id": "inazawa-r8-dec-01",
       "session_id": "r8-dec",
-      "number_label": "議案第126号",
+      "number_label": "議案第86号",
       "kind": "議案",
-      "title": "小牧市職員の給与に関する条例等の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "komaki-r8-dec-02",
+      "id": "inazawa-r8-dec-02",
       "session_id": "r8-dec",
-      "number_label": "議案第127号",
+      "number_label": "議案第87号",
       "kind": "議案",
-      "title": "小牧市特別職の給与に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
-      "result": "可決（賛成多数）（賛成・反対数は公式サイトで未公表）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市職員の給与に関する条例および稲沢市フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "komaki-r8-dec-03",
+      "id": "inazawa-r8-dec-03",
       "session_id": "r8-dec",
-      "number_label": "議案第128号",
+      "number_label": "議案第88号",
       "kind": "議案",
-      "title": "小牧市職員の特殊勤務手当に関する条例及び小牧市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市特別職の職員の給与および旅費に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "komaki-r8-dec-04",
+      "id": "inazawa-r8-dec-04",
       "session_id": "r8-dec",
-      "number_label": "議案第129号",
+      "number_label": "議案第89号",
       "kind": "議案",
-      "title": "小牧市立図書館の設置及び管理に関する条例等の一部を改正する条例の制定について",
-      "result": "可決（賛成多数）（賛成・反対数は公式サイトで未公表）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市職員の公益的法人等への派遣に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "komaki-r8-dec-05",
+      "id": "inazawa-r8-dec-05",
       "session_id": "r8-dec",
-      "number_label": "議案第130号",
+      "number_label": "議案第90号",
       "kind": "議案",
-      "title": "小牧市火災予防条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "komaki-r8-dec-06",
+      "id": "inazawa-r8-dec-06",
       "session_id": "r8-dec",
-      "number_label": "議案第131号",
+      "number_label": "議案第91号",
       "kind": "議案",
-      "title": "小牧市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "尾張都市計画事業稲沢西土地区画整理事業施行規程の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "komaki-r8-dec-07",
+      "id": "inazawa-r8-dec-07",
       "session_id": "r8-dec",
-      "number_label": "議案第132号",
+      "number_label": "議案第92号",
       "kind": "議案",
-      "title": "小牧市地域こども子育て条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市病院事業の設置等に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "komaki-r8-dec-08",
+      "id": "inazawa-r8-dec-08",
       "session_id": "r8-dec",
-      "number_label": "議案第133号",
+      "number_label": "議案第93号",
       "kind": "議案",
-      "title": "小牧市子育て世代包括支援センターの設置及び管理に関する条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市水道事業給水条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "komaki-r8-dec-09",
+      "id": "inazawa-r8-dec-09",
       "session_id": "r8-dec",
-      "number_label": "議案第134号",
+      "number_label": "議案第94号",
       "kind": "議案",
-      "title": "尾張都市計画事業小牧文津土地区画整理事業施行条例等の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "尾張都市計画稲沢下水道事業受益者負担に関する条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "komaki-r8-dec-10",
+      "id": "inazawa-r8-dec-10",
       "session_id": "r8-dec",
-      "number_label": "議案第135号",
+      "number_label": "議案第95号",
       "kind": "議案",
-      "title": "小牧市下水道条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市農業集落排水施設の設置および管理に関する条例等の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "komaki-r8-dec-11",
+      "id": "inazawa-r8-dec-11",
       "session_id": "r8-dec",
-      "number_label": "議案第136号",
+      "number_label": "議案第96号",
       "kind": "議案",
-      "title": "温水プール解体工事請負契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市火災予防条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "komaki-r8-dec-12",
+      "id": "inazawa-r8-dec-12",
       "session_id": "r8-dec",
-      "number_label": "議案第137号",
+      "number_label": "議案第97号",
       "kind": "議案",
-      "title": "小牧文津調整池整備工事請負変更契約の締結について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市道路線の廃止について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "komaki-r8-dec-13",
+      "id": "inazawa-r8-dec-13",
       "session_id": "r8-dec",
-      "number_label": "議案第138号",
+      "number_label": "議案第98号",
       "kind": "議案",
-      "title": "小牧市南部コミュニティセンターの指定管理者の指定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "稲沢市道路線の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "komaki-r8-dec-14",
+      "id": "inazawa-r8-dec-14",
       "session_id": "r8-dec",
-      "number_label": "議案第139号",
+      "number_label": "議案第99号",
       "kind": "議案",
-      "title": "小牧市小牧南児童館の指定管理者の指定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度稲沢市一般会計補正予算（第5号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "komaki-r8-dec-15",
+      "id": "inazawa-r8-dec-15",
       "session_id": "r8-dec",
-      "number_label": "議案第140号",
+      "number_label": "議案第100号",
       "kind": "議案",
-      "title": "小牧市大城児童館の指定管理者の指定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度稲沢市国民健康保険特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "komaki-r8-dec-16",
+      "id": "inazawa-r8-dec-16",
       "session_id": "r8-dec",
-      "number_label": "議案第141号",
+      "number_label": "議案第101号",
       "kind": "議案",
-      "title": "令和8年度小牧市一般会計補正予算（第5号）",
-      "result": "可決（賛成多数）（賛成・反対数は公式サイトで未公表）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度稲沢市介護保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "komaki-r8-dec-17",
+      "id": "inazawa-r8-dec-17",
       "session_id": "r8-dec",
-      "number_label": "議案第142号",
+      "number_label": "議案第102号",
       "kind": "議案",
-      "title": "令和8年度小牧市国民健康保険事業特別会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度稲沢市後期高齢者医療特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "komaki-r8-dec-18",
+      "id": "inazawa-r8-dec-18",
       "session_id": "r8-dec",
-      "number_label": "議案第143号",
+      "number_label": "議案第103号",
       "kind": "議案",
-      "title": "令和8年度尾張都市計画事業小牧文津土地区画整理事業特別会計補正予算（第2号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度尾張都市計画事業稲沢西土地区画整理事業特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "komaki-r8-dec-19",
+      "id": "inazawa-r8-dec-19",
       "session_id": "r8-dec",
-      "number_label": "議案第144号",
+      "number_label": "議案第104号",
       "kind": "議案",
-      "title": "令和8年度尾張都市計画事業小牧岩崎山前土地区画整理事業特別会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度稲沢市病院事業会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "komaki-r8-dec-20",
+      "id": "inazawa-r8-dec-20",
       "session_id": "r8-dec",
-      "number_label": "議案第145号",
+      "number_label": "議案第105号",
       "kind": "議案",
-      "title": "令和8年度尾張都市計画事業小牧南土地区画整理事業特別会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度稲沢市公共下水道事業会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "komaki-r8-dec-21",
+      "id": "inazawa-r8-dec-21",
       "session_id": "r8-dec",
-      "number_label": "議案第146号",
+      "number_label": "議案第106号",
       "kind": "議案",
-      "title": "令和8年度尾張都市計画事業小牧本庄土地区画整理事業特別会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "title": "令和8年度稲沢市集落排水事業会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "komaki-r8-dec-22",
+      "id": "inazawa-r8-dec-22",
       "session_id": "r8-dec",
-      "number_label": "議案第147号",
-      "kind": "議案",
-      "title": "令和8年度小牧市介護保険事業特別会計補正予算（第2号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
+      "number_label": "報告第17号",
+      "kind": "報告",
+      "title": "専決処分の報告について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html",
       "source_is_pdf": false,
       "sort_order": 22
-    },
-    {
-      "id": "komaki-r8-dec-23",
-      "session_id": "r8-dec",
-      "number_label": "議案第148号",
-      "kind": "議案",
-      "title": "令和8年度小牧市後期高齢者医療特別会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 23
-    },
-    {
-      "id": "komaki-r8-dec-24",
-      "session_id": "r8-dec",
-      "number_label": "議案第149号",
-      "kind": "議案",
-      "title": "令和8年度小牧市病院事業会計補正予算（第2号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 24
-    },
-    {
-      "id": "komaki-r8-dec-25",
-      "session_id": "r8-dec",
-      "number_label": "議案第150号",
-      "kind": "議案",
-      "title": "令和8年度小牧市水道事業会計補正予算（第1号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 25
-    },
-    {
-      "id": "komaki-r8-dec-26",
-      "session_id": "r8-dec",
-      "number_label": "議案第151号",
-      "kind": "議案",
-      "title": "令和8年度小牧市下水道事業会計補正予算（第2号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 26
-    },
-    {
-      "id": "komaki-r8-dec-27",
-      "session_id": "r8-dec",
-      "number_label": "議案第152号",
-      "kind": "議案",
-      "title": "小牧市公平委員会委員の選任について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 27
-    },
-    {
-      "id": "komaki-r8-dec-28",
-      "session_id": "r8-dec",
-      "number_label": "議案第153号",
-      "kind": "議案",
-      "title": "小牧市固定資産評価審査委員会委員の選任について",
-      "result": "同意（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 28
-    },
-    {
-      "id": "komaki-r8-dec-29",
-      "session_id": "r8-dec",
-      "number_label": "議案第154号",
-      "kind": "議案",
-      "title": "令和8年度小牧市一般会計補正予算（第6号）",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 29
-    },
-    {
-      "id": "komaki-r8-dec-30",
-      "session_id": "r8-dec",
-      "number_label": "議案第155号",
-      "kind": "議案",
-      "title": "小牧市議会議員政治倫理条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 30
-    },
-    {
-      "id": "komaki-r8-dec-31",
-      "session_id": "r8-dec",
-      "number_label": "議案第156号",
-      "kind": "議案",
-      "title": "小牧市議会個人情報保護条例の一部を改正する条例の制定について",
-      "result": "可決（全員一致）",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html",
-      "source_is_pdf": false,
-      "sort_order": 31
-    },
-    {
-      "id": "komaki-r8-dec-extra-01",
-      "session_id": "r8-dec-extra",
-      "number_label": "議案第157号",
-      "kind": "議案",
-      "title": "小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53320.html",
-      "source_is_pdf": false,
-      "sort_order": 1
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "komaki-r8-jun-01",
+      "bill_id": "inazawa-r8-apr-extra-01",
       "level": "normal",
-      "summary": "「小牧市行政手続条例の一部を改正する条例の制定について」（議案第54号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市行政手続条例の一部を改正する条例の制定について」（議案第54号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市税条例の一部を改正する条例について」（議案第51号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市税条例の一部を改正する条例について」（議案第51号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005600.html"
     },
     {
-      "bill_id": "komaki-r8-jun-02",
+      "bill_id": "inazawa-r8-apr-extra-02",
       "level": "normal",
-      "summary": "「小牧市市税条例の一部を改正する条例の制定について」（議案第55号）は、可決（賛成多数）（賛成21・反対3（議長不参加））となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市市税条例の一部を改正する条例の制定について」（議案第55号）は、可決（賛成多数）（賛成21・反対3（議長不参加））となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市都市計画税条例の一部を改正する条例について」（議案第52号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市都市計画税条例の一部を改正する条例について」（議案第52号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005600.html"
     },
     {
-      "bill_id": "komaki-r8-jun-03",
+      "bill_id": "inazawa-r8-jun-01",
       "level": "normal",
-      "summary": "「小牧市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例の制定について」（議案第56号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例の制定について」（議案第56号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市国民健康保険税条例の一部を改正する条例について」（議案第53号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市国民健康保険税条例の一部を改正する条例について」（議案第53号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-04",
+      "bill_id": "inazawa-r8-jun-02",
       "level": "normal",
-      "summary": "「小牧市沿道区域の指定の基準を定める条例の制定について」（議案第57号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市沿道区域の指定の基準を定める条例の制定について」（議案第57号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第54号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について」（議案第54号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-05",
+      "bill_id": "inazawa-r8-jun-03",
       "level": "normal",
-      "summary": "「水槽車の取得について」（議案第58号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「水槽車の取得について」（議案第58号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第55号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について」（議案第55号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-06",
+      "bill_id": "inazawa-r8-jun-04",
       "level": "normal",
-      "summary": "「高規格救急自動車の取得について」（議案第59号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「高規格救急自動車の取得について」（議案第59号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市病院事業の設置等に関する条例の一部を改正する条例について」（議案第56号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市病院事業の設置等に関する条例の一部を改正する条例について」（議案第56号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-07",
+      "bill_id": "inazawa-r8-jun-05",
       "level": "normal",
-      "summary": "「蒸気回転釜の取得について」（議案第60号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「蒸気回転釜の取得について」（議案第60号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市水道事業の設置等に関する条例の一部を改正する条例について」（議案第57号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市水道事業の設置等に関する条例の一部を改正する条例について」（議案第57号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-08",
+      "bill_id": "inazawa-r8-jun-06",
       "level": "normal",
-      "summary": "「専決処分の承認について（議会だよりでは市税条例の一部を改正する条例の制定）」（議案第61号）は、承認（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「専決処分の承認について（議会だよりでは市税条例の一部を改正する条例の制定）」（議案第61号）は、承認（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「稲沢市公共下水道事業の設置等に関する条例及び稲沢市集落排水事業の設置等に関する条例の一部を改正する条例について」（議案第58号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市公共下水道事業の設置等に関する条例及び稲沢市集落排水事業の設置等に関する条例の一部を改正する条例について」（議案第58号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-09",
+      "bill_id": "inazawa-r8-jun-07",
       "level": "normal",
-      "summary": "「専決処分の承認について（議会だよりでは国民健康保険税条例等の一部を改正する条例の制定）」（議案第62号）は、承認（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「専決処分の承認について（議会だよりでは国民健康保険税条例等の一部を改正する条例の制定）」（議案第62号）は、承認（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「損害賠償の額を定めることについて」（議案第59号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「損害賠償の額を定めることについて」（議案第59号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-10",
+      "bill_id": "inazawa-r8-jun-08",
       "level": "normal",
-      "summary": "「令和8年度小牧市一般会計補正予算（第1号）」（議案第63号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市一般会計補正予算（第1号）」（議案第63号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「電話交換機の物品供給契約の締結について」（議案第60号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「電話交換機の物品供給契約の締結について」（議案第60号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-11",
+      "bill_id": "inazawa-r8-jun-09",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第64号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第64号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「高御堂中央保育園改修工事の請負契約の締結について」（議案第61号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「高御堂中央保育園改修工事の請負契約の締結について」（議案第61号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-12",
+      "bill_id": "inazawa-r8-jun-10",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第65号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第65号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「赤池調整池整備工事の請負契約の変更について」（議案第62号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「赤池調整池整備工事の請負契約の変更について」（議案第62号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-13",
+      "bill_id": "inazawa-r8-jun-11",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第66号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第66号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「災害用トイレカーの物品供給契約の締結について」（議案第63号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「災害用トイレカーの物品供給契約の締結について」（議案第63号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-14",
+      "bill_id": "inazawa-r8-jun-12",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第67号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第67号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「大里東小学校児童用机・椅子ほかの物品供給契約の締結について」（議案第64号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「大里東小学校児童用机・椅子ほかの物品供給契約の締結について」（議案第64号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-15",
+      "bill_id": "inazawa-r8-jun-13",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第68号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第68号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和8年度稲沢市一般会計補正予算（第1号）」（議案第65号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市一般会計補正予算（第1号）」（議案第65号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-16",
+      "bill_id": "inazawa-r8-jun-14",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第69号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第69号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和8年度稲沢市介護保険特別会計補正予算（第1号）」（議案第66号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市介護保険特別会計補正予算（第1号）」（議案第66号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-17",
+      "bill_id": "inazawa-r8-jun-15",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第70号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第70号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和8年度稲沢市後期高齢者医療特別会計補正予算（第1号）」（議案第67号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市後期高齢者医療特別会計補正予算（第1号）」（議案第67号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-18",
+      "bill_id": "inazawa-r8-jun-16",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第71号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第71号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和8年度稲沢市一般会計補正予算（第2号）」（議案第68号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市一般会計補正予算（第2号）」（議案第68号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-jun-19",
+      "bill_id": "inazawa-r8-jun-17",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第72号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第72号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「専決処分の報告について」（報告第2号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「専決処分の報告について」（報告第2号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jun-20",
+      "bill_id": "inazawa-r8-jun-18",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第73号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第73号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和7年度稲沢市一般会計継続費繰越計算書の報告について」（報告第3号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市一般会計継続費繰越計算書の報告について」（報告第3号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jun-21",
+      "bill_id": "inazawa-r8-jun-19",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第74号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第74号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和7年度稲沢市一般会計繰越明許費繰越計算書の報告について」（報告第4号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市一般会計繰越明許費繰越計算書の報告について」（報告第4号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jun-22",
+      "bill_id": "inazawa-r8-jun-20",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第75号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第75号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和7年度稲沢市一般会計事故繰越繰越計算書の報告について」（報告第5号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市一般会計事故繰越繰越計算書の報告について」（報告第5号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jun-23",
+      "bill_id": "inazawa-r8-jun-21",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第76号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第76号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和7年度稲沢市水道事業会計継続費繰越計算書の報告について」（報告第6号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市水道事業会計継続費繰越計算書の報告について」（報告第6号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jun-24",
+      "bill_id": "inazawa-r8-jun-22",
       "level": "normal",
-      "summary": "「小牧市農業委員会委員の任命について」（議案第77号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業委員会委員の任命について」（議案第77号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和7年度稲沢市水道事業会計予算繰越計算書の報告について」（報告第7号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市水道事業会計予算繰越計算書の報告について」（報告第7号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jun-25",
+      "bill_id": "inazawa-r8-jun-23",
       "level": "normal",
-      "summary": "「小牧市立第二保育園改築工事のうち建築工事請負契約の締結について」（議案第78号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市立第二保育園改築工事のうち建築工事請負契約の締結について」（議案第78号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和7年度稲沢市公共下水道事業会計予算繰越計算書の報告について」（報告第8号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市公共下水道事業会計予算繰越計算書の報告について」（報告第8号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jun-26",
+      "bill_id": "inazawa-r8-jun-24",
       "level": "normal",
-      "summary": "「備蓄用非常食の取得について」（議案第79号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「備蓄用非常食の取得について」（議案第79号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/51786.html"
+      "summary": "「令和7年度稲沢市土地開発公社決算の報告について」（報告第9号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市土地開発公社決算の報告について」（報告第9号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-jul-extra-01",
+      "bill_id": "inazawa-r8-jun-25",
       "level": "normal",
-      "summary": "「令和8年度小牧市一般会計補正予算（第2号）」（議案第80号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市一般会計補正予算（第2号）」（議案第80号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52232.html"
+      "summary": "「令和8年度稲沢市土地開発公社資金計画及び予算の報告について」（報告第10号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市土地開発公社資金計画及び予算の報告について」（報告第10号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-aug-extra-01",
+      "bill_id": "inazawa-r8-jun-26",
       "level": "normal",
-      "summary": "「小牧市立米野小学校改築工事のうち建築工事請負契約の締結について」（議案第81号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市立米野小学校改築工事のうち建築工事請負契約の締結について」（議案第81号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52326.html"
+      "summary": "「令和7年度一般財団法人稲沢市文化振興財団事業報告及び収支決算の報告について」（報告第11号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度一般財団法人稲沢市文化振興財団事業報告及び収支決算の報告について」（報告第11号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-aug-extra-02",
+      "bill_id": "inazawa-r8-jun-27",
       "level": "normal",
-      "summary": "「小牧市立米野小学校改築工事のうち機械設備工事請負契約の締結について」（議案第82号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市立米野小学校改築工事のうち機械設備工事請負契約の締結について」（議案第82号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52326.html"
+      "summary": "「令和8年度一般財団法人稲沢市文化振興財団事業計画及び収支予算の報告について」（報告第12号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度一般財団法人稲沢市文化振興財団事業計画及び収支予算の報告について」（報告第12号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf"
     },
     {
-      "bill_id": "komaki-r8-aug-extra-03",
+      "bill_id": "inazawa-r8-jun-28",
       "level": "normal",
-      "summary": "「令和8年度小牧市一般会計補正予算（第3号）」（議案第83号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市一般会計補正予算（第3号）」（議案第83号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52326.html"
+      "summary": "「「消費税率一律5％減税を求める意見書」を国に送付するよう求める請願」（請願第1号）は、不採択（賛成2・反対21）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「「消費税率一律5％減税を求める意見書」を国に送付するよう求める請願」（請願第1号）は、不採択（賛成2・反対21）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000005876.html"
     },
     {
-      "bill_id": "komaki-r8-sep-01",
+      "bill_id": "inazawa-r8-sep-01",
       "level": "normal",
-      "summary": "「令和7年度小牧市一般会計歳入歳出決算」（議案第84号）は、認定（賛成多数）（賛成21・反対3（議長不参加））となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市一般会計歳入歳出決算」（議案第84号）は、認定（賛成多数）（賛成21・反対3（議長不参加））となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和8年度稲沢市一般会計補正予算（第3号）」（議案第69号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市一般会計補正予算（第3号）」（議案第69号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-02",
+      "bill_id": "inazawa-r8-sep-02",
       "level": "normal",
-      "summary": "「令和7年度小牧市土地取得特別会計歳入歳出決算」（議案第85号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市土地取得特別会計歳入歳出決算」（議案第85号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市職員退職手当支給条例の一部を改正する条例について」（議案第70号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市職員退職手当支給条例の一部を改正する条例について」（議案第70号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-03",
+      "bill_id": "inazawa-r8-sep-03",
       "level": "normal",
-      "summary": "「令和7年度小牧市国民健康保険事業特別会計歳入歳出決算」（議案第86号）は、認定（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市国民健康保険事業特別会計歳入歳出決算」（議案第86号）は、認定（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第71号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第71号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-04",
+      "bill_id": "inazawa-r8-sep-04",
       "level": "normal",
-      "summary": "「令和7年度尾張都市計画事業小牧文津土地区画整理事業特別会計歳入歳出決算」（議案第87号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度尾張都市計画事業小牧文津土地区画整理事業特別会計歳入歳出決算」（議案第87号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市子どものための教育・保育給付等に係る利用者負担等に関する条例の一部を改正する条例について」（議案第72号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市子どものための教育・保育給付等に係る利用者負担等に関する条例の一部を改正する条例について」（議案第72号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-05",
+      "bill_id": "inazawa-r8-sep-05",
       "level": "normal",
-      "summary": "「令和7年度尾張都市計画事業小牧岩崎山前土地区画整理事業特別会計歳入歳出決算」（議案第88号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度尾張都市計画事業小牧岩崎山前土地区画整理事業特別会計歳入歳出決算」（議案第88号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例について」（議案第73号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例について」（議案第73号）は、可決（賛成21・反対2）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-06",
+      "bill_id": "inazawa-r8-sep-06",
       "level": "normal",
-      "summary": "「令和7年度尾張都市計画事業小牧南土地区画整理事業特別会計歳入歳出決算」（議案第89号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度尾張都市計画事業小牧南土地区画整理事業特別会計歳入歳出決算」（議案第89号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部を改正する条例について」（議案第74号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市が設置する一般廃棄物処理施設に係る生活環境影響調査結果の縦覧等の手続に関する条例の一部を改正する条例について」（議案第74号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-07",
+      "bill_id": "inazawa-r8-sep-07",
       "level": "normal",
-      "summary": "「令和7年度尾張都市計画事業小牧本庄土地区画整理事業特別会計歳入歳出決算」（議案第90号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度尾張都市計画事業小牧本庄土地区画整理事業特別会計歳入歳出決算」（議案第90号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市消防団員等公務災害補償条例の一部を改正する条例について」（議案第75号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市消防団員等公務災害補償条例の一部を改正する条例について」（議案第75号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-08",
+      "bill_id": "inazawa-r8-sep-08",
       "level": "normal",
-      "summary": "「令和7年度小牧市介護保険事業特別会計歳入歳出決算」（議案第91号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市介護保険事業特別会計歳入歳出決算」（議案第91号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「大里東小学校改築工事の請負契約の変更について」（議案第76号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「大里東小学校改築工事の請負契約の変更について」（議案第76号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-09",
+      "bill_id": "inazawa-r8-sep-09",
       "level": "normal",
-      "summary": "「令和7年度小牧市後期高齢者医療特別会計歳入歳出決算」（議案第92号）は、認定（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市後期高齢者医療特別会計歳入歳出決算」（議案第92号）は、認定（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市道路線の廃止について」（議案第77号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市道路線の廃止について」（議案第77号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-10",
+      "bill_id": "inazawa-r8-sep-10",
       "level": "normal",
-      "summary": "「令和7年度小牧市病院事業決算」（議案第93号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市病院事業決算」（議案第93号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市道路線の認定について」（議案第78号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「稲沢市道路線の認定について」（議案第78号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-11",
+      "bill_id": "inazawa-r8-sep-11",
       "level": "normal",
-      "summary": "「令和7年度小牧市水道事業決算」（議案第94号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市水道事業決算」（議案第94号）は、認定（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市水道事業会計利益の処分について」（議案第79号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市水道事業会計利益の処分について」（議案第79号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-12",
+      "bill_id": "inazawa-r8-sep-12",
       "level": "normal",
-      "summary": "「令和7年度小牧市下水道事業決算」（議案第95号）は、認定（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和7年度小牧市下水道事業決算」（議案第95号）は、認定（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市公共下水道事業会計利益の処分について」（議案第80号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市公共下水道事業会計利益の処分について」（議案第80号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-13",
+      "bill_id": "inazawa-r8-sep-13",
       "level": "normal",
-      "summary": "「小牧市職員等のハラスメントの防止等に関する条例の制定について」（議案第96号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市職員等のハラスメントの防止等に関する条例の制定について」（議案第96号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和8年度稲沢市一般会計補正予算（第4号）」（議案第81号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市一般会計補正予算（第4号）」（議案第81号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-14",
+      "bill_id": "inazawa-r8-sep-14",
       "level": "normal",
-      "summary": "「小牧市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案第97号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案第97号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和8年度稲沢市国民健康保険特別会計補正予算（第1号）」（議案第82号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市国民健康保険特別会計補正予算（第1号）」（議案第82号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-15",
+      "bill_id": "inazawa-r8-sep-15",
       "level": "normal",
-      "summary": "「小牧市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例の制定について」（議案第98号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市廃棄物の減量化、資源化及び適正処理に関する条例の一部を改正する条例の制定について」（議案第98号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和8年度稲沢市介護保険特別会計補正予算（第2号）」（議案第83号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市介護保険特別会計補正予算（第2号）」（議案第83号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-16",
+      "bill_id": "inazawa-r8-sep-16",
       "level": "normal",
-      "summary": "「小牧市印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案第99号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案第99号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和8年度稲沢市後期高齢者医療特別会計補正予算（第2号）」（議案第84号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市後期高齢者医療特別会計補正予算（第2号）」（議案第84号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-17",
+      "bill_id": "inazawa-r8-sep-17",
       "level": "normal",
-      "summary": "「小牧市立保育園の設置及び管理に関する条例の一部を改正する条例の制定について」（議案第100号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市立保育園の設置及び管理に関する条例の一部を改正する条例の制定について」（議案第100号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和8年度稲沢市病院事業会計補正予算（第1号）」（議案第85号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和8年度稲沢市病院事業会計補正予算（第1号）」（議案第85号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-18",
+      "bill_id": "inazawa-r8-sep-18",
       "level": "normal",
-      "summary": "「小牧市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第101号）は、可決（賛成多数）（賛成21・反対2・退席1（議長不参加））となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第101号）は、可決（賛成多数）（賛成21・反対2・退席1（議長不参加））となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市一般会計歳入歳出決算認定について」（認定第1号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市一般会計歳入歳出決算認定について」（認定第1号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-19",
+      "bill_id": "inazawa-r8-sep-19",
       "level": "normal",
-      "summary": "「小牧市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第102号）は、可決（賛成多数）（賛成21・反対2・退席1）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第102号）は、可決（賛成多数）（賛成21・反対2・退席1）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-20",
+      "bill_id": "inazawa-r8-sep-20",
       "level": "normal",
-      "summary": "「小牧市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第103号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第103号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市介護保険特別会計歳入歳出決算認定について」（認定第3号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市介護保険特別会計歳入歳出決算認定について」（認定第3号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-21",
+      "bill_id": "inazawa-r8-sep-21",
       "level": "normal",
-      "summary": "「小牧市立こども園の設置及び管理に関する条例の制定について」（議案第104号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市立こども園の設置及び管理に関する条例の制定について」（議案第104号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-22",
+      "bill_id": "inazawa-r8-sep-22",
       "level": "normal",
-      "summary": "「小牧市市立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例及び小牧市特定教育・保育施設等における重大事故検証委員会条例の一部を改正する条例の制定について」（議案第105号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市市立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例及び小牧市特定教育・保育施設等における重大事故検証委員会条例の一部を改正する条例の制定について」（議案第105号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度尾張都市計画事業稲沢西土地区画整理事業特別会計歳入歳出決算認定について」（認定第5号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度尾張都市計画事業稲沢西土地区画整理事業特別会計歳入歳出決算認定について」（認定第5号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-23",
+      "bill_id": "inazawa-r8-sep-23",
       "level": "normal",
-      "summary": "「小牧市病院事業の設置等に関する条例及び小牧市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例の制定について」（議案第106号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市病院事業の設置等に関する条例及び小牧市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例の制定について」（議案第106号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市病院事業会計決算認定について」（認定第6号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市病院事業会計決算認定について」（認定第6号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-24",
+      "bill_id": "inazawa-r8-sep-24",
       "level": "normal",
-      "summary": "「小牧市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について」（議案第107号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について」（議案第107号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市水道事業会計決算認定について」（認定第7号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市水道事業会計決算認定について」（認定第7号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-25",
+      "bill_id": "inazawa-r8-sep-25",
       "level": "normal",
-      "summary": "「小牧市景観条例の一部を改正する条例の制定について」（議案第108号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市景観条例の一部を改正する条例の制定について」（議案第108号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市公共下水道事業会計決算認定について」（認定第8号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市公共下水道事業会計決算認定について」（認定第8号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-26",
+      "bill_id": "inazawa-r8-sep-26",
       "level": "normal",
-      "summary": "「小牧市下水道事業受益者負担に関する条例の一部を改正する条例の制定について」（議案第109号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市下水道事業受益者負担に関する条例の一部を改正する条例の制定について」（議案第109号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度稲沢市集落排水事業会計決算認定について」（認定第9号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度稲沢市集落排水事業会計決算認定について」（認定第9号）は、継続審査（最終結果は公式サイトで未公表）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-27",
+      "bill_id": "inazawa-r8-sep-27",
       "level": "normal",
-      "summary": "「小牧市公共下水道区域外流入受益者分担金に関する条例の制定について」（議案第110号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市公共下水道区域外流入受益者分担金に関する条例の制定について」（議案第110号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度決算に基づく健全化判断比率の報告について」（報告第13号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度決算に基づく健全化判断比率の報告について」（報告第13号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-28",
+      "bill_id": "inazawa-r8-sep-28",
       "level": "normal",
-      "summary": "「小牧市市立学校設置条例の一部を改正する条例の制定について」（議案第111号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市市立学校設置条例の一部を改正する条例の制定について」（議案第111号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「令和7年度決算に基づく資金不足比率の報告について」（報告第14号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「令和7年度決算に基づく資金不足比率の報告について」（報告第14号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-29",
+      "bill_id": "inazawa-r8-sep-29",
       "level": "normal",
-      "summary": "「雨水貯留施設整備工事請負契約の締結について」（議案第112号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「雨水貯留施設整備工事請負契約の締結について」（議案第112号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「債権放棄の報告について」（報告第15号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「債権放棄の報告について」（報告第15号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-30",
+      "bill_id": "inazawa-r8-sep-30",
       "level": "normal",
-      "summary": "「小牧岩崎山前調整池整備工事請負契約の締結について」（議案第113号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧岩崎山前調整池整備工事請負契約の締結について」（議案第113号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「専決処分の報告について」（報告第16号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「専決処分の報告について」（報告第16号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-31",
+      "bill_id": "inazawa-r8-sep-31",
       "level": "normal",
-      "summary": "「小牧市農業公園の指定管理者の指定について」（議案第114号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市農業公園の指定管理者の指定について」（議案第114号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「人権擁護委員の推薦について」（同意案第2号）は、同意（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（同意案第2号）は、同意（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-32",
+      "bill_id": "inazawa-r8-sep-32",
       "level": "normal",
-      "summary": "「令和8年度小牧市一般会計補正予算（第4号）」（議案第115号）は、可決（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市一般会計補正予算（第4号）」（議案第115号）は、可決（賛成多数）（賛成21・反対3）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「教育委員会委員の任命について」（同意案第3号）は、同意（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「教育委員会委員の任命について」（同意案第3号）は、同意（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-33",
+      "bill_id": "inazawa-r8-sep-33",
       "level": "normal",
-      "summary": "「令和8年度尾張都市計画事業小牧文津土地区画整理事業特別会計補正予算（第1号）」（議案第116号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度尾張都市計画事業小牧文津土地区画整理事業特別会計補正予算（第1号）」（議案第116号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「監査委員の選任について」（同意案第4号）は、同意（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「監査委員の選任について」（同意案第4号）は、同意（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-34",
+      "bill_id": "inazawa-r8-sep-34",
       "level": "normal",
-      "summary": "「令和8年度小牧市介護保険事業特別会計補正予算（第1号）」（議案第117号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市介護保険事業特別会計補正予算（第1号）」（議案第117号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願」（請願第2号）は、採択（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願」（請願第2号）は、採択（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-35",
+      "bill_id": "inazawa-r8-sep-35",
       "level": "normal",
-      "summary": "「令和8年度小牧市下水道事業会計補正予算（第1号）」（議案第118号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市下水道事業会計補正予算（第1号）」（議案第118号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（意見書案第1号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（意見書案第1号）は、可決（全会一致）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006068.html"
     },
     {
-      "bill_id": "komaki-r8-sep-36",
+      "bill_id": "inazawa-r8-dec-01",
       "level": "normal",
-      "summary": "「小牧市教育委員会委員の任命について」（議案第119号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市教育委員会委員の任命について」（議案第119号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例について」（議案第86号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例について」（議案第86号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-37",
+      "bill_id": "inazawa-r8-dec-02",
       "level": "normal",
-      "summary": "「小牧市公平委員会委員の選任について」（議案第120号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市公平委員会委員の選任について」（議案第120号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市職員の給与に関する条例および稲沢市フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について」（議案第87号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市職員の給与に関する条例および稲沢市フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について」（議案第87号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-38",
+      "bill_id": "inazawa-r8-dec-03",
       "level": "normal",
-      "summary": "「小牧市立米野小学校改築工事のうち電気設備工事請負契約の締結について」（議案第121号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市立米野小学校改築工事のうち電気設備工事請負契約の締結について」（議案第121号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市特別職の職員の給与および旅費に関する条例の一部を改正する条例について」（議案第88号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市特別職の職員の給与および旅費に関する条例の一部を改正する条例について」（議案第88号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-39",
+      "bill_id": "inazawa-r8-dec-04",
       "level": "normal",
-      "summary": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議案第122号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議案第122号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市職員の公益的法人等への派遣に関する条例の一部を改正する条例について」（議案第89号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市職員の公益的法人等への派遣に関する条例の一部を改正する条例について」（議案第89号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-40",
+      "bill_id": "inazawa-r8-dec-05",
       "level": "normal",
-      "summary": "「広報広聴委員会の委員の定数の変更について」（議案第123号）は、可決（出席者全員一致、欠席1名）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「広報広聴委員会の委員の定数の変更について」（議案第123号）は、可決（出席者全員一致、欠席1名）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第90号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第90号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-41",
+      "bill_id": "inazawa-r8-dec-06",
       "level": "normal",
-      "summary": "「令和8年度小牧市病院事業会計補正予算（第1号）」（議案第124号）は、可決（出席者全員一致、欠席1名）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市病院事業会計補正予算（第1号）」（議案第124号）は、可決（出席者全員一致、欠席1名）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「尾張都市計画事業稲沢西土地区画整理事業施行規程の一部を改正する条例について」（議案第91号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「尾張都市計画事業稲沢西土地区画整理事業施行規程の一部を改正する条例について」（議案第91号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-42",
+      "bill_id": "inazawa-r8-dec-07",
       "level": "normal",
-      "summary": "「小牧市監査委員の選任について」（議案第125号）は、同意（出席者全員一致、欠席1名）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市監査委員の選任について」（議案第125号）は、同意（出席者全員一致、欠席1名）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/52499.html"
+      "summary": "「稲沢市病院事業の設置等に関する条例の一部を改正する条例について」（議案第92号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市病院事業の設置等に関する条例の一部を改正する条例について」（議案第92号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-43",
+      "bill_id": "inazawa-r8-dec-08",
       "level": "normal",
-      "summary": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」（請願）は、採択（意見書を提出＝議案第122号）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「「新たな「定数改善計画」」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める請願書」（請願）は、採択（意見書を提出＝議案第122号）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/6/1/52707.html"
+      "summary": "「稲沢市水道事業給水条例の一部を改正する条例について」（議案第93号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市水道事業給水条例の一部を改正する条例について」（議案第93号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-sep-44",
+      "bill_id": "inazawa-r8-dec-09",
       "level": "normal",
-      "summary": "「小牧市東部地区の学校再編計画に関する拙速な実施の延期を求める請願書」（請願）は、不採択（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市東部地区の学校再編計画に関する拙速な実施の延期を求める請願書」（請願）は、不採択（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/6/1/52707.html"
+      "summary": "「尾張都市計画稲沢下水道事業受益者負担に関する条例の一部を改正する条例について」（議案第94号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「尾張都市計画稲沢下水道事業受益者負担に関する条例の一部を改正する条例について」（議案第94号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-01",
+      "bill_id": "inazawa-r8-dec-10",
       "level": "normal",
-      "summary": "「小牧市職員の給与に関する条例等の一部を改正する条例の制定について」（議案第126号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市職員の給与に関する条例等の一部を改正する条例の制定について」（議案第126号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「稲沢市農業集落排水施設の設置および管理に関する条例等の一部を改正する条例について」（議案第95号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市農業集落排水施設の設置および管理に関する条例等の一部を改正する条例について」（議案第95号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-02",
+      "bill_id": "inazawa-r8-dec-11",
       "level": "normal",
-      "summary": "「小牧市特別職の給与に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」（議案第127号）は、可決（賛成多数）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市特別職の給与に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」（議案第127号）は、可決（賛成多数）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「稲沢市火災予防条例の一部を改正する条例について」（議案第96号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市火災予防条例の一部を改正する条例について」（議案第96号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-03",
+      "bill_id": "inazawa-r8-dec-12",
       "level": "normal",
-      "summary": "「小牧市職員の特殊勤務手当に関する条例及び小牧市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について」（議案第128号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市職員の特殊勤務手当に関する条例及び小牧市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について」（議案第128号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「稲沢市道路線の廃止について」（議案第97号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市道路線の廃止について」（議案第97号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-04",
+      "bill_id": "inazawa-r8-dec-13",
       "level": "normal",
-      "summary": "「小牧市立図書館の設置及び管理に関する条例等の一部を改正する条例の制定について」（議案第129号）は、可決（賛成多数）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市立図書館の設置及び管理に関する条例等の一部を改正する条例の制定について」（議案第129号）は、可決（賛成多数）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「稲沢市道路線の認定について」（議案第98号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「稲沢市道路線の認定について」（議案第98号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-05",
+      "bill_id": "inazawa-r8-dec-14",
       "level": "normal",
-      "summary": "「小牧市火災予防条例の一部を改正する条例の制定について」（議案第130号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市火災予防条例の一部を改正する条例の制定について」（議案第130号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度稲沢市一般会計補正予算（第5号）」（議案第99号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度稲沢市一般会計補正予算（第5号）」（議案第99号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-06",
+      "bill_id": "inazawa-r8-dec-15",
       "level": "normal",
-      "summary": "「小牧市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第131号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」（議案第131号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度稲沢市国民健康保険特別会計補正予算（第2号）」（議案第100号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度稲沢市国民健康保険特別会計補正予算（第2号）」（議案第100号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-07",
+      "bill_id": "inazawa-r8-dec-16",
       "level": "normal",
-      "summary": "「小牧市地域こども子育て条例の一部を改正する条例の制定について」（議案第132号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市地域こども子育て条例の一部を改正する条例の制定について」（議案第132号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度稲沢市介護保険特別会計補正予算（第3号）」（議案第101号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度稲沢市介護保険特別会計補正予算（第3号）」（議案第101号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-08",
+      "bill_id": "inazawa-r8-dec-17",
       "level": "normal",
-      "summary": "「小牧市子育て世代包括支援センターの設置及び管理に関する条例の一部を改正する条例の制定について」（議案第133号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市子育て世代包括支援センターの設置及び管理に関する条例の一部を改正する条例の制定について」（議案第133号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度稲沢市後期高齢者医療特別会計補正予算（第3号）」（議案第102号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度稲沢市後期高齢者医療特別会計補正予算（第3号）」（議案第102号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-09",
+      "bill_id": "inazawa-r8-dec-18",
       "level": "normal",
-      "summary": "「尾張都市計画事業小牧文津土地区画整理事業施行条例等の一部を改正する条例の制定について」（議案第134号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「尾張都市計画事業小牧文津土地区画整理事業施行条例等の一部を改正する条例の制定について」（議案第134号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度尾張都市計画事業稲沢西土地区画整理事業特別会計補正予算（第1号）」（議案第103号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度尾張都市計画事業稲沢西土地区画整理事業特別会計補正予算（第1号）」（議案第103号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-10",
+      "bill_id": "inazawa-r8-dec-19",
       "level": "normal",
-      "summary": "「小牧市下水道条例の一部を改正する条例の制定について」（議案第135号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市下水道条例の一部を改正する条例の制定について」（議案第135号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度稲沢市病院事業会計補正予算（第2号）」（議案第104号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度稲沢市病院事業会計補正予算（第2号）」（議案第104号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-11",
+      "bill_id": "inazawa-r8-dec-20",
       "level": "normal",
-      "summary": "「温水プール解体工事請負契約の締結について」（議案第136号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「温水プール解体工事請負契約の締結について」（議案第136号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度稲沢市公共下水道事業会計補正予算（第1号）」（議案第105号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度稲沢市公共下水道事業会計補正予算（第1号）」（議案第105号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-12",
+      "bill_id": "inazawa-r8-dec-21",
       "level": "normal",
-      "summary": "「小牧文津調整池整備工事請負変更契約の締結について」（議案第137号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧文津調整池整備工事請負変更契約の締結について」（議案第137号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
+      "summary": "「令和8年度稲沢市集落排水事業会計補正予算（第1号）」（議案第106号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "body": "「令和8年度稲沢市集落排水事業会計補正予算（第1号）」（議案第106号）の審議結果は、2026年12月23日時点で公式サイトで未公表です。公式資料（稲沢市議会公式サイトの提出案件）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     },
     {
-      "bill_id": "komaki-r8-dec-13",
+      "bill_id": "inazawa-r8-dec-22",
       "level": "normal",
-      "summary": "「小牧市南部コミュニティセンターの指定管理者の指定について」（議案第138号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市南部コミュニティセンターの指定管理者の指定について」（議案第138号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-14",
-      "level": "normal",
-      "summary": "「小牧市小牧南児童館の指定管理者の指定について」（議案第139号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市小牧南児童館の指定管理者の指定について」（議案第139号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-15",
-      "level": "normal",
-      "summary": "「小牧市大城児童館の指定管理者の指定について」（議案第140号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市大城児童館の指定管理者の指定について」（議案第140号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-16",
-      "level": "normal",
-      "summary": "「令和8年度小牧市一般会計補正予算（第5号）」（議案第141号）は、可決（賛成多数）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市一般会計補正予算（第5号）」（議案第141号）は、可決（賛成多数）（賛成・反対数は公式サイトで未公表）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-17",
-      "level": "normal",
-      "summary": "「令和8年度小牧市国民健康保険事業特別会計補正予算（第1号）」（議案第142号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市国民健康保険事業特別会計補正予算（第1号）」（議案第142号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-18",
-      "level": "normal",
-      "summary": "「令和8年度尾張都市計画事業小牧文津土地区画整理事業特別会計補正予算（第2号）」（議案第143号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度尾張都市計画事業小牧文津土地区画整理事業特別会計補正予算（第2号）」（議案第143号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-19",
-      "level": "normal",
-      "summary": "「令和8年度尾張都市計画事業小牧岩崎山前土地区画整理事業特別会計補正予算（第1号）」（議案第144号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度尾張都市計画事業小牧岩崎山前土地区画整理事業特別会計補正予算（第1号）」（議案第144号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-20",
-      "level": "normal",
-      "summary": "「令和8年度尾張都市計画事業小牧南土地区画整理事業特別会計補正予算（第1号）」（議案第145号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度尾張都市計画事業小牧南土地区画整理事業特別会計補正予算（第1号）」（議案第145号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-21",
-      "level": "normal",
-      "summary": "「令和8年度尾張都市計画事業小牧本庄土地区画整理事業特別会計補正予算（第1号）」（議案第146号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度尾張都市計画事業小牧本庄土地区画整理事業特別会計補正予算（第1号）」（議案第146号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-22",
-      "level": "normal",
-      "summary": "「令和8年度小牧市介護保険事業特別会計補正予算（第2号）」（議案第147号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市介護保険事業特別会計補正予算（第2号）」（議案第147号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-23",
-      "level": "normal",
-      "summary": "「令和8年度小牧市後期高齢者医療特別会計補正予算（第1号）」（議案第148号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市後期高齢者医療特別会計補正予算（第1号）」（議案第148号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-24",
-      "level": "normal",
-      "summary": "「令和8年度小牧市病院事業会計補正予算（第2号）」（議案第149号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市病院事業会計補正予算（第2号）」（議案第149号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-25",
-      "level": "normal",
-      "summary": "「令和8年度小牧市水道事業会計補正予算（第1号）」（議案第150号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市水道事業会計補正予算（第1号）」（議案第150号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-26",
-      "level": "normal",
-      "summary": "「令和8年度小牧市下水道事業会計補正予算（第2号）」（議案第151号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市下水道事業会計補正予算（第2号）」（議案第151号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-27",
-      "level": "normal",
-      "summary": "「小牧市公平委員会委員の選任について」（議案第152号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市公平委員会委員の選任について」（議案第152号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-28",
-      "level": "normal",
-      "summary": "「小牧市固定資産評価審査委員会委員の選任について」（議案第153号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市固定資産評価審査委員会委員の選任について」（議案第153号）は、同意（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-29",
-      "level": "normal",
-      "summary": "「令和8年度小牧市一般会計補正予算（第6号）」（議案第154号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「令和8年度小牧市一般会計補正予算（第6号）」（議案第154号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-30",
-      "level": "normal",
-      "summary": "「小牧市議会議員政治倫理条例の一部を改正する条例の制定について」（議案第155号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市議会議員政治倫理条例の一部を改正する条例の制定について」（議案第155号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-31",
-      "level": "normal",
-      "summary": "「小牧市議会個人情報保護条例の一部を改正する条例の制定について」（議案第156号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "body": "「小牧市議会個人情報保護条例の一部を改正する条例の制定について」（議案第156号）は、可決（全員一致）となりました。公式資料（小牧市議会公式サイトの提出議案一覧表・審議結果）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html"
-    },
-    {
-      "bill_id": "komaki-r8-dec-extra-01",
-      "level": "normal",
-      "summary": "「小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について」（議案第157号）は2026年12月24日開催予定の臨時会の提出予定議案です。結果は公式サイトで未公表です。公式資料（小牧市議会公式サイトの提出議案一覧表）に基づきます。",
-      "body": "「小牧市立米野小学校改築工事のうち建築工事請負変更契約の締結について」（議案第157号）は2026年12月24日開催予定の臨時会の提出予定議案です。結果は公式サイトで未公表です。公式資料（小牧市議会公式サイトの提出議案一覧表）に基づきます。",
-      "source_url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53320.html"
+      "summary": "「専決処分の報告について」（報告第17号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "body": "「専決処分の報告について」（報告第17号）は、議決なし（報告）となりました。公式資料（稲沢市議会公式サイトの議決結果・提出案件・議会だより）に基づきます。",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000006192.html"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-jun",
-      "member_name": "佐藤悟",
-      "faction": "牧政会",
+      "member_name": "志智央",
+      "faction": "市民クラブ",
       "topics": [
-        "待機児童解消に向けた取組について（保育需要の拡大／保育士の確保）"
+        "重度訪問介護（1）利用者数や事業所数など現状の確認、地域格差、受け入れ困難事例の把握、事業所が増えない原因、今後の新たな対策等",
+        "夏休み期間中の体育館開放事業（1）熱中症の状況、屋内の子どもの遊び場、体育館開放事業等",
+        "国府宮駅周辺再整備基本計画（1）計画の経緯、想定する効果と数値目標、再整備の投資対効果、民間投資誘導の考え方、駅前空間の高度利用の可能性、定期借地的手法、駅前空間の実証実験等"
       ],
-      "answer_summary": "4月1日現在待機児童なしだが5月1日時点で1歳児89人が待機児童。隠れ待機児童は0歳14人・2歳11人・3歳9人・5歳1人。昨年度4施設整備で定員157人増（0〜2歳103人増）。0〜2歳の入園者数は今年度か来年度頃ピークと推計。今後は民間小規模保育を増やさず公立保育園の低年齢児定員を一時的に増やす方向。保育料無償化は継続。市長は在宅育児手当の導入是非の検討にも言及。",
+      "answer_summary": "選択肢が増える点で望ましいが、安全確保の人員・予算が必要で市内9中学校一斉開放は負担が大きい。場所・開放日を限定した実施を先進事例を参考に検討する。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-jun",
-      "member_name": "小川真由美",
-      "faction": "こまき民主市議団",
+      "member_name": "黒田哲生",
+      "faction": "創生会",
       "topics": [
-        "こまき巡回バスの再編・見直しについて",
-        "ナフサ不足の対応について",
-        "市民四季の森の新事業「四季彩フェスタ」について"
+        "地域公共交通の利便性向上について（1）コミュニティバス、接続便等の市内公共交通の利用状況について（2）住民ニーズを踏まえた地域交通のあり方について（3）今後の地域公共交通策について"
       ],
-      "answer_summary": "西部地区3コースの再編内容を説明。村中線は市民病院で運転手休憩のため小牧駅方面で待ち時間が発生。利用状況と著しく異なる場合は次期再編を待たず見直しもあり得ると市長答弁。ナフサ不足は市事業ではテープ類の納品困難程度、市民病院では医療材料の一部値上げ・供給不安はあるが患者サービスへの影響なし。四季彩フェスタはバラ・アジサイまつり終了を受け季節ごとの開催とし、春はおおむね好評。",
+      "answer_summary": "格差への意見は地域公共交通会議で議論し利便性向上を図る。計画は望ましい地域公共交通の姿を示すマスタープランと認識し、戦略的まちづくりの重要施策として調査・研究を進め、関係部局と協議して対応する。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-jun",
-      "member_name": "余語智",
-      "faction": "牧政会",
+      "member_name": "日比野貴子",
+      "faction": "公明党稲沢市議団",
       "topics": [
-        "クマ等の緊急銃猟に備えた事前準備について"
+        "産後家庭を支える体制について（1）現在の産後支援の状況について（2）ファミリーサポートセンター事業の役割について（3）地域の支え手との連携について",
+        "予防医療と地域医療連携について（1）気づきにくい疾患について（2）市民病院における予防医療と早期発見について（3）発見後の受診・治療へ繋ぐ体制について"
       ],
-      "answer_summary": "緊急銃猟は場所・緊急性・方法・安全性の4条件を全て満たす場合の最終的措置。マニュアル整備は必要で、警察・県・猟友会等と協議して策定を進める。市内でクマの目撃はなく主対象はイノシシ。猟友会にクマ捕獲経験者は少なく人材確保は十分でない。ガバメントハンター確保の考えは現段階ではない。",
+      "answer_summary": "核家族化や地域のつながりの希薄化で妊産婦を取り巻く環境・価値観が多様化し、きめ細かな産後支援が求められている。支援を拒む方や不安を表に出さない方には個別の対応方法を検討し適切な支援につなげることが重要。主任児童委員による産前のプレママ訪問、産後の助産師訪問、地域の医療機関からの情報提供などを通じて状況を把握し、利用可能な支援制度へ確実につながるよう地域関係者と関わりながら進めている。今後も継続的な情報発信と相談支援を進め、地域全体で産後家庭を支える体制づくりに努める。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-jun",
-      "member_name": "鈴木裕士",
-      "faction": "牧政会",
+      "member_name": "杉山太希",
+      "faction": "創生会",
       "topics": [
-        "行政サービスの効率化について（開庁時間の変更／オンライン化）",
-        "北西部地区における道路整備について"
+        "結婚活動支援について（1）これまでの結婚活動支援について（2）あいマリについて（3）今後の取り組みについて",
+        "生成AIについて（1）現在の導入状況について（2）生成AIに対する認識と方針について（3）教育現場について（4）住民サービスへの応用と将来展望について"
       ],
-      "answer_summary": "開庁時間短縮（9時〜16時）後、時間外勤務は約12％減少。市民アンケートでは否定的回答約20％、困ったことがある約25％。オンライン申請は190手続き、令和7年度約30.4万件で対象手続きの約60％。コンビニ交付割合は48％（令和8年3月）。村中交差点は国・県に抜本対策を要望中。北尾張中央道入鹿出新田工区は4車線化整備を県が推進中。",
+      "answer_summary": "令和2年度から市ホームページ内の問い合わせに対応するチャットボットを導入し、令和8年5月からは生成AIを活用して回答できる仕組みに変更。令和4年度から音声認識による会議録作成支援を行い、令和7年度よりAIを本格導入し精度が大幅に向上。さらに「稲沢市ＤＸ推進計画」に基づき令和8年4月より行政事務に特化した生成AIツール「コモンズＡＩ」を導入し、行政文書作成支援や文章要約に活用している。生成AIは職員数の減少が見込まれる中、限られた人員で行政サービスを安定的・継続的に提供するための有効な手段の一つと認識し、今後も積極的に活用していく。一方で情報漏えいや生成結果の正確性の確認に十分留意する必要があり、職員研修などを通じて利用ルールの周知徹底に努める。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-jun",
-      "member_name": "木村哲也",
-      "faction": null,
+      "member_name": "鵜野大助",
+      "faction": "創生会",
       "topics": [
-        "商品券の一部電子化について",
-        "普通交付税不交付団体としての財政運営について"
+        "人口減少社会における本市の将来像について（1）人口減少の現状と課題について（2）人口減少社会に対応したまちづくりについて（3）本市の将来人口ビジョンについて"
       ],
-      "answer_summary": "こまきプレミアム商品券は実証実験初年度は紙版併用、発行割合は各5割基本（申込状況で紙版最大7割程度まで対応）。電子版は専用アプリ＋QRコード決済、家族分一括購入は代表者端末に一括チャージで分配不可。贈答用商品券の電子化は実証結果を検証して判断。財政力指数は令和6・7年度とも1.21。交付税措置のみで国費支援のない負担事例（ふるさと納税流出の75％分等）を提示し、国への要望経緯を説明。",
+      "answer_summary": "本市の人口は令和7年国勢調査の人口速報集計結果によると令和7年10月1日時点で129,885人となり、前回調査から4,886人減少。出生数も全国的に過去最少を更新しており、本市でも人口減少は従来の想定よりも早く進む可能性がある。人口減少を緩やかにするため子育て・教育支援や移住定住施策を引き続き推進するとともに、国府宮駅周辺再整備などを進めていく。一方で人口減少は避けることのできない現実として受け止め、人口規模の縮小を前提とした持続可能な行政運営のあり方の見直しなどを含めて検討し、市民満足度や幸福度の向上につながるまちづくりを目指していく。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-jun",
-      "member_name": "星熊伸作",
-      "faction": "公明党小牧市議団",
+      "member_name": "曽我部博隆",
+      "faction": "日本共産党稲沢市議団",
       "topics": [
-        "高齢者等の移動の支援について",
-        "防災対策の推進について（事前防災）"
+        "高すぎる国保税の引き下げを（1）2026年度から子ども・子育て支援納付金が始まるが、子ども・子育て支援制度で何が変わるか（2）子ども・子育て支援納付金をなぜ医療保険料に上乗せ徴収するのか。逆進性が強まるのではないか（3）子ども・子育て支援の財源は大企業と富裕層優遇の行き過ぎた減税を見直し徴収するよう国へ要望するべきだ（4）子ども・子育て支援納付金は当面毎年上がるので、国保税も毎年上がることになるのではないか（5）国保税：一般会計からの繰入はどうなるのか（6）医療費指数反映係数αが下がると国保税を上げざるを得ないのではないか（7）国保税の県下統一はどうなるか（8）国保税が統一されると一般会計からの繰入ができなくなるのではないか（9）国保税の県下統一に反対するとともに国に公費負担の増、また一般会計からの繰入を行い、高い国保税を引き下げるべきだ",
+        "生活保護費削減分は最高裁判決どおり全額返還せよ（1）最高裁判決を受け、生活保護費削減分を返還するというが、どのように返還するのか（2）なぜ最高裁判決どおりではなく、新たな水準を設定し支払うのか（3）訴訟対象者への特別給付の根拠（4）今後の手続きについて",
+        "包括的性教育の推進を（1）包括的性教育とは何か（2）性教育にかかわる「はどめ規定」について（3）性教育にかかる市内の実態（4）「はどめ規定」をなくすよう国に要求し、性を生き方として学ぶ権利の保障を"
       ],
-      "answer_summary": "福祉有償運送はNPO法人ラポール1法人が桃花台・北里地区で実施（会員271人、令和7年度延べ2,598人利用）。買い物ツアーは社協等が実施し多面的効果あり。パーキングパーミットは市公共施設25施設・110区画を届出。平成12年5月以前の新耐震木造住宅の無料耐震診断・改修補助の対象拡大は検討。災害時トイレは便収納袋等を計4.5万セット備蓄。トイレトレーラー導入は慎重に検討中。",
+      "answer_summary": "年収400万円の場合の子ども・子育て支援納付金分の保険税額は10,100円で年収に占める負担割合は0.25％、年収2,000万円の場合は上限額の30,000円となり0.15％。保険料水準が統一化されると一般会計からの法定外繰り入れは認められない見込みである。本市における医療費指数は愛知県の平均よりやや高いため納付金額はやや低くなる傾向にあるが、納付金の算定には医療費指数の他に被保険者数や所得総額等も関係しているため保険税額の増減は状況により異なる。しかし標準保険料率よりも税率・税額が低い本市では、標準保険料率に近づける継続的な努力が必要である。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-jun",
-      "member_name": "永井孝典",
-      "faction": "牧政会",
+      "member_name": "小柳彩子",
+      "faction": null,
       "topics": [
-        "地域の会館について"
+        "稲沢市における人工知能活用（1）AIの利用状況（2）AIの活用予定または予測（3）AIリテラシーについて",
+        "神社仏閣及び文化財における火災（1）稲沢市内の神社仏閣及び文化財の状況（2）近年の火災状況（3）防火体制について",
+        "多文化共生社会を目指すということ（1）多文化共生社会の定義（2）多文化共生社会実現のための教育（3）多文化共生におけるコミュニティーの維持について"
       ],
-      "answer_summary": "市所有会館は81会館で築40年以上が約7割。北里地区17会館は大半が空港周辺対策で整備され築50年以上が約半数。更新は小規模化・統合・譲渡・建設補助等の手法を検討したが方針決定に至らず、区長会と協議し慎重に検討。",
+      "answer_summary": "多文化共生社会とは、国籍や民族、文化、言語、生活習慣などの違いを持つ人々が、お互いの違いを認め合い、尊重しながら、地域社会の一員として対等な関係を築き、ともに安心して暮らしていく社会であると考えている。本市における外国人の居住率は6月1日時点の概算で3.5％、比較的高い地区は大里東地区5.5％、千代田地区4.3％。外国人の方が転入・転居される場合も日本人と同様に住民基本台帳法に従って届出をしていただいており、外国人の集住を抑制する仕組みはない。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-jun",
-      "member_name": "清水隆宏",
-      "faction": null,
+      "member_name": "近藤治夫",
+      "faction": "創生会",
       "topics": [
-        "資源の持ち去り対策について",
-        "おくやみコーナーの利便性向上について"
+        "自治会組織の運営と今後の地域づくりのあり方について（1）自治会組織の担い手不足の現状把握と負担軽減に向けた市の支援策について（2）まちづくり推進協議会と自治会組織が連携・補完し合う地域運営組織（RMO）の構築について（3）地域協働課を中心とした全市統一の「話し合いの場」への支援体制と今後の見解について",
+        "公共施設における借地解消に向けた財政運営と今後の土地管理のあり方について（1）小中学校等の敷地をはじめとする保有公共施設における借地の規模と年間借地料の現状について（2）「借り続ける」「買い取る」ライフサイクルコストを勘案した借地解消方針について（3）地主の世代交代を捉えた買収交渉のあり方と将来の財政負担軽減に向けた準備について",
+        "尾張西部ごみ焼却処理等広域化の現状と課題について（1）ごみ処理広域化の現状と課題、および費用負担について（2）ごみ減量につながる施策と「効果測定」のあり方について"
       ],
-      "answer_summary": "資源持ち去りの通報・相談は令和7年度34件。現行条例（所有権は市に帰属）で一定の抑止力があり、罰則規定の導入は直ちには考えていない。おくやみコーナーは利用率約5割、満足度8割強。予約集中時は1〜2週間待ちもあり、予約枠拡大はスペース・人員面で困難だが改善を検討。",
+      "answer_summary": "まちづくり推進協議会は区長、老人クラブ、ＰＴＡなど各種団体の代表者、民生委員・児童委員、学校関係者など幅広い分野の方々に参画いただいており、行政区が身近な自治活動を担う一方、協議会は各種団体が横断的に連携し地域全体の課題を共有する場として両者が補完し合っている。協議会では地域の実情に合った事業を展開しているので地域運営組織と同様と言えると考えている。地域運営組織を新たに設置するのでなく、既存のまちづくり推進協議会の活動をさらに活性化し必要な機能を高める視点が重要であり、まちづくりに関する条例、補助金・交付金制度、行政との協働の仕組みなどを含め、本市にふさわしい地域づくりの仕組みについて調査研究していく。補助金一本化には申請手続きの簡素化や柔軟な予算活用のメリットがある一方、目的・所管部署が異なるため課題もある。補助金の役割を整理し、地域のご意見も伺いながら関係部署と情報共有していく。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-jun",
-      "member_name": "加藤晶子",
-      "faction": "公明党小牧市議団",
+      "member_name": "杤本敏子",
+      "faction": "公明党稲沢市議団",
       "topics": [
-        "リトルベビー（低出生体重児）への取組について",
-        "生命（いのち）の安全教育について"
+        "マイナ救急と命のバトンについて（1）マイナ救急とは（2）実証事業の成果・課題（3）国の動向と本格実施に向けた準備状況（4）高齢者へのマイナンバーカード作成やマイナ保険証への紐づけ支援（5）救急要請時の対応について（6）救急要請時にマイナンバーカードが必要だという周知について（7）命のバトンの対象者や申請について（8）緊急時対応カードを最新情報に更新する周知（9）携帯用命のバトンについて",
+        "防災立国の推進に向けて（1）新たな防災気象情報について（2）指定避難所と福祉避難所の数（3）障がい者施設などを一次避難所として直接避難できないか（4）在宅避難者・車中泊避難者に対する情報提供（5）稲沢市の防災訓練について（6）ペット同行避難について（7）防災庁の創設について（8）稲沢市が結んだ協定について（9）キャンピングカーを利用する協定を結べないか（10）防災・復興における男女共同参画の推進について"
       ],
-      "answer_summary": "低出生体重児は出生の約10％（令和7年度82人）。訪問支援・未熟児養育医療給付・ピアサポート紹介を実施。母乳パック等への助成は国・県への要望と先行事例の調査研究にとどめる。生命の安全教育は幼児期出前講座（昨年度15園）と市独自「生と性のカリキュラム」で推進。デジタル性暴力は情報モラル教育で対応。",
+      "answer_summary": "マイナ救急は救急現場で救急隊員がマイナンバーカードをカードリーダーで読み取り、受診歴・処方薬などの医療情報を現場で確認できるシステム。救急隊アンケートから「搬送先医療機関の選定」「医療機関への引き継ぎ」「傷病者の説明負担軽減」等に効果があり、特に情報の正確性の裏付けに有用性を感じている。最重要課題はマイナ保険証の取得促進と携行促進の両方である。119番通報を受けたら通報者にマイナ保険証の準備を依頼し、お持ちでない方等には従来通り口頭で症状・病歴・服薬情報などをお伝えいただいている。命のバトンの情報更新については民生委員と連携しながら必要性を伝えるとともに、地域包括支援センターでの相談時にもご案内する等、社会福祉協議会と協力して取り組む。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-jun",
-      "member_name": "佐藤早苗",
-      "faction": "公明党小牧市議団",
+      "member_name": "服部俊夫",
+      "faction": "日本共産党稲沢市議団",
       "topics": [
-        "命と健康を守る予防接種について（MR／RSウイルス母子免疫／高齢者肺炎球菌／HPV）"
+        "公営公設の稲沢市民病院のあり方について（1）稲沢市民病院のあり方と現状 ア.「断らない救急」の実績について イ.健診センターの充実について ウ.訪問看護ステーション「あしたば」について エ.「ナースカー」の取り組みについて（2）稲沢市民病院経営強化プランに基づく点検・評価報告書について ア.令和8年2月の点検・評価報告書について イ.働き方改革について ウ.経営形態の考え方について（3）稲沢市民病院のあり方検討委員会について ア.第2回あり方検討委員会の資料について イ.市民病院職員アンケート集計結果について",
+        "石油関連物資の物価高騰、資材不足に対する対策について（1）物価高騰に対する消費税減税について（2）稲沢市指定ごみ袋の安定供給と市民生活への支援について（3）医療・介護関係における医療物資の確保について（4）中小業者をはじめ地域経済における物価高騰と物資不足について"
       ],
-      "answer_summary": "MR定期接種率は第1期97.0％・第2期92.0％（令和7年度）。RSウイルス母子免疫ワクチンは4月開始、案内348名中4月末73名接種。高齢者肺炎球菌は令和8年度から20価結合型ワクチンに変更、接種率は令和7年度51.7％。HPV初回接種率は全体11.3％で、個別通知は12歳と16歳に実施、14歳通知は周知方法の見直しを検討。",
+      "answer_summary": "自由記述欄を設けていないため一般論になるが、豊富な経験を積んだ50代・60代のベテラン層が知識・経験・専門性を活かして市民の命と健康を守る現場で力を発揮できていることが高いやりがいに繋がっているものと推察される。市民病院の優れている点として「地域との繋がり」や「急性期から在宅医療まで繋げられる病床機能」等を挙げる声もある。これらの取り組みが市民病院の強みとなっていることは認識しており、あり方検討委員会資料において一貫して示してきた。検討委員会における議論の目的は、現場の努力で培った市民病院の強みを後退させることなく、将来にわたって持続可能なものとして守り抜くことである。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-jun",
-      "member_name": "猪飼健治",
-      "faction": "日本共産党小牧市議団",
+      "member_name": "平野泰弘",
+      "faction": null,
       "topics": [
-        "学校再編について",
-        "木造住宅の耐震化について"
+        "「障害福祉サービス」の仕組みなどについて（1）障害福祉と介護保険について（2）障害支援区分と介護認定区分について（3）利用者の負担軽減について（4）各種サービスについて",
+        "「市民病院の今後」について（1）経営状況などについて（2）地域医療などについて（3）地域包括ケアなどについて（4）人材確保について（5）病床機能再編について（6）公立病院の役割について",
+        "「学校施設整備基本計画」について（1）整備計画と地域基盤について（2）合意形成について（3）通学距離と手段について（4）廃校の利用について（5）整備後の教育などについて"
       ],
-      "answer_summary": "学校再編は児童生徒数減少と施設老朽化（小学校16校中11校が築50年以上）を背景に教育環境確保を最優先に検討。統廃合の教育的効果に明確な科学的根拠が確立されているとは考えていないと教育長答弁。閉校後の体育館・グラウンドは基本的に残す方向、総合教育支援センターは閉校校舎活用が候補の一つだが方針未決定。平成12年5月以前の新耐震住宅への無料診断・改修補助拡大は検討。",
+      "answer_summary": "教育環境を整備するとともに、避難所機能やまちづくり活動の拠点としての機能の確保などについても、地域や関係部署と連携しながら取り組んでいく。通学距離については実距離で概ね2.5kmを目安とし、基準を超える場合はスクールバス導入など通学支援策を講じる。5・6年生の自転車通学は現時点では慎重に考えるべき課題である。屋内運動場は避難所としての活用に加え、子どもから高齢者までが集う地域の活動拠点として活用していくことも一つの選択肢である。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-jun",
-      "member_name": "安江美代子",
-      "faction": "日本共産党小牧市議団",
+      "member_name": "岡野次男",
+      "faction": "市民クラブ",
       "topics": [
-        "子育て支援の充実について（保育所等入所状況／給食費無償化）",
-        "こまき巡回バスの運行車両について（EVバス）"
+        "実証実験の成果活用と将来的な事業展開（1）オープンデータ(3D-GIS活用等)（2）冠水監視(ワンコイン浸水センサ等)（3）AIチャットボット総合案内（4）ごみの持ち込み等のAI回答（5）AIを活用したフレイル予防",
+        "健康増進施策の充実（1）高齢者ふれあいサロン（2）いきいきいなざわ健康マイレージ"
       ],
-      "answer_summary": "5月1日時点で待機児童1歳児89人、兄弟が異なる園の世帯は89世帯。3〜5歳給食費無償化には年間約1億2,700万円必要で現時点では実施しないと市長答弁。EVバス2台は運行事業者あおい交通が導入し、メーカーの民事再生申立て後も運行・部品供給に問題はなく使用停止は求めていない。",
+      "answer_summary": "浸水検知情報は時間・曜日にかかわらず担当者へ通知されるので、受信した際は現地を確認し通行止め等の災害対応を実施する。事業費は通信料・システム利用料が24台で年額約16万円だが定期的に機器の交換が必要で、センサ1台当たりシステム更新手数料含め約2万円の見込み。AI自動音声回答は期間中にAIが受け付けた電話955件中、AIのみで完結した通話は838件、完結率87.7％、利用者アンケートで84％の方から好意的な評価。事業費は初期費用132万円、運用費年額264万円の見込み。電力データを用いたフレイル予防は電力使用量の分析により生活変化を早期に検知し要介護状態への進行抑制を目的とし、分析結果をもとに利用者の生活状況を確認し地域包括支援センター職員がフレイル予防の助言や支援を行う。事業費は年額400万円の見込み。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/211.pdf",
       "sort_order": 12
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "黒木明",
-      "faction": null,
-      "topics": [
-        "小牧市の世帯数について（外国籍の世帯数）",
-        "政治活動と交通安全について"
-      ],
-      "answer_summary": "外国籍世帯は令和8年5月1日時点で7,152世帯（前年6,868世帯）、多い順にベトナム・ブラジル・フィリピン・インドネシア・中国。ガードパイプ等へののぼり・大型ポスター掲示は設置方法・場所により道路交通法・道路法に抵触する可能性があり、最終判断は警察。過去5年で政治活動目的の道路占用許可申請はなし。",
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "伊藤皇士郎",
-      "faction": null,
-      "topics": [
-        "「オンラインファースト」による効果的な会議運営について",
-        "学校現場からはじまる「闇バイト」加担防止に向けた包括的支援について"
-      ],
-      "answer_summary": "Microsoft 365導入でオンライン会議環境を整備、約8割の部署で活用。全庁会議・全審議会の原則オンライン／ハイブリッド一律標準化はせず、性質に応じて選択し段階的に進める。闇バイト対策は情報モラル教育・保護者への情報提供・警察等関係機関との連携で対応。「パトネットあいち」登録の積極周知は予定なし。",
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "山田美代子",
-      "faction": "日本共産党小牧市議団",
-      "topics": [
-        "スターバックスコーヒージャパンとの契約について",
-        "篠岡地区の児童クラブについて"
-      ],
-      "answer_summary": "中央図書館カフェの覚書は令和9年3月31日までで異議なければ1年ごと自動更新。加算賃料（売上高の1％）の代わりに水道光熱費は市負担で徴収せず、使用量・料金は把握していない。値上げ要請は事業者が応じず現行継続。児童クラブは令和9年4月から桃花台東（想定212人）・桃花台西（同180人）に再編し運営委託を拡大、活動場所は確保済み。",
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "諸岡英実",
-      "faction": "こまき民主市議団",
-      "topics": [
-        "自転車利用の環境整備について",
-        "地震災害時におけるご遺体の尊厳ある取扱について"
-      ],
-      "answer_summary": "自転車青切符制度（令和8年4月施行）の周知を多言語含め実施。自転車ネットワーク計画（令和8年1月策定）は約88.2km選定、優先整備区間約11.5kmを令和16年度までに整備。遺体安置所は3施設で最大約260名分（想定必要174名を上回る）。多機関合同訓練の具体的計画は現時点でなし。",
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "小沢国大",
-      "faction": "こまき民主市議団",
-      "topics": [
-        "選挙に関する大幅な見直しについて（ポスター掲示場／投票所）"
-      ],
-      "answer_summary": "ポスター掲示場数は公職選挙法・施行令で定まり市の裁量では変更不可（1か所約7.1万円、令和5年市議選）。投票所39か所、期日前投票所4か所。移動期日前投票所・ショッピングモール設置・投票時間短縮・投票立会人の公募はいずれも課題があり調査研究にとどめる。",
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
-      "sort_order": 17
-    },
-    {
-      "session_id": "r8-jun",
-      "member_name": "大上利幸",
-      "faction": null,
-      "topics": [
-        "市長の公約（マニフェスト）について（選挙運動用ビラ）"
-      ],
-      "answer_summary": "法定ビラ「未来の小牧にワクワク！」は市政運営の基本方針と理解し、具体化は策定中の小牧市まちづくり推進計画第3次基本計画で示す。ビラ記載内容以外の個別答弁は公職選挙法等のリスクから差し控える。選挙期間外のビラ頒布は実施しない。",
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1104&kubun=",
-      "sort_order": 18
-    },
-    {
       "session_id": "r8-sep",
-      "member_name": "加藤晶子",
-      "faction": "公明党小牧市議団",
+      "member_name": "平野賀洋子",
+      "faction": "創生会",
       "topics": [
-        "選挙のバリアフリーの推進について",
-        "大規模災害への備えについて"
+        "学校プールについて（1）プール授業についての現状や課題、今後の方針について（2）老朽化した学校プールの維持管理についての現状や課題、今後の方針について",
+        "武将観光について（1）稲沢市観光まちづくりビジョン（第3次稲沢市観光基本計画）策定にむけた現行プランの現状・課題・今後の取り組みについて（2）武将観光について（3）織田信長生誕500年に向けた誘客促進策について（4）勝幡城跡を核とした武将観光施設整備について"
       ],
-      "answer_summary": null,
+      "answer_summary": "勝幡城跡の整備（観光案内板含む）が重要であり、歴史イベントや出張版お城EXPO開催を視野に検討する。ゲームコラボは実現すれば大きな集客が見込める。観光ルート整備で一体感のある観光資源に成長させる考え。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-sep",
-      "member_name": "星熊伸作",
-      "faction": "公明党小牧市議団",
+      "member_name": "岡野次男",
+      "faction": "市民クラブ",
       "topics": [
-        "すい臓がんの対策について",
-        "障がい者の支援について"
+        "照明・空調機器の環境規制対応（1）蛍光ランプのLED化（現状、製造中止対応、経費削減効果、更新計画）（2）エアコン2027年問題（市の認識、市民への情報提供、公共施設の空調更新計画、支援制度）",
+        "市役所窓口DXの深化（1）開庁時間短縮の評価（市民・職員）（2）休日窓口の利用状況（3）書かない窓口（窓口の拡大等）（4）待たない窓口（キャッシュレス決済、混雑対策等）（5）行かない窓口（コンビニ発行の拡大・減額期限、オンライン申請等）（6）回らない窓口（ワンストップ窓口、窓口業務改革等）（7）開庁時間の更なる短縮（働き方改革）"
       ],
-      "answer_summary": null,
+      "answer_summary": "混雑情報はHPでリアルタイム確認可能であり、広報・SNSで積極周知する。令和8年2月に閉庁を15分短縮し午後5時としたが時間外勤務削減につながっていないため、さらなる短縮と利便性向上策を併せて検討する。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-sep",
-      "member_name": "木村哲也",
-      "faction": null,
+      "member_name": "北村太郎",
+      "faction": "創生会",
       "topics": [
-        "災害等の避難所への入浴設備設置について",
-        "行政DX（デジタル・トランスフォーメーション）について"
+        "医療ケア児への対応について（1）保育園等（2）小中学校での対応について（3）インクルーシブ保育から学校への連携について（4）学校施設等の整備について（5）学校卒業後の支援について",
+        "交通安全政策について（1）今年度改正の道路交通法について（2）ヘルメット購入補助について（3）運転免許証自主返納について",
+        "防災からみるインフラ整備について（1）各地の自然災害等から当市の課題について（2）インフラ設備及び避難所の対策について（下水、水道、道路、避難所）（3）災害後のスムーズな復興復旧につながる道路整備について（4）総合計画について",
+        "審議会・委員会・会議について（1）各種会議の進行・内容・取り組みについて（2）委員の選定について"
       ],
-      "answer_summary": null,
+      "answer_summary": "保育園は指定3園に看護師各1名配置し2名受入、小中学校は5名受入し児童1名当たり看護師資格を有する支援員2名配置、支援員確保・継続配置が課題。入学に向け見学・情報共有を実施。施設はバリアフリーが十分でない点が課題。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-sep",
-      "member_name": "小川真由美",
-      "faction": "こまき民主市議団",
+      "member_name": "日比野貴子",
+      "faction": "公明党稲沢市議団",
       "topics": [
-        "誰もが安心して暮らせる防犯対策の強化について",
-        "孤独・孤立対策推進法を踏まえた取組について",
-        "我がまちのシンボル 小牧山城の整備について"
+        "市営住宅の現状と維持について（1）高齢化について（2）住環境について（3）空き住戸と居住実態の把握について",
+        "高齢者の肺炎対策について（1）高齢者の肺炎の現状について（2）肺炎球菌ワクチンの接種状況について（3）今後の肺炎球菌ワクチン接種について"
       ],
-      "answer_summary": null,
+      "answer_summary": "PCV20は高い有効性が期待でき安全性に特段の懸念がないとの科学的知見に基づく。PCV21は国の予防接種分科会で検討中と把握し注視する。国の方針が出れば他市対応も参考に速やかに対応する準備を進める。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-sep",
-      "member_name": "鈴木裕士",
-      "faction": "牧政会",
+      "member_name": "杤本敏子",
+      "faction": "公明党稲沢市議団",
       "topics": [
-        "自治体システム標準化の移行状況について"
+        "老人福祉センターの役割と設備(電位治療器)の更新について（1）令和8年度末の本市の高齢化率と愛知県全国との比較（2）老人福祉センターの設置の目的、開設の時期、市内の設置数（3）老人福祉センターの利用者数の推移と利用が多いものは（4）老人福祉センターにある設備(電位治療器)について（5）電位治療器の導入時期、維持管理などについて（6）電位治療器の更新について（7）お風呂が無くなった影響は（8）更新の時期などについて",
+        "大規模災害に備える地籍調査の推進について（1）本市の地籍調査の進捗率について（2）国・県の目標を踏まえて本市はどのように進めるのか（3）地籍調査が未実施なことによる復旧・復興の影響をどのように認識しているか（4）地籍調査を防災計画などに位置付けるお考えは（5）相続登記義務化や所有者不明土地対策と地籍調査との位置付けは（6）本市の地籍調査の進め方は（7）地籍調査の必要性やメリットをどのように市民に周知しているのか（8）大規模災害が発生した場合、液状化が激しい予想の本市では道路の復旧はどの程度の期間がかかるのか（9）緊急輸送道路で「街区境界調査」を計画的に行うべきでは"
       ],
-      "answer_summary": null,
+      "answer_summary": "入浴利用を目的とした方が多く、入浴設備が無い施設はクラブ活動や趣味を通じた仲間づくりが目的での利用が多い。利用者数は具体的に把握していないが「体が温まる」「リラックスできる」等の声があり健康増進に寄与している。限られた財源の中で高齢者が元気に過ごせる居場所づくりに取り組んでいく（電位治療器更新の明言は議会だより抽出範囲では確認できなかった）。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-sep",
-      "member_name": "余語智",
-      "faction": "牧政会",
+      "member_name": "大野紀之",
+      "faction": "創生会",
       "topics": [
-        "中日ドラゴンズ2軍誘致を見据えたまちづくりについて"
+        "いなッピーを核としたシティプロモーションについて（1）ハード整備について（2）ソフト整備について（3）いなッピー生誕20周年に向けて",
+        "一宮西港道路（高速道路）の推進について（1）これまでの経緯について（2）今後のスケジュールについて（3）本路線の整備に伴う本市への効果について（4）本市の関わり方について（5）供用開始後の未来像について",
+        "職員の働き方について（1）勤務時間について（2）多様な働き方について（3）離職者・休職者について"
       ],
-      "answer_summary": null,
+      "answer_summary": "寄付の申出があれば各施設管理者と調整し、「いなッピー」による本市のＰＲを拡大していく。ドローンショーは夢のある企画だと考える。生誕20周年としてどんなイベントが市民に喜んでもらえるのか、職員に意見を募ることを含め検討を行う。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-sep",
-      "member_name": "永井孝典",
-      "faction": "牧政会",
+      "member_name": "小柳彩子",
+      "faction": null,
       "topics": [
-        "北里地区の学校再編について"
+        "市職員で構成される互助会の現状（1）互助会の概要（2）互助会の加入状況（3）互助会の活動実績",
+        "大規模災害時の防災計画実行性（1）災害用備蓄物資の把握（2）発災時における支援物資の調整（3）小規模事業者や農業者への支援制度",
+        "稲沢市における成年後見制度（1）成年後見制度の利用状況（2）成年後見制度の不適切事例（3）市と家庭裁判所の連携について（4）今後、どのように本人の「財産」と「意思」を守るのか"
       ],
-      "answer_summary": null,
+      "answer_summary": "成年後見人の職務監督は基本的には家庭裁判所が行うこととなっており、定期的な報告書の提出や必要に応じて調査を実施するなど法的な監督体制が整備されている。一方、本市においては稲沢市成年後見連携協議会等を通じて関係機関との連携を図っており、必要に応じてチェック機能を発揮する体制を整えている。稲沢市成年後見センターでは申立て段階から意思や希望を丁寧に確認し、その意思が尊重される形で制度利用に繋げるよう支援している。制度利用後は後見人からの相談に対して、本人の意思や希望を把握するためのコミュニケーション方法や日常的な言動から意思を読み取る方法などについて具体的な助言を行っている。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-sep",
-      "member_name": "諸岡英実",
-      "faction": "こまき民主市議団",
+      "member_name": "曽我部博隆",
+      "faction": "日本共産党稲沢市議団",
       "topics": [
-        "障がいのある子どもと家族への支援体制について",
-        "犯罪被害者等支援体制の強化について"
+        "水道料金の値上げ（1）水道料金等審議会で水道料金等の答申があったのか（2）水道料金等審議会への諮問及び答申の内容について（3）水道料金等審議会の答申通りに実行しないことはできるのか（4）令和に入ってから何回基本料金を引き下げたか。何のために行ったか（5）一般会計からの繰り入れ等も行い水道料金を引き下げるべきではないか",
+        "学校統廃合（1）学校統廃合はどこまで進んでいるか（2）学校統廃合は国の計画の押しつけではないか（3）計画に広く市民の声を反映させるべきではないか"
       ],
-      "answer_summary": null,
+      "answer_summary": "人口減少による収入減少及び物価高騰による経費増大から経営の悪化が見込まれる中、適正な料金水準について諮問した。その答申は、令和9年10月1日以降できるだけ早い時期に平均改定率13.3％の料金改定を行う必要があるとのことである。老朽化対策事業や耐震化事業を進めつつ事業を維持していくには最低限必要な負担増と考える。令和18年度までに平均18％の料金改定が必要と試算している。地方公営企業法の規定に基づき、原則、事業に必要な経費は使用者の水道料金収入をもって充てることとしている。繰出基準の要件緩和等を国などに対し強く要望し、引き続き経営効率化に努めていく。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-sep",
-      "member_name": "清水隆宏",
-      "faction": null,
+      "member_name": "鈴木純子",
+      "faction": "市民クラブ",
       "topics": [
-        "大規模地震後の被災建築物応急危険度判定について",
-        "マイナンバーカードを活用したデジタル市役所の推進について",
-        "生成AI等を活用した庁内業務改革の推進について"
+        "地域での暮らしを支える環境づくりについて（1）高齢者の就労と社会参加（2）訪問支援における安全確保",
+        "安心を支える取組について（1）ハラスメント防止と第三者の役割(アクティブ・バイ（文字化けのため目視転記待ち）タンダー)（2）ダークパターンから市民を守るデジタル消費者教育",
+        "子どもたちの食事を支える取組について（1）学校給食の安全性（2）児童クラブ昼食配送事業について"
       ],
-      "answer_summary": null,
+      "answer_summary": "2024年夏は利用者189人・お弁当数1,259個、2026年夏は利用者41人・お弁当数392個である。利用しやすく助かるという声もある一方、子ども向けのメニューにしてほしい、ご飯が冷たくて硬いなどのご意見がある。令和8年度の利用率は1.7％にとどまり、公費投入は公平性も踏まえ慎重な判断が必要である。利用率が低い背景には料金、メニュー、児童の好み、アレルギー対応、家庭の事情などが考えられる。今後、未利用の保護者も含めアンケート等を実施し利用率が低い原因や潜在的ニーズの把握に努める。利用状況や保護者ニーズ、公平性、費用対効果及び財政負担などを総合的に勘案し、利用料補助の必要性などを含め今後の事業のあり方を整理していく。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-sep",
-      "member_name": "佐藤早苗",
-      "faction": "公明党小牧市議団",
+      "member_name": "服部俊夫",
+      "faction": "日本共産党稲沢市議団",
       "topics": [
-        "安心して小学校生活をスタートできる環境づくりについて",
-        "子どもから大人へつなぐ むし歯予防について"
+        "稲沢市民病院のあり方について（1）市民病院のあり方検討委員会における議論について ア.令和7年度病院事業会計決算における経営改善について イ.あり方検討委員会で出された資料の問題点について ウ.公営企業型病院としての稲沢市民病院について（2）病院事業に対する指定管理者制度の導入の問題点について ア.指定管理者制度導入後の経営実態について イ.病院職員の処遇について ウ.市民病院に対する市民の評判について（3）大規模災害時における市民病院の役割について ア.災害拠点病院としての役割について イ.稲沢市民病院におけるDMATについて ウ.医療に関する大規模災害時の備蓄について",
+        "愛知県による一宮西港道路の整備計画について（1）一宮西港道路の都市計画上ルートと稲沢市との関係について（2）稲沢市にとっての整備効果について（3）尾張国分寺跡保存管理計画への影響について（4）今後の整備計画について（5）市民に対する説明・意見聴取について"
       ],
-      "answer_summary": null,
+      "answer_summary": "令和7年度は市からの繰入金や国からの重点支援地方交付金などにより医業外収益が前年度比137.2％と増加し経営改善の一助となった。また断らない救急により救急患者が増加し、前年度より6,725人多い延べ66,460人の入院患者を受け入れ、入院収益の増収に繋がった。病院職員の意向確認については個々の職員の希望や不安に思っている点をしっかりと伺い、向き合っていくべきものと考えている。そのため仮に経営形態を移行することとなれば、しっかりと時間を確保し、個々の病院職員の意向を把握するステップを幾重にも踏む必要があると考える。市民説明会の開催も必要と考えている。市の方針を一方的に伝えるだけでなく、直接対話ができる機会を作り、丁寧なプロセスで進めていく。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-sep",
-      "member_name": "猪飼健治",
-      "faction": "日本共産党小牧市議団",
+      "member_name": "土岐優子",
+      "faction": "創生会",
       "topics": [
-        "篠岡地区スクールバス運行管理業務委託における入札について",
-        "小牧市東部の開発について"
+        "稲沢市祖父江霊園の池について（1）経緯と現状について（2）維持管理について（3）霊園における水景施設の目的と整備について（4）池の維持管理及び整備に対する市の考え方について（5）霊園の現状と是正について",
+        "クビアカツヤカミキリの市防除について（1）概要と制度について（2）市内の発生状況について（3）市防除対策について（4）周知について（5）来年度の対策について"
       ],
-      "answer_summary": null,
+      "answer_summary": "早期発見・早期防除のため、より多くの市民の皆様に知っていただくことが重要である。今後は市広報への掲載をはじめ、ポスター等を作成し学校や市民センターなど市民の皆様が目にする機会の多い場所への掲示・配布するなどして周知・啓発を進める。また啓発チラシやポスターの作成について稲沢緑風館高校と連携することは、若い世代の視点を取り入れ、市民に分かりやすく伝える上で有効な取組と考える。学校と協議しながら、実現に向けて前向きに取り組む。クビアカツヤカミキリについては今後さらに被害の拡大が懸念されることから、本市としても課題の一つと認識する。来年度は被害の拡大防止に向け、発生状況の把握や早期発見・早期防除に取り組むとともに、関係課や関係機関との連携を一層強化する。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-sep",
-      "member_name": "安江美代子",
-      "faction": "日本共産党小牧市議団",
+      "member_name": "星野俊次",
+      "faction": "市民クラブ",
       "topics": [
-        "北里地区の学校再編について"
+        "稲沢市の財政状況と今後の財政運営の方向性について（1）現状の認識と今後の財政運営の方向性",
+        "地域課題の解決に向けた取り組みについて（1）現状の取り組みについて ア.市民協働・官民連携・官学連携等について（2）今後の展開について ア.共創社会の実現に向けて",
+        "学校教育について（1）教職員の確保と働き方改革の現状（2）養護教諭の配置と支援体制の充実",
+        "まちづくりについて（1）中日ドラゴンズファーム拠点の誘致（2）今後の展開について"
       ],
-      "answer_summary": null,
+      "answer_summary": "本市の強みは優れた地理的条件である。候補地はＪＲ清洲駅と名鉄大里駅の2駅が利用でき、名古屋駅から10分圏内に位置し、高速道路ＩＣも近く車での利便性も高い。一方で過度な球団支援が将来の財政運営の足かせとならないよう、持続可能な事業スキームをしっかり構築する。誘致実現とＪＲ東海との協議を前提に、ＪＲ清洲駅西口の整備着手を検討し、球場までの交通環境の改善を進める。また拠点周辺の利便性向上を図り、沿道開発や地区計画等を活用した地域発展へ波及させ、稲沢市の魅力を発信し「中日ドラゴンズのファーム拠点があるまち」として全国的な知名度向上を目指す。人口減少下でも新たな人の流れと活力を生み出し、まちづくりの起爆剤としたい。多くの自治体が名乗りをあげ財政面など課題も多いが、職員の知恵と市民・事業者の応援を結集し、誘致実現へ邁進する。",
       "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5655/212.pdf",
       "sort_order": 12
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "山田美代子",
-      "faction": "日本共産党小牧市議団",
-      "topics": [
-        "登下校時の安全対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "河内光",
-      "faction": null,
-      "topics": [
-        "巾下地区の道路事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "河内伸一",
-      "faction": "牧政会",
-      "topics": [
-        "小牧市民病院の病床数について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "伊藤皇士郎",
-      "faction": null,
-      "topics": [
-        "離婚後の共同親権を含む子どもの利益の確保について",
-        "学校教育にかかる保護者負担について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 16
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "黒木明",
-      "faction": null,
-      "topics": [
-        "税金について（入湯税／宿泊税）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 17
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "小沢国大",
-      "faction": "こまき民主市議団",
-      "topics": [
-        "米野小学校建て替え工事期間中の児童の学校生活について",
-        "小牧市民駅伝競走大会について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 18
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "大上利幸",
-      "faction": null,
-      "topics": [
-        "（株）オアシス小牧について",
-        "不登校児童生徒について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 19
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "佐藤悟",
-      "faction": "牧政会",
-      "topics": [
-        "（仮称）こまきこども若者財団の設立について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1107&kubun=",
-      "sort_order": 20
-    },
-    {
       "session_id": "r8-dec",
-      "member_name": "余語智",
-      "faction": "牧政会",
+      "member_name": "大野紀之",
+      "faction": "創生会",
       "topics": [
-        "篠岡の桃を守るためのクビアカツヤカミキリ防除対策について",
-        "将来を見据えた地域公共交通の再構築について"
+        "稲沢市民病院のあり方について（1）これまでの経緯について（2）今後の見通しについて",
+        "歳入の確保策について（1）ガバメントクラウドファンディングについて（2）ふるさと納税について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-dec",
-      "member_name": "小川真由美",
-      "faction": "こまき民主市議団",
+      "member_name": "鵜野大助",
+      "faction": "創生会",
       "topics": [
-        "都市公園・児童遊園の管理や遊具について",
-        "市民や団体が利用する市の公用バスについて",
-        "観光振興につなげる史跡を生かした小牧山城の整備について"
+        "不登校児童生徒及びその保護者への支援について（1）不登校の現状と課題について（2）本市の取り組みとその成果について（3）今後の支援の在り方について",
+        "本市における今後の英語教育について（1）英語教育の変遷と現状について（2）外国語教育における基礎力と母語について（3）自国や郷土への理解について（4）今後の英語教育の方向性について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-dec",
-      "member_name": "永井孝典",
-      "faction": "牧政会",
+      "member_name": "星野俊次",
+      "faction": "未来",
       "topics": [
-        "頼れる身寄りがいない高齢者等への支援について"
+        "稲沢市民病院について（1）これまでの市民病院の役割について ア.入院・外来患者数の推移分析から見る、地域医療における稲沢市民病院の役割（2）稲沢市民病院の経営状況の分析について ア.「稲沢市民病院のあり方検討委員会」の資料に基づく現状確認と課題の整理（3）これまでの経営改善策と今後の見通しについて ア.これまで取り組んできた経営改善策とその評価 イ.病院事業に対して市が許容・負担できる一般会計繰入金（財政負担）の上限・水準 ウ.指定管理者制度を導入する場合のロードマップ、および協定内容に応じた指定管理料等による市の財政負担の考え方（4）病院職員等を取り巻く現状と情報共有について ア.看護師および医療技術職の退職状況と人員確保の現状 イ.市民、患者、病院職員等への情報共有および対応策（5）稲沢市民病院の今後のあるべき姿と稲沢市の役割について ア.今後の地域医療体制における市民病院のあるべき姿と稲沢市が果たすべき役割"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-dec",
-      "member_name": "佐藤早苗",
-      "faction": "公明党小牧市議団",
+      "member_name": "小柳彩子",
+      "faction": null,
       "topics": [
-        "令和8年9月の大雨を踏まえた水害対策の強化について",
-        "頼れる身寄りのない高齢者等終身サポート事業について"
+        "新型インフルエンザ等対策行動計画（1）行動計画策定の概要（2）稲沢市の行動計画（3）市民への情報提供",
+        "育成就労制度施行に向けて（1）稲沢市における外国人材の増加の予測（2）稲沢市の外国人材の受け入れ態勢（3）災害時や有事の際の外国人への対応",
+        "国民健康保険の運用（1）国民健康保険運用の推移（2）国民健康保険の滞納状況（3）国民健康保険制度の悪用事例"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-dec",
-      "member_name": "星熊伸作",
-      "faction": "公明党小牧市議団",
+      "member_name": "岡野次男",
+      "faction": "未来",
       "topics": [
-        "高齢化等を踏まえた空家等対策について",
-        "中学校の部活動の地域展開について"
+        "市民生活を支える上下水道事業の現状と将来展望（1）水道事業の現状と将来展望 ア.水道事業が目指す姿 イ.市民生活への影響 ウ.施設の耐震化及び更新計画 エ.経営収支の見通し オ.水道料金の改定方針と市民負担への影響 カ.経営改善に向けた取り組み（2）下水道事業の現状と将来展望 ア.水道事業が目指す姿（通告書抽出テキストの表記どおり。下水道事業の小項目アも「水道事業が目指す姿」と抽出されたため、原文確認は目視転記待ち） イ.市民生活への影響 ウ.施設の耐震化及び更新計画 エ.経営収支の見通し オ.水道料金の改定方針と市民負担への影響 カ.経営改善に向けた取り組み（3）上下水道事業の一体的な経営戦略の策定（4）市民とともに考える上下水道事業の将来像（5）答申書に付された意見に対する市長の見解"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-dec",
-      "member_name": "木村哲也",
-      "faction": null,
+      "member_name": "日比野貴子",
+      "faction": "公明党稲沢市議団",
       "topics": [
-        "次期ごみ処理施設更新の検討について",
-        "持続可能な農業施策について"
+        "障がい児・者とその家族が地域で安心して暮らすための支援について（1）障がい児・者とその家族への相談支援体制について（2）地域課題の把握と改善に向けた取り組みについて（3）令和9年4月の法改正を踏まえた支援体制の充実について",
+        "高齢者が退院後も地域で安心して暮らすための支援について（1）退院前の支援について（2）退院時の支援について（3）退院後の生活状況と再入院について（4）退院後のフィードバックについて（5）地域包括支援センターの役割について（6）政策提案について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-dec",
-      "member_name": "安江美代子",
-      "faction": "日本共産党小牧市議団",
+      "member_name": "木全信明",
+      "faction": "市民クラブ",
       "topics": [
-        "北里地区の学校再編について",
-        "水道料金の引上げについて"
+        "職員の福利厚生について（1）職員の福利厚生（2）互助会の取り組みと課題（3）他市との状況",
+        "歳出予算の執行依頼について（1）執行依頼の状況と課題（2）公共用地取得の執行依頼（3）過去の対応と今後の取り組み",
+        "ハラスメントについて（1）相談窓口の設置とアンケート調査（2）消防署におけるハラスメント（3）取り組みと今後の対応",
+        "学校校庭のグリーンサンド化について（1）グリーンサンド化の方針（2）学校間の格差（3）今後の対応"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-dec",
-      "member_name": "石田知早人",
-      "faction": "牧政会",
+      "member_name": "服部俊夫",
+      "faction": "日本共産党稲沢市議団",
       "topics": [
-        "0歳児から2歳児までの保育料無償化に伴う待機児童対策について"
+        "稲沢市における自治体ＤＸについて（1）稲沢市ＤＸ推進計画（後期計画）について ア.基本構想（ビジョン）について イ.基本計画と進捗状況について（2）稲沢市における地方公共団体情報システム標準化法について ア.標準化・共通化の推進状況について イ.標準化・共通化による経費削減について ウ.マネージドサービスについて（3）マイナンバーカードについて ア.マイナンバーカード交付状況について イ.稲沢市の行政サービスとマイナンバーカードについて ウ.非保有者に対する行政サービスの提供について（4）生成ＡＩの活用と行政責任について ア.生成ＡＩ利用にあたってのガイドラインについて イ.誤った判断の際の行政責任について（5）セキュリティー対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-dec",
-      "member_name": "清水隆宏",
-      "faction": null,
+      "member_name": "杤本敏子",
+      "faction": "公明党稲沢市議団",
       "topics": [
-        "法人による住民票等の請求業務のDX推進について",
-        "ふるさと住民登録制度について",
-        "通学路の安全確保について"
+        "養育費の確保に向けた支援について（1）養育費に関する相談について（2）養育費に関するアンケート調査について（3）養育費の取り決めなどの本市の現状について（4）離婚届用紙を手渡す際や届け出の受付時の取り組みについて（5）公正証書作成費用・保証会社利用補助の導入について",
+        "長期休暇中（夏休み、冬休み、春休み）の子どもの居場所づくりと昼食支援の推進について（1）小・中学生の安全な居場所や昼食の現状（2）子ども家庭庁からの連絡を受けて、本市はどのような検討や対応を行ったのか（3）保護者や子どもたちのニーズの把握について（4）相談体制や情報発信について（5）先進地の事例を参考にして、本市のお考えは（6）アウトリーチ型支援について（7）本市の来年度の取り組みについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-dec",
-      "member_name": "猪飼健治",
-      "faction": "日本共産党小牧市議団",
+      "member_name": "平野泰弘",
+      "faction": "市民クラブ",
       "topics": [
-        "障がい者福祉施策について"
+        "「市職員の人材確保と多様な人材の活用」について（1）職種別の採用未充足と対策について（2）公共施設更新を担う技術職員の確保について（3）サイバー攻撃に備えた行政サービスの継続について（4）情報セキュリティ専門人材の不足への対応について（5）障害者法定雇用率引き上げへの対応について（6）精神に障害のある方の採用機会と職場定着について（7）外国籍職員の採用実績と職務の範囲について（8）中長期的な人材確保戦略について",
+        "「グローバル社会とＡＩ時代を見据えた特色ある学校教育の推進」について（1）これからの社会に必要となる子供たちの能力について（2）小学校1年生からの実践的な英会話教育について（3）英語コミュニケーション能力の育成と評価について（4）外国に繋がりを持つ子どもの言語的・文化的背景を生かした教育について（5）小学校からの体系的なＡＩ教育について（6）ＡＩを活用しながら自ら考える力の育成について（7）「教育課程特例制度」の活用について（8）「学びの多様化学校」と特色ある教育について（9）専門人材の確保と教育機会の公平性について（10）稲沢市独自の未来教育構想の策定について（11）「特色ある学校教育を核としたまちづくり」について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-dec",
-      "member_name": "諸岡英実",
-      "faction": "こまき民主市議団",
+      "member_name": "平床健一",
+      "faction": "創生会",
       "topics": [
-        "サイバーセキュリティ対策について",
-        "女性の就労・キャリア形成支援について"
+        "豪雨時の水管理と排水機能の強化について（1）豪雨時の水門・排水機場の管理体制、操作優先度及び地域との情報共有（2）ＩｏＴ・ＩＣＴを活用した水管理の高度化と重要施設の遠隔監視・自動化（3）河川水位・道路冠水情報を市民の避難・通行行動につなげる情報発信（4）道路排水機能の維持と公共空間清掃の機械化・省力化（5）冠水重点箇所における県道・市道の一体的な維持管理（6）将来の維持管理・更新費を見据えた水路網・水門の機能診断と再編",
+        "市街化調整区域における将来の居住誘導とインフラ維持について（1）市街化調整区域の人口動向と将来見通し（2）市街化区域の居住誘導と調整区域の既存集落を支える二層的な居住政策（3）開発許可制度と既存集落への住宅立地（4）自己・親族所有地の活用に配慮した居住誘導と土地・空き家のマッチング（5）三世代すまいる支援等を組み合わせた若年・子育て世帯の定住支援",
+        "子ども・若者の学びと活動の場の充実について（1）図書館の学習・閲覧席の予約・受付方法の改善（2）公民館等における子ども・若者の学びの場の確保と施設更新時の考え方（3）学校体育施設の鍵管理の効率化"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-dec",
-      "member_name": "山田美代子",
-      "faction": "日本共産党小牧市議団",
+      "member_name": "服部礼美香",
+      "faction": "創生会",
       "topics": [
-        "小牧駅前広場等の整備について"
+        "就職氷河期世代への支援のあり方について（1）就労・処遇改善に向けた支援の現状（2）社会参加に向けた段階的支援（3）高齢期を見据えた多面的な支援（4）個々の事情に応じた支援（5）支援の成果と課題（6）今後の支援のあり方について",
+        "女性が更に輝き、活躍できる社会の実現を目指して（1）本市における女性活躍推進施策の取り組みと成果（2）市内企業との連携と支援（3）ライフステージに応じた女性の健康支援（4）若年層・次世代に向けてのアプローチについて（5）今後の取り組みについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 12
     },
     {
       "session_id": "r8-dec",
-      "member_name": "伊藤皇士郎",
-      "faction": null,
+      "member_name": "鈴木純子",
+      "faction": "未来",
       "topics": [
-        "救命率の向上について"
+        "水害への備えについて（1）9月8日の大雨によ（文字化けのため目視転記待ち）被害と市の初動（目視転記待ち）（2）道路冠水の把握と通行規制（3）大雨時の市民・学校・地域の対応と連携 ア.市民の避難行動と周知 イ.児童生徒の安全確保と学校の対応 ウ.行政区・消防団と市の連携（4）今後の対応",
+        "小中学校の校内の安全について（1）現状の把握と点検（2）対処や修繕と予防",
+        "こども性暴力防止法への対応について（1）施行前の現状と対応 ア.公立・民間保育園、認定こども園、私立幼稚園 イ.小中学校 ウ.放課後児童クラブ"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 13
     },
     {
       "session_id": "r8-dec",
-      "member_name": "黒木明",
-      "faction": null,
+      "member_name": "曽我部博隆",
+      "faction": "日本共産党稲沢市議団",
       "topics": [
-        "生活保護について",
-        "国民健康保険税について"
+        "稲沢市の国保税は今後どうなるのか（1）県内の国保税の完全統一をめざすというが、完全統一とは何をさし、いつまでに行う考えか（2）県内の国保税が完全統一されると稲沢市の国保税はどうなるか（3）国保税を完全統一した場合、県内で優れている稲沢市の施策（減免制度など）はどうなるか",
+        "保育施設の充実について（1）合併後稲沢市の公立保育園はどう変わってきたか（子育て施策に逆行しているのではないか）（2）祖父江町内での公立保育園の再編（仮称　祖父江東保育園）において新保育園のコンセプトはいかされているか（3）定数を減らしてでも廃園予定の保育園を残すべきだ"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 14
     },
     {
       "session_id": "r8-dec",
-      "member_name": "大上利幸",
-      "faction": null,
+      "member_name": "黒田哲生",
+      "faction": "創生会",
       "topics": [
-        "スクールバス利用対象者について",
-        "不登校児童生徒について"
+        "いな活の現状と今後の取り組みについて（1）いな活開始後の状況について（2）課題について（3）今後の地域移行に向けた取り組みについて",
+        "持続可能な地域医療の在り方について（1）稲沢市民病院のあり方検討委員会の答申を踏まえた今後の方向性について（2）指定管理者制度移行に伴う費用と職員対応について（3）今後の市財政への影響と経営形態の変化による負担比較について（4）市民病院の今後の展望と財政効果による市民サービスの維持について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp?Sflg=2&kword1=&giin1=&kaigi=1108&kubun=",
+      "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000005/5167/r8.12hatugenntukokusyo.pdf",
       "sort_order": 15
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "清水隆宏",
+      "name": "小柳彩子",
       "role": null,
       "faction": null,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 2,
-      "name": "木村哲也",
+      "name": "平野泰弘",
       "role": null,
-      "faction": null,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
-    },
-    {
-      "seat_number": 3,
-      "name": "猪飼健治",
-      "role": null,
-      "faction": "日本共産党小牧市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 4,
-      "name": "黒木明",
+      "name": "大野紀之",
       "role": null,
-      "faction": null,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 5,
-      "name": "伊藤皇士郎",
+      "name": "鵜野大助",
       "role": null,
-      "faction": null,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 6,
-      "name": "大上利幸",
+      "name": "土岐優子",
       "role": null,
-      "faction": null,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 7,
-      "name": "阿部哲己",
+      "name": "平床健一",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 8,
-      "name": "余語智",
+      "name": "平野賀洋子",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 9,
-      "name": "佐藤早苗",
+      "name": "杉山太希",
       "role": null,
-      "faction": "公明党小牧市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 10,
-      "name": "山田美代子",
+      "name": "日比野貴子",
       "role": null,
-      "faction": "日本共産党小牧市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "公明党稲沢市議団",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 11,
-      "name": "安江美代子",
+      "name": "鈴木純子",
       "role": null,
-      "faction": "日本共産党小牧市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "未来",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 12,
-      "name": "谷田貝将典",
+      "name": "岡野次男",
       "role": null,
-      "faction": "こまき民主市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "未来",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 13,
-      "name": "諸岡英実",
+      "name": "服部俊夫",
       "role": null,
-      "faction": "こまき民主市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "日本共産党稲沢市議団",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 14,
-      "name": "河内光",
+      "name": "北村太郎",
       "role": null,
-      "faction": null,
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 15,
-      "name": "永井孝典",
+      "name": "黒田哲生",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 16,
-      "name": "佐藤悟",
+      "name": "近藤治夫",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 17,
-      "name": "鈴木裕士",
+      "name": "津田敏樹",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 18,
-      "name": "星熊伸作",
+      "name": "服部礼美香",
       "role": null,
-      "faction": "公明党小牧市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 19,
-      "name": "加藤晶子",
-      "role": "議長",
-      "faction": "公明党小牧市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
-    },
-    {
-      "seat_number": 20,
-      "name": "小川真由美",
+      "name": "吉川隆之",
       "role": null,
-      "faction": "こまき民主市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 21,
-      "name": "小沢国大",
-      "role": "副議長",
-      "faction": "こまき民主市議団",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "name": "六鹿順二",
+      "role": "議長",
+      "faction": "創生会",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 22,
-      "name": "石田知早人",
+      "name": "杤本敏子",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "公明党稲沢市議団",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 23,
-      "name": "河内伸一",
-      "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "name": "志智央",
+      "role": "副議長",
+      "faction": "未来",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 24,
-      "name": "小島倫明",
+      "name": "木全信明",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     },
     {
       "seat_number": 25,
-      "name": "舟橋秀和",
+      "name": "星野俊次",
       "role": null,
-      "faction": "牧政会",
-      "source_url": "https://komaki.gijiroku.com/g07_Shitsumon.asp"
+      "faction": "未来",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
+    },
+    {
+      "seat_number": 26,
+      "name": "曽我部博隆",
+      "role": null,
+      "faction": "日本共産党稲沢市議団",
+      "source_url": "https://www.city.inazawa.aichi.jp/0000003627.html"
     }
   ]
 }
