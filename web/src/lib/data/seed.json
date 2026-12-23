@@ -1,1567 +1,1224 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回定例会（6月）",
-   "kind": "定例会",
-   "starts_on": "2026-06-02",
-   "ends_on": "2026-06-23",
-   "status": "held",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/8-2-teireikai.html",
-   "sort_order": 1,
-   "summary": "2026年6月2日に開会し22日間の会期で、議案等29件を審議しました。一般質問は9人が行いました。議案第29号・第34号は賛成多数で可決しました。"
-  },
-  {
-   "id": "r8-sept",
-   "name": "令和8年第3回定例会（9月）",
-   "kind": "定例会",
-   "starts_on": "2026-09-02",
-   "ends_on": "2026-09-25",
-   "status": "held",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/8-3-teireikai.html",
-   "sort_order": 2,
-   "summary": "2026年9月2日に開会し24日間の会期で、議案等27件を審議しました。一般質問は10人が行いました。令和7年度決算認定8件はすべて認定され、うち5件は賛成多数でした。"
-  },
-  {
-   "id": "r8-dec",
-   "name": "令和8年第4回定例会（12月）",
-   "kind": "定例会",
-   "starts_on": "2026-12-02",
-   "ends_on": "2026-12-18",
-   "status": "held",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/8-4-teireikai.html",
-   "sort_order": 3,
-   "summary": "2026年12月2日に開会し12月18日に閉会しました。一般質問は8人が行いました。全議案・議決結果一覧は公式サイトで未公表で、議案第64号以外の議案や請願・陳情・意見書・発議の有無は未公表のため不明です。公式に確認できた補正予算4件（議案第64〜67号、12月2日提出・12月18日可決）のみ収録しています（収録済み件数）。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年第1回定例会（3月）",
-   "kind": "定例会",
-   "starts_on": "2027-03-02",
-   "ends_on": "2027-03-18",
-   "status": "scheduled",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/9-1-teireikai.html",
-   "sort_order": 4,
-   "summary": "2027年3月2日開会、3月18日閉会の予定です。議案・質問者は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "kanie-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kanie-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kanie-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kanie-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kanie-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kanie-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kanie-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kanie-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kanie-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kanie-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kanie-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kanie-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "同意第13号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kanie-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "承認第2号",
-   "kind": "承認",
-   "title": "蟹江町税条例の一部を改正する条例の専決処分の承認を求めることについて",
-   "result": "承認",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kanie-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "報告第1号",
-   "kind": "報告",
-   "title": "令和7年度蟹江町一般会計繰越明許費繰越計算書について",
-   "result": "報告済（議決なし）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kanie-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議案第26号",
-   "kind": "議案",
-   "title": "蟹江町職員の特殊勤務手当に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kanie-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議案第27号",
-   "kind": "議案",
-   "title": "蟹江町税条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kanie-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議案第28号",
-   "kind": "議案",
-   "title": "蟹江町都市計画税条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kanie-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "蟹江町国民健康保険税条例の一部改正について",
-   "result": "原案可決（賛成多数）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kanie-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kanie-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kanie-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "蟹江町介護保険条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kanie-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "蟹江町下水道事業の設置等に関する条例及び蟹江町水道事業の設置等に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kanie-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "蟹江町水道事業給水条例の一部改正について",
-   "result": "原案可決（賛成多数）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kanie-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "マイクロバス購入契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kanie-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "蟹江保育所改修工事請負契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kanie-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町一般会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "kanie-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町介護保険管理特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "kanie-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "蟹江町消防団員等公務災害補償条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "kanie-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町一般会計補正予算（第3号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "kanie-r8-sept-01",
-   "session_id": "r8-sept",
-   "number_label": "報告（議員派遣）",
-   "kind": "報告",
-   "title": "蟹江町議会議員派遣について（報告）",
-   "result": "報告済（議決なし）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kanie-r8-sept-02",
-   "session_id": "r8-sept",
-   "number_label": "同意第14号",
-   "kind": "同意",
-   "title": "蟹江町農業委員会委員の任命について",
-   "result": "同意",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kanie-r8-sept-03",
-   "session_id": "r8-sept",
-   "number_label": "報告第2号",
-   "kind": "報告",
-   "title": "損害賠償の額の決定及び和解に関する専決処分の報告について",
-   "result": "報告済（議決なし）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kanie-r8-sept-04",
-   "session_id": "r8-sept",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "表彰について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kanie-r8-sept-05",
-   "session_id": "r8-sept",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kanie-r8-sept-06",
-   "session_id": "r8-sept",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kanie-r8-sept-07",
-   "session_id": "r8-sept",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "蟹江町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kanie-r8-sept-08",
-   "session_id": "r8-sept",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "蟹江町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kanie-r8-sept-09",
-   "session_id": "r8-sept",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "蟹江町廃棄物の処理及び清掃に関する条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kanie-r8-sept-10",
-   "session_id": "r8-sept",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "蟹江町空き缶等ごみ散乱防止条例の一部改正について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kanie-r8-sept-11",
-   "session_id": "r8-sept",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "小型動力ポンプ付積載車購入契約の締結について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kanie-r8-sept-12",
-   "session_id": "r8-sept",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "公の施設の区域外設置について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kanie-r8-sept-13",
-   "session_id": "r8-sept",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kanie-r8-sept-14",
-   "session_id": "r8-sept",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町国民健康保険事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kanie-r8-sept-15",
-   "session_id": "r8-sept",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町介護保険管理特別会計補正予算（第2号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kanie-r8-sept-16",
-   "session_id": "r8-sept",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町コミュニティ・プラント事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kanie-r8-sept-17",
-   "session_id": "r8-sept",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kanie-r8-sept-18",
-   "session_id": "r8-sept",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町一般会計歳入歳出決算認定について",
-   "result": "認定（賛成多数）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kanie-r8-sept-19",
-   "session_id": "r8-sept",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町国民健康保険事業特別会計歳入歳出決算認定について",
-   "result": "認定（賛成多数）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kanie-r8-sept-20",
-   "session_id": "r8-sept",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町土地取得特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kanie-r8-sept-21",
-   "session_id": "r8-sept",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町介護保険管理特別会計歳入歳出決算認定について",
-   "result": "認定（賛成多数）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kanie-r8-sept-22",
-   "session_id": "r8-sept",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町コミュニティ・プラント事業特別会計歳入歳出決算認定について",
-   "result": "認定",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kanie-r8-sept-23",
-   "session_id": "r8-sept",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町後期高齢者医療保険事業特別会計歳入歳出決算認定について",
-   "result": "認定（賛成多数）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kanie-r8-sept-24",
-   "session_id": "r8-sept",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町水道事業会計の利益処分及び決算認定について",
-   "result": "原案可決及び認定（賛成多数）",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kanie-r8-sept-25",
-   "session_id": "r8-sept",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "令和7年度蟹江町下水道事業会計の利益処分及び決算認定について",
-   "result": "原案可決及び認定",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kanie-r8-sept-26",
-   "session_id": "r8-sept",
-   "number_label": "発議第1号",
-   "kind": "発議",
-   "title": "義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "kanie-r8-sept-27",
-   "session_id": "r8-sept",
-   "number_label": "発議第2号",
-   "kind": "発議",
-   "title": "非核三原則の堅持を求める意見書の提出について",
-   "result": "原案可決",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "kanie-r8-dec-01",
-   "session_id": "r8-dec",
-   "number_label": "議案第64号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町一般会計補正予算（第5号）",
-   "result": "可決",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "kanie-r8-dec-02",
-   "session_id": "r8-dec",
-   "number_label": "議案第65号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町国民健康保険事業特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "kanie-r8-dec-03",
-   "session_id": "r8-dec",
-   "number_label": "議案第66号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町介護保険管理特別会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "kanie-r8-dec-04",
-   "session_id": "r8-dec",
-   "number_label": "議案第67号",
-   "kind": "議案",
-   "title": "令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "kanie-r8-june-01",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第2号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第2号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-02",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第3号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第3号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-03",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-04",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-05",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-06",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-07",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-08",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-09",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-10",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-11",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第12号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第12号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-12",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第13号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第13号）は、令和8年第2回定例会（6月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-13",
-   "level": "normal",
-   "summary": "「蟹江町税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、令和8年第2回定例会（6月）で審議され、結果は承認となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、令和8年第2回定例会（6月）で審議され、結果は承認となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-14",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町一般会計繰越明許費繰越計算書について」（報告第1号）は、令和8年第2回定例会（6月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町一般会計繰越明許費繰越計算書について」（報告第1号）は、令和8年第2回定例会（6月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-15",
-   "level": "normal",
-   "summary": "「蟹江町職員の特殊勤務手当に関する条例の一部改正について」（議案第26号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町職員の特殊勤務手当に関する条例の一部改正について」（議案第26号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-16",
-   "level": "normal",
-   "summary": "「蟹江町税条例の一部改正について」（議案第27号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町税条例の一部改正について」（議案第27号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-17",
-   "level": "normal",
-   "summary": "「蟹江町都市計画税条例の一部改正について」（議案第28号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町都市計画税条例の一部改正について」（議案第28号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-18",
-   "level": "normal",
-   "summary": "「蟹江町国民健康保険税条例の一部改正について」（議案第29号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町国民健康保険税条例の一部改正について」（議案第29号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-19",
-   "level": "normal",
-   "summary": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第30号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第30号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-20",
-   "level": "normal",
-   "summary": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（議案第31号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（議案第31号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-21",
-   "level": "normal",
-   "summary": "「蟹江町介護保険条例の一部改正について」（議案第32号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町介護保険条例の一部改正について」（議案第32号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-22",
-   "level": "normal",
-   "summary": "「蟹江町下水道事業の設置等に関する条例及び蟹江町水道事業の設置等に関する条例の一部改正について」（議案第33号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町下水道事業の設置等に関する条例及び蟹江町水道事業の設置等に関する条例の一部改正について」（議案第33号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-23",
-   "level": "normal",
-   "summary": "「蟹江町水道事業給水条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町水道事業給水条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-24",
-   "level": "normal",
-   "summary": "「マイクロバス購入契約の締結について」（議案第35号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「マイクロバス購入契約の締結について」（議案第35号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-25",
-   "level": "normal",
-   "summary": "「蟹江保育所改修工事請負契約の締結について」（議案第36号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江保育所改修工事請負契約の締結について」（議案第36号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-26",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町一般会計補正予算（第2号）」（議案第37号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町一般会計補正予算（第2号）」（議案第37号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-27",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町介護保険管理特別会計補正予算（第1号）」（議案第38号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町介護保険管理特別会計補正予算（第1号）」（議案第38号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-28",
-   "level": "normal",
-   "summary": "「蟹江町消防団員等公務災害補償条例の一部改正について」（議案第39号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町消防団員等公務災害補償条例の一部改正について」（議案第39号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-june-29",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町一般会計補正予算（第3号）」（議案第40号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町一般会計補正予算（第3号）」（議案第40号）は、令和8年第2回定例会（6月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25315.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-01",
-   "level": "normal",
-   "summary": "「蟹江町議会議員派遣について（報告）」（報告（議員派遣））は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町議会議員派遣について（報告）」（報告（議員派遣））は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-02",
-   "level": "normal",
-   "summary": "「蟹江町農業委員会委員の任命について」（同意第14号）は、令和8年第3回定例会（9月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町農業委員会委員の任命について」（同意第14号）は、令和8年第3回定例会（9月）で審議され、結果は同意となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-03",
-   "level": "normal",
-   "summary": "「損害賠償の額の決定及び和解に関する専決処分の報告について」（報告第2号）は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「損害賠償の額の決定及び和解に関する専決処分の報告について」（報告第2号）は、令和8年第3回定例会（9月）で審議され、結果は報告済（議決なし）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-04",
-   "level": "normal",
-   "summary": "「表彰について」（議案第41号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「表彰について」（議案第41号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-05",
-   "level": "normal",
-   "summary": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第42号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の全部改正について」（議案第42号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-06",
-   "level": "normal",
-   "summary": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第43号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町家庭的保育事業等の設備及び運営に関する基準を定める条例の全部改正について」（議案第43号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-07",
-   "level": "normal",
-   "summary": "「蟹江町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第44号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の全部改正について」（議案第44号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-08",
-   "level": "normal",
-   "summary": "「蟹江町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第45号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第45号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-09",
-   "level": "normal",
-   "summary": "「蟹江町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第46号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第46号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-10",
-   "level": "normal",
-   "summary": "「蟹江町空き缶等ごみ散乱防止条例の一部改正について」（議案第47号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「蟹江町空き缶等ごみ散乱防止条例の一部改正について」（議案第47号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-11",
-   "level": "normal",
-   "summary": "「小型動力ポンプ付積載車購入契約の締結について」（議案第48号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「小型動力ポンプ付積載車購入契約の締結について」（議案第48号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-12",
-   "level": "normal",
-   "summary": "「公の施設の区域外設置について」（議案第49号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「公の施設の区域外設置について」（議案第49号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-13",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町一般会計補正予算（第4号）」（議案第50号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町一般会計補正予算（第4号）」（議案第50号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-14",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-15",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町介護保険管理特別会計補正予算（第2号）」（議案第52号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町介護保険管理特別会計補正予算（第2号）」（議案第52号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-16",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町コミュニティ・プラント事業特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町コミュニティ・プラント事業特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-17",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-18",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-19",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-20",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町土地取得特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町土地取得特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-21",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町介護保険管理特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町介護保険管理特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-22",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町コミュニティ・プラント事業特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町コミュニティ・プラント事業特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月）で審議され、結果は認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-23",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町後期高齢者医療保険事業特別会計歳入歳出決算認定について」（認定第6号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町後期高齢者医療保険事業特別会計歳入歳出決算認定について」（認定第6号）は、令和8年第3回定例会（9月）で審議され、結果は認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-24",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町水道事業会計の利益処分及び決算認定について」（認定第7号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町水道事業会計の利益処分及び決算認定について」（認定第7号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定（賛成多数）となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-25",
-   "level": "normal",
-   "summary": "「令和7年度蟹江町下水道事業会計の利益処分及び決算認定について」（認定第8号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和7年度蟹江町下水道事業会計の利益処分及び決算認定について」（認定第8号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決及び認定となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-26",
-   "level": "normal",
-   "summary": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第1号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第1号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-sept-27",
-   "level": "normal",
-   "summary": "「非核三原則の堅持を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「非核三原則の堅持を求める意見書の提出について」（発議第2号）は、令和8年第3回定例会（9月）で審議され、結果は原案可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/uploaded/attachment/25988.pdf"
-  },
-  {
-   "bill_id": "kanie-r8-dec-01",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町一般会計補正予算（第5号）」（議案第64号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町一般会計補正予算（第5号）」（議案第64号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
-  },
-  {
-   "bill_id": "kanie-r8-dec-02",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第2号）」（議案第65号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町国民健康保険事業特別会計補正予算（第2号）」（議案第65号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
-  },
-  {
-   "bill_id": "kanie-r8-dec-03",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町介護保険管理特別会計補正予算（第3号）」（議案第66号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町介護保険管理特別会計補正予算（第3号）」（議案第66号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
-  },
-  {
-   "bill_id": "kanie-r8-dec-04",
-   "level": "normal",
-   "summary": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "body": "「令和8年度蟹江町後期高齢者医療保険事業特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）で審議され、結果は可決となりました。公式資料（蟹江町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kanie.aichi.jp/soshiki/4/yosan-r8.html"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "志治市義",
-   "faction": "新風",
-   "topics": [
-    "20年後の町行政の展望と課題について"
-   ],
-   "answer_summary": "副町長は、人材不足・DX・外国人との共生が課題となり、魅力ある職場づくりが必要と答えました。総務部長は柔軟な財政運営の重要性を、教育課長は児童生徒数が20年後に2,000人前後まで減少する見通しと学校施設の計画的改修を、教育長は学校規模・統廃合の検討の進め方を答えました（議会だより第197号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "水野智見",
-   "faction": "無会派",
-   "topics": [
-    "企業誘致について問う",
-    "インフラ整備の整え方について問う"
-   ],
-   "answer_summary": "ふるさと振興課長は、大規模企業誘致は難しく、商工会等と連携した中小企業の起業支援を検討すると答えました。政策推進課長は県と連携した情報収集を、土木農政課長は長寿命化計画に基づく町道・水路の計画的修繕を答えました（議会だより第197号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "山岸美登利",
-   "faction": "公明党",
-   "topics": [
-    "重層的支援体制整備事業の本格実施について"
-   ],
-   "answer_summary": "介護福祉課長は、どの相談窓口でも各分野が連携する包括的支援を行い、CSWが支援調整し月1回の重層的支援会議で情報共有すると答えました。今年度から社会福祉士を配置し連携を強化したとしています（議会だより第197号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "板倉浩幸",
-   "faction": "日本共産党",
-   "topics": [
-    "イラン情勢、その影響について",
-    "蟹江町水道事業、料金改定について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "三浦知将",
-   "faction": "新政会",
-   "topics": [
-    "住民意見の収集と政策反映のあり方について"
-   ],
-   "answer_summary": "政策推進課長は、パブリックコメントやアンケート、まちづくりミーティング等の収集方法と、反映できない場合も理由を示すよう努めていると答えました。副町長は住民意見の最大公約数を意識して行政運営を行っていると答えました（議会だより第197号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "安藤洋一",
-   "faction": "新風",
-   "topics": [
-    "電子投票への取り組み状況を問う"
-   ],
-   "answer_summary": "総務課長は、法上の制約・財政負担・執行体制など課題が多く慎重に研究を重ねると答え、現行制度の範囲内で投票しやすい環境づくりに取り組むとしました（議会だより第197号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "飯田雅広",
-   "faction": "立憲民主党",
-   "topics": [
-    "CO2を食べる自販機の推進とゼロカーボンシティ宣言の表明について",
-    "公立小中学校への自動販売機設置による熱中症対策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "冨田さとみ",
-   "faction": "新生クラブ",
-   "topics": [
-    "救急キットと災害時避難行動支援者登録"
-   ],
-   "answer_summary": "介護福祉課長は、救急医療情報キットの登録が2026年4月1日現在893人であること、災害時避難行動支援者登録の対象と周知の進め方を答えました。消防署長はキット内情報の活用状況を答えました（議会だより第197号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "多田陽子",
-   "faction": "無会派",
-   "topics": [
-    "学校給食について"
-   ],
-   "answer_summary": "教育課長は、香害対策の個別対応と、始業式・終業式の給食提供は暑さ対策等で困難と答えました。給食センター所長は町外特別支援学校への給食費補助の検討と、未開封牛乳の扱いの困難さを答えました（議会だより第197号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-2.html",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "山岸美登利",
-   "faction": "公明党",
-   "topics": [
-    "大規模災害における町の対応について"
-   ],
-   "answer_summary": "次長兼安心安全課長は、受援マニュアルを2025年12月に策定したこと、庁舎内での受援訓練は未実施で今後研究すること、「耳で聴くハザードマップ」の周知や避難者受付アプリの研究を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "安藤洋一",
-   "faction": "新風",
-   "topics": [
-    "防災訓練を考える",
-    "危険！学戸エコステーション"
-   ],
-   "answer_summary": "次長兼安心安全課長は、防災訓練の中止基準や夜間訓練・広域避難の考え方を答えました。環境課長は学戸エコステーション周辺の交通安全上の認識と対策を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "板倉浩幸",
-   "faction": "日本共産党",
-   "topics": [
-    "第10期介護保険事業計画に向けて"
-   ],
-   "answer_summary": "介護福祉課長は、第10期計画の策定スケジュール、審議会の公開の検討、パブリックコメントの予定、介護給付費準備基金の取り崩しの考え方を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "多田陽子",
-   "faction": "無会派",
-   "topics": [
-    "教育職員に関する業務量管理・健康確保措置実施計画について"
-   ],
-   "answer_summary": "教育課長は、計画の進捗確認の方法や公開・説明の状況、校舎昇降口の電子キー導入への慎重な検討を答えました。教育長は教員の働き方改革の先にある学校像を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "冨田さとみ",
-   "faction": "新生クラブ",
-   "topics": [
-    "災害時ライフライン遮断後の対応は",
-    "避難所の環境を整える為に"
-   ],
-   "answer_summary": "次長兼安心安全課長は、ライフライン遮断時の啓発、避難所のプライバシー備品、在宅・車中泊避難者への対応、線状降水帯予測時の即応態勢を答えました。水道課長は断水時の応急給水を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "武藤くるみ",
-   "faction": "無会派",
-   "topics": [
-    "障がい者支援について問う"
-   ],
-   "answer_summary": "生涯学習課長・教育課長はパラスポーツや福祉実践教室の取り組みを、保険医療課長は障害認定の期間や地域で支える仕組みの勉強を、民生部長は相談窓口の広報掲載の充実を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "三浦知将",
-   "faction": "新政会",
-   "topics": [
-    "食育について"
-   ],
-   "answer_summary": "給食センター所長は、各学校の食に関する指導の全体計画や給食レシピの発信、家庭・地域との連携を答えました。副町長は現在の体制で食育を進めると答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "石原裕介",
-   "faction": "新風",
-   "topics": [
-    "猛暑での対応を問う"
-   ],
-   "answer_summary": "環境課長はクーリングシェルターを、教育課長は小中学校へのマイボトル給水機設置と中学校プール授業の民間委託の検討を、生涯学習課長・教育長は小学校体育館空調使用料の検討を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "吉田正昭",
-   "faction": "新政会",
-   "topics": [
-    "勉学を取り巻く環境について",
-    "小学校の入学式の告辞について"
-   ],
-   "answer_summary": "教育課長は、スクールサポーター等の配置、不登校の状況（2025年度小中計123名）と校内教育支援センターの開設などを答えました（会議録）。教育長は、教育委員会告辞を紙媒体配付とした経緯を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-sept",
-   "member_name": "飯田雅広",
-   "faction": "立憲民主党",
-   "topics": [
-    "働きながら安心して子育てができる蟹江町へ～病児保育事業の新たな挑戦と今後の実効性向上を問う～"
-   ],
-   "answer_summary": "こども福祉課長は、ファミリー・サポート・センターの病児・緊急対応型預かりを2027年1月開始予定であることと、名古屋市との病後児保育相互利用の条件を答えました（議会だより第198号）。",
-   "notice_only": false,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-3.html",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "武藤くるみ",
-   "faction": "無会派",
-   "topics": [
-    "高齢者が住み慣れた地域で、安心して暮らし続けるための支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "板倉浩幸",
-   "faction": "日本共産党",
-   "topics": [
-    "国民健康保険（国保）について",
-    "加齢性難聴者への補聴器購入の助成を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "山岸美登利",
-   "faction": "公明党",
-   "topics": [
-    "豪雨水害対策の強化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "多田陽子",
-   "faction": "無会派",
-   "topics": [
-    "保育所の民営化について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "志治市義",
-   "faction": "新風",
-   "topics": [
-    "冠水浸水対策をより万全に",
-    "本町斎苑は今後どうしていくか"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "冨田さとみ",
-   "faction": "新生クラブ",
-   "topics": [
-    "防災庁発足、蟹江町の備えに変化は"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "飯田雅広",
-   "faction": "立憲民主党",
-   "topics": [
-    "成年後見制度の推進と市民後見人が拓く地域共生の未来図"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-dec",
-   "member_name": "安藤洋一",
-   "faction": "新風",
-   "topics": [
-    "あえて問う 学校行事の簡素化",
-    "蟹江城址を有効活用しよう"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/r8-4.html",
-   "sort_order": 8
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "武藤くるみ",
-   "role": null,
-   "faction": "無会派",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "多田陽子",
-   "role": null,
-   "faction": "無会派",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "志治市義",
-   "role": null,
-   "faction": "新風",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "石原裕介",
-   "role": null,
-   "faction": "新風",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "山岸美登利",
-   "role": null,
-   "faction": "公明党",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "飯田雅広",
-   "role": null,
-   "faction": "立憲民主党",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "板倉浩幸",
-   "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "水野智見",
-   "role": null,
-   "faction": "無会派",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "三浦知将",
-   "role": null,
-   "faction": "新政会",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "吉田正昭",
-   "role": null,
-   "faction": "新政会",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "冨田さとみ",
-   "role": null,
-   "faction": "新生クラブ",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "伊藤俊一",
-   "role": "議長",
-   "faction": "新生クラブ",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "安藤洋一",
-   "role": null,
-   "faction": "新風",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "佐藤 茂",
-   "role": "副議長",
-   "faction": "新風",
-   "source_url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-giin.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-june",
+      "name": "令和8年第2回定例会（6月）",
+      "kind": "定例会",
+      "starts_on": "2026-06-03",
+      "ends_on": "2026-06-17",
+      "status": "held",
+      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "sort_order": 1,
+      "summary": "2026年6月3日に開会し15日間の会期で、議案等21件を審議しました。一般質問は6人が行いました。否決された案件はなく、承認第4号のみ賛成多数（反対は新美加寿奈議員のみ）で、他は全員賛成でした。答弁要旨は議会だよりNo.210に掲載されていますが、本文は目視転記待ちです。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第3回定例会（9月）",
+      "kind": "定例会",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-09-17",
+      "status": "held",
+      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "sort_order": 2,
+      "summary": "2026年9月2日に開会し16日間の会期で、議案等17件を審議しました。一般質問は4人が行いました。否決された案件はなく、議案第42号と認定第1〜4号が賛成多数（いずれも反対は新美加寿奈議員のみ）で、他は全員賛成でした。答弁要旨は議会だよりNo.211に掲載されていますが、本文は目視転記待ちです。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第4回定例会（12月）",
+      "kind": "定例会",
+      "starts_on": "2026-12-28",
+      "ends_on": "2027-01-29",
+      "status": "scheduled",
+      "source_url": "https://www.town.agui.lg.jp/0000008658.html",
+      "sort_order": 3,
+      "summary": "2026年12月28日開会予定、33日間の会期です。議案等15件の一覧と日程は公式サイトに公表されていますが、2026年12月23日時点では未開催のため審議結果は未公表です。一般質問は2027年1月15日・18日予定で、質問者・件名は未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "agui-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議案第34号",
+      "kind": "議案",
+      "title": "阿久比町介護保険条例の一部改正について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "agui-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議案第35号",
+      "kind": "議案",
+      "title": "阿久比町消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "agui-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（トイレ等改修工事）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "agui-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（中央公民館本館トイレ改修工事）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "agui-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "第６次阿久比町総合計画基本構想の変更について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "agui-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町一般会計補正予算（第１号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "agui-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町介護保険特別会計補正予算（第１号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "agui-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（阿久比町税条例の一部を改正する条例）",
+      "result": "承認（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "agui-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（阿久比町都市計画税条例の一部を改正する条例）",
+      "result": "承認（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "agui-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて（阿久比町国民健康保険税条例の一部を改正する条例）",
+      "result": "承認（賛成多数、反対は新美加寿奈議員のみ）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "agui-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "同意案第2号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "agui-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "同意案第3号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "agui-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "同意案第4号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "agui-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "同意案第5号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "agui-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "同意案第6号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "agui-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "同意案第7号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "agui-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "同意案第8号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "agui-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "同意案第9号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "agui-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "同意案第10号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "agui-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "同意案第11号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "agui-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "同意案第12号",
+      "kind": "同意",
+      "title": "農業委員会の委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "agui-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "阿久比町公告式条例の一部改正について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "agui-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "阿久比町税条例の一部改正について",
+      "result": "原案可決（賛成多数、反対は新美加寿奈議員のみ）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "agui-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "阿久比町廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "agui-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（野球場防球ネット改修工事）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "agui-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町一般会計補正予算（第２号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "agui-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町国民健康保険特別会計補正予算（第１号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "agui-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町介護保険特別会計補正予算（第２号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "agui-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町後期高齢者医療特別会計補正予算（第１号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "agui-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町水道事業会計補正予算（第１号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "agui-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "同意案第13号",
+      "kind": "同意",
+      "title": "教育委員会委員の任命について",
+      "result": "同意（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "agui-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和７年度阿久比町一般会計歳入歳出決算認定について",
+      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "agui-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和７年度阿久比町国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "agui-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和７年度阿久比町介護保険特別会計歳入歳出決算認定について",
+      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "agui-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和７年度阿久比町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "agui-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和７年度阿久比町水道事業会計剰余金の処分及び決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "agui-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和７年度阿久比町下水道事業会計剰余金の処分及び決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "agui-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "意見書案第2号",
+      "kind": "意見書",
+      "title": "新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "agui-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "阿久比町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "agui-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "阿久比町職員の勤務時間、休暇等に関する条例及び阿久比町職員の給与に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "agui-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "阿久比町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "agui-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "阿久比町特別職の職員の給与及び旅費並びにその支給方法に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "agui-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町一般会計補正予算（第３号）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "agui-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町国民健康保険特別会計補正予算（第２号）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "agui-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町介護保険特別会計補正予算（第３号）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "agui-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町後期高齢者医療特別会計補正予算（第２号）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "agui-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町水道事業会計補正予算（第２号）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "agui-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和８年度阿久比町下水道事業会計補正予算（第１号）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "agui-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "同意案第14号",
+      "kind": "同意",
+      "title": "監査委員の選任について",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "agui-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "agui-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "専決処分の報告について（中央公民館本館トイレ改修工事に係る変更契約）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "agui-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "報告第11号",
+      "kind": "報告",
+      "title": "専決処分の報告について（和解及び損害賠償）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "agui-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "報告第12号",
+      "kind": "報告",
+      "title": "専決処分の報告について（和解及び損害賠償）",
+      "result": "結果は公式サイトで未公表（未開催）",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "agui-r8-june-01",
+      "level": "normal",
+      "summary": "「阿久比町介護保険条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町介護保険条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-02",
+      "level": "normal",
+      "summary": "「阿久比町消防団員等公務災害補償条例の一部改正について」（議案第35号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町消防団員等公務災害補償条例の一部改正について」（議案第35号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-03",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（トイレ等改修工事）」（議案第36号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結について（トイレ等改修工事）」（議案第36号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-04",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（中央公民館本館トイレ改修工事）」（議案第37号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結について（中央公民館本館トイレ改修工事）」（議案第37号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-05",
+      "level": "normal",
+      "summary": "「第６次阿久比町総合計画基本構想の変更について」（議案第38号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「第６次阿久比町総合計画基本構想の変更について」（議案第38号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-06",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町一般会計補正予算（第１号）」（議案第39号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町一般会計補正予算（第１号）」（議案第39号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-07",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町介護保険特別会計補正予算（第１号）」（議案第40号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町介護保険特別会計補正予算（第１号）」（議案第40号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-08",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めることについて（阿久比町税条例の一部を改正する条例）」（承認第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（阿久比町税条例の一部を改正する条例）」（承認第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-09",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めることについて（阿久比町都市計画税条例の一部を改正する条例）」（承認第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（阿久比町都市計画税条例の一部を改正する条例）」（承認第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-10",
+      "level": "normal",
+      "summary": "「専決処分の承認を求めることについて（阿久比町国民健康保険税条例の一部を改正する条例）」（承認第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（阿久比町国民健康保険税条例の一部を改正する条例）」（承認第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-11",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-12",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-13",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-14",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第5号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第5号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-15",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-16",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-17",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第8号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第8号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-18",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第9号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第9号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-19",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第10号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第10号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-20",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第11号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第11号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-june-21",
+      "level": "normal",
+      "summary": "「農業委員会の委員の任命について」（同意案第12号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「農業委員会の委員の任命について」（同意案第12号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-01",
+      "level": "normal",
+      "summary": "「阿久比町公告式条例の一部改正について」（議案第41号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町公告式条例の一部改正について」（議案第41号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-02",
+      "level": "normal",
+      "summary": "「阿久比町税条例の一部改正について」（議案第42号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町税条例の一部改正について」（議案第42号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-03",
+      "level": "normal",
+      "summary": "「阿久比町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第43号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第43号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-04",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（野球場防球ネット改修工事）」（議案第44号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結について（野球場防球ネット改修工事）」（議案第44号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-05",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町一般会計補正予算（第２号）」（議案第45号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町一般会計補正予算（第２号）」（議案第45号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-06",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町国民健康保険特別会計補正予算（第１号）」（議案第46号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町国民健康保険特別会計補正予算（第１号）」（議案第46号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-07",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町介護保険特別会計補正予算（第２号）」（議案第47号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町介護保険特別会計補正予算（第２号）」（議案第47号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-08",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第１号）」（議案第48号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第１号）」（議案第48号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-09",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町水道事業会計補正予算（第１号）」（議案第49号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町水道事業会計補正予算（第１号）」（議案第49号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-10",
+      "level": "normal",
+      "summary": "「教育委員会委員の任命について」（同意案第13号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「教育委員会委員の任命について」（同意案第13号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-11",
+      "level": "normal",
+      "summary": "「令和７年度阿久比町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和７年度阿久比町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-12",
+      "level": "normal",
+      "summary": "「令和７年度阿久比町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和７年度阿久比町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-13",
+      "level": "normal",
+      "summary": "「令和７年度阿久比町介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和７年度阿久比町介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-14",
+      "level": "normal",
+      "summary": "「令和７年度阿久比町後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和７年度阿久比町後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-15",
+      "level": "normal",
+      "summary": "「令和７年度阿久比町水道事業会計剰余金の処分及び決算の認定について」（認定第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和７年度阿久比町水道事業会計剰余金の処分及び決算の認定について」（認定第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-16",
+      "level": "normal",
+      "summary": "「令和７年度阿久比町下水道事業会計剰余金の処分及び決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和７年度阿久比町下水道事業会計剰余金の処分及び決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-september-17",
+      "level": "normal",
+      "summary": "「新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-01",
+      "level": "normal",
+      "summary": "「阿久比町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第50号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第50号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-02",
+      "level": "normal",
+      "summary": "「阿久比町職員の勤務時間、休暇等に関する条例及び阿久比町職員の給与に関する条例の一部改正について」（議案第51号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町職員の勤務時間、休暇等に関する条例及び阿久比町職員の給与に関する条例の一部改正について」（議案第51号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-03",
+      "level": "normal",
+      "summary": "「阿久比町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第52号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第52号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-04",
+      "level": "normal",
+      "summary": "「阿久比町特別職の職員の給与及び旅費並びにその支給方法に関する条例の一部改正について」（議案第53号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「阿久比町特別職の職員の給与及び旅費並びにその支給方法に関する条例の一部改正について」（議案第53号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-05",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町一般会計補正予算（第３号）」（議案第54号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町一般会計補正予算（第３号）」（議案第54号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-06",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町国民健康保険特別会計補正予算（第２号）」（議案第55号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町国民健康保険特別会計補正予算（第２号）」（議案第55号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-07",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町介護保険特別会計補正予算（第３号）」（議案第56号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町介護保険特別会計補正予算（第３号）」（議案第56号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-08",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第２号）」（議案第57号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第２号）」（議案第57号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-09",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町水道事業会計補正予算（第２号）」（議案第58号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町水道事業会計補正予算（第２号）」（議案第58号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-10",
+      "level": "normal",
+      "summary": "「令和８年度阿久比町下水道事業会計補正予算（第１号）」（議案第59号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「令和８年度阿久比町下水道事業会計補正予算（第１号）」（議案第59号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-11",
+      "level": "normal",
+      "summary": "「監査委員の選任について」（同意案第14号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「監査委員の選任について」（同意案第14号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-12",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-13",
+      "level": "normal",
+      "summary": "「専決処分の報告について（中央公民館本館トイレ改修工事に係る変更契約）」（報告第10号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「専決処分の報告について（中央公民館本館トイレ改修工事に係る変更契約）」（報告第10号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-14",
+      "level": "normal",
+      "summary": "「専決処分の報告について（和解及び損害賠償）」（報告第11号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「専決処分の報告について（和解及び損害賠償）」（報告第11号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    },
+    {
+      "bill_id": "agui-r8-december-15",
+      "level": "normal",
+      "summary": "「専決処分の報告について（和解及び損害賠償）」（報告第12号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "body": "「専決処分の報告について（和解及び損害賠償）」（報告第12号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "新美三喜雄",
+      "faction": "新済会",
+      "topics": [
+        "阿久比スポーツ村の今後",
+        "都市公園等の整備"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "竹内啓視",
+      "faction": "幸福実現党",
+      "topics": [
+        "人口減少社会への対応"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "都築清子",
+      "faction": "公明党",
+      "topics": [
+        "倒木被害予防",
+        "読み書きに困難を抱える子への支援"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "新美加寿奈",
+      "faction": "JCP あぐい",
+      "topics": [
+        "廃棄物・再生資源物屋外保管事業場と住環境の保全",
+        "国民健康保険事業の今後"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "山本良輔",
+      "faction": "新風会",
+      "topics": [
+        "小学生の登下校時における安全確保について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "瀧塚政明",
+      "faction": "志雄会",
+      "topics": [
+        "町長の町政運営"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "都築清子",
+      "faction": "公明党",
+      "topics": [
+        "開庁時間短縮の妥当性",
+        "災害に必要な備え",
+        "夏休み子どもの酷暑対策・食支援"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "竹内啓視",
+      "faction": "幸福実現党",
+      "topics": [
+        "持続可能な介護保険制度を"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "新美三喜雄",
+      "faction": "新済会",
+      "topics": [
+        "阿久比町の魅力づくり",
+        "住民の窓口相談"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "新美加寿奈",
+      "faction": "JCP あぐい",
+      "topics": [
+        "南海トラフ地震に備えて",
+        "子どもの身体と尊厳を守る学校づくり"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "sort_order": 4
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "伊東輝彦",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "大村文俊",
+      "role": null,
+      "faction": "高志会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "小柳みゆき",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "鈴村算久",
+      "role": "副議長",
+      "faction": "新風会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "瀧塚政明",
+      "role": null,
+      "faction": "志雄会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 6,
+      "name": "竹内卓美",
+      "role": "議長",
+      "faction": "志雄会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 7,
+      "name": "竹内啓視",
+      "role": null,
+      "faction": "幸福実現党",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "都築清子",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "中村仁",
+      "role": null,
+      "faction": "絡合会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "新美加寿奈",
+      "role": null,
+      "faction": "JCP あぐい",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 11,
+      "name": "新美三喜雄",
+      "role": null,
+      "faction": "新済会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 12,
+      "name": "廣瀬実",
+      "role": null,
+      "faction": "志雄会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 13,
+      "name": "山本恭久",
+      "role": null,
+      "faction": "志雄会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    },
+    {
+      "seat_number": 14,
+      "name": "山本良輔",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+    }
+  ]
 }
