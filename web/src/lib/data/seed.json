@@ -1,1786 +1,2266 @@
 {
   "sessions": [
     {
-      "id": "r8-jun",
-      "name": "令和8年6月定例議会",
-      "kind": "定例議会",
-      "starts_on": "2026-06-05",
-      "ends_on": "2026-06-30",
+      "id": "r8-may-extra",
+      "name": "令和8年第2回臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-15",
+      "ends_on": "2026-05-15",
       "status": "held",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf",
       "sort_order": 1,
-      "summary": "2026年6月5日〜30日の26日間。一般質問は6月15日〜18日、議案質疑は6月19日・22日、採決は6月30日。議案27件・修正案1件・委員会提出議案1件・諮問3件・報告4件の計36件を収録。公式の議員別賛否表によれば、附属機関設置条例の一部改正は賛成14・反対3、一般会計補正予算（第2号）に対する修正案は賛成5・反対12で否決、同補正予算は賛成13・反対4、委員会提出議案は賛成12・反対5で可決し、その他は全会一致でした。一般質問は議長を除く17名・56項目（通告のみ収録、答弁要旨は公式サイトで確認できず）。"
+      "summary": "2026年5月15日開催。承認案2件・議案1件・同意案1件の計4件を収録し、全件承認・原案可決・同意となりました。国民健康保険税条例の一部改正の専決処分の承認は賛成16・反対1で意見が分かれました。この臨時会で議長・副議長が改選され、議長は加藤久豊議員、副議長は大川秀徳議員となりました。一般質問は定例会のみのためありません。"
     },
     {
-      "id": "r8-jul",
-      "name": "令和8年7月臨時議会",
-      "kind": "臨時議会",
-      "starts_on": null,
-      "ends_on": null,
+      "id": "r8-jun",
+      "name": "令和8年第2回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-12",
+      "ends_on": "2026-06-26",
       "status": "held",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r0807.pdf",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "sort_order": 2,
-      "summary": "開催日は公式サイトで確認できず（2026年12月23日確認時点）。第78号議案「令和8年度犬山市一般会計補正予算（第4号）」1件が、公式の議員別賛否表によれば賛成16・反対0（欠席1名）で可決されました。一般質問は確認できていません。"
+      "summary": "2026年6月12日〜26日開催。議案12件・同意案16件・諮問1件の計29件を収録し、全件原案可決・同意・異議ない旨答申となりました。公式の個人別賛否表は抽出できず、賛成・反対数は未確認です（目視確認待ち）。一般質問は13名・25項目で、答弁要旨は議会だより188号に掲載されています。"
     },
     {
-      "id": "r8-aug",
-      "name": "令和8年8月定例議会",
-      "kind": "定例議会",
-      "starts_on": "2026-08-28",
+      "id": "r8-sep",
+      "name": "令和8年第3回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-01",
       "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "sort_order": 3,
-      "summary": "2026年8月28日〜9月18日の22日間。一般質問は9月3日・4日・7日・8日、第89号議案（一般会計補正予算第5号）は初日の8月28日に採決、最終採決は9月18日。提出議案22件・報告2件の計24件を収録済みです。審議結果・議員別賛否・一般質問通告一覧は公式サイトで確認できず（2026年12月23日確認時点）、結果欄にその旨を明記しています。議員・委員会提出議案や請願・陳情の有無も未確認のため、件数は収録済みの数です。"
+      "summary": "2026年9月1日〜18日開催。議案8件・認定案9件・同意案1件・意見書案1件の計19件を収録し、令和7年度決算は全件認定されました。認定案5件は賛否が分かれ、一般会計決算認定は賛成15・反対2でした。一般質問は15名・24項目で、答弁要旨は議会だより189号に掲載されています。"
     },
     {
-      "id": "r8-oct",
-      "name": "令和8年10月定例議会",
-      "kind": "定例議会",
-      "starts_on": "2026-10-27",
-      "ends_on": "2026-11-18",
+      "id": "r8-dec",
+      "name": "令和8年第4回定例会",
+      "kind": "定例会",
+      "starts_on": "2026-12-04",
+      "ends_on": "2026-12-18",
       "status": "held",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "sort_order": 4,
-      "summary": "2026年10月27日〜11月18日の23日間。一般質問は11月2日・4日・5日・6日、採決は11月18日。提出議案14件を収録済みです。審議結果・議員別賛否・一般質問通告一覧は公式サイトで確認できず（2026年12月23日確認時点）、結果欄にその旨を明記しています。議員・委員会提出議案や請願・陳情の有無も未確認のため、件数は収録済みの数です。12月会期は公式日程に示されておらず、次の定例議会は令和9年2月定例議会です。"
+      "summary": "2026年12月4日〜18日開催。議案24件・同意案1件・諮問3件・議員提出議案3件・意見書案1件の計32件を収録し、審議結果は公式公表済みで全件原案可決・同意・異議ない旨答申となりました。議員定数を18人から16人に改める議員提出議案は賛成16・反対1、一般会計補正予算と議員報酬条例の一部改正は賛成14・反対3で意見が分かれました。一般質問は16名・28項目（通告のみ収録、答弁要旨は未公表）。"
     },
     {
-      "id": "r9-feb",
-      "name": "令和9年2月定例議会",
-      "kind": "定例議会",
-      "starts_on": "2027-02-22",
+      "id": "r9-mar",
+      "name": "令和9年第1回定例会",
+      "kind": "定例会",
+      "starts_on": "2027-02-26",
       "ends_on": "2027-03-18",
       "status": "scheduled",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000364/1000365.html",
+      "source_url": "https://www.city.tokoname.aichi.jp/shisei/shigikai/1001565/1001566.html",
       "sort_order": 5,
-      "summary": "開催予定のみ収録。公式の議会日程（案）によれば2027年2月22日〜3月18日の25日間で、一般質問は3月2日・3日・4日・8日、採決は3月18日の予定です。議案・一般質問は公式サイトで未公表です。"
+      "summary": "2027年2月26日〜3月18日に開催予定です（会期日程案）。議案等は未公表のため、開催予定のみを掲載しています。"
     }
   ],
   "bills": [
     {
-      "id": "inuyama-r8-jun-01",
-      "session_id": "r8-jun",
-      "number_label": "第51号議案",
-      "kind": "議案",
-      "title": "犬山市犯罪被害者等支援条例の制定について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "id": "tokoname-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承認案第1号",
+      "kind": "承認案",
+      "title": "常滑市税条例等の一部を改正する条例の専決処分の承認について",
+      "result": "承認（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "inuyama-r8-jun-02",
-      "session_id": "r8-jun",
-      "number_label": "第52号議案",
-      "kind": "議案",
-      "title": "犬山市行政手続条例の一部改正について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "id": "tokoname-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認案第2号",
+      "kind": "承認案",
+      "title": "常滑市国民健康保険税条例の一部を改正する条例の専決処分の承認について",
+      "result": "承認（賛成16・反対1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "inuyama-r8-jun-03",
-      "session_id": "r8-jun",
-      "number_label": "第53号議案",
+      "id": "tokoname-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第27号",
       "kind": "議案",
-      "title": "犬山市附属機関設置条例の一部改正について",
-      "result": "可決（賛成14・反対3）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "常滑市体育館大規模改修工事請負契約の変更について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "inuyama-r8-jun-04",
-      "session_id": "r8-jun",
-      "number_label": "第54号議案",
-      "kind": "議案",
-      "title": "犬山市手数料条例の一部改正について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "id": "tokoname-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "同意案第1号",
+      "kind": "同意案",
+      "title": "常滑市監査委員の選任について",
+      "result": "同意（賛成16・反対0、除斥1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "inuyama-r8-jun-05",
+      "id": "tokoname-r8-jun-01",
       "session_id": "r8-jun",
-      "number_label": "第55号議案",
+      "number_label": "議案第28号",
       "kind": "議案",
-      "title": "犬山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "令和8年度常滑市一般会計補正予算（第1号）",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "tokoname-r8-jun-02",
+      "session_id": "r8-jun",
+      "number_label": "議案第29号",
+      "kind": "議案",
+      "title": "令和8年度常滑市下水道事業会計補正予算（第1号）",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "tokoname-r8-jun-03",
+      "session_id": "r8-jun",
+      "number_label": "議案第30号",
+      "kind": "議案",
+      "title": "常滑市行政手続条例の一部改正について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "tokoname-r8-jun-04",
+      "session_id": "r8-jun",
+      "number_label": "議案第31号",
+      "kind": "議案",
+      "title": "常滑市職員の特殊勤務手当に関する条例の一部改正について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "tokoname-r8-jun-05",
+      "session_id": "r8-jun",
+      "number_label": "議案第32号",
+      "kind": "議案",
+      "title": "常滑市立保育所の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "inuyama-r8-jun-06",
+      "id": "tokoname-r8-jun-06",
       "session_id": "r8-jun",
-      "number_label": "第56号議案",
+      "number_label": "議案第33号",
       "kind": "議案",
-      "title": "犬山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "常滑市都市公園条例の一部改正について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "inuyama-r8-jun-07",
+      "id": "tokoname-r8-jun-07",
       "session_id": "r8-jun",
-      "number_label": "第57号議案",
+      "number_label": "議案第34号",
       "kind": "議案",
-      "title": "犬山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "常滑市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "inuyama-r8-jun-08",
+      "id": "tokoname-r8-jun-08",
       "session_id": "r8-jun",
-      "number_label": "第58号議案",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "犬山市介護保険条例の一部改正について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "鬼崎西保育園改修工事請負契約について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "inuyama-r8-jun-09",
+      "id": "tokoname-r8-jun-09",
       "session_id": "r8-jun",
-      "number_label": "第59号議案",
+      "number_label": "議案第36号",
       "kind": "議案",
-      "title": "犬山市消防団員等公務災害補償条例の一部改正について",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "財産の取得について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "inuyama-r8-jun-10",
+      "id": "tokoname-r8-jun-10",
       "session_id": "r8-jun",
-      "number_label": "第60号議案",
+      "number_label": "議案第37号",
       "kind": "議案",
-      "title": "財産の取得について（資機材搬送車（積載車））",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "三和小学校長寿命化改良工事請負契約について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "inuyama-r8-jun-11",
+      "id": "tokoname-r8-jun-11",
       "session_id": "r8-jun",
-      "number_label": "第61号議案",
+      "number_label": "議案第38号",
       "kind": "議案",
-      "title": "和解及び損害賠償の額を定めることについて",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "常滑中学校西館長寿命化改良工事請負契約について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "inuyama-r8-jun-12",
+      "id": "tokoname-r8-jun-12",
       "session_id": "r8-jun",
-      "number_label": "第62号議案",
+      "number_label": "議案第39号",
       "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "title": "財産の取得について",
+      "result": "原案可決（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "inuyama-r8-jun-13",
+      "id": "tokoname-r8-jun-13",
       "session_id": "r8-jun",
-      "number_label": "第63号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第2号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "inuyama-r8-jun-14",
+      "id": "tokoname-r8-jun-14",
       "session_id": "r8-jun",
-      "number_label": "第64号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第3号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "inuyama-r8-jun-15",
+      "id": "tokoname-r8-jun-15",
       "session_id": "r8-jun",
-      "number_label": "第65号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第4号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "inuyama-r8-jun-16",
+      "id": "tokoname-r8-jun-16",
       "session_id": "r8-jun",
-      "number_label": "第66号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第5号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "inuyama-r8-jun-17",
+      "id": "tokoname-r8-jun-17",
       "session_id": "r8-jun",
-      "number_label": "第67号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第6号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "inuyama-r8-jun-18",
+      "id": "tokoname-r8-jun-18",
       "session_id": "r8-jun",
-      "number_label": "第68号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第7号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "inuyama-r8-jun-19",
+      "id": "tokoname-r8-jun-19",
       "session_id": "r8-jun",
-      "number_label": "第69号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第8号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "inuyama-r8-jun-20",
+      "id": "tokoname-r8-jun-20",
       "session_id": "r8-jun",
-      "number_label": "第70号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第9号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "inuyama-r8-jun-21",
+      "id": "tokoname-r8-jun-21",
       "session_id": "r8-jun",
-      "number_label": "第71号議案",
-      "kind": "議案",
-      "title": "犬山市農業委員会委員の任命について",
-      "result": "同意・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第10号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "inuyama-r8-jun-22",
+      "id": "tokoname-r8-jun-22",
       "session_id": "r8-jun",
-      "number_label": "第72号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市一般会計補正予算（第2号）",
-      "result": "可決（賛成13・反対4）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第11号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "inuyama-r8-jun-23",
+      "id": "tokoname-r8-jun-23",
       "session_id": "r8-jun",
-      "number_label": "第72号議案修正案",
-      "kind": "修正案",
-      "title": "令和8年度犬山市一般会計補正予算（第2号）に対する修正動議",
-      "result": "否決（賛成5・反対12）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第12号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "inuyama-r8-jun-24",
+      "id": "tokoname-r8-jun-24",
       "session_id": "r8-jun",
-      "number_label": "第73号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市犬山城費特別会計補正予算（第2号）",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第13号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "inuyama-r8-jun-25",
+      "id": "tokoname-r8-jun-25",
       "session_id": "r8-jun",
-      "number_label": "第74号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市介護保険特別会計補正予算（第1号）",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第14号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "inuyama-r8-jun-26",
+      "id": "tokoname-r8-jun-26",
       "session_id": "r8-jun",
-      "number_label": "第75号議案",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（善師野防災広場整備工事）",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第15号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "inuyama-r8-jun-27",
+      "id": "tokoname-r8-jun-27",
       "session_id": "r8-jun",
-      "number_label": "第76号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市一般会計補正予算（第3号）",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第16号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "inuyama-r8-jun-28",
+      "id": "tokoname-r8-jun-28",
       "session_id": "r8-jun",
-      "number_label": "第77号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市水道事業会計補正予算（第2号）",
-      "result": "可決・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "同意案第17号",
+      "kind": "同意案",
+      "title": "常滑市農業委員の任命について",
+      "result": "同意（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "inuyama-r8-jun-29",
+      "id": "tokoname-r8-jun-29",
       "session_id": "r8-jun",
-      "number_label": "委員会提出議案第1号",
-      "kind": "委員会提出議案",
-      "title": "犬山市の議会の議員及び長の選挙における自動車の使用並びにビラ及びポスターの作成の公営に関する条例の一部改正について",
-      "result": "可決（賛成12・反対5）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "異議ない旨答申（賛成・反対数は公式資料で未確認）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf",
       "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "inuyama-r8-jun-30",
-      "session_id": "r8-jun",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦について",
-      "result": "適任・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "inuyama-r8-jun-31",
-      "session_id": "r8-jun",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦について",
-      "result": "適任・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "inuyama-r8-jun-32",
-      "session_id": "r8-jun",
-      "number_label": "諮問第3号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦について",
-      "result": "適任・全会一致（賛成17・反対0）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "inuyama-r8-jun-33",
-      "session_id": "r8-jun",
-      "number_label": "報告第1号",
-      "kind": "報告",
-      "title": "令和7年度犬山市一般会計予算繰越明許費繰越計算書について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "inuyama-r8-jun-34",
-      "session_id": "r8-jun",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "令和7年度犬山市下水道事業会計予算繰越計算書について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "inuyama-r8-jun-35",
-      "session_id": "r8-jun",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "令和7年度犬山市土地開発公社決算について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "inuyama-r8-jun-36",
-      "session_id": "r8-jun",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和8年度犬山市土地開発公社事業計画、予算等について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "inuyama-r8-jul-01",
-      "session_id": "r8-jul",
-      "number_label": "第78号議案",
+      "id": "tokoname-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "議案第40号",
       "kind": "議案",
-      "title": "令和8年度犬山市一般会計補正予算（第4号）",
-      "result": "可決（賛成16・反対0、欠席1名）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r0807.pdf",
+      "title": "令和8年度常滑市一般会計補正予算（第2号）",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "inuyama-r8-aug-01",
-      "session_id": "r8-aug",
-      "number_label": "第79号議案",
+      "id": "tokoname-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "議案第41号",
       "kind": "議案",
-      "title": "犬山市職員の特殊勤務手当に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "inuyama-r8-aug-02",
-      "session_id": "r8-aug",
-      "number_label": "第80号議案",
-      "kind": "議案",
-      "title": "犬山市子どものための教育・保育給付に係る利用者負担に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "title": "常滑市図書館等整備基金条例の制定について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "inuyama-r8-aug-03",
-      "session_id": "r8-aug",
-      "number_label": "第81号議案",
+      "id": "tokoname-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "議案第42号",
       "kind": "議案",
-      "title": "犬山市子ども医療費支給条例等の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "title": "常滑市固定資産評価審査委員会条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "inuyama-r8-aug-04",
-      "session_id": "r8-aug",
-      "number_label": "第82号議案",
+      "id": "tokoname-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "議案第43号",
       "kind": "議案",
-      "title": "犬山市民健康館の設置及び管理に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "title": "常滑市農村公園の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "inuyama-r8-aug-05",
-      "session_id": "r8-aug",
-      "number_label": "第83号議案",
+      "id": "tokoname-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "議案第44号",
       "kind": "議案",
-      "title": "犬山市廃棄物処理場等の設置及び管理に関する条例及び犬山市廃棄物の減量及び適正処理に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "title": "常滑市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "inuyama-r8-aug-06",
-      "session_id": "r8-aug",
-      "number_label": "第84号議案",
+      "id": "tokoname-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "議案第45号",
       "kind": "議案",
-      "title": "犬山市景観条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "title": "常滑市やきもの散歩道地区景観条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "inuyama-r8-aug-07",
-      "session_id": "r8-aug",
-      "number_label": "第85号議案",
+      "id": "tokoname-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "議案第46号",
       "kind": "議案",
-      "title": "犬山市水道事業給水条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "title": "常滑市体育館大規模改修工事請負契約の変更について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "inuyama-r8-aug-08",
-      "session_id": "r8-aug",
-      "number_label": "第86号議案",
-      "kind": "議案",
-      "title": "財産の取得について（消防ポンプ自動車）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "認定案第1号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市一般会計歳入歳出決算認定について",
+      "result": "認定（賛成15・反対2）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "inuyama-r8-aug-09",
-      "session_id": "r8-aug",
-      "number_label": "第87号議案",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "認定案第2号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成15・反対2）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "inuyama-r8-aug-10",
-      "session_id": "r8-aug",
-      "number_label": "第88号議案",
-      "kind": "議案",
-      "title": "犬山市固定資産評価審査委員会委員の選任について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "認定案第3号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定（賛成16・反対1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "inuyama-r8-aug-11",
-      "session_id": "r8-aug",
-      "number_label": "第89号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市一般会計補正予算（第5号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "認定案第4号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市介護保険事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "inuyama-r8-aug-12",
-      "session_id": "r8-aug",
-      "number_label": "第90号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市一般会計補正予算（第6号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "認定案第5号",
+      "kind": "認定案",
+      "title": "令和7年度地方独立行政法人知多半島総合医療機構病院事業債管理特別会計歳入歳出決算認定について",
+      "result": "認定（賛成15・反対2）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "inuyama-r8-aug-13",
-      "session_id": "r8-aug",
-      "number_label": "第91号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市国民健康保険特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "認定案第6号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市常滑駅周辺土地区画整理事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "inuyama-r8-aug-14",
-      "session_id": "r8-aug",
-      "number_label": "第92号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市犬山城費特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "認定案第7号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市下水道事業会計決算の認定及び剰余金の処分について",
+      "result": "認定・原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "inuyama-r8-aug-15",
-      "session_id": "r8-aug",
-      "number_label": "第93号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市木曽川うかい事業費特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "認定案第8号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市水道事業会計決算の認定及び剰余金の処分について",
+      "result": "認定・原案可決（賛成15・反対2）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "inuyama-r8-aug-16",
-      "session_id": "r8-aug",
-      "number_label": "第94号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市介護保険特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "認定案第9号",
+      "kind": "認定案",
+      "title": "令和7年度常滑市モーターボート競走事業会計決算の認定及び剰余金の処分について",
+      "result": "認定・原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "inuyama-r8-aug-17",
-      "session_id": "r8-aug",
-      "number_label": "第95号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市後期高齢者医療特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "同意案第18号",
+      "kind": "同意案",
+      "title": "常滑市固定資産評価審査委員会委員の選任について",
+      "result": "同意（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "inuyama-r8-aug-18",
-      "session_id": "r8-aug",
-      "number_label": "第96号議案",
-      "kind": "議案",
-      "title": "令和8年度犬山市水道事業会計補正予算（第3号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "id": "tokoname-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "意見書案第1号",
+      "kind": "意見書案",
+      "title": "新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "inuyama-r8-aug-19",
-      "session_id": "r8-aug",
-      "number_label": "第97号議案",
+      "id": "tokoname-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "議案第47号",
       "kind": "議案",
-      "title": "令和8年度犬山市下水道事業会計補正予算（第2号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
+      "title": "常滑市体育館大規模改修工事請負契約の変更について（9月18日提出）",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "inuyama-r8-aug-20",
-      "session_id": "r8-aug",
-      "number_label": "第98号議案",
+      "id": "tokoname-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "議案第48号",
       "kind": "議案",
-      "title": "令和7年度犬山市一般会計及び特別会計の決算の認定について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "inuyama-r8-aug-21",
-      "session_id": "r8-aug",
-      "number_label": "第99号議案",
-      "kind": "議案",
-      "title": "令和7年度犬山市水道事業会計の決算の認定について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "inuyama-r8-aug-22",
-      "session_id": "r8-aug",
-      "number_label": "第100号議案",
-      "kind": "議案",
-      "title": "令和7年度犬山市下水道事業会計未処分利益剰余金の処分及び決算の認定について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "inuyama-r8-aug-23",
-      "session_id": "r8-aug",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7年度犬山市一般会計予算継続費精算報告書について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "inuyama-r8-aug-24",
-      "session_id": "r8-aug",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度犬山まちづくり株式会社決算等について",
-      "result": "報告（議決なし）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "inuyama-r8-oct-01",
-      "session_id": "r8-oct",
-      "number_label": "第101号議案",
-      "kind": "議案",
-      "title": "犬山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市一般会計補正予算（第3号）",
+      "result": "原案可決（賛成14・反対3）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "inuyama-r8-oct-02",
-      "session_id": "r8-oct",
-      "number_label": "第102号議案",
+      "id": "tokoname-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "犬山市財政状況の公表に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "inuyama-r8-oct-03",
-      "session_id": "r8-oct",
-      "number_label": "第103号議案",
+      "id": "tokoname-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "議案第50号",
       "kind": "議案",
-      "title": "犬山市相馬育英事業基金の設置及び管理に関する条例及び犬山市岡部育英事業基金の設置及び管理に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（賛成16・反対1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "inuyama-r8-oct-04",
-      "session_id": "r8-oct",
-      "number_label": "第104号議案",
+      "id": "tokoname-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "議案第51号",
       "kind": "議案",
-      "title": "犬山市水道事業の設置等に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市介護保険事業特別会計補正予算（第1号）",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "inuyama-r8-oct-05",
-      "session_id": "r8-oct",
-      "number_label": "第105号議案",
+      "id": "tokoname-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "議案第52号",
       "kind": "議案",
-      "title": "犬山市下水道事業の設置等に関する条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市常滑駅周辺土地区画整理事業特別会計補正予算（第1号）",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "inuyama-r8-oct-06",
-      "session_id": "r8-oct",
-      "number_label": "第106号議案",
+      "id": "tokoname-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "犬山市下水道条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市下水道事業会計補正予算（第2号）",
+      "result": "原案可決（賛成16・反対1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "inuyama-r8-oct-07",
-      "session_id": "r8-oct",
-      "number_label": "第107号議案",
+      "id": "tokoname-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "犬山市火災予防条例の一部改正について",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市水道事業会計補正予算（第1号）",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "inuyama-r8-oct-08",
-      "session_id": "r8-oct",
-      "number_label": "第108号議案",
+      "id": "tokoname-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "令和8年度犬山市一般会計補正予算（第7号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "令和8年度常滑市モーターボート競走事業会計補正予算（第1号）",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "inuyama-r8-oct-09",
-      "session_id": "r8-oct",
-      "number_label": "第109号議案",
+      "id": "tokoname-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "議案第56号",
       "kind": "議案",
-      "title": "令和8年度犬山市国民健康保険特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "常滑市企業版ふるさと納税基金条例の制定について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "inuyama-r8-oct-10",
-      "session_id": "r8-oct",
-      "number_label": "第110号議案",
+      "id": "tokoname-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "議案第57号",
       "kind": "議案",
-      "title": "令和8年度犬山市犬山城費特別会計補正予算（第4号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "常滑市行政不服審査会条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "inuyama-r8-oct-11",
-      "session_id": "r8-oct",
-      "number_label": "第111号議案",
+      "id": "tokoname-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "令和8年度犬山市木曽川うかい事業費特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "常滑市情報公開条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "inuyama-r8-oct-12",
-      "session_id": "r8-oct",
-      "number_label": "第112号議案",
+      "id": "tokoname-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "令和8年度犬山市介護保険特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "常滑市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "inuyama-r8-oct-13",
-      "session_id": "r8-oct",
-      "number_label": "第113号議案",
+      "id": "tokoname-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "議案第60号",
       "kind": "議案",
-      "title": "令和8年度犬山市水道事業会計補正予算（第4号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "result": "原案可決（賛成14・反対3）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "inuyama-r8-oct-14",
-      "session_id": "r8-oct",
-      "number_label": "第114号議案",
+      "id": "tokoname-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "令和8年度犬山市下水道事業会計補正予算（第3号）",
-      "result": "結果は公式サイトで確認できず（2026年12月23日確認時点）",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf",
+      "title": "常滑市特別職の職員で常勤の者の給与に関する条例の一部改正について",
+      "result": "原案可決（賛成16・反対1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
       "source_is_pdf": true,
       "sort_order": 14
+    },
+    {
+      "id": "tokoname-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "常滑市職員の給与に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "tokoname-r8-dec-16",
+      "session_id": "r8-dec",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "常滑市財政状況の公表に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "tokoname-r8-dec-17",
+      "session_id": "r8-dec",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "常滑市下水道事業の設置等に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "tokoname-r8-dec-18",
+      "session_id": "r8-dec",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "常滑市水道事業の設置等に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "tokoname-r8-dec-19",
+      "session_id": "r8-dec",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "常滑市モーターボート競走事業の設置等に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "tokoname-r8-dec-20",
+      "session_id": "r8-dec",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "常滑市地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "tokoname-r8-dec-21",
+      "session_id": "r8-dec",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "常滑市下水道条例の一部改正について",
+      "result": "原案可決（賛成15・反対2）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "tokoname-r8-dec-22",
+      "session_id": "r8-dec",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "常滑市公共下水道及び都市下水路の構造の技術上の基準等に関する条例の一部改正について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "tokoname-r8-dec-23",
+      "session_id": "r8-dec",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "常滑市農業集落排水施設の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決（賛成15・反対2）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "tokoname-r8-dec-24",
+      "session_id": "r8-dec",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "常滑市中央公民館及び常滑市民文化会館の指定管理者の指定について",
+      "result": "原案可決（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "tokoname-r8-dec-25",
+      "session_id": "r8-dec",
+      "number_label": "同意案第19号",
+      "kind": "同意案",
+      "title": "常滑市教育委員会委員の任命について",
+      "result": "同意（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "tokoname-r8-dec-26",
+      "session_id": "r8-dec",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "異議ない旨答申（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "tokoname-r8-dec-27",
+      "session_id": "r8-dec",
+      "number_label": "諮問第3号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "異議ない旨答申（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "tokoname-r8-dec-28",
+      "session_id": "r8-dec",
+      "number_label": "諮問第4号",
+      "kind": "諮問",
+      "title": "人権擁護委員の候補者の推薦について",
+      "result": "異議ない旨答申（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "tokoname-r8-dec-29",
+      "session_id": "r8-dec",
+      "number_label": "議員提出議案第2号",
+      "kind": "議員提出議案",
+      "title": "常滑市議会の議員の定数を定める条例の一部改正について",
+      "result": "原案可決 ※3（賛成16・反対1）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "tokoname-r8-dec-30",
+      "session_id": "r8-dec",
+      "number_label": "議員提出議案第3号",
+      "kind": "議員提出議案",
+      "title": "常滑市議会政務活動費の交付に関する条例の一部改正について",
+      "result": "原案可決 ※3（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "tokoname-r8-dec-31",
+      "session_id": "r8-dec",
+      "number_label": "議員提出議案第4号",
+      "kind": "議員提出議案",
+      "title": "常滑市議会個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決 ※3（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "tokoname-r8-dec-32",
+      "session_id": "r8-dec",
+      "number_label": "意見書案第2号",
+      "kind": "意見書案",
+      "title": "医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書の提出について",
+      "result": "原案可決 ※3（賛成17・反対0）",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "inuyama-r8-jun-01",
+      "bill_id": "tokoname-r8-may-extra-01",
       "level": "normal",
-      "summary": "「犬山市犯罪被害者等支援条例の制定について」（第51号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市犯罪被害者等支援条例の制定について」（第51号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市税条例等の一部を改正する条例の専決処分の承認について」（承認案第1号）は、承認（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市税条例等の一部を改正する条例の専決処分の承認について」（承認案第1号）は、承認（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-02",
+      "bill_id": "tokoname-r8-may-extra-02",
       "level": "normal",
-      "summary": "「犬山市行政手続条例の一部改正について」（第52号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市行政手続条例の一部改正について」（第52号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市国民健康保険税条例の一部を改正する条例の専決処分の承認について」（承認案第2号）は、承認（賛成16・反対1）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市国民健康保険税条例の一部を改正する条例の専決処分の承認について」（承認案第2号）は、承認（賛成16・反対1）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-03",
+      "bill_id": "tokoname-r8-may-extra-03",
       "level": "normal",
-      "summary": "「犬山市附属機関設置条例の一部改正について」（第53号議案）は、可決（賛成14・反対3）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市附属機関設置条例の一部改正について」（第53号議案）は、可決（賛成14・反対3）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市体育館大規模改修工事請負契約の変更について」（議案第27号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市体育館大規模改修工事請負契約の変更について」（議案第27号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-04",
+      "bill_id": "tokoname-r8-may-extra-04",
       "level": "normal",
-      "summary": "「犬山市手数料条例の一部改正について」（第54号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市手数料条例の一部改正について」（第54号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市監査委員の選任について」（同意案第1号）は、同意（賛成16・反対0、除斥1）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市監査委員の選任について」（同意案第1号）は、同意（賛成16・反対0、除斥1）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2rinnjikaikekka.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-05",
+      "bill_id": "tokoname-r8-jun-01",
       "level": "normal",
-      "summary": "「犬山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第55号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第55号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「令和8年度常滑市一般会計補正予算（第1号）」（議案第28号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市一般会計補正予算（第1号）」（議案第28号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-06",
+      "bill_id": "tokoname-r8-jun-02",
       "level": "normal",
-      "summary": "「犬山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（第56号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（第56号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「令和8年度常滑市下水道事業会計補正予算（第1号）」（議案第29号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市下水道事業会計補正予算（第1号）」（議案第29号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-07",
+      "bill_id": "tokoname-r8-jun-03",
       "level": "normal",
-      "summary": "「犬山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第57号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第57号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市行政手続条例の一部改正について」（議案第30号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市行政手続条例の一部改正について」（議案第30号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-08",
+      "bill_id": "tokoname-r8-jun-04",
       "level": "normal",
-      "summary": "「犬山市介護保険条例の一部改正について」（第58号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市介護保険条例の一部改正について」（第58号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市職員の特殊勤務手当に関する条例の一部改正について」（議案第31号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市職員の特殊勤務手当に関する条例の一部改正について」（議案第31号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-09",
+      "bill_id": "tokoname-r8-jun-05",
       "level": "normal",
-      "summary": "「犬山市消防団員等公務災害補償条例の一部改正について」（第59号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市消防団員等公務災害補償条例の一部改正について」（第59号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市立保育所の設置及び管理に関する条例の一部改正について」（議案第32号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市立保育所の設置及び管理に関する条例の一部改正について」（議案第32号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-10",
+      "bill_id": "tokoname-r8-jun-06",
       "level": "normal",
-      "summary": "「財産の取得について（資機材搬送車（積載車））」（第60号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「財産の取得について（資機材搬送車（積載車））」（第60号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市都市公園条例の一部改正について」（議案第33号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市都市公園条例の一部改正について」（議案第33号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-11",
+      "bill_id": "tokoname-r8-jun-07",
       "level": "normal",
-      "summary": "「和解及び損害賠償の額を定めることについて」（第61号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「和解及び損害賠償の額を定めることについて」（第61号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市消防団員等公務災害補償条例の一部改正について」（議案第34号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市消防団員等公務災害補償条例の一部改正について」（議案第34号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-12",
+      "bill_id": "tokoname-r8-jun-08",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第62号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第62号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「鬼崎西保育園改修工事請負契約について」（議案第35号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「鬼崎西保育園改修工事請負契約について」（議案第35号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-13",
+      "bill_id": "tokoname-r8-jun-09",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第63号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第63号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「財産の取得について」（議案第36号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「財産の取得について」（議案第36号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-14",
+      "bill_id": "tokoname-r8-jun-10",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第64号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第64号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「三和小学校長寿命化改良工事請負契約について」（議案第37号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「三和小学校長寿命化改良工事請負契約について」（議案第37号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-15",
+      "bill_id": "tokoname-r8-jun-11",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第65号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第65号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑中学校西館長寿命化改良工事請負契約について」（議案第38号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑中学校西館長寿命化改良工事請負契約について」（議案第38号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-16",
+      "bill_id": "tokoname-r8-jun-12",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第66号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第66号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「財産の取得について」（議案第39号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「財産の取得について」（議案第39号）は、原案可決（賛成・反対数は公式資料で未確認）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-17",
+      "bill_id": "tokoname-r8-jun-13",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第67号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第67号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第2号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第2号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-18",
+      "bill_id": "tokoname-r8-jun-14",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第68号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第68号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第3号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第3号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-19",
+      "bill_id": "tokoname-r8-jun-15",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第69号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第69号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第4号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第4号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-20",
+      "bill_id": "tokoname-r8-jun-16",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第70号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第70号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第5号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第5号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-21",
+      "bill_id": "tokoname-r8-jun-17",
       "level": "normal",
-      "summary": "「犬山市農業委員会委員の任命について」（第71号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市農業委員会委員の任命について」（第71号議案）は、同意・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第6号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第6号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-22",
+      "bill_id": "tokoname-r8-jun-18",
       "level": "normal",
-      "summary": "「令和8年度犬山市一般会計補正予算（第2号）」（第72号議案）は、可決（賛成13・反対4）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市一般会計補正予算（第2号）」（第72号議案）は、可決（賛成13・反対4）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第7号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第7号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-23",
+      "bill_id": "tokoname-r8-jun-19",
       "level": "normal",
-      "summary": "「令和8年度犬山市一般会計補正予算（第2号）に対する修正動議」（第72号議案修正案）は、否決（賛成5・反対12）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市一般会計補正予算（第2号）に対する修正動議」（第72号議案修正案）は、否決（賛成5・反対12）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第8号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第8号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-24",
+      "bill_id": "tokoname-r8-jun-20",
       "level": "normal",
-      "summary": "「令和8年度犬山市犬山城費特別会計補正予算（第2号）」（第73号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市犬山城費特別会計補正予算（第2号）」（第73号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第9号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第9号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-25",
+      "bill_id": "tokoname-r8-jun-21",
       "level": "normal",
-      "summary": "「令和8年度犬山市介護保険特別会計補正予算（第1号）」（第74号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市介護保険特別会計補正予算（第1号）」（第74号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第10号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第10号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-26",
+      "bill_id": "tokoname-r8-jun-22",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（善師野防災広場整備工事）」（第75号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「工事請負契約の締結について（善師野防災広場整備工事）」（第75号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第11号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第11号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-27",
+      "bill_id": "tokoname-r8-jun-23",
       "level": "normal",
-      "summary": "「令和8年度犬山市一般会計補正予算（第3号）」（第76号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市一般会計補正予算（第3号）」（第76号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第12号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第12号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-28",
+      "bill_id": "tokoname-r8-jun-24",
       "level": "normal",
-      "summary": "「令和8年度犬山市水道事業会計補正予算（第2号）」（第77号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市水道事業会計補正予算（第2号）」（第77号議案）は、可決・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第13号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第13号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-29",
+      "bill_id": "tokoname-r8-jun-25",
       "level": "normal",
-      "summary": "「犬山市の議会の議員及び長の選挙における自動車の使用並びにビラ及びポスターの作成の公営に関する条例の一部改正について」（委員会提出議案第1号）は、可決（賛成12・反対5）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「犬山市の議会の議員及び長の選挙における自動車の使用並びにビラ及びポスターの作成の公営に関する条例の一部改正について」（委員会提出議案第1号）は、可決（賛成12・反対5）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第14号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第14号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-30",
+      "bill_id": "tokoname-r8-jun-26",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦について」（諮問第1号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「人権擁護委員の推薦について」（諮問第1号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第15号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第15号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-31",
+      "bill_id": "tokoname-r8-jun-27",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦について」（諮問第2号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「人権擁護委員の推薦について」（諮問第2号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第16号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第16号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-32",
+      "bill_id": "tokoname-r8-jun-28",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦について」（諮問第3号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「人権擁護委員の推薦について」（諮問第3号）は、適任・全会一致（賛成17・反対0）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r806.pdf"
+      "summary": "「常滑市農業委員の任命について」（同意案第17号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業委員の任命について」（同意案第17号）は、同意（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-33",
+      "bill_id": "tokoname-r8-jun-29",
       "level": "normal",
-      "summary": "「令和7年度犬山市一般会計予算繰越明許費繰越計算書について」（報告第1号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和7年度犬山市一般会計予算繰越明許費繰越計算書について」（報告第1号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
+      "summary": "「人権擁護委員の候補者の推薦について」（諮問第1号）は、異議ない旨答申（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「人権擁護委員の候補者の推薦について」（諮問第1号）は、異議ない旨答申（賛成・反対数は公式資料で未確認）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.2teireikaikekka0626.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-34",
+      "bill_id": "tokoname-r8-sep-01",
       "level": "normal",
-      "summary": "「令和7年度犬山市下水道事業会計予算繰越計算書について」（報告第2号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和7年度犬山市下水道事業会計予算繰越計算書について」（報告第2号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
+      "summary": "「令和8年度常滑市一般会計補正予算（第2号）」（議案第40号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市一般会計補正予算（第2号）」（議案第40号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-35",
+      "bill_id": "tokoname-r8-sep-02",
       "level": "normal",
-      "summary": "「令和7年度犬山市土地開発公社決算について」（報告第3号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和7年度犬山市土地開発公社決算について」（報告第3号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
+      "summary": "「常滑市図書館等整備基金条例の制定について」（議案第41号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市図書館等整備基金条例の制定について」（議案第41号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jun-36",
+      "bill_id": "tokoname-r8-sep-03",
       "level": "normal",
-      "summary": "「令和8年度犬山市土地開発公社事業計画、予算等について」（報告第4号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市土地開発公社事業計画、予算等について」（報告第4号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/335/r80602.pdf"
+      "summary": "「常滑市固定資産評価審査委員会条例の一部改正について」（議案第42号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市固定資産評価審査委員会条例の一部改正について」（議案第42号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-jul-01",
+      "bill_id": "tokoname-r8-sep-04",
       "level": "normal",
-      "summary": "「令和8年度犬山市一般会計補正予算（第4号）」（第78号議案）は、可決（賛成16・反対0、欠席1名）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和8年度犬山市一般会計補正予算（第4号）」（第78号議案）は、可決（賛成16・反対0、欠席1名）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/002/674/r0807.pdf"
+      "summary": "「常滑市農村公園の設置及び管理に関する条例の一部改正について」（議案第43号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農村公園の設置及び管理に関する条例の一部改正について」（議案第43号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-01",
+      "bill_id": "tokoname-r8-sep-05",
       "level": "normal",
-      "summary": "「犬山市職員の特殊勤務手当に関する条例の一部改正について」（第79号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市職員の特殊勤務手当に関する条例の一部改正について」（第79号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「常滑市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第44号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第44号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-02",
+      "bill_id": "tokoname-r8-sep-06",
       "level": "normal",
-      "summary": "「犬山市子どものための教育・保育給付に係る利用者負担に関する条例の一部改正について」（第80号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市子どものための教育・保育給付に係る利用者負担に関する条例の一部改正について」（第80号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「常滑市やきもの散歩道地区景観条例の一部改正について」（議案第45号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市やきもの散歩道地区景観条例の一部改正について」（議案第45号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-03",
+      "bill_id": "tokoname-r8-sep-07",
       "level": "normal",
-      "summary": "「犬山市子ども医療費支給条例等の一部改正について」（第81号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市子ども医療費支給条例等の一部改正について」（第81号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「常滑市体育館大規模改修工事請負契約の変更について」（議案第46号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市体育館大規模改修工事請負契約の変更について」（議案第46号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-04",
+      "bill_id": "tokoname-r8-sep-08",
       "level": "normal",
-      "summary": "「犬山市民健康館の設置及び管理に関する条例の一部改正について」（第82号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市民健康館の設置及び管理に関する条例の一部改正について」（第82号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市一般会計歳入歳出決算認定について」（認定案第1号）は、認定（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市一般会計歳入歳出決算認定について」（認定案第1号）は、認定（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-05",
+      "bill_id": "tokoname-r8-sep-09",
       "level": "normal",
-      "summary": "「犬山市廃棄物処理場等の設置及び管理に関する条例及び犬山市廃棄物の減量及び適正処理に関する条例の一部改正について」（第83号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市廃棄物処理場等の設置及び管理に関する条例及び犬山市廃棄物の減量及び適正処理に関する条例の一部改正について」（第83号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市国民健康保険事業特別会計歳入歳出決算認定について」（認定案第2号）は、認定（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市国民健康保険事業特別会計歳入歳出決算認定について」（認定案第2号）は、認定（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-06",
+      "bill_id": "tokoname-r8-sep-10",
       "level": "normal",
-      "summary": "「犬山市景観条例の一部改正について」（第84号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市景観条例の一部改正について」（第84号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市後期高齢者医療特別会計歳入歳出決算認定について」（認定案第3号）は、認定（賛成16・反対1）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市後期高齢者医療特別会計歳入歳出決算認定について」（認定案第3号）は、認定（賛成16・反対1）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-07",
+      "bill_id": "tokoname-r8-sep-11",
       "level": "normal",
-      "summary": "「犬山市水道事業給水条例の一部改正について」（第85号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市水道事業給水条例の一部改正について」（第85号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市介護保険事業特別会計歳入歳出決算認定について」（認定案第4号）は、認定（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市介護保険事業特別会計歳入歳出決算認定について」（認定案第4号）は、認定（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-08",
+      "bill_id": "tokoname-r8-sep-12",
       "level": "normal",
-      "summary": "「財産の取得について（消防ポンプ自動車）」（第86号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「財産の取得について（消防ポンプ自動車）」（第86号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度地方独立行政法人知多半島総合医療機構病院事業債管理特別会計歳入歳出決算認定について」（認定案第5号）は、認定（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度地方独立行政法人知多半島総合医療機構病院事業債管理特別会計歳入歳出決算認定について」（認定案第5号）は、認定（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-09",
+      "bill_id": "tokoname-r8-sep-13",
       "level": "normal",
-      "summary": "「市道路線の認定について」（第87号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「市道路線の認定について」（第87号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市常滑駅周辺土地区画整理事業特別会計歳入歳出決算認定について」（認定案第6号）は、認定（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市常滑駅周辺土地区画整理事業特別会計歳入歳出決算認定について」（認定案第6号）は、認定（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-10",
+      "bill_id": "tokoname-r8-sep-14",
       "level": "normal",
-      "summary": "「犬山市固定資産評価審査委員会委員の選任について」（第88号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市固定資産評価審査委員会委員の選任について」（第88号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市下水道事業会計決算の認定及び剰余金の処分について」（認定案第7号）は、認定・原案可決（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市下水道事業会計決算の認定及び剰余金の処分について」（認定案第7号）は、認定・原案可決（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-11",
+      "bill_id": "tokoname-r8-sep-15",
       "level": "normal",
-      "summary": "「令和8年度犬山市一般会計補正予算（第5号）」（第89号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市一般会計補正予算（第5号）」（第89号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市水道事業会計決算の認定及び剰余金の処分について」（認定案第8号）は、認定・原案可決（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市水道事業会計決算の認定及び剰余金の処分について」（認定案第8号）は、認定・原案可決（賛成15・反対2）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-12",
+      "bill_id": "tokoname-r8-sep-16",
       "level": "normal",
-      "summary": "「令和8年度犬山市一般会計補正予算（第6号）」（第90号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市一般会計補正予算（第6号）」（第90号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和7年度常滑市モーターボート競走事業会計決算の認定及び剰余金の処分について」（認定案第9号）は、認定・原案可決（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和7年度常滑市モーターボート競走事業会計決算の認定及び剰余金の処分について」（認定案第9号）は、認定・原案可決（賛成17・反対0）となりました。付託委員会は決算特別です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-13",
+      "bill_id": "tokoname-r8-sep-17",
       "level": "normal",
-      "summary": "「令和8年度犬山市国民健康保険特別会計補正予算（第1号）」（第91号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市国民健康保険特別会計補正予算（第1号）」（第91号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「常滑市固定資産評価審査委員会委員の選任について」（同意案第18号）は、同意（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市固定資産評価審査委員会委員の選任について」（同意案第18号）は、同意（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-14",
+      "bill_id": "tokoname-r8-sep-18",
       "level": "normal",
-      "summary": "「令和8年度犬山市犬山城費特別会計補正予算（第3号）」（第92号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市犬山城費特別会計補正予算（第3号）」（第92号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（意見書案第1号）は、原案可決（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（意見書案第1号）は、原案可決（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-15",
+      "bill_id": "tokoname-r8-sep-19",
       "level": "normal",
-      "summary": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第2号）」（第93号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第2号）」（第93号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「常滑市体育館大規模改修工事請負契約の変更について（9月18日提出）」（議案第47号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市体育館大規模改修工事請負契約の変更について（9月18日提出）」（議案第47号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.3_teireikaikekka9.18.pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-16",
+      "bill_id": "tokoname-r8-dec-01",
       "level": "normal",
-      "summary": "「令和8年度犬山市介護保険特別会計補正予算（第2号）」（第94号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市介護保険特別会計補正予算（第2号）」（第94号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市一般会計補正予算（第3号）」（議案第48号）は、原案可決（賛成14・反対3）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市一般会計補正予算（第3号）」（議案第48号）は、原案可決（賛成14・反対3）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-17",
+      "bill_id": "tokoname-r8-dec-02",
       "level": "normal",
-      "summary": "「令和8年度犬山市後期高齢者医療特別会計補正予算（第1号）」（第95号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市後期高齢者医療特別会計補正予算（第1号）」（第95号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市国民健康保険事業特別会計補正予算（第1号）」（議案第49号）は、原案可決（賛成16・反対1）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市国民健康保険事業特別会計補正予算（第1号）」（議案第49号）は、原案可決（賛成16・反対1）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-18",
+      "bill_id": "tokoname-r8-dec-03",
       "level": "normal",
-      "summary": "「令和8年度犬山市水道事業会計補正予算（第3号）」（第96号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市水道事業会計補正予算（第3号）」（第96号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市後期高齢者医療特別会計補正予算（第1号）」（議案第50号）は、原案可決（賛成16・反対1）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市後期高齢者医療特別会計補正予算（第1号）」（議案第50号）は、原案可決（賛成16・反対1）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-19",
+      "bill_id": "tokoname-r8-dec-04",
       "level": "normal",
-      "summary": "「令和8年度犬山市下水道事業会計補正予算（第2号）」（第97号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市下水道事業会計補正予算（第2号）」（第97号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市介護保険事業特別会計補正予算（第1号）」（議案第51号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市介護保険事業特別会計補正予算（第1号）」（議案第51号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-20",
+      "bill_id": "tokoname-r8-dec-05",
       "level": "normal",
-      "summary": "「令和7年度犬山市一般会計及び特別会計の決算の認定について」（第98号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和7年度犬山市一般会計及び特別会計の決算の認定について」（第98号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市常滑駅周辺土地区画整理事業特別会計補正予算（第1号）」（議案第52号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市常滑駅周辺土地区画整理事業特別会計補正予算（第1号）」（議案第52号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-21",
+      "bill_id": "tokoname-r8-dec-06",
       "level": "normal",
-      "summary": "「令和7年度犬山市水道事業会計の決算の認定について」（第99号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和7年度犬山市水道事業会計の決算の認定について」（第99号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市下水道事業会計補正予算（第2号）」（議案第53号）は、原案可決（賛成16・反対1）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市下水道事業会計補正予算（第2号）」（議案第53号）は、原案可決（賛成16・反対1）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-22",
+      "bill_id": "tokoname-r8-dec-07",
       "level": "normal",
-      "summary": "「令和7年度犬山市下水道事業会計未処分利益剰余金の処分及び決算の認定について」（第100号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和7年度犬山市下水道事業会計未処分利益剰余金の処分及び決算の認定について」（第100号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市水道事業会計補正予算（第1号）」（議案第54号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市水道事業会計補正予算（第1号）」（議案第54号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-23",
+      "bill_id": "tokoname-r8-dec-08",
       "level": "normal",
-      "summary": "「令和7年度犬山市一般会計予算継続費精算報告書について」（報告第5号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和7年度犬山市一般会計予算継続費精算報告書について」（報告第5号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「令和8年度常滑市モーターボート競走事業会計補正予算（第1号）」（議案第55号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「令和8年度常滑市モーターボート競走事業会計補正予算（第1号）」（議案第55号）は、原案可決（賛成17・反対0）となりました。付託委員会は予算です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-aug-24",
+      "bill_id": "tokoname-r8-dec-09",
       "level": "normal",
-      "summary": "「令和7年度犬山まちづくり株式会社決算等について」（報告第6号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "body": "「令和7年度犬山まちづくり株式会社決算等について」（報告第6号）は、報告（議決なし）となりました。公式資料（犬山市議会公式サイトの議案等の賛否・記者会見資料等）に基づきます。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/8gatu2026.pdf"
+      "summary": "「常滑市企業版ふるさと納税基金条例の制定について」（議案第56号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市企業版ふるさと納税基金条例の制定について」（議案第56号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-01",
+      "bill_id": "tokoname-r8-dec-10",
       "level": "normal",
-      "summary": "「犬山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第101号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第101号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市行政不服審査会条例の一部改正について」（議案第57号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市行政不服審査会条例の一部改正について」（議案第57号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-02",
+      "bill_id": "tokoname-r8-dec-11",
       "level": "normal",
-      "summary": "「犬山市財政状況の公表に関する条例の一部改正について」（第102号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市財政状況の公表に関する条例の一部改正について」（第102号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市情報公開条例の一部改正について」（議案第58号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市情報公開条例の一部改正について」（議案第58号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-03",
+      "bill_id": "tokoname-r8-dec-12",
       "level": "normal",
-      "summary": "「犬山市相馬育英事業基金の設置及び管理に関する条例及び犬山市岡部育英事業基金の設置及び管理に関する条例の一部改正について」（第103号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市相馬育英事業基金の設置及び管理に関する条例及び犬山市岡部育英事業基金の設置及び管理に関する条例の一部改正について」（第103号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第59号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第59号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-04",
+      "bill_id": "tokoname-r8-dec-13",
       "level": "normal",
-      "summary": "「犬山市水道事業の設置等に関する条例の一部改正について」（第104号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市水道事業の設置等に関する条例の一部改正について」（第104号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第60号）は、原案可決（賛成14・反対3）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第60号）は、原案可決（賛成14・反対3）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-05",
+      "bill_id": "tokoname-r8-dec-14",
       "level": "normal",
-      "summary": "「犬山市下水道事業の設置等に関する条例の一部改正について」（第105号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市下水道事業の設置等に関する条例の一部改正について」（第105号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市特別職の職員で常勤の者の給与に関する条例の一部改正について」（議案第61号）は、原案可決（賛成16・反対1）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市特別職の職員で常勤の者の給与に関する条例の一部改正について」（議案第61号）は、原案可決（賛成16・反対1）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-06",
+      "bill_id": "tokoname-r8-dec-15",
       "level": "normal",
-      "summary": "「犬山市下水道条例の一部改正について」（第106号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市下水道条例の一部改正について」（第106号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市職員の給与に関する条例の一部改正について」（議案第62号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市職員の給与に関する条例の一部改正について」（議案第62号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-07",
+      "bill_id": "tokoname-r8-dec-16",
       "level": "normal",
-      "summary": "「犬山市火災予防条例の一部改正について」（第107号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「犬山市火災予防条例の一部改正について」（第107号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市財政状況の公表に関する条例の一部改正について」（議案第63号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市財政状況の公表に関する条例の一部改正について」（議案第63号）は、原案可決（賛成17・反対0）となりました。付託委員会は総務です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-08",
+      "bill_id": "tokoname-r8-dec-17",
       "level": "normal",
-      "summary": "「令和8年度犬山市一般会計補正予算（第7号）」（第108号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市一般会計補正予算（第7号）」（第108号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市下水道事業の設置等に関する条例の一部改正について」（議案第64号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市下水道事業の設置等に関する条例の一部改正について」（議案第64号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-09",
+      "bill_id": "tokoname-r8-dec-18",
       "level": "normal",
-      "summary": "「令和8年度犬山市国民健康保険特別会計補正予算（第2号）」（第109号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市国民健康保険特別会計補正予算（第2号）」（第109号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市水道事業の設置等に関する条例の一部改正について」（議案第65号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市水道事業の設置等に関する条例の一部改正について」（議案第65号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-10",
+      "bill_id": "tokoname-r8-dec-19",
       "level": "normal",
-      "summary": "「令和8年度犬山市犬山城費特別会計補正予算（第4号）」（第110号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市犬山城費特別会計補正予算（第4号）」（第110号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市モーターボート競走事業の設置等に関する条例の一部改正について」（議案第66号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市モーターボート競走事業の設置等に関する条例の一部改正について」（議案第66号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-11",
+      "bill_id": "tokoname-r8-dec-20",
       "level": "normal",
-      "summary": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第3号）」（第111号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市木曽川うかい事業費特別会計補正予算（第3号）」（第111号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市地区計画の区域内における建築物の制限に関する条例の一部改正について」（議案第67号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市地区計画の区域内における建築物の制限に関する条例の一部改正について」（議案第67号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-12",
+      "bill_id": "tokoname-r8-dec-21",
       "level": "normal",
-      "summary": "「令和8年度犬山市介護保険特別会計補正予算（第3号）」（第112号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市介護保険特別会計補正予算（第3号）」（第112号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市下水道条例の一部改正について」（議案第68号）は、原案可決（賛成15・反対2）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市下水道条例の一部改正について」（議案第68号）は、原案可決（賛成15・反対2）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-13",
+      "bill_id": "tokoname-r8-dec-22",
       "level": "normal",
-      "summary": "「令和8年度犬山市水道事業会計補正予算（第4号）」（第113号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市水道事業会計補正予算（第4号）」（第113号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市公共下水道及び都市下水路の構造の技術上の基準等に関する条例の一部改正について」（議案第69号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市公共下水道及び都市下水路の構造の技術上の基準等に関する条例の一部改正について」（議案第69号）は、原案可決（賛成17・反対0）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     },
     {
-      "bill_id": "inuyama-r8-oct-14",
+      "bill_id": "tokoname-r8-dec-23",
       "level": "normal",
-      "summary": "「令和8年度犬山市下水道事業会計補正予算（第3号）」（第114号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "body": "「令和8年度犬山市下水道事業会計補正予算（第3号）」（第114号議案）は、公式の提出議案一覧で確認できましたが、審議結果は公式サイトで確認できず（2026年12月23日確認時点）です。公式資料が確認でき次第、結果を掲載します。",
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/009/336/10gatu2026.pdf"
+      "summary": "「常滑市農業集落排水施設の設置及び管理に関する条例の一部改正について」（議案第70号）は、原案可決（賛成15・反対2）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市農業集落排水施設の設置及び管理に関する条例の一部改正について」（議案第70号）は、原案可決（賛成15・反対2）となりました。付託委員会は経済建設です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-24",
+      "level": "normal",
+      "summary": "「常滑市中央公民館及び常滑市民文化会館の指定管理者の指定について」（議案第71号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市中央公民館及び常滑市民文化会館の指定管理者の指定について」（議案第71号）は、原案可決（賛成17・反対0）となりました。付託委員会は文教厚生です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-25",
+      "level": "normal",
+      "summary": "「常滑市教育委員会委員の任命について」（同意案第19号）は、同意（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市教育委員会委員の任命について」（同意案第19号）は、同意（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-26",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」（諮問第2号）は、異議ない旨答申（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「人権擁護委員の候補者の推薦について」（諮問第2号）は、異議ない旨答申（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-27",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」（諮問第3号）は、異議ない旨答申（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「人権擁護委員の候補者の推薦について」（諮問第3号）は、異議ない旨答申（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-28",
+      "level": "normal",
+      "summary": "「人権擁護委員の候補者の推薦について」（諮問第4号）は、異議ない旨答申（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「人権擁護委員の候補者の推薦について」（諮問第4号）は、異議ない旨答申（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-29",
+      "level": "normal",
+      "summary": "「常滑市議会の議員の定数を定める条例の一部改正について」（議員提出議案第2号）は、原案可決 ※3（賛成16・反対1）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。議員定数を18人から16人に改め、公布の日後最初に行われる常滑市議会の議員の一般選挙から施行する内容で、提出者は大川秀徳議員ほか4名です。",
+      "body": "「常滑市議会の議員の定数を定める条例の一部改正について」（議員提出議案第2号）は、原案可決 ※3（賛成16・反対1）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。議員定数を18人から16人に改め、公布の日後最初に行われる常滑市議会の議員の一般選挙から施行する内容で、提出者は大川秀徳議員ほか4名です。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-30",
+      "level": "normal",
+      "summary": "「常滑市議会政務活動費の交付に関する条例の一部改正について」（議員提出議案第3号）は、原案可決 ※3（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市議会政務活動費の交付に関する条例の一部改正について」（議員提出議案第3号）は、原案可決 ※3（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-31",
+      "level": "normal",
+      "summary": "「常滑市議会個人情報の保護に関する条例の一部改正について」（議員提出議案第4号）は、原案可決 ※3（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「常滑市議会個人情報の保護に関する条例の一部改正について」（議員提出議案第4号）は、原案可決 ※3（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
+    },
+    {
+      "bill_id": "tokoname-r8-dec-32",
+      "level": "normal",
+      "summary": "「医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書の提出について」（意見書案第2号）は、原案可決 ※3（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "body": "「医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書の提出について」（意見書案第2号）は、原案可決 ※3（賛成17・反対0）となりました。付託委員会は付託省略です。公式資料（常滑市議会公式サイトの審議結果）に基づきます。",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/009/197/R8.4teireikaikekka12..pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-jun",
-      "member_name": "小川隆広",
-      "faction": "日本共産党犬山市議団",
+      "member_name": "加藤代史子",
+      "faction": "公明党議員団",
       "topics": [
-        "身寄りのない高齢者支援について",
-        "リニア中央新幹線（西尾工区）の犬山の自然への影響について",
-        "特定外来生物オオキンケイギクの効果的な駆除について",
-        "鉄道と道路の交差の在り方について"
+        "発達性読み書き障害（ディスレクシア）について",
+        "女性の視点を取り入れた避難所について",
+        "有機フッ素化合物PFAS（ピーファス）の水道水への影響について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "対象児童生徒は小学校61名・中学校42名の計103名を把握し、個別の指導計画を作成、書く量の調整や端末活用等で合理的配慮を行う。スクリーニング検査は他自治体の事例を踏まえ検討。避難所は体育館への空調や個別テント等の整備を進め、トイレ環境もスフィア基準を参考に改善し、女性に配慮した運営体制の強化に努める。PFASは県営水道を購入、基準値はPFOS・PFOA合算で1リットル当たり50ナノグラム、直近検査は4ナノグラム未満で安全を確認。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-jun",
-      "member_name": "諏訪毅",
-      "faction": "公明クラブ",
+      "member_name": "肥田裕士",
+      "faction": "日本維新の会議員団",
       "topics": [
-        "RSウイルス感染症について",
-        "若年性認知症について",
-        "障がい児の「18歳の壁」について",
-        "多文化共生について"
+        "固定資産税の課税標準の特例と空き家問題について",
+        "自転車運転者のヘルメット着用について",
+        "愛知県行政書士会による無料相談会について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "空き家対策特措法に基づき勧告がなされた特定・管理不全空き家は住宅用地特例を外す。除却助成と指導・勧告を組み合わせ対策し、空き家を生まない政策は重要で有効な施策を調査研究する。ヘルメットは学校での安全教室やSNS等で啓発し、購入補助の年齢制限は県制度と整合を図っており今後研究する。行政書士会無料相談は7月から毎月第3木曜に実施され、相続等の専門相談窓口が増え、問題の早期把握・早期対応・トラブル未然防止が期待される。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-jun",
-      "member_name": "増田修治",
-      "faction": "創犬会",
+      "member_name": "伊奈利信",
+      "faction": "常翔会",
       "topics": [
-        "市道整備と安全について",
-        "防犯・防災について",
-        "脱炭素について"
+        "小中学校のピアノについて"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "小中学校で計40台を各校で管理し年1回調律等を行う。全体の8割近くが製造から50年以上経過し老朽化は課題と捉える。令和7年度は4件の修繕を行った。高額なため一概に更新ありきではなく適切なメンテナンスで長寿命化を図り、真に更新が必要な場合は財政状況を踏まえ計画的な修繕・更新に対応する。先を見据えると電子ピアノの導入も検討すべきと考えている。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-jun",
-      "member_name": "島田亜紀",
-      "faction": "公明クラブ",
+      "member_name": "中村崇春",
+      "faction": "常翔会",
       "topics": [
-        "災害級の暑さから子どもの命を守る熱中症対策について",
-        "事前防災の推進について"
+        "子ども食堂への支援について",
+        "消防隊員及び消防団員の夏季における健康管理と体調管理について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "社会福祉協議会による補助金の財政支援や場所確保の相談、ボランティアとのマッチング等を行う。今後も関係団体と連携し地域の居場所づくりとして支援し、誰もが利用しやすい環境を整える。消防は活動現場での後方支援隊による水分補給や冷却資機材の配備、早期の交代体制の確立を進める。事前の体調チェックや気象に応じた訓練で安全を確保し、今後はアイスバス導入に向け検討する。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-jun",
-      "member_name": "玉置幸哉",
-      "faction": "創犬会",
+      "member_name": "岩﨑忍",
+      "faction": "常翔会",
       "topics": [
-        "公共施設トイレ洋式化整備計画について",
-        "中学校部活動吹奏楽について",
-        "尾張北部聖苑の今後について",
-        "市内事業所の人材確保の支援について"
+        "地域資源を生かした農業振興と魅力発信について",
+        "児童生徒の登下校時の交通安全対策について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "6次産業化への支援、体験型コンテンツの造成などを行い、JAと共催の農業まつり、SNSでの発信など生産現場を含めた地域の魅力発信も進めている。地産地消直売所の具体的な整備計画はないが情報収集に努め、地産地消推進に向け積極的な情報発信に努める。登下校見守りは担い手不足により活動継続が課題と認識し、活動者の負担軽減や担い手確保に向け地域との連携強化に努める。「ながら見守り」はHP等を活用しながら進めていきたい。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-jun",
-      "member_name": "光清毅",
-      "faction": "創犬会",
+      "member_name": "宇佐美美穂",
+      "faction": "常翔会",
       "topics": [
-        "電子投票の導入について",
-        "子ども未来園施設整備の推進について",
-        "定住促進支援策の充実について"
+        "子供たちの足の成長を守る上履きについて",
+        "雨水貯留施設（雨水タンク）購入設置補助金について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "上履きは市内13小中学校のうち青海中学校・鬼崎中学校・南陵中学校の3校が指定、他10校は色指定等のみで特段の指定なし。学校の実情に応じた判断が適切で統一方針の予定はないが、児童生徒が快適に過ごせるよう柔軟に対応する。雨水タンク補助は、他自治体は特定都市河川流域の治水対策として導入しているが本市は当該流域がなく、雨水利活用・治水機能として「ため池」があり老朽化・耐震対策を進めている。家庭用雨水タンクは効果はあるが市域全体での効果は限定的で制度創設は優先度が低い。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-jun",
-      "member_name": "鈴木伸太郎",
-      "faction": "清風会",
+      "member_name": "西本真樹",
+      "faction": "日本共産党とこなめ市議団",
       "topics": [
-        "新たな居住、産業集積ゾーンとしての楽田を考える",
-        "通学路の安全確保を考える",
-        "多文化共生を考える",
-        "「行かなくてもいい市役所」を考える"
+        "公共交通の支援を福祉的な視点から求める",
+        "中学校の学校部活動と地域クラブ展開について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "乗り残し時の代替車は運行経費の増加、乗り継ぎ券は乗務員の事務負担増加や運賃収入への影響など課題があり実施しない。高齢者・子育て支援としての運賃無料・半額助成は、多額の財政負担が継続的に生じることや公平性確保の観点から導入する考えはない。地域クラブは休日のうち一日3時間の活動を基本に行う。認定制度は国のガイドラインに基づく7つの要件に当てはまると公的支援を受けられる。学校と地域クラブで必要な情報共有を図り、経済的に困窮する世帯の生徒にも補助金を支給する予定。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-jun",
-      "member_name": "畑竜介",
-      "faction": "創犬会",
+      "member_name": "井上恭子",
+      "faction": "新風クラブ",
       "topics": [
-        "犬山城について",
-        "犬山口駅周辺のまちづくりについて",
-        "犬山南小学校に設置されている胸像について"
+        "国基準だけでは守れない子どもの健康と選択権を市民に",
+        "デジタルで市政全体の方向性を再構築",
+        "基金頼み・借金増の財政で良いのか優先順位の見直しを問う"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "食の安全について本市独自に安全性の評価を行い市民に選択肢を提示する方針はない。ワクチン副反応情報は市に専門性がないので国の基準に沿って行い、市が独自でするつもりはない。デジタル化は業務の標準化・デジタル化を進めながら必要な分野でAIを適切に活用していく。予算管理を効率化する会計ソフト導入は十分精査したうえで実施していきたい。財政健全化は重要な課題で、各事業の優先順位付けや見直し等により限られた財源を最適に配分し、持続可能な財政運営に努める。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-jun",
-      "member_name": "小川清美",
-      "faction": "創犬会",
+      "member_name": "成田勝之",
+      "faction": "新政あいちとこなめ",
       "topics": [
-        "小中学校における教育・教材について",
-        "通学路等における街路樹点検について",
-        "都市美化センターについて"
+        "観光案内所（陶磁器会館）整備事業について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "関係団体の意見から観光案内や駐車場拡張等の必要性を認識した。「耐震改修（約1年半）」か「建替え（約2年半）」を軸に早期の方針決定を目指す。コンクリート強度に問題はないが1階北側壁面の東西方向で目標値を下回り、耐震壁増設等の補強工事のみを行う場合の概算費用は約1,700万円。トイレは1階は改修済だが2・3階は老朽化による不具合が頻発し多目的トイレもないため、バリアフリー化など利便性向上に向けた機能を今後の整備方針の中で検討する。トコタンの住所設定は現在公式設定はないが陶磁器会館を住所とすることは親しみやすく魅力的で、フォトスポット設置など拠点魅力向上を観光協会とともに検討していく。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-jun",
-      "member_name": "沼靖子",
-      "faction": "清風会",
+      "member_name": "齋田資",
+      "faction": "常翔会",
       "topics": [
-        "子ども食堂について",
-        "子どもの権利条例の制定にあたって",
-        "都市計画道路蝉屋長塚線整備事業について"
+        "一斉清掃での土砂刈草の運搬について",
+        "防災気象情報変更の市民への周知について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "市での指定場所への回収は各区の作業場所から指定場所までの運搬方法について問題があると思われ、他の方法として公用車の貸出制度を利用していただき、今後も地域主体の活動ができるようにと努める。防災気象情報は広報とこなめ6月号、防災アプリ「とこなめ防災」、市公式LINE、市ホームページを活用し、地区の防災訓練等の機会を通じて理解促進を図る。避難所開設レベルは気象情報のみで一律に判断せず、避難情報の発令や避難者数等を踏まえ総合的に判断している。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-jun",
-      "member_name": "丸山幸治",
-      "faction": null,
+      "member_name": "相羽助宣",
+      "faction": "常翔会",
       "topics": [
-        "にじいろ保育園羽黒の出入口の安全について",
-        "自転車の交通反則通告制度（青切符）について",
-        "都市計画道路蝉屋長塚線の信号不設置について"
+        "第20回アジア競技大会について",
+        "新たな防災気象情報について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "市ホームページにおけるアジア競技大会の紹介、広報とこなめでは4月号から県国際展示場で実施される5競技について毎月競技の説明や見どころなどを掲載している。小中学校にてスケートボード・BMXフリースタイル・フェンシング等の出前授業の実施を予定している。児童生徒の競技観戦は全ての小中学校が観戦内定を受けており、各学校で引率体制等について調整を進めている。新たな防災気象情報でレベル4の危険警報が発表された場合には、市の同報系防災行政無線による放送や同報無線メールによる通知に加え、市ホームページ、市公式LINE・フェイスブック・X、CCNC緊急放送を活用する。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-jun",
-      "member_name": "岡覚",
-      "faction": "日本共産党犬山市議団",
+      "member_name": "稲葉民治",
+      "faction": "常翔会",
       "topics": [
-        "「犬山の教育」の進展について",
-        "株式会社への指定管理や委託による地方自治や地域経済への影響について",
-        "土地開発公社の在り方について"
+        "常滑市多屋区の国道155号東側エリアへの店舗誘致・土地利用の促進について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "当該エリアは市街化調整区域であり沿道施設以外の建築は制限される。他地区を産業用地の適地としたため用途を維持し、店舗誘致等は抑制すべきものと考える。「事業用地紹介制度」による情報発信や商工振興課が窓口の体制を整えている。出店を検討する企業に対するインセンティブはりんくう町を対象に立地等の奨励金を交付している。当面は現況農地の維持・保全を図り、最優先である20ヘクタールの産業用地創出後、社会情勢を見極めて今後の活用を検討する。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 12
     },
     {
       "session_id": "r8-jun",
-      "member_name": "ビアンキ恵子",
-      "faction": null,
+      "member_name": "大川秀徳",
+      "faction": "常翔会",
       "topics": [
-        "犬山城入城の現状について",
-        "保育士不足の対応について",
-        "いじめ問題が起きた時の対応について"
+        "アニメ・漫画・ゲーム等のコンテンツを活用した本市PRについて"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "泣き猫、ポケモンやアイドルマスターのマンホールふた等の既存の観光資源や知的財産の活用により、市の認知度・ブランド力の向上、観光誘客の促進及び交流人口の拡大等を戦略的に実現するため、時代を捉えた情報発信など多角的な視点から地域PRについて必要なアドバイスを受けることを目的として、地域PR戦略アドバイザーを設置する。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R080612.pdf",
       "sort_order": 13
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "柴田浩行",
-      "faction": "創犬会",
+      "session_id": "r8-sep",
+      "member_name": "宇佐美美穂",
+      "faction": "常翔会",
       "topics": [
-        "橋五子ども未来園について",
-        "子ども子育て支援の強化について",
-        "文化が近くにあるまちづくりについて",
-        "犬山城・史跡犬山城跡の魅力向上について",
-        "市政運営について"
+        "ごみ置き場の適正利用と環境美化施策の推進について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "通報を受け職員が現地に出向き清掃・啓発看板設置等を行い、違反者を特定すれば訪問指導する。今後、市公式LINE通報メニューに「ごみ」を追加することも担当課と協議する。多屋公園に関しては非常に問題があると認識しており、今後ごみ集積所の拡張検討やカラス除けネットの適切使用に関する看板設置等を行う。悪質なマナー違反への抑止力強化、外国人へのゴミ出しルール周知方法についても質問があった旨掲載。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "西本真樹",
+      "faction": "日本共産党とこなめ市議団",
+      "topics": [
+        "大規模災害時の避難生活にスフィア基準の導入を",
+        "公共交通の運賃有料化までに準備する課題について",
+        "国民健康保険事業安定化基金による国保税の引下げを"
+      ],
+      "answer_summary": "内陸の指定避難所及び収容人員は49か所17,000人、空調のある避難所は46か所15,300人。スフィア基準は国の指針を踏まえ反映できている。公共交通の説明会は希望に応じて自治会や老人クラブ等で実施する。国保事業安定化基金の残金は4億7,700万円で、保険料水準の統一後の基金の保有・存続は難しい。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "加藤代史子",
+      "faction": "公明党議員団",
+      "topics": [
+        "災害時他の自治体等からの受援力について",
+        "外国籍児童生徒の就学状況と就学援助について",
+        "夏季休業期間中の子供の健康や生活環境の悪化、食事機会の確保への支援について"
+      ],
+      "answer_summary": "受援計画は対象を12業務に拡充した計画を11月運用開始予定で、躊躇なく要請を行う。外国籍児童生徒には個別指導のほか、重要な面談や申請時には職員が通訳支援するなどの対応をしている。夏季休業中の居場所・食事支援は公共施設や学童の活用、学童での有料弁当提供など既存施策を最大限活用する。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "肥田裕士",
+      "faction": "日本維新の会議員団",
+      "topics": [
+        "令和8年熊本地震を教訓に"
+      ],
+      "answer_summary": "昔使われていた井戸を災害時の生活用水として活用することは、水を保有する一つの手段として認識している。防災井戸「善意の井戸」を災害時の相互扶助の社会資源として調査研究してはどうかとの提案には、現時点では考えていないと答えた。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "中村崇春",
+      "faction": "常翔会",
+      "topics": [
+        "映画「白鳥とコウモリ」を契機とした本市のPRについて"
+      ],
+      "answer_summary": "ロケ地MAPの制作やパネル設置のほか、他自治体とも連携してPRを実施する。映画の舞台となった店舗などとの協力や東野圭吾氏への敬意を示した企画は、関係者の意向を確認・調整した上でプライバシー等に配慮し活用を検討する。一過性にせず新しい観光資源とするため作品未鑑賞者も回遊できる仕組みをつくり、補助制度は他市事例を研究する。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "坂本直幸",
+      "faction": "常翔会",
+      "topics": [
+        "交通事故抑止のための安全対策について"
+      ],
+      "answer_summary": "通学路の安全点検での要望等はない。年間計画や小牧市での事故を受けた注意喚起で意識向上を図る。安全対策は4年で市内全中学校区を巡回することを検討中。啓発活動としてキャンペーン、立哨、広報車巡回、交通安全教室等を実施する。幅員5.5m未満の生活道路は市道の約64.5％を占める。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "井上恭子",
+      "faction": "新風クラブ",
+      "topics": [
+        "区長の負担軽減のため、地域団体との協力体制協議会発足を求める",
+        "財政リスクを踏まえた持続可能な行政運営とDX・AI活用の方向性"
+      ],
+      "answer_summary": "現在、区長から問題は出されていない。運営に関しては区長に任せてあるため協議会は設置しないが、地区の実情を踏まえ支援の在り方を調査・研究する。DX計画は状況変化を踏まえ随時見直し、必要なシステム整備を進めていく。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "森下雅仁",
+      "faction": "常翔会",
+      "topics": [
+        "災害廃棄物処理計画について"
+      ],
+      "answer_summary": "災害発生時には災害廃棄物の仮置場や仮設住宅の設置など様々な用途に土地が必要であるが、今回の質問を受け各課で検討するのではなく、全庁的な視点からそれぞれの用途に必要な面積を整理・検討していく。平成30年以降、災害廃棄物処理計画が改定されていない理由については力不足を感じており、現在計画の見直しを進めており、しっかり行うよう指示した。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "伊奈利信",
+      "faction": "常翔会",
+      "topics": [
+        "知多半島で縁むすびプロジェクトについて",
+        "倒木・危険木の対策について"
+      ],
+      "answer_summary": "倒木被害は5年間で3件発生。危険木は職員等のパトロールで把握に努める。山林等の状況が異なるため伐採等の補助創設予定はない。縁むすびプロジェクトは昨年度は定員の約3.8倍の申込で大盛況で、10月25日にボートレースとこなめで開催する。市独自の新たな支援は予定ないが環境整備を進める。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "齋田資",
+      "faction": "常翔会",
+      "topics": [
+        "災害ボランティアセンターの運営について",
+        "家屋の耐震化の促進について"
+      ],
+      "answer_summary": "災害ボランティアセンターは社会福祉協議会と協定を締結し市民交流センター駐車場に開設する。総合防災訓練等で開設訓練を実施し、支援依頼は電話受付、要支援者には自治会等の支援を検討する。木造住宅耐震改修は累計226件、耐震シェルターはこの2年間で6件交付。今年度から耐震改修補助の上限を最大135万円に引上げており、相談イベント等を開催し促進を図る。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "成田勝之",
+      "faction": "新政あいちとこなめ",
+      "topics": [
+        "公図と現況の不一致に関する市の認識と対応について",
+        "市内の道路混雑対策について"
+      ],
+      "answer_summary": "公図と現況が不一致な民有地は官民境界査定等の機会に実態を把握し、越境状況に応じ寄附や買収、是正等の対応を行う。道路混雑は休日やイベント時に集中しており、交差点改良や案内表示の設置、信号パターンの変更などを実施してきた。今後も関係機関と連携し必要な対策を図っていく。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "相羽助宣",
+      "faction": "常翔会",
+      "topics": [
+        "災害時における必需物資の確保対策について",
+        "熱中症対策について"
+      ],
+      "answer_summary": "飲料水の備蓄目標9万9,000リットル（11,000人分）に対して現在4万7,000リットルを備蓄し、令和10年度までに備蓄完了を目標としている。熱中症の救急搬送件数は42件、65歳以上は27件。空調設備の設置に対する補助金は他市の事例等調査・研究していく。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "盛田克己",
+      "faction": "常翔会",
+      "topics": [
+        "ネイチャーポジティブ（自然再興）について"
+      ],
+      "answer_summary": "一体的なデータはないが、豊かな自然を守ることは重要で、既存の緑地管理等を着実に進める。本市における自然再興は地域の皆様と連携して取り組むことで十分可能で、国・県の動向を注視し進める。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "大川秀徳",
+      "faction": "常翔会",
+      "topics": [
+        "本市での高架下活用について"
+      ],
+      "answer_summary": "本市ではりんくうビーチで駐車場用地の一部として活用している。愛知県に確認したところ道路占用許可が必要で、公共性が許可条件とされる。現在のところ市での活用施策等はないが、今後の周辺状況等を踏まえ調査研究していく。市内に若者が球技やスケボーをする場所が不足している旨の質問があったことも掲載。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
       "sort_order": 14
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "柴山一生",
-      "faction": "清風会",
+      "session_id": "r8-sep",
+      "member_name": "稲葉民治",
+      "faction": "常翔会",
       "topics": [
-        "犬山市の公共施設のキャンセルポリシーについて",
-        "原市長の「住むまちいぬやま」の進捗状況について",
-        "犬山市内の小規模校三校のメリットは伸ばし、デメリットを縮減する施策について"
+        "文化観光の振興と常滑焼のブランド力強化について"
       ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
+      "answer_summary": "とこなめ陶の森収蔵品は貴重な文化資源と評価し、ホームページやSNS等で発信している。静嘉堂文庫美術館（東京）と連携した企画展開催は課題が多く現時点では困難だが、他館との連携は検討する。新たな観光ルートの開拓やプロモーションへの展開は次期常滑市観光戦略プラン策定の中で検討していく。",
+      "notice_only": false,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.3kaiippannsitumonn.pdf",
       "sort_order": 15
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "岡村千里",
-      "faction": "日本共産党犬山市議団",
+      "session_id": "r8-dec",
+      "member_name": "加藤代史子",
+      "faction": "公明党議員団",
       "topics": [
-        "「わん！だーらんど」工事の検証について",
-        "生活保護制度の現状と課題について",
-        "中日ドラゴンズ2軍本拠地誘致について"
+        "知多半島総合医療センターへのアクセスについて",
+        "医療的ケア児支援法の改正法に対する対応について",
+        "学校における補助教材及び学用品の保護者負担の見直しについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
-      "sort_order": 16
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 1
     },
     {
-      "session_id": "r8-jun",
-      "member_name": "久世高裕",
-      "faction": "清風会",
+      "session_id": "r8-dec",
+      "member_name": "井上恭子",
+      "faction": "新風クラブ",
       "topics": [
-        "DX推進支援業務の外部委託について",
-        "AI時代における学校教育の在り方について",
-        "水道事業について"
+        "医療費抑制と市民の健康を守る「食と予防」へ舵を切るべき",
+        "持続可能な財政運営と市民生活に直結する令和9年度予算編成方針について",
+        "教育費における箱物整備と子どもたちの成長予算の分離について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/401/r0806-1.pdf",
-      "sort_order": 17
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "肥田裕士",
+      "faction": "日本維新の会議員団",
+      "topics": [
+        "常滑市の公共交通におけるコミュニティバスについて",
+        "有害獣の駆除について",
+        "イオンモール常滑にできる暫定図書館について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "中村崇春",
+      "faction": "常翔会",
+      "topics": [
+        "市内の教育現場における生成AIの活用と取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "西本真樹",
+      "faction": "日本共産党とこなめ市議団",
+      "topics": [
+        "地方独立行政法人知多半島総合医療機構知多半島りんくう病院の今後について",
+        "名古屋鉄道の駅のバリアフリー化を",
+        "常滑市誌の編さんについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "伊藤史郎",
+      "faction": "常翔会",
+      "topics": [
+        "本市街路灯組合の管理する街路灯への支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "森下雅仁",
+      "faction": "常翔会",
+      "topics": [
+        "第20回アジア競技大会の評価及び今後の展開について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "成田勝之",
+      "faction": "新政あいちとこなめ",
+      "topics": [
+        "職員の働き方について",
+        "高齢者の見守り施策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "相羽助宣",
+      "faction": "常翔会",
+      "topics": [
+        "カーボンニュートラルについて",
+        "職員の作業着について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "盛田克己",
+      "faction": "常翔会",
+      "topics": [
+        "守られてない道路の建築限界と交通安全上の問題について",
+        "屋外公園トイレの便器の問題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "伊奈利信",
+      "faction": "常翔会",
+      "topics": [
+        "中部国際空港セントレアと共に未来へはばたくまち条例について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "齋田資",
+      "faction": "常翔会",
+      "topics": [
+        "本市に縁のある先人の顕彰（瀧田あゆち氏）について",
+        "交差点の安全対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "岩﨑忍",
+      "faction": "常翔会",
+      "topics": [
+        "やきもの散歩道の空き家活用・安全対策・駐車場対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "宇佐美美穂",
+      "faction": "常翔会",
+      "topics": [
+        "やきもの散歩道のレンガ煙突について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "稲葉民治",
+      "faction": "常翔会",
+      "topics": [
+        "移住・定住施策と、多様な住民が共に暮らせるまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "大川秀徳",
+      "faction": "常翔会",
+      "topics": [
+        "常滑駅南地区の開発について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/581/R8.4ippansitumon.pdf",
+      "sort_order": 16
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "丸山幸治",
+      "name": "宇佐美美穂",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 2,
-      "name": "ビアンキ恵子",
+      "name": "岩﨑忍",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 3,
-      "name": "増田修治",
+      "name": "肥田裕士",
       "role": null,
-      "faction": "創犬会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "日本維新の会議員団",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 4,
-      "name": "光清毅",
+      "name": "西本真樹",
       "role": null,
-      "faction": "創犬会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "日本共産党とこなめ市議団",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 5,
-      "name": "小川隆広",
+      "name": "加藤代史子",
       "role": null,
-      "faction": "日本共産党犬山市議団",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "公明党議員団",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 6,
-      "name": "島田亜紀",
+      "name": "井上恭子",
       "role": null,
-      "faction": "公明クラブ",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "新風クラブ",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 7,
-      "name": "諏訪毅",
+      "name": "成田勝之",
       "role": null,
-      "faction": "公明クラブ",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "新政あいちとこなめ",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 8,
-      "name": "小川清美",
+      "name": "森下雅仁",
       "role": null,
-      "faction": "創犬会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 9,
-      "name": "畑竜介",
+      "name": "齋田資",
       "role": null,
-      "faction": "創犬会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 10,
-      "name": "玉置幸哉",
-      "role": null,
-      "faction": "創犬会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "name": "大川秀徳",
+      "role": "副議長",
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 11,
-      "name": "岡覚",
+      "name": "坂本直幸",
       "role": null,
-      "faction": "日本共産党犬山市議団",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 12,
-      "name": "岡村千里",
+      "name": "中村崇春",
       "role": null,
-      "faction": "日本共産党犬山市議団",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 13,
-      "name": "鈴木伸太郎",
+      "name": "稲葉民治",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 14,
-      "name": "沼靖子",
+      "name": "相羽助宣",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 15,
-      "name": "久世高裕",
+      "name": "伊藤史郎",
       "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 16,
-      "name": "柴山一生",
-      "role": null,
-      "faction": "清風会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "name": "加藤久豊",
+      "role": "議長",
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 17,
-      "name": "柴田浩行",
+      "name": "盛田克己",
       "role": null,
-      "faction": "創犬会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     },
     {
       "seat_number": 18,
-      "name": "大沢秀教",
-      "role": "議長",
-      "faction": "創犬会",
-      "source_url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000362.html"
+      "name": "伊奈利信",
+      "role": null,
+      "faction": "常翔会",
+      "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/562/meiboinR8.4.1.pdf"
     }
   ]
 }
