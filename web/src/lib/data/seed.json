@@ -1,2149 +1,2275 @@
 {
- "sessions": [
-  {
-   "id": "r8-apr",
-   "name": "令和8年4月臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-04-15",
-   "ends_on": "2026-04-15",
-   "status": "held",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 1,
-   "summary": "2026年4月15日開催。議案等5件はすべて可決（議会だより第163号の審議結果）。議案番号は公式資料で未確認です。一般質問の質問者は公式資料から確認できませんでした。"
-  },
-  {
-   "id": "r8-may",
-   "name": "令和8年5月臨時会",
-   "kind": "臨時会",
-   "starts_on": "2026-05-18",
-   "ends_on": "2026-05-18",
-   "status": "held",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 2,
-   "summary": "2026年5月18日開催。議案等5件はすべて可決。うち庁舎解体工事の工事請負契約（賛成22・反対7）と、一色地区の産業廃棄物最終処分場等の建設に反対する意見書（賛成28・反対1）は賛否が分かれました。議案番号は公式資料で未確認です。"
-  },
-  {
-   "id": "r8-jun",
-   "name": "令和8年6月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-06-02",
-   "ends_on": "2026-06-24",
-   "status": "held",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 3,
-   "summary": "2026年6月2日から24日まで23日間。一般質問は6月3日・4日・5日に20人。最終日に議長・松崎隆治、副議長・中村なおゆきを選出。議案等31件（修正案の採決を含む）のうち、一般会計補正予算（第2号）の修正案は否決（賛成8・反対21）され原案が可決（賛成21・反対8）。陳情13件は趣旨採択1件・不採択9件・議長預かり3件でした。"
-  },
-  {
-   "id": "r8-sep",
-   "name": "令和8年9月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-08-28",
-   "ends_on": "2026-09-18",
-   "status": "held",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 4,
-   "summary": "2026年8月28日から9月18日まで22日間。一般質問は8月31日・9月1日・2日に21人。議案23件はすべて可決、令和7年度決算9件はすべて認定、陳情1件は採択されました。議案番号は公式資料で未確認です。"
-  },
-  {
-   "id": "r8-dec",
-   "name": "令和8年12月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-12-01",
-   "ends_on": null,
-   "status": "held",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 5,
-   "summary": "議会だより第164号の予定では本会議12月1日開会、一般質問12月4日・9日、予備日12月23日。2026年12月23日時点で、提出議案一覧・審議結果・一般質問の質問者は公式サイトで確認できていません（結果は公式サイトで未公表として扱います）。確認でき次第、週次確認で追加します。"
-  },
-  {
-   "id": "r9-mar",
-   "name": "令和9年3月定例会",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 6,
-   "summary": "開催予定のみ。日程・議案は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "nishio-r8-apr-01",
-   "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "同意",
-   "title": "西尾市固定資産評価員の選任の同意について（服部欣悟氏）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nishio-r8-apr-02",
-   "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "承認",
-   "title": "専決処分の承認について（西尾市市税条例の一部を改正する条例）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nishio-r8-apr-03",
-   "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市市税条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nishio-r8-apr-04",
-   "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市介護保険条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nishio-r8-apr-05",
-   "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "承認",
-   "title": "専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nishio-r8-may-01",
-   "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "工事請負契約について（津波避難タワー建設工事）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nishio-r8-may-02",
-   "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "工事請負契約について（庁舎解体工事）",
-   "result": "可決（賛成22・反対7）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nishio-r8-may-03",
-   "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "工事請負契約について（令和8年度焼却施設更新工事）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nishio-r8-may-04",
-   "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "財産の取得について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nishio-r8-may-05",
-   "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "意見書",
-   "title": "西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書",
-   "result": "可決（賛成28・反対1）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nishio-r8-jun-01",
-   "session_id": "r8-jun",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員の推薦について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nishio-r8-jun-02",
-   "session_id": "r8-jun",
-   "number_label": "議案第69号",
-   "kind": "同意",
-   "title": "西尾市公平委員会委員の選任の同意について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nishio-r8-jun-03",
-   "session_id": "r8-jun",
-   "number_label": "議案第70号",
-   "kind": "同意",
-   "title": "西尾市農業委員会委員の任命の同意について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nishio-r8-jun-04",
-   "session_id": "r8-jun",
-   "number_label": "議案第71号",
-   "kind": "議案",
-   "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nishio-r8-jun-05",
-   "session_id": "r8-jun",
-   "number_label": "議案第72号",
-   "kind": "議案",
-   "title": "西尾市附属機関に関する条例の一部を改正する条例の制定について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nishio-r8-jun-06",
-   "session_id": "r8-jun",
-   "number_label": "議案第73号",
-   "kind": "議案",
-   "title": "西尾市使用料及び手数料条例の一部を改正する条例の制定について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "nishio-r8-jun-07",
-   "session_id": "r8-jun",
-   "number_label": "議案第74号",
-   "kind": "議案",
-   "title": "西尾市総合福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について",
-   "result": "可決（賛成27・反対2）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "nishio-r8-jun-08",
-   "session_id": "r8-jun",
-   "number_label": "議案第75号",
-   "kind": "議案",
-   "title": "西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "nishio-r8-jun-09",
-   "session_id": "r8-jun",
-   "number_label": "議案第76号",
-   "kind": "議案",
-   "title": "西尾市津波避難施設の設置及び管理に関する条例の一部を改正する条例の制定について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "nishio-r8-jun-10",
-   "session_id": "r8-jun",
-   "number_label": "議案第77号",
-   "kind": "議案",
-   "title": "損害賠償の額の決定について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "nishio-r8-jun-11",
-   "session_id": "r8-jun",
-   "number_label": "議案第78号（修正案）",
-   "kind": "議案",
-   "title": "令和8年度西尾市一般会計補正予算（第2号）修正案",
-   "result": "否決（賛成8・反対21）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "nishio-r8-jun-12",
-   "session_id": "r8-jun",
-   "number_label": "議案第78号",
-   "kind": "議案",
-   "title": "令和8年度西尾市一般会計補正予算（第2号）",
-   "result": "可決（賛成21・反対8）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "nishio-r8-jun-13",
-   "session_id": "r8-jun",
-   "number_label": "議案第79号",
-   "kind": "議案",
-   "title": "令和8年度西尾市病院事業会計補正予算（第1号）",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "nishio-r8-jun-14",
-   "session_id": "r8-jun",
-   "number_label": "議案第80号",
-   "kind": "同意",
-   "title": "西尾市監査委員の選任の同意について",
-   "result": "可決（賛成22・反対6・除斥1）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "nishio-r8-jun-15",
-   "session_id": "r8-jun",
-   "number_label": "議案第81号",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "可決（賛成29・反対0）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "nishio-r8-jun-16",
-   "session_id": "r8-jun",
-   "number_label": "陳情第5号",
-   "kind": "陳情",
-   "title": "三ヶ根山についての陳情",
-   "result": "不採択（賛成0・反対29）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "nishio-r8-jun-17",
-   "session_id": "r8-jun",
-   "number_label": "陳情第7号",
-   "kind": "陳情",
-   "title": "津波避難タワーに関する陳情書",
-   "result": "不採択（賛成0・反対29）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "nishio-r8-jun-18",
-   "session_id": "r8-jun",
-   "number_label": "陳情第8号",
-   "kind": "陳情",
-   "title": "多文化共生と言うのならせめて西尾市がやるべき事",
-   "result": "不採択（賛成0・反対29）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "nishio-r8-jun-19",
-   "session_id": "r8-jun",
-   "number_label": "陳情第9号",
-   "kind": "陳情",
-   "title": "避けて通ってはいけないコロナワクチン問題の総括で西尾市のするべき事",
-   "result": "不採択（賛成0・反対29）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "nishio-r8-jun-20",
-   "session_id": "r8-jun",
-   "number_label": "陳情第10号",
-   "kind": "陳情",
-   "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成2・反対27）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "nishio-r8-jun-21",
-   "session_id": "r8-jun",
-   "number_label": "陳情第11号",
-   "kind": "陳情",
-   "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
-   "result": "不採択（賛成2・反対27）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "nishio-r8-jun-22",
-   "session_id": "r8-jun",
-   "number_label": "陳情第12号",
-   "kind": "陳情",
-   "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成3・反対26）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "nishio-r8-jun-23",
-   "session_id": "r8-jun",
-   "number_label": "陳情第13号",
-   "kind": "陳情",
-   "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成3・反対26）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "nishio-r8-jun-24",
-   "session_id": "r8-jun",
-   "number_label": "陳情第14号",
-   "kind": "陳情",
-   "title": "地方財政の拡充を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成2・反対27）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "nishio-r8-jun-25",
-   "session_id": "r8-jun",
-   "number_label": "陳情第15号",
-   "kind": "陳情",
-   "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
-   "result": "趣旨採択",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "nishio-r8-jun-26",
-   "session_id": "r8-jun",
-   "number_label": "陳情第16号",
-   "kind": "陳情",
-   "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
-   "result": "不採択（賛成6・反対23）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "nishio-r8-jun-27",
-   "session_id": "r8-jun",
-   "number_label": "陳情第17号",
-   "kind": "陳情",
-   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成5・反対24）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "nishio-r8-jun-28",
-   "session_id": "r8-jun",
-   "number_label": "陳情第18号",
-   "kind": "陳情",
-   "title": "2026年3月議会議案第13号 障害者扶助料廃止、減額の見直し",
-   "result": "不採択（賛成7・反対22）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "nishio-r8-jun-29",
-   "session_id": "r8-jun",
-   "number_label": "陳情番号は公式資料で未確認",
-   "kind": "陳情",
-   "title": "介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情",
-   "result": "議長預かり",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "nishio-r8-jun-30",
-   "session_id": "r8-jun",
-   "number_label": "陳情番号は公式資料で未確認",
-   "kind": "陳情",
-   "title": "保育等の公定価格の見直しに向けて国への意見書採択を求める陳情",
-   "result": "議長預かり",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "nishio-r8-jun-31",
-   "session_id": "r8-jun",
-   "number_label": "陳情番号は公式資料で未確認",
-   "kind": "陳情",
-   "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
-   "result": "議長預かり",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "nishio-r8-sep-01",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "同意",
-   "title": "西尾市教育委員会委員の任命の同意について（佐々木真哉氏）",
-   "result": "可決（賛成28・反対0・欠席1）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "nishio-r8-sep-02",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市印鑑条例の一部を改正する条例の制定について",
-   "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "nishio-r8-sep-03",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "nishio-r8-sep-04",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "nishio-r8-sep-05",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について",
-   "result": "可決（賛成27・反対2）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "nishio-r8-sep-06",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市児童クラブ保育料の条例の一部を改正する条例の制定について",
-   "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "nishio-r8-sep-07",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について",
-   "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "nishio-r8-sep-08",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "nishio-r8-sep-09",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "工事請負契約について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "nishio-r8-sep-10",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "工事請負契約の変更について",
-   "result": "可決（賛成23・反対6）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "nishio-r8-sep-11",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "財産の取得について（備蓄食料・保存水及び防災資材）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "nishio-r8-sep-12",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "nishio-r8-sep-13",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "財産の取得について（生涯学習センター用什器備品）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "nishio-r8-sep-14",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "財産の処分について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "nishio-r8-sep-15",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "和解について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "nishio-r8-sep-16",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和7年度西尾市水道事業会計未処分利益剰余金の処分について",
-   "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "nishio-r8-sep-17",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和7年度西尾市下水道事業会計未処分利益剰余金の処分について",
-   "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "nishio-r8-sep-18",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和8年度西尾市一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "nishio-r8-sep-19",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和8年度西尾市国民健康保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "nishio-r8-sep-20",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和8年度西尾市介護保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "nishio-r8-sep-21",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "nishio-r8-sep-22",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "nishio-r8-sep-23",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "議案",
-   "title": "令和8年度西尾市病院事業会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "nishio-r8-sep-24",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市一般会計歳入歳出決算の認定について",
-   "result": "認定（賛成23・反対6）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "nishio-r8-sep-25",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について",
-   "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "nishio-r8-sep-26",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市介護保険特別会計歳入歳出決算の認定について",
-   "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "nishio-r8-sep-27",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について",
-   "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "nishio-r8-sep-28",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "nishio-r8-sep-29",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市病院事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "nishio-r8-sep-30",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市水道事業会計決算の認定について",
-   "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "nishio-r8-sep-31",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市下水道事業会計決算の認定について",
-   "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "nishio-r8-sep-32",
-   "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
-   "kind": "認定",
-   "title": "令和7年度西尾市渡船事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 32
-  },
-  {
-   "id": "nishio-r8-sep-33",
-   "session_id": "r8-sep",
-   "number_label": "陳情番号は公式資料で未確認",
-   "kind": "陳情",
-   "title": "「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書",
-   "result": "採択",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "source_is_pdf": true,
-   "sort_order": 33
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "nishio-r8-apr-01",
-   "level": "normal",
-   "summary": "「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-apr-02",
-   "level": "normal",
-   "summary": "「専決処分の承認について（西尾市市税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「専決処分の承認について（西尾市市税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-apr-03",
-   "level": "normal",
-   "summary": "「西尾市市税条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市市税条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-apr-04",
-   "level": "normal",
-   "summary": "「西尾市介護保険条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市介護保険条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-apr-05",
-   "level": "normal",
-   "summary": "「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-may-01",
-   "level": "normal",
-   "summary": "「工事請負契約について（津波避難タワー建設工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について（津波避難タワー建設工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-may-02",
-   "level": "normal",
-   "summary": "「工事請負契約について（庁舎解体工事）」（議案番号は公式資料で未確認）は、可決（賛成22・反対7）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について（庁舎解体工事）」（議案番号は公式資料で未確認）は、可決（賛成22・反対7）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-may-03",
-   "level": "normal",
-   "summary": "「工事請負契約について（令和8年度焼却施設更新工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について（令和8年度焼却施設更新工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-may-04",
-   "level": "normal",
-   "summary": "「財産の取得について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-may-05",
-   "level": "normal",
-   "summary": "「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」（議案番号は公式資料で未確認）は、可決（賛成28・反対1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」（議案番号は公式資料で未確認）は、可決（賛成28・反対1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-01",
-   "level": "normal",
-   "summary": "「人権擁護委員の推薦について」（諮問第1号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「人権擁護委員の推薦について」（諮問第1号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-02",
-   "level": "normal",
-   "summary": "「西尾市公平委員会委員の選任の同意について」（議案第69号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市公平委員会委員の選任の同意について」（議案第69号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-03",
-   "level": "normal",
-   "summary": "「西尾市農業委員会委員の任命の同意について」（議案第70号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市農業委員会委員の任命の同意について」（議案第70号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-04",
-   "level": "normal",
-   "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について」（議案第71号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について」（議案第71号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-05",
-   "level": "normal",
-   "summary": "「西尾市附属機関に関する条例の一部を改正する条例の制定について」（議案第72号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市附属機関に関する条例の一部を改正する条例の制定について」（議案第72号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-06",
-   "level": "normal",
-   "summary": "「西尾市使用料及び手数料条例の一部を改正する条例の制定について」（議案第73号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市使用料及び手数料条例の一部を改正する条例の制定について」（議案第73号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-07",
-   "level": "normal",
-   "summary": "「西尾市総合福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について」（議案第74号）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市総合福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について」（議案第74号）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-08",
-   "level": "normal",
-   "summary": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案第75号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案第75号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-09",
-   "level": "normal",
-   "summary": "「西尾市津波避難施設の設置及び管理に関する条例の一部を改正する条例の制定について」（議案第76号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市津波避難施設の設置及び管理に関する条例の一部を改正する条例の制定について」（議案第76号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-10",
-   "level": "normal",
-   "summary": "「損害賠償の額の決定について」（議案第77号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「損害賠償の額の決定について」（議案第77号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-11",
-   "level": "normal",
-   "summary": "「令和8年度西尾市一般会計補正予算（第2号）修正案」（議案第78号（修正案））は、否決（賛成8・反対21）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市一般会計補正予算（第2号）修正案」（議案第78号（修正案））は、否決（賛成8・反対21）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-12",
-   "level": "normal",
-   "summary": "「令和8年度西尾市一般会計補正予算（第2号）」（議案第78号）は、可決（賛成21・反対8）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市一般会計補正予算（第2号）」（議案第78号）は、可決（賛成21・反対8）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-13",
-   "level": "normal",
-   "summary": "「令和8年度西尾市病院事業会計補正予算（第1号）」（議案第79号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市病院事業会計補正予算（第1号）」（議案第79号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-14",
-   "level": "normal",
-   "summary": "「西尾市監査委員の選任の同意について」（議案第80号）は、可決（賛成22・反対6・除斥1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市監査委員の選任の同意について」（議案第80号）は、可決（賛成22・反対6・除斥1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-15",
-   "level": "normal",
-   "summary": "「工事請負契約の変更について」（議案第81号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約の変更について」（議案第81号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-16",
-   "level": "normal",
-   "summary": "「三ヶ根山についての陳情」（陳情第5号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「三ヶ根山についての陳情」（陳情第5号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-17",
-   "level": "normal",
-   "summary": "「津波避難タワーに関する陳情書」（陳情第7号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「津波避難タワーに関する陳情書」（陳情第7号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-18",
-   "level": "normal",
-   "summary": "「多文化共生と言うのならせめて西尾市がやるべき事」（陳情第8号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「多文化共生と言うのならせめて西尾市がやるべき事」（陳情第8号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-19",
-   "level": "normal",
-   "summary": "「避けて通ってはいけないコロナワクチン問題の総括で西尾市のするべき事」（陳情第9号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「避けて通ってはいけないコロナワクチン問題の総括で西尾市のするべき事」（陳情第9号）は、不採択（賛成0・反対29）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-20",
-   "level": "normal",
-   "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第10号）は、不採択（賛成2・反対27）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情第10号）は、不採択（賛成2・反対27）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-21",
-   "level": "normal",
-   "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第11号）は、不採択（賛成2・反対27）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情第11号）は、不採択（賛成2・反対27）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-22",
-   "level": "normal",
-   "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第12号）は、不採択（賛成3・反対26）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情第12号）は、不採択（賛成3・反対26）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-23",
-   "level": "normal",
-   "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第13号）は、不採択（賛成3・反対26）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情第13号）は、不採択（賛成3・反対26）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-24",
-   "level": "normal",
-   "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第14号）は、不採択（賛成2・反対27）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情第14号）は、不採択（賛成2・反対27）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-25",
-   "level": "normal",
-   "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第15号）は、趣旨採択となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第15号）は、趣旨採択となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-26",
-   "level": "normal",
-   "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第16号）は、不採択（賛成6・反対23）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第16号）は、不採択（賛成6・反対23）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-27",
-   "level": "normal",
-   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第17号）は、不採択（賛成5・反対24）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第17号）は、不採択（賛成5・反対24）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-28",
-   "level": "normal",
-   "summary": "「2026年3月議会議案第13号 障害者扶助料廃止、減額の見直し」（陳情第18号）は、不採択（賛成7・反対22）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「2026年3月議会議案第13号 障害者扶助料廃止、減額の見直し」（陳情第18号）は、不採択（賛成7・反対22）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-29",
-   "level": "normal",
-   "summary": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情」（陳情番号は公式資料で未確認）は、議長預かりとなりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国への意見書採択を求める陳情」（陳情番号は公式資料で未確認）は、議長預かりとなりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-30",
-   "level": "normal",
-   "summary": "「保育等の公定価格の見直しに向けて国への意見書採択を求める陳情」（陳情番号は公式資料で未確認）は、議長預かりとなりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「保育等の公定価格の見直しに向けて国への意見書採択を求める陳情」（陳情番号は公式資料で未確認）は、議長預かりとなりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-jun-31",
-   "level": "normal",
-   "summary": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」（陳情番号は公式資料で未確認）は、議長預かりとなりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」（陳情番号は公式資料で未確認）は、議長預かりとなりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-01",
-   "level": "normal",
-   "summary": "「西尾市教育委員会委員の任命の同意について（佐々木真哉氏）」（議案番号は公式資料で未確認）は、可決（賛成28・反対0・欠席1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市教育委員会委員の任命の同意について（佐々木真哉氏）」（議案番号は公式資料で未確認）は、可決（賛成28・反対0・欠席1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-02",
-   "level": "normal",
-   "summary": "「西尾市印鑑条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市印鑑条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-03",
-   "level": "normal",
-   "summary": "「西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-04",
-   "level": "normal",
-   "summary": "「西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-05",
-   "level": "normal",
-   "summary": "「西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-06",
-   "level": "normal",
-   "summary": "「西尾市児童クラブ保育料の条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市児童クラブ保育料の条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-07",
-   "level": "normal",
-   "summary": "「西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-08",
-   "level": "normal",
-   "summary": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-09",
-   "level": "normal",
-   "summary": "「工事請負契約について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-10",
-   "level": "normal",
-   "summary": "「工事請負契約の変更について」（議案番号は公式資料で未確認）は、可決（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約の変更について」（議案番号は公式資料で未確認）は、可決（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-11",
-   "level": "normal",
-   "summary": "「財産の取得について（備蓄食料・保存水及び防災資材）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について（備蓄食料・保存水及び防災資材）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-12",
-   "level": "normal",
-   "summary": "「財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-13",
-   "level": "normal",
-   "summary": "「財産の取得について（生涯学習センター用什器備品）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について（生涯学習センター用什器備品）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-14",
-   "level": "normal",
-   "summary": "「財産の処分について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の処分について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-15",
-   "level": "normal",
-   "summary": "「和解について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「和解について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-16",
-   "level": "normal",
-   "summary": "「令和7年度西尾市水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-17",
-   "level": "normal",
-   "summary": "「令和7年度西尾市下水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市下水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-18",
-   "level": "normal",
-   "summary": "「令和8年度西尾市一般会計補正予算（第3号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市一般会計補正予算（第3号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-19",
-   "level": "normal",
-   "summary": "「令和8年度西尾市国民健康保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市国民健康保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-20",
-   "level": "normal",
-   "summary": "「令和8年度西尾市介護保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市介護保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-21",
-   "level": "normal",
-   "summary": "「令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-22",
-   "level": "normal",
-   "summary": "「令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-23",
-   "level": "normal",
-   "summary": "「令和8年度西尾市病院事業会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市病院事業会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-24",
-   "level": "normal",
-   "summary": "「令和7年度西尾市一般会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市一般会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-25",
-   "level": "normal",
-   "summary": "「令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-26",
-   "level": "normal",
-   "summary": "「令和7年度西尾市介護保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市介護保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-27",
-   "level": "normal",
-   "summary": "「令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-28",
-   "level": "normal",
-   "summary": "「令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-29",
-   "level": "normal",
-   "summary": "「令和7年度西尾市病院事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市病院事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-30",
-   "level": "normal",
-   "summary": "「令和7年度西尾市水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-31",
-   "level": "normal",
-   "summary": "「令和7年度西尾市下水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市下水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-32",
-   "level": "normal",
-   "summary": "「令和7年度西尾市渡船事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市渡船事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "bill_id": "nishio-r8-sep-33",
-   "level": "normal",
-   "summary": "「「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情番号は公式資料で未確認）は、採択となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情番号は公式資料で未確認）は、採択となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-jun",
-   "member_name": "磯部雅弘",
-   "faction": "みらい創政会",
-   "topics": [
-    "これからの選挙に求めること"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "渡辺まさし",
-   "faction": "新しい風",
-   "topics": [
-    "緊急車両の処分における官公庁オークションの活用",
-    "鳥獣害対策の強化を",
-    "通学路の草刈り"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "ささきえみ",
-   "faction": "減税日本と無所属グループ",
-   "topics": [
-    "持続可能な市民病院であり続けるために",
-    "自主設計の促進を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "山市志保",
-   "faction": "いのちの党西尾",
-   "topics": [
-    "有機フッ素化合物（PFAS）について",
-    "要支援家庭に対する本当に必要な支援の実現を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "中村なおゆき",
-   "faction": "みらい創政会",
-   "topics": [
-    "多文化共生時代における町内会機能の再構築を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "山本栄児",
-   "faction": "公明党西尾市議団",
-   "topics": [
-    "本市の学校給食の提供方式の在り方について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "牧博之",
-   "faction": "新しい風",
-   "topics": [
-    "農業用排水機場の運転と管理について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "小林孝幸",
-   "faction": "新しい風",
-   "topics": [
-    "公道の路側帯等の草刈り",
-    "市LINE公式アカウントの通報システム"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "大須賀竜也",
-   "faction": "みらい創政会",
-   "topics": [
-    "消防団員確保に向けた新たな支援制度と地域防災力の維持について",
-    "三ヶ根山スカイラインの新たな利活用とサイクルツーリズムの推進"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "神田たかひろ",
-   "faction": "参政党西尾",
-   "topics": [
-    "西尾市障害者扶助料の停止・減額後の経過について",
-    "外国人住民増加に伴う税・保険制度及び地域課題について",
-    "その他の質問：町内会解散後の市の対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "杉浦こうき",
-   "faction": "独立グループ志",
-   "topics": [
-    "新たに導入された公共施設マネジメントシステムを活用するために",
-    "にしおマラソンの具体的な財源縮減策の提示を",
-    "その他の質問：適切な人材配置と人事評価を・意欲・能力ある職員が報われる制度にすべきでは"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "山本道代",
-   "faction": "みらい創政会",
-   "topics": [
-    "多世代が交流できる地域の居場所づくりの推進は",
-    "地域とともにある学校づくりを"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "細井まゆみ",
-   "faction": "独立グループ志",
-   "topics": [
-    "西尾郵便局南北に広がる市街化区域の都市基盤整備について",
-    "市営住宅での孤独死後の残留物処理は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 13
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "前田修",
-   "faction": "日本共産党西尾市議団",
-   "topics": [
-    "公的責任を果たせる市民病院に",
-    "西尾駅駐輪場の整備・拡充を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 14
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "くろの拓海",
-   "faction": "減税日本と無所属グループ",
-   "topics": [
-    "不用品の販売で新たな財源確保を",
-    "建設コンサル入札・工事最低制限価格の設定について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 15
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "石川まゆみ",
-   "faction": "減税日本と無所属グループ",
-   "topics": [
-    "ネーミングライツ等を活用した歳入確保と地域活性化を",
-    "民間的視点の習得・課題解決力の向上を目指した市政経営に向けて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 16
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "藤田秀徳",
-   "faction": "みらい創政会",
-   "topics": [
-    "矢田わくわくこども園の運営と今後の保育行政の方向性"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 17
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "牧一心",
-   "faction": "新しい風",
-   "topics": [
-    "離婚後共同親権制度の施行に伴う学校現場への対応状況は",
-    "健康マージャンを活用した介護予防の推進を",
-    "不登校児童生徒への学校外での学習支援と成績評価の反映を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 18
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "藤井基夫",
-   "faction": "みらい創政会",
-   "topics": [
-    "西尾市の漁業・水産業は",
-    "沿岸部の環境保全と安全を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 19
-  },
-  {
-   "session_id": "r8-jun",
-   "member_name": "中根文彦",
-   "faction": "新しい風",
-   "topics": [
-    "猛暑から市民の命を守る熱中症対策を",
-    "水資源の安定確保と渇水対策は",
-    "子どもを守る暑さ対策は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
-   "sort_order": 20
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "磯部雅弘",
-   "faction": "みらい創政会",
-   "topics": [
-    "令和12年供用開始予定の新たな広域ごみ処理施設における発電"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "ささきえみ",
-   "faction": "減税日本と無所属グループ",
-   "topics": [
-    "給食費取扱いの管理体制強化を",
-    "5歳児健診の導入で特性の早期把握を",
-    "実のある支援につながる障害者福祉に",
-    "その他の質問：酷暑でも子どもたちが安心して過ごせる工夫を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "大須賀竜也",
-   "faction": "みらい創政会",
-   "topics": [
-    "下水道資源循環の推進と職員の人材育成を",
-    "消防庁舎の老朽化対策と消防職員の適正な人員体制について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "大塚久美子",
-   "faction": "公明党西尾市議団",
-   "topics": [
-    "市民自らが実施する犯罪防止対策の支援を",
-    "障がいのある方や支援の必要な方に寄り添う福祉行政の推進を",
-    "災害廃棄物処理計画の実効性の確保へ",
-    "その他の質問：スクールカウンセラー及びスクールソーシャルワーカーの人員や配置時間を増やす考えはないか"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "渡辺まさし",
-   "faction": "新しい風",
-   "topics": [
-    "介護保険サービス及び障害福祉サービス等の利用体制の強化を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "本郷照代",
-   "faction": "みらい創政会",
-   "topics": [
-    "空家等対策計画を機能させるために"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "松井晋一郎",
-   "faction": "みらい創政会",
-   "topics": [
-    "漁港のしゅんせつ・整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "山市志保",
-   "faction": "いのちの党西尾",
-   "topics": [
-    "国民健康保険制度における保険者努力支援制度の課題について",
-    "産前産後の支援体制の強化を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "山本栄児",
-   "faction": "公明党西尾市議団",
-   "topics": [
-    "大規模災害時の人的受援体制の実効性は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "小林孝幸",
-   "faction": "新しい風",
-   "topics": [
-    "市民病院経営強化プランの進捗"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "神田たかひろ",
-   "faction": "参政党西尾",
-   "topics": [
-    "スクラップヤード・資材置場等の実態と対応",
-    "日本語教育が必要な児童生徒の増加に伴う教育環境と支援体制は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "前田修",
-   "faction": "日本共産党西尾市議団",
-   "topics": [
-    "第10期介護保険事業計画は",
-    "上下水道の広域化と「ウォーターPPP」について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "細井まゆみ",
-   "faction": "独立グループ志",
-   "topics": [
-    "地域猫・保護猫活動における行政の役割について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 13
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "牧一心",
-   "faction": "新しい風",
-   "topics": [
-    "北浜川周辺における整備方針は",
-    "公共施設再配置における全体計画と地区別実行計画の在り方は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 14
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "藤田秀徳",
-   "faction": "みらい創政会",
-   "topics": [
-    "ごみの分別不良について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 15
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "石川まゆみ",
-   "faction": "減税日本と無所属グループ",
-   "topics": [
-    "学校給食の提供方式に係る保護者説明会を終えて",
-    "都市公園の利用基準と条例の適正な運用について",
-    "その他の質問：恵比寿海水浴場の適正な維持管理について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 16
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "青山繁",
-   "faction": "みらい創政会",
-   "topics": [
-    "市民に寄り添った墓地行政の推進を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 17
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "中根志信",
-   "faction": "新しい風",
-   "topics": [
-    "業務量調査の成果とDX・生成AI等の利活用及び開庁時間の見直しは",
-    "名古屋市が名乗りを挙げた中「副首都」指定に愛知県・本市の考えは"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 18
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "福西あきひと",
-   "faction": "新しい風",
-   "topics": [
-    "農業用排水路を守り、地域の防災力を高めるために",
-    "その他の質問：農作物の盗難被害防止対策と農家への支援制度について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 19
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "杉浦こうき",
-   "faction": "独立グループ志",
-   "topics": [
-    "地域経済の持続的発展に向けた事業者支援を",
-    "持続可能な財政運営について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 20
-  },
-  {
-   "session_id": "r8-sep",
-   "member_name": "くろの拓海",
-   "faction": "減税日本と無所属グループ",
-   "topics": [
-    "道の駅にしお岡ノ山について",
-    "国民健康保険税の収納率向上について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
-   "sort_order": 21
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "くろの拓海",
-   "role": null,
-   "faction": "減税日本と無所属グループ",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 2,
-   "name": "山市志保",
-   "role": null,
-   "faction": "いのちの党西尾",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 3,
-   "name": "大須賀竜也",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 4,
-   "name": "藤田秀徳",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 5,
-   "name": "渡辺まさし",
-   "role": null,
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 6,
-   "name": "細井まゆみ",
-   "role": null,
-   "faction": "独立グループ志",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 7,
-   "name": "神田たかひろ",
-   "role": null,
-   "faction": "参政党西尾",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 8,
-   "name": "石川まゆみ",
-   "role": null,
-   "faction": "減税日本と無所属グループ",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 9,
-   "name": "岩下一隆",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 10,
-   "name": "山本栄児",
-   "role": null,
-   "faction": "公明党西尾市議団",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 11,
-   "name": "牧博之",
-   "role": null,
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 12,
-   "name": "杉浦こうき",
-   "role": null,
-   "faction": "独立グループ志",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 13,
-   "name": "牧一心",
-   "role": null,
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 14,
-   "name": "ささきえみ",
-   "role": null,
-   "faction": "減税日本と無所属グループ",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 15,
-   "name": "福西あきひと",
-   "role": null,
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 16,
-   "name": "山本道代",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 17,
-   "name": "小林孝幸",
-   "role": null,
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 18,
-   "name": "中村なおゆき",
-   "role": "副議長",
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 19,
-   "name": "中根文彦",
-   "role": null,
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 20,
-   "name": "中根志信",
-   "role": null,
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 21,
-   "name": "藤井基夫",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 22,
-   "name": "磯部雅弘",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 23,
-   "name": "青山繁",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 24,
-   "name": "松崎隆治",
-   "role": "議長",
-   "faction": "新しい風",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 25,
-   "name": "大塚久美子",
-   "role": null,
-   "faction": "公明党西尾市議団",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 26,
-   "name": "本郷照代",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 27,
-   "name": "松井晋一郎",
-   "role": null,
-   "faction": "みらい創政会",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 28,
-   "name": "前田修",
-   "role": null,
-   "faction": "日本共産党西尾市議団",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 29,
-   "name": "中村眞一",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  },
-  {
-   "seat_number": 30,
-   "name": "筒井登",
-   "role": null,
-   "faction": "無所属",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-may",
+      "name": "令和8年5月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-11",
+      "ends_on": "2026-05-12",
+      "status": "held",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
+      "sort_order": 1,
+      "summary": "2026年5月11日〜12日開催。議案3件はいずれも全会一致で承認・可決・同意しました。議長に大場康議議員、副議長に藤田裕喜議員が選出されました（いずれも2年続けての就任）。一般質問はありませんでした。"
+    },
+    {
+      "id": "r8-jun",
+      "name": "令和8年6月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-12",
+      "ends_on": "2026-06-25",
+      "status": "held",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "sort_order": 2,
+      "summary": "2026年6月12日〜25日開催。議案18件と陳情8件を審議しました。賛否が分かれた議案は5件（第44・45・51・58・61号）で、議員別賛否は議会だよりNo.133に掲載済みですが賛成・反対数は目視転記待ちです。陳情8件はいずれも不採択でした。一般質問は16人・33項目で、答弁要旨は議会だよりNo.133に掲載済みですが目視転記待ちです。"
+    },
+    {
+      "id": "r8-sep",
+      "name": "令和8年9月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-09-18",
+      "status": "held",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "sort_order": 3,
+      "summary": "2026年9月2日〜18日開催。議案24件、意見書案1件、陳情1件を審議しました。決算11件はいずれも認定されました。賛否が分かれた議案は8件（第62・65・67・72・73・74・82・83号）で、議員別賛否は議会だよりNo.134に掲載済みですが賛成・反対数は目視転記待ちです。陳情1件は採択され、意見書案第1号が全会一致で可決しました。一般質問は17人・40項目で、答弁要旨は議会だよりNo.134に掲載済みですが目視転記待ちです。"
+    },
+    {
+      "id": "r8-dec",
+      "name": "令和8年12月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-14",
+      "status": "held",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "sort_order": 4,
+      "summary": "2026年12月2日〜14日開催。議案21件（第86〜106号）、議員提出第2号議案、陳情1件が採決・審査されましたが、審議結果は2026年12月23日時点で公式サイトで未公表です（議会だよりは2027年1月25日発行予定）。第95〜106号と議員提出第2号の件名も公式資料で未確認です。一般質問は17人・41項目で通告段階です。"
+    },
+    {
+      "id": "r9-mar",
+      "name": "令和9年3月定例会（開催予定）",
+      "kind": "定例会",
+      "starts_on": "2027-02-25",
+      "ends_on": "2027-03-23",
+      "status": "scheduled",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/114921.pdf",
+      "sort_order": 5,
+      "summary": "2027年2月25日開会、3月23日閉会の予定です（令和8年度年間予定表）。議案・一般質問は未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "gamagori-r8-may-01",
+      "session_id": "r8-may",
+      "number_label": "第41号議案",
+      "kind": "議案",
+      "title": "専決処分の承認（市税条例の一部改正）",
+      "result": "原案承認・全会一致（5月12日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "gamagori-r8-may-02",
+      "session_id": "r8-may",
+      "number_label": "第42号議案",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第1号）",
+      "result": "原案可決・全会一致（5月12日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "gamagori-r8-may-03",
+      "session_id": "r8-may",
+      "number_label": "第43号議案",
+      "kind": "議案",
+      "title": "監査委員の選任",
+      "result": "原案同意・全会一致（5月12日採決）。大須賀林議員の辞任に伴い鈴木将浩議員を選任",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "gamagori-r8-jun-01",
+      "session_id": "r8-jun",
+      "number_label": "第44号議案",
+      "kind": "議案",
+      "title": "西浦町財産区管理会条例の制定について",
+      "result": "可決・賛否が分かれた（総務委員会付託、6月25日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "gamagori-r8-jun-02",
+      "session_id": "r8-jun",
+      "number_label": "第45号議案",
+      "kind": "議案",
+      "title": "蒲郡市市税条例の一部改正について",
+      "result": "可決・賛否が分かれた（総務委員会付託、6月25日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "gamagori-r8-jun-03",
+      "session_id": "r8-jun",
+      "number_label": "第46号議案",
+      "kind": "議案",
+      "title": "蒲郡市消防団員等公務災害補償条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "gamagori-r8-jun-04",
+      "session_id": "r8-jun",
+      "number_label": "第47号議案",
+      "kind": "議案",
+      "title": "東三河都市計画春日浦地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "gamagori-r8-jun-05",
+      "session_id": "r8-jun",
+      "number_label": "第48号議案",
+      "kind": "議案",
+      "title": "東三河都市計画ラグーナ蒲郡地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "gamagori-r8-jun-06",
+      "session_id": "r8-jun",
+      "number_label": "第49号議案",
+      "kind": "議案",
+      "title": "蒲郡市公共駐車場条例及び蒲郡市定住促進駐車場の設置及び管理に関する条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "gamagori-r8-jun-07",
+      "session_id": "r8-jun",
+      "number_label": "第50号議案",
+      "kind": "議案",
+      "title": "蒲郡市下水道事業の設置等に関する条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "gamagori-r8-jun-08",
+      "session_id": "r8-jun",
+      "number_label": "第51号議案",
+      "kind": "議案",
+      "title": "蒲郡市国民健康保険税条例の一部改正について",
+      "result": "可決・賛否が分かれた（文教委員会付託、6月25日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "gamagori-r8-jun-09",
+      "session_id": "r8-jun",
+      "number_label": "第52号議案",
+      "kind": "議案",
+      "title": "蒲郡市視聴覚ライブラリー設置条例等の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "gamagori-r8-jun-10",
+      "session_id": "r8-jun",
+      "number_label": "第53号議案",
+      "kind": "議案",
+      "title": "蒲郡市公民館設置及び管理に関する条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "gamagori-r8-jun-11",
+      "session_id": "r8-jun",
+      "number_label": "第54号議案",
+      "kind": "議案",
+      "title": "農業委員会委員の任命（議会だより略称）",
+      "result": "同意・全会一致（6月12日即日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "gamagori-r8-jun-12",
+      "session_id": "r8-jun",
+      "number_label": "第55号議案",
+      "kind": "議案",
+      "title": "物品の購入（高規格救急自動車）（議会だより略称）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "gamagori-r8-jun-13",
+      "session_id": "r8-jun",
+      "number_label": "第56号議案",
+      "kind": "議案",
+      "title": "工事請負契約の締結（大塚地区保育園新築工事）（議会だより略称）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "gamagori-r8-jun-14",
+      "session_id": "r8-jun",
+      "number_label": "第57号議案",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第2号）（議会だより略称）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "gamagori-r8-jun-15",
+      "session_id": "r8-jun",
+      "number_label": "第58号議案",
+      "kind": "議案",
+      "title": "令和8年度国民健康保険事業特別会計補正予算（第1号）（議会だより略称）",
+      "result": "可決・賛否が分かれた（6月25日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "gamagori-r8-jun-16",
+      "session_id": "r8-jun",
+      "number_label": "第59号議案",
+      "kind": "議案",
+      "title": "令和8年度下水道事業会計補正予算（第1号）（議会だより略称）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "gamagori-r8-jun-17",
+      "session_id": "r8-jun",
+      "number_label": "第60号議案",
+      "kind": "議案",
+      "title": "調停の申立て等（議会だより略称）",
+      "result": "可決・全会一致（6月25日、説明から採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "gamagori-r8-jun-18",
+      "session_id": "r8-jun",
+      "number_label": "第61号議案",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第3号）（議会だより略称）",
+      "result": "可決・賛否が分かれた（6月25日、説明から採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "gamagori-r8-jun-19",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情",
+      "result": "不採択（経済委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "gamagori-r8-jun-20",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情",
+      "result": "不採択（経済委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "gamagori-r8-jun-21",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情",
+      "result": "不採択（総務委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "gamagori-r8-jun-22",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情",
+      "result": "不採択（総務委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "gamagori-r8-jun-23",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "地方財政の拡充を求める意見書の提出を求める陳情",
+      "result": "不採択（総務委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "gamagori-r8-jun-24",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
+      "result": "不採択（文教委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "gamagori-r8-jun-25",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
+      "result": "不採択（文教委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "gamagori-r8-jun-26",
+      "session_id": "r8-jun",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
+      "result": "不採択（文教委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "gamagori-r8-sep-01",
+      "session_id": "r8-sep",
+      "number_label": "第62号議案",
+      "kind": "議案",
+      "title": "蒲郡市公の施設の指定管理者の指定の手続等に関する条例の一部改正について",
+      "result": "可決・賛否が分かれた（総務委員会付託、9月18日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "gamagori-r8-sep-02",
+      "session_id": "r8-sep",
+      "number_label": "第63号議案",
+      "kind": "議案",
+      "title": "蒲郡市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "gamagori-r8-sep-03",
+      "session_id": "r8-sep",
+      "number_label": "第64号議案",
+      "kind": "議案",
+      "title": "名鉄西尾・蒲郡線鉄道事業再構築事業基金条例の制定について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "gamagori-r8-sep-04",
+      "session_id": "r8-sep",
+      "number_label": "第65号議案",
+      "kind": "議案",
+      "title": "蒲郡市個人番号の利用に関する条例の一部改正について",
+      "result": "可決・賛否が分かれた（文教委員会付託、9月18日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "gamagori-r8-sep-05",
+      "session_id": "r8-sep",
+      "number_label": "第66号議案",
+      "kind": "議案",
+      "title": "蒲郡市看護師等修学資金貸与条例の一部改正について",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "gamagori-r8-sep-06",
+      "session_id": "r8-sep",
+      "number_label": "第67号議案",
+      "kind": "議案",
+      "title": "物品の購入（塩津地区学校複合施設什器等）（議会だより略称）",
+      "result": "可決・賛否が分かれた（9月18日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "gamagori-r8-sep-07",
+      "session_id": "r8-sep",
+      "number_label": "第68号議案",
+      "kind": "議案",
+      "title": "財産の取得（市立小中学校ネットワーク機器等）（議会だより略称）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "gamagori-r8-sep-08",
+      "session_id": "r8-sep",
+      "number_label": "第69号議案",
+      "kind": "議案",
+      "title": "工事請負契約の締結（新最終処分場埋立地造成工事）（議会だより略称。工事名の前後の文字は抽出で崩れており要目視確認）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "gamagori-r8-sep-09",
+      "session_id": "r8-sep",
+      "number_label": "第70号議案",
+      "kind": "議案",
+      "title": "工事請負契約の締結（大塚地区保育園新築機械設備工事）（議会だより略称）",
+      "result": "可決・全会一致（9月2日即日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "gamagori-r8-sep-10",
+      "session_id": "r8-sep",
+      "number_label": "第71号議案",
+      "kind": "議案",
+      "title": "令和7年度モーターボート競走事業会計未処分利益剰余金の処分（議会だより略称）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "gamagori-r8-sep-11",
+      "session_id": "r8-sep",
+      "number_label": "第72号議案",
+      "kind": "議案",
+      "title": "令和7年度一般会計歳入歳出決算の認定（議会だより略称）",
+      "result": "認定・賛否が分かれた（決算審査特別委員会付託、9月18日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "gamagori-r8-sep-12",
+      "session_id": "r8-sep",
+      "number_label": "第73号議案",
+      "kind": "議案",
+      "title": "令和7年度国民健康保険事業特別会計歳入歳出決算の認定（議会だより略称）",
+      "result": "認定・賛否が分かれた",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "gamagori-r8-sep-13",
+      "session_id": "r8-sep",
+      "number_label": "第74号議案",
+      "kind": "議案",
+      "title": "令和7年度後期高齢者医療事業特別会計歳入歳出決算の認定（議会だより略称）",
+      "result": "認定・賛否が分かれた",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "gamagori-r8-sep-14",
+      "session_id": "r8-sep",
+      "number_label": "第75号議案",
+      "kind": "議案",
+      "title": "令和7年度土地区画整理事業特別会計歳入歳出決算の認定（議会だより略称）",
+      "result": "認定・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "gamagori-r8-sep-15",
+      "session_id": "r8-sep",
+      "number_label": "第76号議案",
+      "kind": "議案",
+      "title": "令和7年度公共用地対策事業特別会計歳入歳出決算の認定（議会だより略称）",
+      "result": "認定・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "gamagori-r8-sep-16",
+      "session_id": "r8-sep",
+      "number_label": "第77号議案",
+      "kind": "議案",
+      "title": "令和7年度三谷町財産区特別会計歳入歳出決算の認定（議会だより略称）",
+      "result": "認定・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "gamagori-r8-sep-17",
+      "session_id": "r8-sep",
+      "number_label": "第78号議案",
+      "kind": "議案",
+      "title": "令和7年度西浦町財産区特別会計歳入歳出決算の認定（議会だより略称）",
+      "result": "認定・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "gamagori-r8-sep-18",
+      "session_id": "r8-sep",
+      "number_label": "第79号議案",
+      "kind": "議案",
+      "title": "令和7年度水道事業会計決算の認定（議会だより略称）",
+      "result": "認定・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "gamagori-r8-sep-19",
+      "session_id": "r8-sep",
+      "number_label": "第80号議案",
+      "kind": "議案",
+      "title": "令和7年度下水道事業会計決算の認定（議会だより略称）",
+      "result": "認定・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "gamagori-r8-sep-20",
+      "session_id": "r8-sep",
+      "number_label": "第81号議案",
+      "kind": "議案",
+      "title": "令和7年度病院事業会計決算の認定（議会だより略称）",
+      "result": "認定・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "gamagori-r8-sep-21",
+      "session_id": "r8-sep",
+      "number_label": "第82号議案",
+      "kind": "議案",
+      "title": "令和7年度モーターボート競走事業会計決算の認定（議会だより略称）",
+      "result": "認定・賛否が分かれた",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "gamagori-r8-sep-22",
+      "session_id": "r8-sep",
+      "number_label": "第83号議案",
+      "kind": "議案",
+      "title": "令和8年度一般会計補正予算（第4号）（議会だより略称）",
+      "result": "可決・賛否が分かれた（9月18日採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "gamagori-r8-sep-23",
+      "session_id": "r8-sep",
+      "number_label": "第84号議案",
+      "kind": "議案",
+      "title": "令和8年度病院事業会計補正予算（第1号）（議会だより略称）",
+      "result": "可決・全会一致",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "gamagori-r8-sep-24",
+      "session_id": "r8-sep",
+      "number_label": "第85号議案",
+      "kind": "議案",
+      "title": "令和8年度病院事業会計補正予算（第2号）（議会だより略称）",
+      "result": "可決・全会一致（9月18日、説明から採決）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "gamagori-r8-sep-25",
+      "session_id": "r8-sep",
+      "number_label": "意見書案第1号",
+      "kind": "意見書",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "result": "可決・全会一致（意見書の提出先: 内閣総理大臣、内閣官房長官、文部科学大臣、財務大臣、総務大臣）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "gamagori-r8-sep-26",
+      "session_id": "r8-sep",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書（提出者 蒲郡市教員組合 執行委員長 大竹伸明 はじめ350名）",
+      "result": "採択（文教委員会）",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "gamagori-r8-dec-01",
+      "session_id": "r8-dec",
+      "number_label": "第86号議案",
+      "kind": "議案",
+      "title": "蒲郡市職員の給与に関する条例等の一部改正について",
+      "result": "結果は公式サイトで未公表（総務委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "gamagori-r8-dec-02",
+      "session_id": "r8-dec",
+      "number_label": "第87号議案",
+      "kind": "議案",
+      "title": "蒲郡市部等設置条例の一部改正について",
+      "result": "結果は公式サイトで未公表（総務委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "gamagori-r8-dec-03",
+      "session_id": "r8-dec",
+      "number_label": "第88号議案",
+      "kind": "議案",
+      "title": "蒲郡市火災予防条例の一部改正について",
+      "result": "結果は公式サイトで未公表（総務委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "gamagori-r8-dec-04",
+      "session_id": "r8-dec",
+      "number_label": "第89号議案",
+      "kind": "議案",
+      "title": "蒲郡市景観条例の一部改正について",
+      "result": "結果は公式サイトで未公表（経済委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "gamagori-r8-dec-05",
+      "session_id": "r8-dec",
+      "number_label": "第90号議案",
+      "kind": "議案",
+      "title": "蒲郡市立保育所の設置及び管理に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "gamagori-r8-dec-06",
+      "session_id": "r8-dec",
+      "number_label": "第91号議案",
+      "kind": "議案",
+      "title": "蒲郡市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "gamagori-r8-dec-07",
+      "session_id": "r8-dec",
+      "number_label": "第92号議案",
+      "kind": "議案",
+      "title": "蒲郡市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "gamagori-r8-dec-08",
+      "session_id": "r8-dec",
+      "number_label": "第93号議案",
+      "kind": "議案",
+      "title": "蒲郡市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "gamagori-r8-dec-09",
+      "session_id": "r8-dec",
+      "number_label": "第94号議案",
+      "kind": "議案",
+      "title": "蒲郡市公民館設置及び管理に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表（文教委員会付託、12月14日採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "gamagori-r8-dec-10",
+      "session_id": "r8-dec",
+      "number_label": "第95号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第95号議案）",
+      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "gamagori-r8-dec-11",
+      "session_id": "r8-dec",
+      "number_label": "第96号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第96号議案）",
+      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "gamagori-r8-dec-12",
+      "session_id": "r8-dec",
+      "number_label": "第97号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第97号議案）",
+      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "gamagori-r8-dec-13",
+      "session_id": "r8-dec",
+      "number_label": "第98号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第98号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "gamagori-r8-dec-14",
+      "session_id": "r8-dec",
+      "number_label": "第99号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第99号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "gamagori-r8-dec-15",
+      "session_id": "r8-dec",
+      "number_label": "第100号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第100号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "gamagori-r8-dec-16",
+      "session_id": "r8-dec",
+      "number_label": "第101号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第101号議案）",
+      "result": "結果は公式サイトで未公表（12月2日、説明から採決まで実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "gamagori-r8-dec-17",
+      "session_id": "r8-dec",
+      "number_label": "第102号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第102号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "gamagori-r8-dec-18",
+      "session_id": "r8-dec",
+      "number_label": "第103号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第103号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "gamagori-r8-dec-19",
+      "session_id": "r8-dec",
+      "number_label": "第104号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第104号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、質疑から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "gamagori-r8-dec-20",
+      "session_id": "r8-dec",
+      "number_label": "第105号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第105号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、説明から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "gamagori-r8-dec-21",
+      "session_id": "r8-dec",
+      "number_label": "第106号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（第106号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、説明から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "gamagori-r8-dec-22",
+      "session_id": "r8-dec",
+      "number_label": "議員提出第2号議案",
+      "kind": "議案",
+      "title": "件名は公式資料で未確認（議員提出第2号議案）",
+      "result": "結果は公式サイトで未公表（12月14日、説明から採決実施）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "gamagori-r8-dec-23",
+      "session_id": "r8-dec",
+      "number_label": "陳情（番号は公式資料で未確認）",
+      "kind": "陳情",
+      "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書",
+      "result": "結果は公式サイトで未公表（文教委員会で審査、12月9日）",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "gamagori-r8-may-01",
+      "level": "normal",
+      "summary": "「専決処分の承認（市税条例の一部改正）」（第41号議案）は、原案承認・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「専決処分の承認（市税条例の一部改正）」（第41号議案）は、原案承認・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-may-02",
+      "level": "normal",
+      "summary": "「令和8年度一般会計補正予算（第1号）」（第42号議案）は、原案可決・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度一般会計補正予算（第1号）」（第42号議案）は、原案可決・全会一致（5月12日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-may-03",
+      "level": "normal",
+      "summary": "「監査委員の選任」（第43号議案）は、原案同意・全会一致（5月12日採決）。大須賀林議員の辞任に伴い鈴木将浩議員を選任となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「監査委員の選任」（第43号議案）は、原案同意・全会一致（5月12日採決）。大須賀林議員の辞任に伴い鈴木将浩議員を選任となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117817.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-01",
+      "level": "normal",
+      "summary": "「西浦町財産区管理会条例の制定について」（第44号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「西浦町財産区管理会条例の制定について」（第44号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-02",
+      "level": "normal",
+      "summary": "「蒲郡市市税条例の一部改正について」（第45号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市市税条例の一部改正について」（第45号議案）は、可決・賛否が分かれた（総務委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-03",
+      "level": "normal",
+      "summary": "「蒲郡市消防団員等公務災害補償条例の一部改正について」（第46号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市消防団員等公務災害補償条例の一部改正について」（第46号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-04",
+      "level": "normal",
+      "summary": "「東三河都市計画春日浦地区計画の区域内における建築物の制限に関する条例の一部改正について」（第47号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「東三河都市計画春日浦地区計画の区域内における建築物の制限に関する条例の一部改正について」（第47号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-05",
+      "level": "normal",
+      "summary": "「東三河都市計画ラグーナ蒲郡地区計画の区域内における建築物の制限に関する条例の一部改正について」（第48号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「東三河都市計画ラグーナ蒲郡地区計画の区域内における建築物の制限に関する条例の一部改正について」（第48号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-06",
+      "level": "normal",
+      "summary": "「蒲郡市公共駐車場条例及び蒲郡市定住促進駐車場の設置及び管理に関する条例の一部改正について」（第49号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市公共駐車場条例及び蒲郡市定住促進駐車場の設置及び管理に関する条例の一部改正について」（第49号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-07",
+      "level": "normal",
+      "summary": "「蒲郡市下水道事業の設置等に関する条例の一部改正について」（第50号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市下水道事業の設置等に関する条例の一部改正について」（第50号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-08",
+      "level": "normal",
+      "summary": "「蒲郡市国民健康保険税条例の一部改正について」（第51号議案）は、可決・賛否が分かれた（文教委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市国民健康保険税条例の一部改正について」（第51号議案）は、可決・賛否が分かれた（文教委員会付託、6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-09",
+      "level": "normal",
+      "summary": "「蒲郡市視聴覚ライブラリー設置条例等の一部改正について」（第52号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市視聴覚ライブラリー設置条例等の一部改正について」（第52号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-10",
+      "level": "normal",
+      "summary": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第53号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第53号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-11",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命（議会だより略称）」（第54号議案）は、同意・全会一致（6月12日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「農業委員会委員の任命（議会だより略称）」（第54号議案）は、同意・全会一致（6月12日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-12",
+      "level": "normal",
+      "summary": "「物品の購入（高規格救急自動車）（議会だより略称）」（第55号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「物品の購入（高規格救急自動車）（議会だより略称）」（第55号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-13",
+      "level": "normal",
+      "summary": "「工事請負契約の締結（大塚地区保育園新築工事）（議会だより略称）」（第56号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「工事請負契約の締結（大塚地区保育園新築工事）（議会だより略称）」（第56号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-14",
+      "level": "normal",
+      "summary": "「令和8年度一般会計補正予算（第2号）（議会だより略称）」（第57号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度一般会計補正予算（第2号）（議会だより略称）」（第57号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-15",
+      "level": "normal",
+      "summary": "「令和8年度国民健康保険事業特別会計補正予算（第1号）（議会だより略称）」（第58号議案）は、可決・賛否が分かれた（6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度国民健康保険事業特別会計補正予算（第1号）（議会だより略称）」（第58号議案）は、可決・賛否が分かれた（6月25日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-16",
+      "level": "normal",
+      "summary": "「令和8年度下水道事業会計補正予算（第1号）（議会だより略称）」（第59号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度下水道事業会計補正予算（第1号）（議会だより略称）」（第59号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-17",
+      "level": "normal",
+      "summary": "「調停の申立て等（議会だより略称）」（第60号議案）は、可決・全会一致（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「調停の申立て等（議会だより略称）」（第60号議案）は、可決・全会一致（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-18",
+      "level": "normal",
+      "summary": "「令和8年度一般会計補正予算（第3号）（議会だより略称）」（第61号議案）は、可決・賛否が分かれた（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度一般会計補正予算（第3号）（議会だより略称）」（第61号議案）は、可決・賛否が分かれた（6月25日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-19",
+      "level": "normal",
+      "summary": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「愛知県最低賃金の適切な引き上げに愛知県が積極的な役割を発揮することを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-20",
+      "level": "normal",
+      "summary": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（経済委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-21",
+      "level": "normal",
+      "summary": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-22",
+      "level": "normal",
+      "summary": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「住民の安全・安心を支える行政サービス体制・機能の充実を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-23",
+      "level": "normal",
+      "summary": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「地方財政の拡充を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（総務委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-24",
+      "level": "normal",
+      "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-25",
+      "level": "normal",
+      "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-jun-26",
+      "level": "normal",
+      "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情（番号は公式資料で未確認））は、不採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/117832.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-01",
+      "level": "normal",
+      "summary": "「蒲郡市公の施設の指定管理者の指定の手続等に関する条例の一部改正について」（第62号議案）は、可決・賛否が分かれた（総務委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市公の施設の指定管理者の指定の手続等に関する条例の一部改正について」（第62号議案）は、可決・賛否が分かれた（総務委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-02",
+      "level": "normal",
+      "summary": "「蒲郡市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第63号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（第63号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-03",
+      "level": "normal",
+      "summary": "「名鉄西尾・蒲郡線鉄道事業再構築事業基金条例の制定について」（第64号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「名鉄西尾・蒲郡線鉄道事業再構築事業基金条例の制定について」（第64号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-04",
+      "level": "normal",
+      "summary": "「蒲郡市個人番号の利用に関する条例の一部改正について」（第65号議案）は、可決・賛否が分かれた（文教委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市個人番号の利用に関する条例の一部改正について」（第65号議案）は、可決・賛否が分かれた（文教委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-05",
+      "level": "normal",
+      "summary": "「蒲郡市看護師等修学資金貸与条例の一部改正について」（第66号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「蒲郡市看護師等修学資金貸与条例の一部改正について」（第66号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-06",
+      "level": "normal",
+      "summary": "「物品の購入（塩津地区学校複合施設什器等）（議会だより略称）」（第67号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「物品の購入（塩津地区学校複合施設什器等）（議会だより略称）」（第67号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-07",
+      "level": "normal",
+      "summary": "「財産の取得（市立小中学校ネットワーク機器等）（議会だより略称）」（第68号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「財産の取得（市立小中学校ネットワーク機器等）（議会だより略称）」（第68号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-08",
+      "level": "normal",
+      "summary": "「工事請負契約の締結（新最終処分場埋立地造成工事）（議会だより略称。工事名の前後の文字は抽出で崩れており要目視確認）」（第69号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「工事請負契約の締結（新最終処分場埋立地造成工事）（議会だより略称。工事名の前後の文字は抽出で崩れており要目視確認）」（第69号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-09",
+      "level": "normal",
+      "summary": "「工事請負契約の締結（大塚地区保育園新築機械設備工事）（議会だより略称）」（第70号議案）は、可決・全会一致（9月2日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「工事請負契約の締結（大塚地区保育園新築機械設備工事）（議会だより略称）」（第70号議案）は、可決・全会一致（9月2日即日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-10",
+      "level": "normal",
+      "summary": "「令和7年度モーターボート競走事業会計未処分利益剰余金の処分（議会だより略称）」（第71号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度モーターボート競走事業会計未処分利益剰余金の処分（議会だより略称）」（第71号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-11",
+      "level": "normal",
+      "summary": "「令和7年度一般会計歳入歳出決算の認定（議会だより略称）」（第72号議案）は、認定・賛否が分かれた（決算審査特別委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度一般会計歳入歳出決算の認定（議会だより略称）」（第72号議案）は、認定・賛否が分かれた（決算審査特別委員会付託、9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-12",
+      "level": "normal",
+      "summary": "「令和7年度国民健康保険事業特別会計歳入歳出決算の認定（議会だより略称）」（第73号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度国民健康保険事業特別会計歳入歳出決算の認定（議会だより略称）」（第73号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-13",
+      "level": "normal",
+      "summary": "「令和7年度後期高齢者医療事業特別会計歳入歳出決算の認定（議会だより略称）」（第74号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度後期高齢者医療事業特別会計歳入歳出決算の認定（議会だより略称）」（第74号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-14",
+      "level": "normal",
+      "summary": "「令和7年度土地区画整理事業特別会計歳入歳出決算の認定（議会だより略称）」（第75号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度土地区画整理事業特別会計歳入歳出決算の認定（議会だより略称）」（第75号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-15",
+      "level": "normal",
+      "summary": "「令和7年度公共用地対策事業特別会計歳入歳出決算の認定（議会だより略称）」（第76号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度公共用地対策事業特別会計歳入歳出決算の認定（議会だより略称）」（第76号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-16",
+      "level": "normal",
+      "summary": "「令和7年度三谷町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第77号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度三谷町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第77号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-17",
+      "level": "normal",
+      "summary": "「令和7年度西浦町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第78号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度西浦町財産区特別会計歳入歳出決算の認定（議会だより略称）」（第78号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-18",
+      "level": "normal",
+      "summary": "「令和7年度水道事業会計決算の認定（議会だより略称）」（第79号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度水道事業会計決算の認定（議会だより略称）」（第79号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-19",
+      "level": "normal",
+      "summary": "「令和7年度下水道事業会計決算の認定（議会だより略称）」（第80号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度下水道事業会計決算の認定（議会だより略称）」（第80号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-20",
+      "level": "normal",
+      "summary": "「令和7年度病院事業会計決算の認定（議会だより略称）」（第81号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度病院事業会計決算の認定（議会だより略称）」（第81号議案）は、認定・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-21",
+      "level": "normal",
+      "summary": "「令和7年度モーターボート競走事業会計決算の認定（議会だより略称）」（第82号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和7年度モーターボート競走事業会計決算の認定（議会だより略称）」（第82号議案）は、認定・賛否が分かれたとなりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-22",
+      "level": "normal",
+      "summary": "「令和8年度一般会計補正予算（第4号）（議会だより略称）」（第83号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度一般会計補正予算（第4号）（議会だより略称）」（第83号議案）は、可決・賛否が分かれた（9月18日採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-23",
+      "level": "normal",
+      "summary": "「令和8年度病院事業会計補正予算（第1号）（議会だより略称）」（第84号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度病院事業会計補正予算（第1号）（議会だより略称）」（第84号議案）は、可決・全会一致となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-24",
+      "level": "normal",
+      "summary": "「令和8年度病院事業会計補正予算（第2号）（議会だより略称）」（第85号議案）は、可決・全会一致（9月18日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「令和8年度病院事業会計補正予算（第2号）（議会だより略称）」（第85号議案）は、可決・全会一致（9月18日、説明から採決）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-25",
+      "level": "normal",
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、可決・全会一致（意見書の提出先: 内閣総理大臣、内閣官房長官、文部科学大臣、財務大臣、総務大臣）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、可決・全会一致（意見書の提出先: 内閣総理大臣、内閣官房長官、文部科学大臣、財務大臣、総務大臣）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-sep-26",
+      "level": "normal",
+      "summary": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書（提出者 蒲郡市教員組合 執行委員長 大竹伸明 はじめ350名）」（陳情（番号は公式資料で未確認））は、採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "body": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書（提出者 蒲郡市教員組合 執行委員長 大竹伸明 はじめ350名）」（陳情（番号は公式資料で未確認））は、採択（文教委員会）となりました。公式資料（蒲郡市議会公式サイトの議会だより・録画中継ページ等）に基づきます。",
+      "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/119785.pdf"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-01",
+      "level": "normal",
+      "summary": "「蒲郡市職員の給与に関する条例等の一部改正について」（第86号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市職員の給与に関する条例等の一部改正について」（第86号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-02",
+      "level": "normal",
+      "summary": "「蒲郡市部等設置条例の一部改正について」（第87号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市部等設置条例の一部改正について」（第87号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-03",
+      "level": "normal",
+      "summary": "「蒲郡市火災予防条例の一部改正について」（第88号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市火災予防条例の一部改正について」（第88号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-04",
+      "level": "normal",
+      "summary": "「蒲郡市景観条例の一部改正について」（第89号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市景観条例の一部改正について」（第89号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-05",
+      "level": "normal",
+      "summary": "「蒲郡市立保育所の設置及び管理に関する条例の一部改正について」（第90号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市立保育所の設置及び管理に関する条例の一部改正について」（第90号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-06",
+      "level": "normal",
+      "summary": "「蒲郡市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（第91号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について」（第91号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-07",
+      "level": "normal",
+      "summary": "「蒲郡市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第92号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（第92号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-08",
+      "level": "normal",
+      "summary": "「蒲郡市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第93号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（第93号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-09",
+      "level": "normal",
+      "summary": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第94号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「蒲郡市公民館設置及び管理に関する条例の一部改正について」（第94号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-10",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第95号議案）」（第95号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第95号議案）」（第95号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-11",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第96号議案）」（第96号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第96号議案）」（第96号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-12",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第97号議案）」（第97号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第97号議案）」（第97号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-13",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第98号議案）」（第98号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第98号議案）」（第98号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-14",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第99号議案）」（第99号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第99号議案）」（第99号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-15",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第100号議案）」（第100号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第100号議案）」（第100号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-16",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第101号議案）」（第101号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第101号議案）」（第101号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-17",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第102号議案）」（第102号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第102号議案）」（第102号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-18",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第103号議案）」（第103号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第103号議案）」（第103号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-19",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第104号議案）」（第104号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第104号議案）」（第104号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-20",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第105号議案）」（第105号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第105号議案）」（第105号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-21",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（第106号議案）」（第106号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（第106号議案）」（第106号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-22",
+      "level": "normal",
+      "summary": "「件名は公式資料で未確認（議員提出第2号議案）」（議員提出第2号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「件名は公式資料で未確認（議員提出第2号議案）」（議員提出第2号議案）の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    },
+    {
+      "bill_id": "gamagori-r8-dec-23",
+      "level": "normal",
+      "summary": "「介護・福祉・医療など社会保障の施策拡充についての陳情書」（陳情（番号は公式資料で未確認））の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "body": "「介護・福祉・医療など社会保障の施策拡充についての陳情書」（陳情（番号は公式資料で未確認））の結果は公式サイトで未公表です。採決・審査の実施は公式の録画中継ページで確認できますが、議決結果は2026年12月23日時点で公表されていません。",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612haishin.html"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-jun",
+      "member_name": "尾崎広道",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "西浦中学校解体について",
+        "震災後の液状化等による道路、下水道などの損壊後について",
+        "市営墓地について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "千賀充能",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "アジア・アジアパラ競技大会を契機とした蒲郡市の取組について",
+        "公共の場における植物管理とイネーブリングの視点について",
+        "林野火災対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "牧野泰広",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "下水道事業について",
+        "持続可能な保育園運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "鈴木貴晶",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "愛知工科大学の学生募集停止への対応について",
+        "市民にも職員にもやさしい行政手続について",
+        "婚活支援の新たな整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "松本昌成",
+      "faction": "公明党",
+      "topics": [
+        "熱中症対策の強化について",
+        "ブックスタートとセカンドブックの推進について",
+        "ひきこもり支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "青山義明",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "自主防災会について",
+        "西部小学校廃校跡地の利活用と地域コミュニティの承継について",
+        "街路樹の適切な維持管理と安全対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "日恵野佳代",
+      "faction": "無会派・日本共産党",
+      "topics": [
+        "石油化学原料（ナフサ）の不足に伴う、市民生活や、医療・介護現場及び地域経済への影響と緊急対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "竹内滋泰",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "地域強靭化計画の進捗と実効性確保に向けた取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "鈴木基夫",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "「再生医療の進歩」と「地域イネーブリング」が結びつくことで、蒲郡市が“長く・元気で・幸せに生きられるまち”へ進化する未来像について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "伊藤享佑",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "障害児通所支援と相談支援体制の強化について",
+        "東港地区まちづくりビジョンについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "中野香余",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "蒲郡市の教育政策と地域政策の連携について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "新実祥悟",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "水道事業の広域化について",
+        "（仮）浅井新田鬼越1号線新設事業の進捗について",
+        "二項道路の解消について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "大須賀林",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "豊岡大塚線の凍結解除に向けた進捗について",
+        "中日ドラゴンズ2軍拠点の誘致について",
+        "戦没者慰霊平和塔の解体について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "太田哲也",
+      "faction": "公明党",
+      "topics": [
+        "三河大島及び小島・仏島について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "八田寿人",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "令和7年度渇水による節水対策等の報告について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-jun",
+      "member_name": "鈴木将浩",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "地域課題解決事業の推進について",
+        "デジタル人材の確保・育成について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202606ippan.html",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "日恵野佳代",
+      "faction": "無会派・日本共産党",
+      "topics": [
+        "竹谷町土砂災害の原因究明について",
+        "熊本地震を教訓とした避難所環境の改善について",
+        "竹島ふ頭の開発計画について",
+        "水道の広域化と渇水対策について",
+        "形原温泉あじさい祭りの渋滞対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木将浩",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "移住定住について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "青山義明",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "防犯カメラについて",
+        "企業誘致と企業用地整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "太田哲也",
+      "faction": "公明党",
+      "topics": [
+        "子宮頸がん及びHPV関連疾患の予防について",
+        "成人用肺炎球菌ワクチンの接種機会の確保について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "大須賀林",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "道の駅の進捗について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "千賀充能",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "西浦学園を魅力ある学校にするために",
+        "育休退園について",
+        "行政DX・マイナンバー活用について",
+        "「がまっと！」を活用した医療・介護・健康情報連携について",
+        "大久古土砂崩れ原因究明と住宅等への補助制度の創設について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "芦刈純奈",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "母乳バンクについて",
+        "サーキュラーシティ実証実験の社会実装と市立保育園でのお昼寝布団循環について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木基夫",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "リプロダクションの現状認識と正しい知識の普及について",
+        "急性期病床の適正化とPHR/EHRを活用した医療改革について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "尾崎広道",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "西浦学園公民館棟2階の体育館建築設備について",
+        "電位治療器ヘルストロンについて",
+        "がまごおり「みらいキャンバス」について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "八田寿人",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "学校等の火災時の避難経路について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "竹内滋泰",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "自治会の持続可能性確保と地域コミュニティ再構築に向けた行政の責任について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "牧野泰広",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "プレコンセプションケア推進5か年計画について",
+        "シティセールスの取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "伊藤享佑",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "子どもファーストを実現する子育て支援施策について",
+        "児童クラブについて",
+        "保育環境の整備について",
+        "安心安全なまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "鈴木貴晶",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "蒲郡まつりの運営",
+        "災害・断水時における生活用水の確保と支援体制"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "松本昌成",
+      "faction": "公明党",
+      "topics": [
+        "災害時応援職員の人的受援体制の強化について",
+        "医療的ケア児支援法の改正を踏まえた切れ目のない地域支援体制の構築について",
+        "ギフテッド児童生徒（特定分野に特異な才能のある児童生徒）への教育支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "来本健作",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "観光地における駐車場のあり方について",
+        "救急車の適正利用について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-sep",
+      "member_name": "中野香余",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "蒲郡駅周辺のプロジェクトについて",
+        "蒲郡駅周辺を中心としたまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202609ippan.html",
+      "sort_order": 17
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "中野香余",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "大型投資事業の見直しと今後のまちづくりについて",
+        "休日における子育て支援及び児童クラブ運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木基夫",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "災害時医療救護体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "松本昌成",
+      "faction": "公明党",
+      "topics": [
+        "災害に強いまちづくりについて",
+        "子ども・子育て支援の充実について",
+        "高齢者が安心して暮らせる地域づくりについて",
+        "不登校児童生徒への支援について",
+        "地域公共交通の充実について",
+        "令和9年度予算編成について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "尾崎広道",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "11月21日に行った西浦全地区合同防災避難訓練について",
+        "大災害後の仮設住宅について",
+        "大災害後の復興について",
+        "一色不燃物最終処分場への剪定枝等の持込について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "芦刈純奈",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "愛知県のパーキング・パーミット制度導入に伴う駐車場整備について",
+        "顔写真等の個人情報の適切な取扱いと管理体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "牧野泰広",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "大型投資事業の見直しと今後の公共施設マネジメントについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "伊藤享佑",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "産学官民連携した防災体制について",
+        "すべての子どもが共に学び、地域で活動できる環境作りについて",
+        "ケアラー支援の推進と条例制定について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "日恵野佳代",
+      "faction": "無会派・日本共産党",
+      "topics": [
+        "元気なうちに「いざという時の備え」人生後半からの安心を支える仕組みづくりを…終活支援と成年後見制度",
+        "竹谷町大久古における土砂災害の原因究明と市の説明責任について",
+        "大型投資事業の見直しと本市の財政運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "竹内滋泰",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "令和9年度予算編成方針と持続可能な行政経営について",
+        "南海トラフ巨大地震を見据えた危機管理体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木将浩",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "投票率向上について",
+        "地域猫活動・多頭飼育について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "八田寿人",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "「市民のためのDX」とアナログを活かした窓口改革・業務改革（BPR）及び緊急時の業務継続体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "千賀充能",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "子どもたちの水泳授業と今後のプールの在り方について",
+        "ボートレース蒲郡の地域貢献と収益金を活用した市民プールの整備・運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "来本健作",
+      "faction": "蒲郡市政クラブ",
+      "topics": [
+        "新しい観光の形ニューツーリズムの可能性について",
+        "政治と選挙の現状と重要性について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "青山義明",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "国道23号について",
+        "落合川の治水対策と河川整備の推進について",
+        "地区個別計画の抜本的見直しと中学校の適正配置について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "鈴木貴晶",
+      "faction": "蒲郡自由クラブ",
+      "topics": [
+        "三河大島について",
+        "盛土規制法による許可について",
+        "大型投資事業の見直しと、これからの公共施設整備における官民連携について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "太田哲也",
+      "faction": "公明党",
+      "topics": [
+        "カスタマーハラスメント対策について",
+        "仕事と介護の両立支援（ビジネスケアラー支援）について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "大須賀林",
+      "faction": "自由民主党・無所属の会",
+      "topics": [
+        "蒲郡市における主要幹線道路事業の進捗について",
+        "蒲郡市における主要道路及び港の投資額について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/202612ippan.html",
+      "sort_order": 17
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "来本健作",
+      "role": null,
+      "faction": "蒲郡市政クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 2,
+      "name": "大場康議",
+      "role": "議長",
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 3,
+      "name": "牧野泰広",
+      "role": null,
+      "faction": "蒲郡自由クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 4,
+      "name": "鈴木基夫",
+      "role": null,
+      "faction": "蒲郡自由クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 5,
+      "name": "千賀充能",
+      "role": null,
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 6,
+      "name": "新実祥悟",
+      "role": null,
+      "faction": "蒲郡市政クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 7,
+      "name": "芦刈純奈",
+      "role": null,
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 8,
+      "name": "中野香余",
+      "role": null,
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "太田哲也",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "藤田裕喜",
+      "role": "副議長",
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 11,
+      "name": "鈴木将浩",
+      "role": "監査委員",
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 12,
+      "name": "青山義明",
+      "role": null,
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "伊藤享佑",
+      "role": null,
+      "faction": "蒲郡市政クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "鈴木貴晶",
+      "role": null,
+      "faction": "蒲郡自由クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "松本昌成",
+      "role": null,
+      "faction": "公明党",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "大須賀林",
+      "role": null,
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 17,
+      "name": "日恵野佳代",
+      "role": null,
+      "faction": "無会派・日本共産党",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 18,
+      "name": "竹内滋泰",
+      "role": null,
+      "faction": "蒲郡市政クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 19,
+      "name": "八田寿人",
+      "role": null,
+      "faction": "自由民主党・無所属の会",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    },
+    {
+      "seat_number": 20,
+      "name": "尾崎広道",
+      "role": null,
+      "faction": "蒲郡自由クラブ",
+      "source_url": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+    }
+  ]
 }
