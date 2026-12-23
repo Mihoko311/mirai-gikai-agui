@@ -1,1837 +1,1863 @@
 {
-  "sessions": [
-    {
-      "id": "r8-rinji1",
-      "name": "令和8年第1回臨時会",
-      "kind": "臨時会",
-      "starts_on": "2026-04-27",
-      "ends_on": "2026-04-27",
-      "status": "held",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000031/1003367/1007089.html",
-      "sort_order": 1,
-      "summary": "2026年4月27日開催。専決処分の報告1件と承認1件を審議し、承認は原案承認となりました。一般質問はありませんでした。"
-    },
-    {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会（6月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-05-29",
-      "ends_on": "2026-06-26",
-      "status": "held",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000031/1003367/1007089.html",
-      "sort_order": 2,
-      "summary": "2026年5月29日〜6月26日開催。議案等29件（附帯決議2件含む）を審議し、市長・副市長への辞職勧告決議2件は原案否決、その他は原案可決・同意となりました。一般質問は通告13人（うち1人は取下げ）で、答弁要旨は議会だより第82号掲載分を収録しています。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年第3回定例会（9月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-08-26",
-      "ends_on": "2026-09-18",
-      "status": "held",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000031/1003367/1007089.html",
-      "sort_order": 3,
-      "summary": "2026年8月26日〜9月18日開催。議案等24件を審議し、決算認定6件はすべて原案認定、請願1件は不採択となりました。一般質問12人の答弁要旨は議会だより第83号掲載分を収録しています。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年第4回定例会（12月定例会）",
-      "kind": "定例会",
-      "starts_on": "2026-12-22",
-      "ends_on": "2027-01-27",
-      "status": "held",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000031/1003367/1007089.html",
-      "sort_order": 4,
-      "summary": "2026年12月22日〜2027年1月27日開催（2026年12月23日時点で会期中）。議案等20件のうち12月22日議決分11件の結果は公式公表済みで、議案第58〜64号の結果は公式サイトで未公表です。一般質問の質問者は公式未確認です。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000031/1003358/1007060.html",
-      "sort_order": 5,
-      "summary": "日程は公式サイトで未公表です。開催予定としてのみ掲載し、資料は入れていません。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "yatomi-r8-rinji1-01",
-      "session_id": "r8-rinji1",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/8.4.27kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yatomi-r8-rinji1-02",
-      "session_id": "r8-rinji1",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認について",
-      "result": "原案承認（令和8年4月27日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/8.4.27kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yatomi-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "同意第1号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yatomi-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yatomi-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "yatomi-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yatomi-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "yatomi-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yatomi-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yatomi-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "同意第8号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yatomi-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "同意第9号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "yatomi-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "同意第10号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "yatomi-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "同意第11号",
-      "kind": "同意",
-      "title": "農業委員会委員の任命について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "yatomi-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "同意第12号",
-      "kind": "同意",
-      "title": "公平委員会委員の選任について",
-      "result": "原案同意（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yatomi-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第26号",
-      "kind": "議案",
-      "title": "工事請負契約の変更について",
-      "result": "原案可決（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yatomi-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第27号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市一般会計補正予算（第2号）",
-      "result": "原案可決（令和8年5月29日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yatomi-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "物品の買入れについて",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yatomi-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "議案第29号",
-      "kind": "議案（条例）",
-      "title": "弥富市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yatomi-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "議案第30号",
-      "kind": "議案（条例）",
-      "title": "弥富市税条例の一部改正について",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yatomi-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "議案第31号",
-      "kind": "議案（条例）",
-      "title": "弥富市児童クラブ施設条例の一部改正について",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yatomi-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "議案第32号",
-      "kind": "議案（条例）",
-      "title": "弥富市国民健康保険税条例の一部改正について",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yatomi-r8-june-20",
-      "session_id": "r8-june",
-      "number_label": "議案第33号",
-      "kind": "議案（条例）",
-      "title": "弥富市介護保険条例の一部改正について",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yatomi-r8-june-21",
-      "session_id": "r8-june",
-      "number_label": "議案第34号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市一般会計補正予算（第3号）",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yatomi-r8-june-22",
-      "session_id": "r8-june",
-      "number_label": "議案第35号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市介護保険特別会計補正予算（第1号）",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yatomi-r8-june-23",
-      "session_id": "r8-june",
-      "number_label": "議案第36号",
-      "kind": "議案（条例）",
-      "title": "弥富市長の給料の特例に関する条例の制定について",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "yatomi-r8-june-24",
-      "session_id": "r8-june",
-      "number_label": "附帯決議（番号なし）",
-      "kind": "附帯決議",
-      "title": "議案第36号弥富市長の給料の特例に関する条例の制定についてに関する附帯決議",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "yatomi-r8-june-25",
-      "session_id": "r8-june",
-      "number_label": "議案第37号",
-      "kind": "議案（条例）",
-      "title": "弥富市副市長の給料の特例に関する条例の制定について",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "yatomi-r8-june-26",
-      "session_id": "r8-june",
-      "number_label": "附帯決議（番号なし）",
-      "kind": "附帯決議",
-      "title": "議案第37号弥富市副市長の給料の特例に関する条例の制定についてに関する附帯決議",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "yatomi-r8-june-27",
-      "session_id": "r8-june",
-      "number_label": "議案第38号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市一般会計補正予算（第4号）",
-      "result": "原案可決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "yatomi-r8-june-28",
-      "session_id": "r8-june",
-      "number_label": "発議第3号",
-      "kind": "発議（決議）",
-      "title": "安藤正明市長に対する辞職勧告決議について",
-      "result": "原案否決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "yatomi-r8-june-29",
-      "session_id": "r8-june",
-      "number_label": "発議第4号",
-      "kind": "発議（決議）",
-      "title": "村瀬美樹副市長に対する辞職勧告決議について",
-      "result": "原案否決（令和8年6月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "yatomi-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分の承認について",
-      "result": "原案承認（令和8年8月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yatomi-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "同意第13号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について",
-      "result": "原案同意（令和8年8月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yatomi-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "同意第14号",
-      "kind": "同意",
-      "title": "固定資産評価審査委員会委員の選任について",
-      "result": "原案同意（令和8年8月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "yatomi-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "同意第15号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命について",
-      "result": "原案同意（令和8年8月26日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yatomi-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第39号",
-      "kind": "議案（条例）",
-      "title": "弥富市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "yatomi-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第40号",
-      "kind": "議案（条例）",
-      "title": "弥富市廃棄物の処理及び清掃に関する条例の一部改正について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yatomi-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第41号",
-      "kind": "議案（条例）",
-      "title": "弥富市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yatomi-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第42号",
-      "kind": "議案（条例）",
-      "title": "弥富市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yatomi-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第43号",
-      "kind": "議案（条例）",
-      "title": "弥富市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "yatomi-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第44号",
-      "kind": "議案（条例）",
-      "title": "弥富市下水道事業の設置等に関する条例の一部改正について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "yatomi-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和7年度弥富市下水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "yatomi-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第46号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市一般会計補正予算（第6号）",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yatomi-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第47号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yatomi-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第48号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市後期高齢者医療特別会計補正予算（第1号）",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yatomi-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第49号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市介護保険特別会計補正予算（第2号）",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yatomi-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定（決算）",
-      "title": "令和7年度弥富市一般会計歳入歳出決算認定について",
-      "result": "原案認定（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yatomi-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定（決算）",
-      "title": "令和7年度弥富市土地取得特別会計歳入歳出決算認定について",
-      "result": "原案認定（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yatomi-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定（決算）",
-      "title": "令和7年度弥富市国民健康保険特別会計歳入歳出決算認定について",
-      "result": "原案認定（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yatomi-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定（決算）",
-      "title": "令和7年度弥富市後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "原案認定（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yatomi-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定（決算）",
-      "title": "令和7年度弥富市介護保険特別会計歳入歳出決算認定について",
-      "result": "原案認定（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yatomi-r8-september-21",
-      "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定（決算）",
-      "title": "令和7年度弥富市下水道事業会計決算認定について",
-      "result": "原案認定（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yatomi-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "JR・名鉄弥富駅自由通路及び橋上駅舎化事業の一時凍結を求める請願書",
-      "result": "不採択（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yatomi-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "弥富市議会傍聴規則の一部改正について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "yatomi-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "発議第6号",
-      "kind": "発議（意見書）",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
-      "result": "原案可決（令和8年9月18日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "yatomi-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yatomi-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "専決処分の報告について",
-      "result": "議決なし",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yatomi-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "適任（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "yatomi-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "適任（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yatomi-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "諮問第3号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "適任（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "yatomi-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第50号",
-      "kind": "議案（条例）",
-      "title": "弥富市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yatomi-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第51号",
-      "kind": "議案（条例）",
-      "title": "弥富市特別職の職員で常勤のものの給与に関する条例の一部改正について",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yatomi-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第52号",
-      "kind": "議案（条例）",
-      "title": "弥富市職員の給与に関する条例及び弥富市一般職の任期付職員の採用等に関する条例の一部改正について",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yatomi-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第53号",
-      "kind": "議案（条例）",
-      "title": "弥富市短時間勤務会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "yatomi-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第54号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市一般会計補正予算（第7号）",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "yatomi-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第55号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "yatomi-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第56号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市介護保険特別会計補正予算（第3号）",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yatomi-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第57号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市下水道事業会計補正予算（第1号）",
-      "result": "原案可決（令和8年12月22日）",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yatomi-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議案第58号",
-      "kind": "議案（条例）",
-      "title": "弥富市長の給与の特例に関する条例の制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yatomi-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議案第59号",
-      "kind": "議案（条例）",
-      "title": "弥富市手数料条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yatomi-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議案第60号",
-      "kind": "議案（条例）",
-      "title": "弥富市火葬場条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yatomi-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議案第61号",
-      "kind": "議案（条例）",
-      "title": "弥富市子ども医療費支給条例等の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yatomi-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議案第62号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市一般会計補正予算（第8号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yatomi-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議案第63号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市国民健康保険特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yatomi-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議案第64号",
-      "kind": "議案（予算）",
-      "title": "令和8年度弥富市介護保険特別会計補正予算（第4号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "yatomi-r8-rinji1-01",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第2号）は、令和8年第1回臨時会で審議され、結果は議決なしとなりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「専決処分の報告について」（報告第2号）は、令和8年第1回臨時会で審議され、結果は議決なしとなりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/8.4.27kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-rinji1-02",
-      "level": "normal",
-      "summary": "「専決処分の承認について」（承認第2号）は、令和8年第1回臨時会で審議され、結果は原案承認（令和8年4月27日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「専決処分の承認について」（承認第2号）は、令和8年第1回臨時会で審議され、結果は原案承認（令和8年4月27日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/8.4.27kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-01",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第1号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第1号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-02",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第2号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第2号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-03",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第3号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第3号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-04",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-05",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-06",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-07",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-08",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-09",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-10",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-11",
-      "level": "normal",
-      "summary": "「農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-12",
-      "level": "normal",
-      "summary": "「公平委員会委員の選任について」（同意第12号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「公平委員会委員の選任について」（同意第12号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案同意（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-13",
-      "level": "normal",
-      "summary": "「工事請負契約の変更について」（議案第26号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「工事請負契約の変更について」（議案第26号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-14",
-      "level": "normal",
-      "summary": "「令和8年度弥富市一般会計補正予算（第2号）」（議案第27号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市一般会計補正予算（第2号）」（議案第27号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年5月29日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-15",
-      "level": "normal",
-      "summary": "「物品の買入れについて」（議案第28号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「物品の買入れについて」（議案第28号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-16",
-      "level": "normal",
-      "summary": "「弥富市消防団員等公務災害補償条例の一部改正について」（議案第29号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市消防団員等公務災害補償条例の一部改正について」（議案第29号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-17",
-      "level": "normal",
-      "summary": "「弥富市税条例の一部改正について」（議案第30号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市税条例の一部改正について」（議案第30号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-18",
-      "level": "normal",
-      "summary": "「弥富市児童クラブ施設条例の一部改正について」（議案第31号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市児童クラブ施設条例の一部改正について」（議案第31号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-19",
-      "level": "normal",
-      "summary": "「弥富市国民健康保険税条例の一部改正について」（議案第32号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市国民健康保険税条例の一部改正について」（議案第32号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-20",
-      "level": "normal",
-      "summary": "「弥富市介護保険条例の一部改正について」（議案第33号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市介護保険条例の一部改正について」（議案第33号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-21",
-      "level": "normal",
-      "summary": "「令和8年度弥富市一般会計補正予算（第3号）」（議案第34号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市一般会計補正予算（第3号）」（議案第34号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-22",
-      "level": "normal",
-      "summary": "「令和8年度弥富市介護保険特別会計補正予算（第1号）」（議案第35号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市介護保険特別会計補正予算（第1号）」（議案第35号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-23",
-      "level": "normal",
-      "summary": "「弥富市長の給料の特例に関する条例の制定について」（議案第36号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市長の給料の特例に関する条例の制定について」（議案第36号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-24",
-      "level": "normal",
-      "summary": "「議案第36号弥富市長の給料の特例に関する条例の制定についてに関する附帯決議」（（番号なし））は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「議案第36号弥富市長の給料の特例に関する条例の制定についてに関する附帯決議」（（番号なし））は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-25",
-      "level": "normal",
-      "summary": "「弥富市副市長の給料の特例に関する条例の制定について」（議案第37号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市副市長の給料の特例に関する条例の制定について」（議案第37号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-26",
-      "level": "normal",
-      "summary": "「議案第37号弥富市副市長の給料の特例に関する条例の制定についてに関する附帯決議」（（番号なし））は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「議案第37号弥富市副市長の給料の特例に関する条例の制定についてに関する附帯決議」（（番号なし））は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-27",
-      "level": "normal",
-      "summary": "「令和8年度弥富市一般会計補正予算（第4号）」（議案第38号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市一般会計補正予算（第4号）」（議案第38号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案可決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-28",
-      "level": "normal",
-      "summary": "「安藤正明市長に対する辞職勧告決議について」（発議第3号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案否決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「安藤正明市長に対する辞職勧告決議について」（発議第3号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案否決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-june-29",
-      "level": "normal",
-      "summary": "「村瀬美樹副市長に対する辞職勧告決議について」（発議第4号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案否決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「村瀬美樹副市長に対する辞職勧告決議について」（発議第4号）は、令和8年第2回定例会（6月定例会）で審議され、結果は原案否決（令和8年6月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R08.06.26kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-01",
-      "level": "normal",
-      "summary": "「専決処分の承認について」（承認第3号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案承認（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「専決処分の承認について」（承認第3号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案承認（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-02",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について」（同意第13号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案同意（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「固定資産評価審査委員会委員の選任について」（同意第13号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案同意（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-03",
-      "level": "normal",
-      "summary": "「固定資産評価審査委員会委員の選任について」（同意第14号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案同意（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「固定資産評価審査委員会委員の選任について」（同意第14号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案同意（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-04",
-      "level": "normal",
-      "summary": "「教育委員会委員の任命について」（同意第15号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案同意（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「教育委員会委員の任命について」（同意第15号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案同意（令和8年8月26日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-05",
-      "level": "normal",
-      "summary": "「弥富市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第39号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第39号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-06",
-      "level": "normal",
-      "summary": "「弥富市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第40号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第40号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-07",
-      "level": "normal",
-      "summary": "「弥富市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第41号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」（議案第41号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-08",
-      "level": "normal",
-      "summary": "「弥富市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第42号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」（議案第42号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-09",
-      "level": "normal",
-      "summary": "「弥富市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第43号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について」（議案第43号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-10",
-      "level": "normal",
-      "summary": "「弥富市下水道事業の設置等に関する条例の一部改正について」（議案第44号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市下水道事業の設置等に関する条例の一部改正について」（議案第44号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-11",
-      "level": "normal",
-      "summary": "「令和7年度弥富市下水道事業会計未処分利益剰余金の処分について」（議案第45号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和7年度弥富市下水道事業会計未処分利益剰余金の処分について」（議案第45号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-12",
-      "level": "normal",
-      "summary": "「令和8年度弥富市一般会計補正予算（第6号）」（議案第46号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市一般会計補正予算（第6号）」（議案第46号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-13",
-      "level": "normal",
-      "summary": "「令和8年度弥富市国民健康保険特別会計補正予算（第1号）」（議案第47号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市国民健康保険特別会計補正予算（第1号）」（議案第47号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-14",
-      "level": "normal",
-      "summary": "「令和8年度弥富市後期高齢者医療特別会計補正予算（第1号）」（議案第48号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市後期高齢者医療特別会計補正予算（第1号）」（議案第48号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-15",
-      "level": "normal",
-      "summary": "「令和8年度弥富市介護保険特別会計補正予算（第2号）」（議案第49号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市介護保険特別会計補正予算（第2号）」（議案第49号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-16",
-      "level": "normal",
-      "summary": "「令和7年度弥富市一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和7年度弥富市一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-17",
-      "level": "normal",
-      "summary": "「令和7年度弥富市土地取得特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和7年度弥富市土地取得特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-18",
-      "level": "normal",
-      "summary": "「令和7年度弥富市国民健康保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和7年度弥富市国民健康保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-19",
-      "level": "normal",
-      "summary": "「令和7年度弥富市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和7年度弥富市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-20",
-      "level": "normal",
-      "summary": "「令和7年度弥富市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和7年度弥富市介護保険特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-21",
-      "level": "normal",
-      "summary": "「令和7年度弥富市下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和7年度弥富市下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案認定（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-22",
-      "level": "normal",
-      "summary": "「JR・名鉄弥富駅自由通路及び橋上駅舎化事業の一時凍結を求める請願書」（請願第1号）は、令和8年第3回定例会（9月定例会）で審議され、結果は不採択（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「JR・名鉄弥富駅自由通路及び橋上駅舎化事業の一時凍結を求める請願書」（請願第1号）は、令和8年第3回定例会（9月定例会）で審議され、結果は不採択（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-23",
-      "level": "normal",
-      "summary": "「弥富市議会傍聴規則の一部改正について」（発議第5号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市議会傍聴規則の一部改正について」（発議第5号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-september-24",
-      "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第6号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（発議第6号）は、令和8年第3回定例会（9月定例会）で審議され、結果は原案可決（令和8年9月18日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.9.18kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-01",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第3号）は、令和8年第4回定例会（12月定例会）で審議され、結果は議決なしとなりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「専決処分の報告について」（報告第3号）は、令和8年第4回定例会（12月定例会）で審議され、結果は議決なしとなりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-02",
-      "level": "normal",
-      "summary": "「専決処分の報告について」（報告第4号）は、令和8年第4回定例会（12月定例会）で審議され、結果は議決なしとなりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「専決処分の報告について」（報告第4号）は、令和8年第4回定例会（12月定例会）で審議され、結果は議決なしとなりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-03",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第4回定例会（12月定例会）で審議され、結果は適任（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第4回定例会（12月定例会）で審議され、結果は適任（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-04",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」（諮問第2号）は、令和8年第4回定例会（12月定例会）で審議され、結果は適任（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「人権擁護委員候補者の推薦について」（諮問第2号）は、令和8年第4回定例会（12月定例会）で審議され、結果は適任（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-05",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」（諮問第3号）は、令和8年第4回定例会（12月定例会）で審議され、結果は適任（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「人権擁護委員候補者の推薦について」（諮問第3号）は、令和8年第4回定例会（12月定例会）で審議され、結果は適任（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-06",
-      "level": "normal",
-      "summary": "「弥富市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第50号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第50号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-07",
-      "level": "normal",
-      "summary": "「弥富市特別職の職員で常勤のものの給与に関する条例の一部改正について」（議案第51号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市特別職の職員で常勤のものの給与に関する条例の一部改正について」（議案第51号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-08",
-      "level": "normal",
-      "summary": "「弥富市職員の給与に関する条例及び弥富市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第52号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市職員の給与に関する条例及び弥富市一般職の任期付職員の採用等に関する条例の一部改正について」（議案第52号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-09",
-      "level": "normal",
-      "summary": "「弥富市短時間勤務会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第53号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「弥富市短時間勤務会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第53号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-10",
-      "level": "normal",
-      "summary": "「令和8年度弥富市一般会計補正予算（第7号）」（議案第54号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市一般会計補正予算（第7号）」（議案第54号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-11",
-      "level": "normal",
-      "summary": "「令和8年度弥富市国民健康保険特別会計補正予算（第2号）」（議案第55号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市国民健康保険特別会計補正予算（第2号）」（議案第55号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-12",
-      "level": "normal",
-      "summary": "「令和8年度弥富市介護保険特別会計補正予算（第3号）」（議案第56号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市介護保険特別会計補正予算（第3号）」（議案第56号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-13",
-      "level": "normal",
-      "summary": "「令和8年度弥富市下水道事業会計補正予算（第1号）」（議案第57号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "body": "「令和8年度弥富市下水道事業会計補正予算（第1号）」（議案第57号）は、令和8年第4回定例会（12月定例会）で審議され、結果は原案可決（令和8年12月22日）となりました。公式資料（弥富市公式サイト「令和8年 議決結果」）に基づきます。賛成・反対数は公式議決結果PDFに記載がありません。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-14",
-      "level": "normal",
-      "summary": "「弥富市長の給与の特例に関する条例の制定について」（議案第58号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "body": "「弥富市長の給与の特例に関する条例の制定について」（議案第58号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-15",
-      "level": "normal",
-      "summary": "「弥富市手数料条例の一部改正について」（議案第59号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "body": "「弥富市手数料条例の一部改正について」（議案第59号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-16",
-      "level": "normal",
-      "summary": "「弥富市火葬場条例の一部改正について」（議案第60号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "body": "「弥富市火葬場条例の一部改正について」（議案第60号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-17",
-      "level": "normal",
-      "summary": "「弥富市子ども医療費支給条例等の一部改正について」（議案第61号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "body": "「弥富市子ども医療費支給条例等の一部改正について」（議案第61号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-18",
-      "level": "normal",
-      "summary": "「令和8年度弥富市一般会計補正予算（第8号）」（議案第62号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "body": "「令和8年度弥富市一般会計補正予算（第8号）」（議案第62号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-19",
-      "level": "normal",
-      "summary": "「令和8年度弥富市国民健康保険特別会計補正予算（第3号）」（議案第63号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "body": "「令和8年度弥富市国民健康保険特別会計補正予算（第3号）」（議案第63号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    },
-    {
-      "bill_id": "yatomi-r8-december-20",
-      "level": "normal",
-      "summary": "「令和8年度弥富市介護保険特別会計補正予算（第4号）」（議案第64号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "body": "「令和8年度弥富市介護保険特別会計補正予算（第4号）」（議案第64号）は、令和8年第4回定例会（12月定例会）に提出されていますが、2026年12月23日時点で結果は公式サイトで未公表です。公式資料（弥富市公式サイト「令和8年 提出議案」）に基づきます。",
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/089/R8.12.22kekka.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "横井克典",
-      "faction": null,
-      "topics": [
-        "中日ドラゴンズ二軍本拠地移転に係る応募状況について",
-        "都市計画税による財源確保について"
-      ],
-      "answer_summary": "二軍本拠地移転は「難しいが断念していない」とし、候補地は弥富IC西側の弥富市・愛西市合わせ約25ha、7月の応募期限まで慎重に検討すると答弁。都市計画税は税率0.3%で年約5.5億円の試算が示され、市長は安定的な財源確保の重要性を述べ、市民説明会の時期は未定、自由通路・駅事業のみのための税ではないとした。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-8.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "板倉克典",
-      "faction": "日本共産党弥富市議団",
-      "topics": [
-        "総合福祉センター内のサービス強化を",
-        "校外で学ぶ児童生徒の環境に関して"
-      ],
-      "answer_summary": "福祉センターのカラオケ復活は認めず、新しい電位治療器は将来も難しいとし、マッサージチェア再設置の予定はなく、中日スポーツへの切替えは希望すれば可能と答弁。不登校支援は学校・アクティブと連携して支えるとし、校内教育支援センターは人員・体制面の課題があるとした。ラーケーション平均取得日数は小学校0.62日・中学校0.26日と示された。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-9.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "小久保照枝",
-      "faction": "公明党",
-      "topics": [
-        "病児・病後児保育の充実について",
-        "小中学校の熱中症対策について",
-        "高齢者福祉センターに「マージャンで憩いのひろば」を"
-      ],
-      "answer_summary": "病児・病後児保育の利用料は現時点で改定予定はないが、市長は改善できるところは行うとし、手続き・施設案内の改善を図ると答弁。熱中症対策ではウォータークーラーは費用・衛生面で難しく現行対策を継続し、教室用冷凍庫は更なる検討が必要とした。マージャンの項目は同号では「その他の質問」として掲載され、答弁要旨の掲載は確認できなかった。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-10.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "堀岡敏喜",
-      "faction": "公明党",
-      "topics": [
-        "共生社会の実現に向けて"
-      ],
-      "answer_summary": "重層的支援体制は2026年4月に開始し、コミュニティソーシャルワーカー3名体制で支援計画作成や緊急会議等を実施、4月時点で相談86件・計画1件と答弁。包括的な相談支援体制を構築し、NPOヤトミーティングややとみっけベース等の地域資源と連携するとした。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-11.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "柴田英里",
-      "faction": null,
-      "topics": [
-        "まちなか交流館図書館リニューアルについて",
-        "弥富市における部活動地域展開について"
-      ],
-      "answer_summary": "図書館運営は公募型プロポーザルで概ね委託し、来館者数・貸出数・アンケート等で評価すると答弁。部活動地域展開は「やとみ放課後アカデミー」が地域クラブを運営し、休日の学校部活動は2027年9月に終了して地域クラブへ移行、活動は約3時間、入会金1,000円・月額2,000円と示された。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-12.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "伊藤千春",
-      "faction": null,
-      "topics": [
-        "次代を担う子ども教育改革を"
-      ],
-      "answer_summary": "教育委員会は「誰一人取り残さない教育」を掲げ、伊勢湾台風の経験を活かした防災教育、広島での平和教育、相談体制、探究的な学び、消費者教育・キャリア教育と結び付けた金融教育等を進めると答弁。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-13.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "平居ゆかり",
-      "faction": "やとみ志政会",
-      "topics": [
-        "自治会DXと新たな行政支援の可能性について",
-        "「こどもまんなか社会」と教育現場について"
-      ],
-      "answer_summary": "自治会のデジタル化は各自治会に合った形で支援し、アプリ導入費用には地域づくり補助金の活用が可能と答弁。子どもの権利については保護と成長のバランスを取り、意見を尊重しつつ全ての希望を受け入れるものではなく、教職員を組織的に支えるとした。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-14.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "平野広行",
-      "faction": "信和会",
-      "topics": [
-        "第３次弥富市総合計画の課題は"
-      ],
-      "answer_summary": "第3次総合計画は最上位計画で、2026年度に方針案、2028年度までの策定、2027年度に市民アンケート・ワークショップを実施すると答弁。財政は厳しい状況が続き、事業の見直し・選択と集中、公共施設の最適化を進めるとした。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-15.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "那須英二",
-      "faction": "日本共産党弥富市議団",
-      "topics": [
-        "少子化でも諦めない人口増加への政策について"
-      ],
-      "answer_summary": "人口減少の主因は自然減とし、子育て世代が安心できるまちづくりを進めると答弁。全天候型・全世代型の複合施設は検討していないとし、市長は「便利で持続可能、市民が主役のまち」という将来像を示した。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-16.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "鈴木りつか",
-      "faction": "やとみ志政会",
-      "topics": [
-        "衛生用品の防災備蓄の進捗と平時活用について",
-        "麻しん（はしか）の感染拡大を踏まえた予防接種の周知と感染症対策について"
-      ],
-      "answer_summary": "2025年度末の備蓄は衛生用品約36,000点、子ども用おむつ約1,000枚、大人用おむつ約2,400枚で、想定避難者37,000人・各品目3日分を前提とすると答弁。公共施設での常時無償配布は予定していないとした。MRワクチン接種率は第1期96.7%・第2期90.2%で、麻しん予防をホームページ・LINE・Xで周知するとした。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-17.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "加藤明由",
-      "faction": "新しい風やとみ",
-      "topics": [
-        "JRと名鉄の覚書・協定書内容について",
-        "不適切な公有地財産管理について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/066/R8.6ichiran..pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "佐藤仁志",
-      "faction": "新しい風やとみ",
-      "topics": [
-        "安藤市政８年の総括と本市の行政哲学について ～市制２０周年の節目と次期総合計画への展望～",
-        "将来を見据えた財政運営について ～補助金のサンセット方式導入と大型開発事業の検証～"
-      ],
-      "answer_summary": "2018〜2025年度の一般会計新規市債発行は約130.8億円、償還は約87.1億円、財政調整基金は約15.9億円から約16.9億円へ増加し、下水道事業債残高は2017年度末約71.56億円から2025年度末約91.67億円へ増加したと答弁。補助金・開発事業はPDCAで検証し、駅周辺・車新田・西末広の各事業は調整・設計段階にあるとした。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-18.pdf",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "江崎貴大",
-      "faction": null,
-      "topics": [
-        "管理不全空家・土地対策と鳥獣被害対策は",
-        "多様な主体が参画し、みんなで祝う２０周年に"
-      ],
-      "answer_summary": "空家は2024年度357戸で2020年度から75戸減少し、管理不全空家の基準を2026年度に定めて指導を強化すると答弁。市制20周年では市民提案事業に広報・横断幕等の支援を行うが、財政支援や会場使用料減免は「やとみ夏まつり2026」を除き予定していないとした。（議会だより第82号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/341/82-19.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "堀岡敏喜",
-      "faction": "公明党",
-      "topics": [
-        "人口減少を抑える政策は",
-        "人口減少でも持続する政策は"
-      ],
-      "answer_summary": "人口減少は転入超過を自然減が上回るためとし、校区による年少・生産年齢・老年人口割合の違いを示したうえで、住まい・仕事・子育て環境の改善、転入から定住への転換、公共交通・福祉施策による移動手段の維持、自治会・市民団体・企業・やとみっけベースとの連携を進めると答弁。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-12.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "伊藤千春",
-      "faction": null,
-      "topics": [
-        "やとみ放課後アカデミーの運営と地域全体での子どもの居場所づくりについて"
-      ],
-      "answer_summary": "やとみ放課後アカデミーのキックオフは2026年7月26日に実施し、費用は保護者へ説明すると答弁。けが・トラブルの責任は地域クラブにあるとし、市・教育委員会は毎年評価を行い、指導者の確保・定着支援、運営NPOとの連携、参加費用の公平性の検討を進めるとした。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-13.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "板倉克典",
-      "faction": "日本共産党弥富市議団",
-      "topics": [
-        "第10期介護保険事業計画に関して",
-        "介護保険料金の算出に関して"
-      ],
-      "answer_summary": "介護給付費準備基金は2025年度末315,753,120円と答弁。第10期の保険料引下げについては基金と給付・負担のバランスを考慮して適正に算定するとし、約2億円を残すよう指示した事実は認めなかった。地域分析は国の指針と地域実情により進め、国の「見える化システム」は基礎データの提供であって保険料を直接算出するものではないとした。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-14.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "横井克典",
-      "faction": null,
-      "topics": [
-        "子どもたちの教育環境の充実と子育て支援について",
-        "NHK市長アンケートと市政運営について",
-        "公共施設のメンテナンスについて"
-      ],
-      "answer_summary": "学校体育館の空調は2027年度に設計を開始し、2030年度までに残る全校の整備完了を目指すとし、国の加速化スケジュールに遅れているとの指摘は否定した。学校給食の完全無償化は小学校で年約2,200万円、中学校で年約7,800万円の試算を示した。公共施設の修繕は緊急度と再配置の方向性を踏まえ優先順位を明確化すると市長が答弁。NHK市長アンケートの項目は一覧にあるが、同号で独立した答弁要旨の掲載は確認できなかった。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-15.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "柴田英里",
-      "faction": null,
-      "topics": [
-        "「きんちゃん」30周年を契機としたブランド戦略について"
-      ],
-      "answer_summary": "「きんちゃん」グッズは17商品とカプセルトイ2種で、2025年度売上は159.4万円、新商品を年度内に予定していると答弁。収益よりPR・イメージを重視し、ブランド資産としての位置付けやライセンスには慎重で、オンラインショップの予定はないとした。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-16.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "平居ゆかり",
-      "faction": "やとみ志政会",
-      "topics": [
-        "市民とともに考える財政について"
-      ],
-      "answer_summary": "固定資産税・個人住民税は比較的安定し、法人住民税は企業業績で変動すると答弁。基金取崩しの水準は適正と判断し、将来負担比率が前提次第で140%を超える中期財政見通しは確定したものではなく毎年見直すとした。公共施設再配置は概ね計画どおりで、長寿命化・負担平準化・有利な起債活用を進めるとした。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-17.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "小久保照枝",
-      "faction": "公明党",
-      "topics": [
-        "肺炎球菌ワクチン独自助成を",
-        "若い世代の「痩せ」とヤング健診を"
-      ],
-      "answer_summary": "66歳以上の未接種者へのPCV20肺炎球菌ワクチン助成は国の動向を見て国方針に従うと答弁。若い女性の痩せ・骨粗鬆症については健診対象年齢の拡大を検討し、第3次健康増進計画に基づく一体的な対策を進めるとした。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-18.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "鈴木りつか",
-      "faction": "やとみ志政会",
-      "topics": [
-        "現場の声を聞き、中学生の自転車マナーの徹底を"
-      ],
-      "answer_summary": "道路交通法改正を受け、市・学校・警察で自転車安全の周知・指導を行うと答弁。並進や一時不停止が課題として残るため継続指導が必要とし、地域情報の活用、現場確認、スケアード・ストレイト方式の交通安全教育、警察・地域との連携による事故防止を進めるとした。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-19.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "那須英二",
-      "faction": "日本共産党弥富市議団",
-      "topics": [
-        "災害に強い弥富市へ",
-        "物価高騰だからこその支援を"
-      ],
-      "answer_summary": "尾張大橋の架け替え計画は未定で、堤防嵩上げは橋梁部を除き完了していると答弁。最大想定浸水時に使える体育館避難所は総合社会教育センターのみとし、食料備蓄62,800食、耐震性貯水槽の水240トンを示した。小中学校給食の完全無償化や保育所給食費の更なる引下げは現時点で検討していないとした。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-20.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "加藤明由",
-      "faction": "新しい風やとみ",
-      "topics": [
-        "市有地不法占拠事案と確定判決の執行懈怠について",
-        "マンション開発に伴う道路・市有地の違法利用許可と不当な占用料免除について",
-        "市長及び市議会議員の給与・報酬の透明性と適正化について"
-      ],
-      "answer_summary": "市長・議員給与の公表方法に問題はないとし、年額は市長16,118,800円・議員6,881,225円、2022年度以降の期末手当増額分は市長年559,463円・議員年229,650円と答弁。マンション開発に伴う道路・市有地利用は適法に処理したとし、一部は今後の訴訟への影響の可能性から答弁できないとした。不法占拠・確定判決の項目は同号では「その他の質問」として掲載された。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-21.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "佐藤仁志",
-      "faction": "新しい風やとみ",
-      "topics": [
-        "第３次弥富市総合計画を「財政と事前復興を統合した実行計画」へ",
-        "次期弥富市都市計画マスタープランを「生き残るための設計図」へ",
-        "学校跡地を防災資産として活用する考え方について"
-      ],
-      "answer_summary": "第3次総合計画はPDCAを回し、防災・減災、担い手確保、選択と集中を重視するが、事前復興の備えは横断的な基本方針としては位置付けないと答弁。議会資料・会議録は公表するが、策定過程の中間説明や事業費の記載は行わないとした。次期都市計画マスタープランは2027年度開始・2029年3月公表予定で、防災分析・安全対策は地区計画・開発許可の段階や立地適正化計画の防災指針で検討するとした。学校跡地の項目は同号では「その他の質問」として掲載された。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-22.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "江崎貴大",
-      "faction": null,
-      "topics": [
-        "自助・共助を支える避難所初動体制は",
-        "液状化被害に対する事前防災は",
-        "新たに整備される広域防災活動拠点は"
-      ],
-      "answer_summary": "避難所開設ボックスはワークショップで検証・改善して配備し、一次避難所には発電機、福祉避難所には蓄電池があると答弁。海南こどもの国の広域防災活動拠点は2026年9月から使用開始予定で市の防災計画に位置付け、愛西市側拠点との連携・相互補完は想定していないとした。液状化の項目は同号では「その他の質問」として掲載された。（議会だより第83号掲載の要旨）",
-      "notice_only": false,
-      "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/007/790/gikai83-23.pdf",
-      "sort_order": 12
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "伊藤千春",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "柴田英里",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "鈴木りつか",
-      "role": null,
-      "faction": "やとみ志政会",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "平居ゆかり",
-      "role": null,
-      "faction": "やとみ志政会",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "板倉克典",
-      "role": null,
-      "faction": "日本共産党弥富市議団",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "那須英二",
-      "role": null,
-      "faction": "日本共産党弥富市議団",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "加藤明由",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "小久保照枝",
-      "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "堀岡敏喜",
-      "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "江崎貴大",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "加藤克之",
-      "role": "副議長",
-      "faction": "信和会",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "高橋八重典",
-      "role": "議長",
-      "faction": "やとみ志政会",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "早川公二",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "平野広行",
-      "role": null,
-      "faction": "信和会",
-      "source_url": "https://www.city.yatomi.lg.jp/gikai/1000007/1000009/index.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-rinji2",
+   "name": "令和8年第2回（5月）臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-05-18",
+   "ends_on": "2026-05-18",
+   "status": "held",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
+   "sort_order": 1,
+   "summary": "2026年5月18日開催。議案等4件を審議し、専決処分の承認3件は原案承認、一般会計補正予算は原案可決となりました。一般質問はありませんでした。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年第2回（6月）定例会",
+   "kind": "定例会",
+   "starts_on": "2026-06-12",
+   "ends_on": "2026-06-30",
+   "status": "held",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
+   "sort_order": 2,
+   "summary": "2026年6月12日〜6月30日開催。議案等23件を審議し、すべて原案可決・原案同意となりました（報告4件は議決なし）。一般質問10人の答弁要旨は議会だより第156号掲載分を収録しています。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年第3回（9月）定例会",
+   "kind": "定例会",
+   "starts_on": "2026-09-01",
+   "ends_on": "2026-09-18",
+   "status": "held",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
+   "sort_order": 3,
+   "summary": "2026年9月1日〜9月18日開催。議案等20件を審議し、決算認定6件はすべて原案認定となりました（国民健康保険・介護保険・後期高齢者医療の決算認定は賛成18・反対1）。代表質問・一般質問8人の答弁要旨は議会だより第157号に公表済みですが、目視転記待ちのため未収録です。"
+  },
+  {
+   "id": "r8-december",
+   "name": "令和8年第4回（12月）定例会",
+   "kind": "定例会",
+   "starts_on": "2026-11-30",
+   "ends_on": "2026-12-17",
+   "status": "held",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
+   "sort_order": 4,
+   "summary": "2026年11月30日〜12月17日開催。議案等27件を審議し、すべて原案可決・原案同意となりました（報告2件は議決なし）。意見書第1号は賛成17・反対1・欠席1で原案可決。一般質問9人は通告段階で、答弁要旨は公式サイトで未公表です。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年3月定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/8/151.html",
+   "sort_order": 5,
+   "summary": "日程は公式サイトで未公表です。開催予定としてのみ掲載し、資料は入れていません。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "miyoshi-r8-rinji2-01",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第36号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（みよし市国民健康保険税条例の一部を改正する条例）",
+   "result": "原案承認（2026-05-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "miyoshi-r8-rinji2-02",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第37号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（みよし市税条例の一部を改正する条例）",
+   "result": "原案承認（2026-05-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "miyoshi-r8-rinji2-03",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第38号",
+   "kind": "議案",
+   "title": "専決処分の承認を求めることについて（みよし市都市計画税条例の一部を改正する条例）",
+   "result": "原案承認（2026-05-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "miyoshi-r8-rinji2-04",
+   "session_id": "r8-rinji2",
+   "number_label": "議案第39号",
+   "kind": "議案",
+   "title": "令和8年度みよし市一般会計補正予算（第1号）",
+   "result": "原案可決（2026-05-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "miyoshi-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "議案第40号",
+   "kind": "議案",
+   "title": "みよし市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
+   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "miyoshi-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "議案第41号",
+   "kind": "議案",
+   "title": "みよし市消防団員等公務災害補償条例の一部改正について",
+   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "miyoshi-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案第42号",
+   "kind": "議案",
+   "title": "みよし市税条例の一部改正について",
+   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "miyoshi-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案第43号",
+   "kind": "議案",
+   "title": "みよし市都市計画税条例の一部改正について",
+   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "miyoshi-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案第44号",
+   "kind": "議案",
+   "title": "令和8年度みよし市一般会計補正予算（第2号）",
+   "result": "原案可決（2026-06-30）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "miyoshi-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "同意第5号",
+   "kind": "同意",
+   "title": "固定資産評価審査委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "miyoshi-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "同意第6号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "miyoshi-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "同意第7号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "miyoshi-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "同意第8号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "miyoshi-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "同意第9号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "miyoshi-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "同意第10号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "miyoshi-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "同意第11号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "miyoshi-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "同意第12号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "miyoshi-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "同意第13号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "miyoshi-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "同意第14号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "miyoshi-r8-june-16",
+   "session_id": "r8-june",
+   "number_label": "同意第15号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "miyoshi-r8-june-17",
+   "session_id": "r8-june",
+   "number_label": "同意第16号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "miyoshi-r8-june-18",
+   "session_id": "r8-june",
+   "number_label": "同意第17号",
+   "kind": "同意",
+   "title": "農業委員会の委員の選任について",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "miyoshi-r8-june-19",
+   "session_id": "r8-june",
+   "number_label": "諮問第1号",
+   "kind": "諮問",
+   "title": "人権擁護委員の推薦につき意見を求めることについて",
+   "result": "原案同意（2026-06-12）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "miyoshi-r8-june-20",
+   "session_id": "r8-june",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "みよし市土地開発公社の経営状況について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "miyoshi-r8-june-21",
+   "session_id": "r8-june",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "一般財団法人みよし市学校給食協会の経営状況について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "miyoshi-r8-june-22",
+   "session_id": "r8-june",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "継続費の逓次繰越しについて",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "miyoshi-r8-june-23",
+   "session_id": "r8-june",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "繰越明許費の繰越しについて",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "miyoshi-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "議案第45号",
+   "kind": "議案",
+   "title": "みよし市の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "miyoshi-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "議案第46号",
+   "kind": "議案",
+   "title": "みよし市認可地縁団体印鑑条例の一部改正について",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "miyoshi-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議案第47号",
+   "kind": "議案",
+   "title": "みよし市病院事業の設置等に関する条例の一部改正について",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "miyoshi-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案第48号",
+   "kind": "議案",
+   "title": "みよし市廃棄物の処理及び清掃に関する条例の一部改正について",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "miyoshi-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案第49号",
+   "kind": "議案",
+   "title": "水と緑の風景を守り育てる条例の一部改正について",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "miyoshi-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案第50号",
+   "kind": "議案",
+   "title": "令和8年度みよし市一般会計補正予算（第3号）",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "miyoshi-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議案第51号",
+   "kind": "議案",
+   "title": "令和8年度みよし市国民健康保険特別会計補正予算（第1号）",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "miyoshi-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議案第52号",
+   "kind": "議案",
+   "title": "令和8年度みよし市介護保険特別会計補正予算（第1号）",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "miyoshi-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議案第53号",
+   "kind": "議案",
+   "title": "令和8年度みよし市病院事業会計補正予算（第1号）",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "miyoshi-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "議案第54号",
+   "kind": "議案",
+   "title": "令和7年度みよし市下水道事業会計未処分利益剰余金の処分について",
+   "result": "原案可決（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "miyoshi-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "同意第18号",
+   "kind": "同意",
+   "title": "固定資産評価審査委員会の委員の選任について",
+   "result": "原案同意（2026-09-01）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "miyoshi-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "同意第19号",
+   "kind": "同意",
+   "title": "教育委員会の委員の選任について",
+   "result": "原案同意（2026-09-01）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "miyoshi-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "認定第1号",
+   "kind": "認定",
+   "title": "令和7年度みよし市一般会計歳入歳出決算認定について",
+   "result": "原案認定（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "miyoshi-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "認定第2号",
+   "kind": "認定",
+   "title": "令和7年度みよし市国民健康保険特別会計歳入歳出決算認定について",
+   "result": "原案認定（2026-09-18）（賛成18・反対1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "miyoshi-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "認定第3号",
+   "kind": "認定",
+   "title": "令和7年度みよし市介護保険特別会計歳入歳出決算認定について",
+   "result": "原案認定（2026-09-18）（賛成18・反対1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "miyoshi-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "認定第4号",
+   "kind": "認定",
+   "title": "令和7年度みよし市後期高齢者医療特別会計歳入歳出決算認定について",
+   "result": "原案認定（2026-09-18）（賛成18・反対1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "miyoshi-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "認定第5号",
+   "kind": "認定",
+   "title": "令和7年度みよし市下水道事業会計決算認定について",
+   "result": "原案認定（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "miyoshi-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "認定第6号",
+   "kind": "認定",
+   "title": "令和7年度みよし市病院事業会計決算認定について",
+   "result": "原案認定（2026-09-18）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "miyoshi-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "令和7年度決算に基づく健全化判断比率等の報告について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "miyoshi-r8-september-20",
+   "session_id": "r8-september",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "miyoshi-r8-december-01",
+   "session_id": "r8-december",
+   "number_label": "議案第55号",
+   "kind": "議案",
+   "title": "みよし市教育委員会教育長の給与の特例に関する条例の制定について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "miyoshi-r8-december-02",
+   "session_id": "r8-december",
+   "number_label": "議案第56号",
+   "kind": "議案",
+   "title": "みよし市部設置条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "miyoshi-r8-december-03",
+   "session_id": "r8-december",
+   "number_label": "議案第57号",
+   "kind": "議案",
+   "title": "みよし市職員定数条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "miyoshi-r8-december-04",
+   "session_id": "r8-december",
+   "number_label": "議案第58号",
+   "kind": "議案",
+   "title": "みよし市職員の給与に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "miyoshi-r8-december-05",
+   "session_id": "r8-december",
+   "number_label": "議案第59号",
+   "kind": "議案",
+   "title": "みよし市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "miyoshi-r8-december-06",
+   "session_id": "r8-december",
+   "number_label": "議案第60号",
+   "kind": "議案",
+   "title": "みよし市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "miyoshi-r8-december-07",
+   "session_id": "r8-december",
+   "number_label": "議案第61号",
+   "kind": "議案",
+   "title": "みよし市特別職の職員で常勤のものの給与に関する条例及びみよし市病院事業管理者の給与に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "miyoshi-r8-december-08",
+   "session_id": "r8-december",
+   "number_label": "議案第62号",
+   "kind": "議案",
+   "title": "みよし市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "miyoshi-r8-december-09",
+   "session_id": "r8-december",
+   "number_label": "議案第63号",
+   "kind": "議案",
+   "title": "みよし市会計年度任用職員の報酬等に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "miyoshi-r8-december-10",
+   "session_id": "r8-december",
+   "number_label": "議案第64号",
+   "kind": "議案",
+   "title": "みよし市任期付市費負担教員の任用、給与等に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "miyoshi-r8-december-11",
+   "session_id": "r8-december",
+   "number_label": "議案第65号",
+   "kind": "議案",
+   "title": "みよし市放課後児童クラブ条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "miyoshi-r8-december-12",
+   "session_id": "r8-december",
+   "number_label": "議案第66号",
+   "kind": "議案",
+   "title": "みよし市病院事業職員の給与の種類及び基準に関する条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "miyoshi-r8-december-13",
+   "session_id": "r8-december",
+   "number_label": "議案第67号",
+   "kind": "議案",
+   "title": "みよし市下水道条例の一部を改正する条例について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "miyoshi-r8-december-14",
+   "session_id": "r8-december",
+   "number_label": "議案第68号",
+   "kind": "議案",
+   "title": "令和8年度みよし市一般会計補正予算（第4号）",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "miyoshi-r8-december-15",
+   "session_id": "r8-december",
+   "number_label": "議案第69号",
+   "kind": "議案",
+   "title": "令和8年度みよし市国民健康保険特別会計補正予算（第2号）",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "miyoshi-r8-december-16",
+   "session_id": "r8-december",
+   "number_label": "議案第70号",
+   "kind": "議案",
+   "title": "令和8年度みよし市介護保険特別会計補正予算（第2号）",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "miyoshi-r8-december-17",
+   "session_id": "r8-december",
+   "number_label": "議案第71号",
+   "kind": "議案",
+   "title": "令和8年度みよし市下水道事業会計補正予算（第1号）",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "miyoshi-r8-december-18",
+   "session_id": "r8-december",
+   "number_label": "議案第72号",
+   "kind": "議案",
+   "title": "令和8年度みよし市病院事業会計補正予算（第2号）",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "miyoshi-r8-december-19",
+   "session_id": "r8-december",
+   "number_label": "議案第73号",
+   "kind": "議案",
+   "title": "令和8年度みよし市一般会計補正予算（第5号）",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "miyoshi-r8-december-20",
+   "session_id": "r8-december",
+   "number_label": "議案第74号",
+   "kind": "議案",
+   "title": "和解及び損害賠償の額の決定について",
+   "result": "原案可決（2026-12-17）（賛成18・反対0・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "miyoshi-r8-december-21",
+   "session_id": "r8-december",
+   "number_label": "諮問第2号",
+   "kind": "諮問",
+   "title": "人権擁護委員の推薦につき意見を求めることについて",
+   "result": "原案同意（2026-11-30）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "miyoshi-r8-december-22",
+   "session_id": "r8-december",
+   "number_label": "諮問第3号",
+   "kind": "諮問",
+   "title": "人権擁護委員の推薦につき意見を求めることについて",
+   "result": "原案同意（2026-11-30）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "miyoshi-r8-december-23",
+   "session_id": "r8-december",
+   "number_label": "諮問第4号",
+   "kind": "諮問",
+   "title": "人権擁護委員の推薦につき意見を求めることについて",
+   "result": "原案同意（2026-11-30）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "miyoshi-r8-december-24",
+   "session_id": "r8-december",
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "miyoshi-r8-december-25",
+   "session_id": "r8-december",
+   "number_label": "報告第10号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "議決なし（報告）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "miyoshi-r8-december-26",
+   "session_id": "r8-december",
+   "number_label": "議員提出議案第3号",
+   "kind": "議員提出議案",
+   "title": "みよし市議会の個人情報の保護に関する条例の一部改正について",
+   "result": "原案可決（2026-11-30）（賛成19・反対0）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "miyoshi-r8-december-27",
+   "session_id": "r8-december",
+   "number_label": "意見書第1号",
+   "kind": "意見書",
+   "title": "火葬場整備事業に関する国庫補助制度の創設等を求める意見書",
+   "result": "原案可決（2026-12-17）（賛成17・反対1・欠席1）",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf",
+   "source_is_pdf": true,
+   "sort_order": 27
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "miyoshi-r8-rinji2-01",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（みよし市国民健康保険税条例の一部を改正する条例）」（議案第36号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（みよし市国民健康保険税条例の一部を改正する条例）」（議案第36号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-rinji2-02",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（みよし市税条例の一部を改正する条例）」（議案第37号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（みよし市税条例の一部を改正する条例）」（議案第37号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-rinji2-03",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（みよし市都市計画税条例の一部を改正する条例）」（議案第38号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（みよし市都市計画税条例の一部を改正する条例）」（議案第38号）は、令和8年第2回（5月）臨時会で審議され、結果は原案承認（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-rinji2-04",
+   "level": "normal",
+   "summary": "「令和8年度みよし市一般会計補正予算（第1号）」（議案第39号）は、令和8年第2回（5月）臨時会で審議され、結果は原案可決（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市一般会計補正予算（第1号）」（議案第39号）は、令和8年第2回（5月）臨時会で審議され、結果は原案可決（2026-05-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-5sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-01",
+   "level": "normal",
+   "summary": "「みよし市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第40号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について」（議案第40号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-02",
+   "level": "normal",
+   "summary": "「みよし市消防団員等公務災害補償条例の一部改正について」（議案第41号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市消防団員等公務災害補償条例の一部改正について」（議案第41号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-03",
+   "level": "normal",
+   "summary": "「みよし市税条例の一部改正について」（議案第42号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市税条例の一部改正について」（議案第42号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-04",
+   "level": "normal",
+   "summary": "「みよし市都市計画税条例の一部改正について」（議案第43号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市都市計画税条例の一部改正について」（議案第43号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-05",
+   "level": "normal",
+   "summary": "「令和8年度みよし市一般会計補正予算（第2号）」（議案第44号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市一般会計補正予算（第2号）」（議案第44号）は、令和8年第2回（6月）定例会で審議され、結果は原案可決（2026-06-30）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-06",
+   "level": "normal",
+   "summary": "「固定資産評価審査委員会の委員の選任について」（同意第5号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「固定資産評価審査委員会の委員の選任について」（同意第5号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-07",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第6号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第6号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-08",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第7号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第7号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-09",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第8号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第8号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-10",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第9号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第9号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-11",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第10号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第10号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-12",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第11号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第11号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-13",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第12号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第12号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-14",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第13号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第13号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-15",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第14号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第14号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-16",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第15号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第15号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-17",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第16号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第16号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-18",
+   "level": "normal",
+   "summary": "「農業委員会の委員の選任について」（同意第17号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の選任について」（同意第17号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-19",
+   "level": "normal",
+   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第2回（6月）定例会で審議され、結果は原案同意（2026-06-12）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-6sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-20",
+   "level": "normal",
+   "summary": "「みよし市土地開発公社の経営状況について」（報告第3号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「みよし市土地開発公社の経営状況について」（報告第3号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-21",
+   "level": "normal",
+   "summary": "「一般財団法人みよし市学校給食協会の経営状況について」（報告第4号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「一般財団法人みよし市学校給食協会の経営状況について」（報告第4号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-22",
+   "level": "normal",
+   "summary": "「継続費の逓次繰越しについて」（報告第5号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「継続費の逓次繰越しについて」（報告第5号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-june-23",
+   "level": "normal",
+   "summary": "「繰越明許費の繰越しについて」（報告第6号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「繰越明許費の繰越しについて」（報告第6号）は、令和8年第2回（6月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/6gatuteireikaigianitiranhyou.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-01",
+   "level": "normal",
+   "summary": "「みよし市の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」（議案第45号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」（議案第45号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-02",
+   "level": "normal",
+   "summary": "「みよし市認可地縁団体印鑑条例の一部改正について」（議案第46号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市認可地縁団体印鑑条例の一部改正について」（議案第46号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-03",
+   "level": "normal",
+   "summary": "「みよし市病院事業の設置等に関する条例の一部改正について」（議案第47号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市病院事業の設置等に関する条例の一部改正について」（議案第47号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-04",
+   "level": "normal",
+   "summary": "「みよし市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第48号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市廃棄物の処理及び清掃に関する条例の一部改正について」（議案第48号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-05",
+   "level": "normal",
+   "summary": "「水と緑の風景を守り育てる条例の一部改正について」（議案第49号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「水と緑の風景を守り育てる条例の一部改正について」（議案第49号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-06",
+   "level": "normal",
+   "summary": "「令和8年度みよし市一般会計補正予算（第3号）」（議案第50号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市一般会計補正予算（第3号）」（議案第50号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-07",
+   "level": "normal",
+   "summary": "「令和8年度みよし市国民健康保険特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市国民健康保険特別会計補正予算（第1号）」（議案第51号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-08",
+   "level": "normal",
+   "summary": "「令和8年度みよし市介護保険特別会計補正予算（第1号）」（議案第52号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市介護保険特別会計補正予算（第1号）」（議案第52号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-09",
+   "level": "normal",
+   "summary": "「令和8年度みよし市病院事業会計補正予算（第1号）」（議案第53号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市病院事業会計補正予算（第1号）」（議案第53号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-10",
+   "level": "normal",
+   "summary": "「令和7年度みよし市下水道事業会計未処分利益剰余金の処分について」（議案第54号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和7年度みよし市下水道事業会計未処分利益剰余金の処分について」（議案第54号）は、令和8年第3回（9月）定例会で審議され、結果は原案可決（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-11",
+   "level": "normal",
+   "summary": "「固定資産評価審査委員会の委員の選任について」（同意第18号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「固定資産評価審査委員会の委員の選任について」（同意第18号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-12",
+   "level": "normal",
+   "summary": "「教育委員会の委員の選任について」（同意第19号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「教育委員会の委員の選任について」（同意第19号）は、令和8年第3回（9月）定例会で審議され、結果は原案同意（2026-09-01）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-13",
+   "level": "normal",
+   "summary": "「令和7年度みよし市一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和7年度みよし市一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-14",
+   "level": "normal",
+   "summary": "「令和7年度みよし市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和7年度みよし市国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-15",
+   "level": "normal",
+   "summary": "「令和7年度みよし市介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和7年度みよし市介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-16",
+   "level": "normal",
+   "summary": "「令和7年度みよし市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和7年度みよし市後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成18・反対1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-17",
+   "level": "normal",
+   "summary": "「令和7年度みよし市下水道事業会計決算認定について」（認定第5号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和7年度みよし市下水道事業会計決算認定について」（認定第5号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-18",
+   "level": "normal",
+   "summary": "「令和7年度みよし市病院事業会計決算認定について」（認定第6号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和7年度みよし市病院事業会計決算認定について」（認定第6号）は、令和8年第3回（9月）定例会で審議され、結果は原案認定（2026-09-18）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-9sannpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-19",
+   "level": "normal",
+   "summary": "「令和7年度決算に基づく健全化判断比率等の報告について」（報告第7号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「令和7年度決算に基づく健全化判断比率等の報告について」（報告第7号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-september-20",
+   "level": "normal",
+   "summary": "「専決処分の報告について」（報告第8号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「専決処分の報告について」（報告第8号）は、令和8年第3回（9月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809teisyutugiannitirannhyou1.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-01",
+   "level": "normal",
+   "summary": "「みよし市教育委員会教育長の給与の特例に関する条例の制定について」（議案第55号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市教育委員会教育長の給与の特例に関する条例の制定について」（議案第55号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-02",
+   "level": "normal",
+   "summary": "「みよし市部設置条例の一部を改正する条例について」（議案第56号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市部設置条例の一部を改正する条例について」（議案第56号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-03",
+   "level": "normal",
+   "summary": "「みよし市職員定数条例の一部を改正する条例について」（議案第57号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市職員定数条例の一部を改正する条例について」（議案第57号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-04",
+   "level": "normal",
+   "summary": "「みよし市職員の給与に関する条例の一部を改正する条例について」（議案第58号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市職員の給与に関する条例の一部を改正する条例について」（議案第58号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-05",
+   "level": "normal",
+   "summary": "「みよし市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第59号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第59号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-06",
+   "level": "normal",
+   "summary": "「みよし市職員の特殊勤務手当に関する条例の一部を改正する条例について」（議案第60号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市職員の特殊勤務手当に関する条例の一部を改正する条例について」（議案第60号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-07",
+   "level": "normal",
+   "summary": "「みよし市特別職の職員で常勤のものの給与に関する条例及びみよし市病院事業管理者の給与に関する条例の一部を改正する条例について」（議案第61号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市特別職の職員で常勤のものの給与に関する条例及びみよし市病院事業管理者の給与に関する条例の一部を改正する条例について」（議案第61号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-08",
+   "level": "normal",
+   "summary": "「みよし市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第62号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市一般職の任期付職員の採用等に関する条例の一部を改正する条例について」（議案第62号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-09",
+   "level": "normal",
+   "summary": "「みよし市会計年度任用職員の報酬等に関する条例の一部を改正する条例について」（議案第63号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市会計年度任用職員の報酬等に関する条例の一部を改正する条例について」（議案第63号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-10",
+   "level": "normal",
+   "summary": "「みよし市任期付市費負担教員の任用、給与等に関する条例の一部を改正する条例について」（議案第64号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市任期付市費負担教員の任用、給与等に関する条例の一部を改正する条例について」（議案第64号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-11",
+   "level": "normal",
+   "summary": "「みよし市放課後児童クラブ条例の一部を改正する条例について」（議案第65号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市放課後児童クラブ条例の一部を改正する条例について」（議案第65号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-12",
+   "level": "normal",
+   "summary": "「みよし市病院事業職員の給与の種類及び基準に関する条例の一部を改正する条例について」（議案第66号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市病院事業職員の給与の種類及び基準に関する条例の一部を改正する条例について」（議案第66号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-13",
+   "level": "normal",
+   "summary": "「みよし市下水道条例の一部を改正する条例について」（議案第67号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市下水道条例の一部を改正する条例について」（議案第67号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-14",
+   "level": "normal",
+   "summary": "「令和8年度みよし市一般会計補正予算（第4号）」（議案第68号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市一般会計補正予算（第4号）」（議案第68号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-15",
+   "level": "normal",
+   "summary": "「令和8年度みよし市国民健康保険特別会計補正予算（第2号）」（議案第69号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市国民健康保険特別会計補正予算（第2号）」（議案第69号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-16",
+   "level": "normal",
+   "summary": "「令和8年度みよし市介護保険特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市介護保険特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-17",
+   "level": "normal",
+   "summary": "「令和8年度みよし市下水道事業会計補正予算（第1号）」（議案第71号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市下水道事業会計補正予算（第1号）」（議案第71号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-18",
+   "level": "normal",
+   "summary": "「令和8年度みよし市病院事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市病院事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-19",
+   "level": "normal",
+   "summary": "「令和8年度みよし市一般会計補正予算（第5号）」（議案第73号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「令和8年度みよし市一般会計補正予算（第5号）」（議案第73号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-20",
+   "level": "normal",
+   "summary": "「和解及び損害賠償の額の決定について」（議案第74号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「和解及び損害賠償の額の決定について」（議案第74号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成18・反対0・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-21",
+   "level": "normal",
+   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第2号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第2号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-22",
+   "level": "normal",
+   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-23",
+   "level": "normal",
+   "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第4号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第4号）は、令和8年第4回（12月）定例会で審議され、結果は原案同意（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-24",
+   "level": "normal",
+   "summary": "「専決処分の報告について」（報告第9号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「専決処分の報告について」（報告第9号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-25",
+   "level": "normal",
+   "summary": "「専決処分の報告について」（報告第10号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "body": "「専決処分の報告について」（報告第10号）は、令和8年第4回（12月）定例会で報告され、結果は議決なし（報告）となりました。公式資料（みよし市公式サイト「提出議案一覧表」）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812teisyutugiannitirannhyou.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-26",
+   "level": "normal",
+   "summary": "「みよし市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「みよし市議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第3号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-11-30）となりました。賛成・反対数（賛成19・反対0）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  },
+  {
+   "bill_id": "miyoshi-r8-december-27",
+   "level": "normal",
+   "summary": "「火葬場整備事業に関する国庫補助制度の創設等を求める意見書」（意見書第1号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成17・反対1・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "body": "「火葬場整備事業に関する国庫補助制度の創設等を求める意見書」（意見書第1号）は、令和8年第4回（12月）定例会で審議され、結果は原案可決（2026-12-17）となりました。賛成・反対数（賛成17・反対1・欠席1）は公式「議決結果（議員別賛否）」の議員別記号を数えたもので、議長は議決に加わらないため19名分です。公式資料（みよし市公式サイト）に基づきます。",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8-12sanpi.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "塚本直樹",
+   "faction": "新世紀の会",
+   "topics": [
+    "1 防災対策について（地震から生命・財産を守る施策／風水害への備え／新たな災害リスクへの対応） 2 アジア競技大会の開催に向けて（大会概要と実施種別／テストイベントの成果と改善点／大会本番に向けた市の取組み／レガシーを残す取組み）"
+   ],
+   "answer_summary": "防災訓練は暑熱対策で9月1日直前から11月28日に変更し小・中学校4校で避難所開設訓練を同時実施予定。土砂災害警戒区域等は市内42カ所、対策工事は明知町砲録山地区で完了・福谷町市場地区で継続、住民へ防災メール・ハザードマップで周知。境川の福田・西一色地区浸水対策は福田第2雨水ポンプ場が平成30年から供用開始、西一色は水路改築と調整池整備後に福田南部の対策へ。アジア大会期間中は三好公園施設・芝生広場・駐車場・三好池外周道路等に利用規制、市民への無料チケット1,400枚配布と小学3年生・中学2年生の無料観戦を計画。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "寺本弘子",
+   "faction": "希望の風",
+   "topics": [
+    "1 朝の小1の壁の解消に向けて（朝の子どもの居場所づくり） 2 みよし市育エールカンパニーの推進（育エールカンパニー認定事業）"
+   ],
+   "answer_summary": "早朝利用ニーズ調査を令和8年7〜8月の放課後児童クラブアンケートに設問追加して実施し、次年度入学予定家庭にも保育園・幼稚園・こども園経由で同時期に調査予定。結果で喫緊の課題と示されれば地域協力・見守り体制を早急に検討し支援方法を探る。育エールカンパニーは認定メリット（離職防止、人材流出防止、ワークライフバランス、採用力向上等）をしっかり伝えて認定事業者を増やす。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "渡邊郁夫",
+   "faction": "市民フォーラム",
+   "topics": [
+    "1 補助金制度の効果検証と見直しについて（補助制度の政策評価の現状／運輸部門における脱炭素施策の現状と課題／小型電動モビリティ及び次世代自動車の普及）"
+   ],
+   "answer_summary": "「令和8年度補助金等の見直しに関する基本方針」で公益性を原則に必要性・有効性・公平性・透明性の視点を加え令和9年度施行に向け見直し中。アウトプット／アウトカム指標をKPIとしてPDCAで定期評価し因果関係を検証、CO2削減効果を定量把握して政策評価に生かす。次世代自動車購入・充電インフラ補助を実施し、ごみ収集への燃料電池自動車導入拡大を検討。EVバイクは国・県動向と先進事例を踏まえ次回見直しで導入を目指し検討、補助率・上限は車両価格等を考慮し効果的な制度設計を進める。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "伊地田妙子",
+   "faction": "公明党",
+   "topics": [
+    "1 女性のライフコースを通じた健康支援（若い世代からの健康づくり／将来を見据えた女性の健康づくり／更年期世代の健康と社会参加支援／治療と社会生活の両立を支えるアピアランスケア）"
+   ],
+   "answer_summary": "若い女性の「やせ」は月経異常・不妊・骨粗しょう症・低出生体重児出産の危険因子となり本人と次世代の健康に大きな影響。簡略更年期指数（SMI）はホームページ等に掲載しセルフチェックできるようにする。フェムテック・フェムケアの正しい理解を広める普及啓発を行う。エピテーゼはがん治療に伴う身体欠損に対する医療用シリコン等の人工補正具で、補助は購入費用の2分の1・上限3万円。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "水野隆市",
+   "faction": "無所属",
+   "topics": [
+    "1 熱中症から児童・生徒を守るための小中学校における予防対策について 2 難聴を含めた認知症の予防対策について 3 みよし市職員へのリスキリングの取組について"
+   ],
+   "answer_summary": "全小学校に冷凍庫33台を配備する予算を6月補正予算に計上。中学校は自転車通学・下校時間分散等で状況が異なるため現時点で冷凍庫設置予定なし。難聴と認知症の関連は令和8年度から保健師の出前教室で講話と9項目の簡易チェックを実施予定、後期高齢者健診受診者へもヒアリングフレイルのチラシを健診結果とともに配布。※リスキリングの答弁は第156号掲載分で確認できず。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "奥村祐右",
+   "faction": "新世紀の会",
+   "topics": [
+    "1 みよし市まちづくりへの取り組みに関して（福谷城跡に関して／中日ドラゴンズファーム本拠地誘致に関して／やすらぎ霊園に関して）"
+   ],
+   "answer_summary": "ドラゴンズファーム本拠地誘致は令和8年1月に庁内横断プロジェクトチームを発足し先行事例調査と誘致場所検討を進め、5月臨時議会で支援業務委託の補正予算を議決。公募募集要項発表後、民間事業者をプロポーザルで選定し、一次提案を7月17日まで・二次提案を10月30日までに提出、令和9年5月頃に優先交渉権者決定予定。本拠地を核としたまちづくりで交流・定住人口増加等を目指す。※福谷城跡・やすらぎ霊園の答弁は第156号掲載分で確認できず。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "阿部憲明",
+   "faction": "公明党",
+   "topics": [
+    "1 みよし市の自然環境を守る（「自然共生サイト」登録に向けて／深狭池2号湿地の価値の評価／農地の保全と有機農業の推進／「オーガニック給食」の取り組み）"
+   ],
+   "answer_summary": "自然共生サイト登録想定エリアは黒笹町小持松一帯の境川源流部、長田池から森林部分を含む谷戸エリア約10ヘクタール。保全計画策定後に認定取得、その後に保全整備実施の段階を踏む。深狭池2号湿地は生物多様性戦略で保全上重要な場所と位置づけ自然保全区域に指定。国の認証制度（企業支援証明書・表示権）は有効な施策と考える。特別栽培米「赤とんぼ米」を小中学校給食で年3回提供予定。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "御国しおん",
+   "faction": "日本維新の会",
+   "topics": [
+    "1 性暴力からこどもを守る取組について（本市の対策と現状／こども性暴力防止法および日本版DBS制度における本市の役割／学校設置者等における運用／委託事業者対応／民間事業者認定支援／総合的な取組）"
+   ],
+   "answer_summary": "市は学校・保育園等の設置者として対象業務従事者の犯罪事実確認・防止措置・調査再発防止体制・研修等の義務を負い、監督支援の立場で民間事業者への周知・相談・情報提供も行う。対象従事者への説明は運用方法決定後に丁寧に行う。民間事業者向け説明会予定はないが、こども政策課を窓口に対応し、小規模事業者には制度説明・相談支援・情報提供を行う。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "鳥羽富士夫",
+   "faction": "新世紀の会",
+   "topics": [
+    "1 市議会議員選挙における電子投票導入について（本市の認識／課題とシステム不具合対応／導入コストと費用対効果／今後の研究姿勢） 2 高齢市民を対象にした住民集いの場について 3 児童遊園地管理の行政区負担について"
+   ],
+   "answer_summary": "電子投票はネットワーク接続しない方式に変更しデータ消失リスクに二重保存等で対応、高齢者へは広報周知と体験会・当日サポートスタッフ配置。通いの場は拡充が必要と認識し活動団体補助等で支援、老人憩いの家がないのは13行政区で、カリヨンハウス市民ラウンジ化は考えていない。児童遊園地は行政区との取り決め事項はなく維持管理を依頼し、市も年2回草刈り・年4回遊具点検を実施、維持管理の差は認識しているが全公園の市管理は考えておらず従来どおり行政区に依頼する。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "原口百合子",
+   "faction": "希望の風",
+   "topics": [
+    "1 さんさんバスの利便性向上について（高齢者利用／遅延状況／支払方法） 2 交通安全について（交通安全教育／自転車の安全走行）"
+   ],
+   "answer_summary": "バスロケーションシステムで運行状況は把握可能だが正確な遅延状況把握までは至っていない。時刻表は改正機会に状況調査・アンケート等で利用者の声を聞き反映させる。交通系ICカードは令和2年度検討時に導入・維持管理費用が高額で導入に至らず、費用対効果から導入する考えはない。自転車走行可能歩道の周知は道路標識以外実施しておらず今後効果的な周知方法を検討。中学校自転車通学推奨ルートは注意喚起・指導を継続し学校と協議してより安全なルート選定を行う。（議会だより第156号掲載の要旨）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/kizuna_156.pdf",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "竹谷明永",
+   "faction": "新世紀の会",
+   "topics": [
+    "1 令和7年度決算と財政運営について（決算概要／財政運営等／下水道事業会計／病院事業会計） 2 魅力と活力があふれるまちについて（これからの農業施策／火葬場／高温対策）（代表質問）"
+   ],
+   "answer_summary": "令和7年度決算の概要と病院事業会計を質問。一般会計歳入は364億6,739万8千円（前年度比2.0％増）、歳出は340億713万8千円（5.6％増）で、城山保育園建設工事費や子育て応援手当、GIGAスクール用タブレット購入費の増が主な要因と答弁。医療介護連携拠点施設は令和9年3月末竣工、5月連休明け開所予定。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "原口百合子",
+   "faction": "希望の風",
+   "topics": [
+    "1 今後の財政運営について（財政力指数／技術職人材の確保） 2 災害への備えについて（熊本地震への職員派遣／夏期災害対応／災害への備えの準備状況／民間木造住宅耐震診断／今年度の防災訓練）（代表質問）"
+   ],
+   "answer_summary": "技術職人材の確保と災害への備えを質問。技術職は不足しており、採用と定着の両面から「選ばれる市役所」を目指すと答弁。受援体制の手順・役割分担の事前整理、災害用トイレのさらなる確保、防災訓練の11月28日開催（4カ所）などを説明。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "田中祐二",
+   "faction": "市民フォーラム",
+   "topics": [
+    "1 高齢者の健康づくり（フレイル予防事業の現状と課題／データを活用した健康づくり／健康づくりへの参加を広げる取組） 2 誰もが相談しやすい環境づくり（男女共同参画の推進／相談支援体制／誰もが相談しやすい環境づくり） 3 令和8年熊本地震を踏まえた本市の災害対応（被災地支援を通じた災害対応の検証／避難所における衛生環境の更なる充実）（代表質問）"
+   ],
+   "answer_summary": "高齢者の健康づくり、相談しやすい環境づくり、熊本地震を踏まえた災害対応を質問。フレイル予防では医療機関等との連携強化とKDBシステムによる科学的根拠に基づく推進、重層的支援のアウトリーチ活用、多機能車両の調査研究を答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "伊地田妙子",
+   "faction": "公明党",
+   "topics": [
+    "1 誰もが必要な情報を受け取れるまちづくり（視覚障がいのある方への情報提供／音声コード「ユニボイス」の活用／音声案内システム「ナビレンス」の活用／ヘルプシールによる支援／誰も取り残さない情報提供） 2 高齢者肺炎球菌ワクチン（制度改正と接種状況／市民への周知と今後の取組）（代表質問）"
+   ],
+   "answer_summary": "情報を受け取れるまちづくりと高齢者肺炎球菌ワクチンを質問。「ユニボイス」や「ヘルプシール」は他自治体の状況を踏まえ調査研究、コミュニケーション条例は令和9年4月1日施行を目指し準備中、ワクチンは国の動向を注視し市独自助成の必要性も含め検討と答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "寺本弘子",
+   "faction": "希望の風",
+   "topics": [
+    "1 こどものデジタル障害対策について（SNS利用の危険や依存からどう守るか） 2 不登校児童生徒の支援について（民間フリースクール利用者・設置者への支援） 3 地域学校協働活動の支援について（持続可能な地域学校協働活動への支援）"
+   ],
+   "answer_summary": "こどもをSNS利用の危険や依存から守る方策を質問。出産前からの啓発、就学時健康診断や入学説明会での啓発、こどものSNS長時間使用の現状調査と専門家の助言を受ける場の検討を答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "林久子",
+   "faction": "希望の風",
+   "topics": [
+    "1 高齢者の熱中症対策について 2 フレイル予防対策について（オーラルフレイル予防）"
+   ],
+   "answer_summary": "高齢者の熱中症対策とオーラルフレイル予防を質問。クーリングシェルターは計38施設で拡充を募集、エアコン購入助成は調査研究、成人歯科健診の受診率5.5％（令和7年度）とオーラルフレイル健診導入の検討を答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "阿部憲明",
+   "faction": "公明党",
+   "topics": [
+    "1 里親制度の推進（取り組みの現状／本市に求める支援） 2 メンタルケアの取り組み（給食センターを活用した不登校児童生徒への給食提供／「こころの体温計」の活用）"
+   ],
+   "answer_summary": "里親制度の推進を質問。なり手不足の要因と課題、「里親ショートステイ」の有効性、養子縁組前提の里親の育児休業対象、周知・啓発の継続、自立支援の伴走支援を答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "牧田充生",
+   "faction": "日本共産党",
+   "topics": [
+    "1 （戦後）・被爆81年、平和行政と平和教育（平和行政・平和教育の取り組み） 2 こどもの貧困家庭支援（夏休み期間中の食事支援とこども応援緊急手当） 3 社会保障制度の現状（国民健康保険税の状況） 4 三好池周辺の桜について（桜の維持管理）"
+   ],
+   "answer_summary": "平和行政・平和教育を質問。中学生平和学習広島派遣事業（16名参加）、8月6日・9日・15日の黙とうと半旗掲揚、「被爆ピアノ」を使用した平和学習などを答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0809ippannsitumonnitirannhyou.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "塚本直樹",
+   "faction": "新世紀の会",
+   "topics": [
+    "1 第20回アジア競技大会を終えて、国際大会開催の成果と今後の取組（市の担当業務と市民参加の取組／アジア大会のレガシーとカヌーのまちの今後） 2 安全安心なまちづくり、交通事故から児童・生徒を守るために（交通事故発生件数の推移／通学団の編成と通学路の安全対策／通過交通増加に伴う安全対策、生活道路・農道への道路標識設置／交通安全教室、安全のみどり線、通学の見守り）"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "林久子",
+   "faction": "希望の風",
+   "topics": [
+    "1 災害時の避難所開設と地域の役割について（11月8日に発生した地震に対する対応／災害時の避難所開設／地域の自主防災組織の活性化／市民の防災意識の醸成） 2 今後のオープンデータの活用について（オープンデータの現状と今後の活用／市民とのデジタルを使った意見交流の事業の導入／デジタル人材の育成）"
+   ],
+   "answer_summary": "高齢者の熱中症対策とオーラルフレイル予防を質問。クーリングシェルターは計38施設で拡充を募集、エアコン購入助成は調査研究、成人歯科健診の受診率5.5％（令和7年度）とオーラルフレイル健診導入の検討を答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "渡邊郁夫",
+   "faction": "市民フォーラム",
+   "topics": [
+    "1 これから求められる遊び場のあり方について（児童遊園地等の利用実態と維持管理／地域の変化に応じた児童遊園地等のあり方／気候の変化に対応した遊び場） 2 夏場におけるスポーツ環境と空調使用料のあり方について（夏季料金半額化の効果／安全確保と受益者負担／空調使用料の公平性と制度の見直し）"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "伊地田妙子",
+   "faction": "公明党",
+   "topics": [
+    "1 落雷事故防止と教職員・指導者の判断負担の軽減（落雷事故防止に向けた現状と課題／教職員や指導者の判断負担の軽減／新たな技術を活用した落雷事故防止対策） 2 災害時における学校施設の有効活用（避難所としての学校施設の活用） 3 香りによる健康への影響と安心して学べる学校環境づくり（香害に対する教育委員会の認識と現状／学校生活における香りへの配慮と実態把握／香害への理解促進と学校における周知啓発）"
+   ],
+   "answer_summary": "情報を受け取れるまちづくりと高齢者肺炎球菌ワクチンを質問。「ユニボイス」や「ヘルプシール」は他自治体の状況を踏まえ調査研究、コミュニケーション条例は令和9年4月1日施行を目指し準備中、ワクチンは国の動向を注視し市独自助成の必要性も含め検討と答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "奥村祐右",
+   "faction": "新世紀の会",
+   "topics": [
+    "1 高齢者福祉サービスに関して（「ささえ愛みよし21 第9期みよし市高齢者福祉計画兼介護保険事業計画」に関して／地域包括支援センターの課題への対応） 2 本市のまちづくりについて（三好ケ丘駅周辺のまちづくり）"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "鳥羽富士夫",
+   "faction": "新世紀の会",
+   "topics": [
+    "1 本市の災害未然防止対応（市道における集中豪雨時の道路冠水／地震発生時における建築物の窓ガラス等の落下防止） 2 本市の人口動態と子育て支援策の成果について（年齢別人口変動／子育て支援策の成果／今後の進むべき方向）"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "寺本弘子",
+   "faction": "希望の風",
+   "topics": [
+    "1 ICT教育の現状と課題について 2 教員の働き方改革について（教員の職場環境の現状と課題／教員の働き方改革の今後の対策）"
+   ],
+   "answer_summary": "こどもをSNS利用の危険や依存から守る方策を質問。出産前からの啓発、就学時健康診断や入学説明会での啓発、こどものSNS長時間使用の現状調査と専門家の助言を受ける場の検討を答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "牧田充生",
+   "faction": "日本共産党",
+   "topics": [
+    "1 開庁時間短縮による職員の働き方について（開庁時間短縮による現在と今後） 2 少人数学級の現在と今後の考え方（現在のクラス状況と今後／今後の少人数学級の考え方） 3 こどもの支援状況（こどもの貧困家庭支援／こども応援緊急手当の支給）"
+   ],
+   "answer_summary": "平和行政・平和教育を質問。中学生平和学習広島派遣事業（16名参加）、8月6日・9日・15日の黙とうと半旗掲揚、「被爆ピアノ」を使用した平和学習などを答弁。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "原口百合子",
+   "faction": "希望の風",
+   "topics": [
+    "1 民生委員活動について（民生児童委員の制度／民生児童委員活動の関連事項） 2 防災について（避難所開設訓練／避難行動要支援者への対応）"
+   ],
+   "answer_summary": "技術職人材の確保と災害への備えを質問。技術職は不足しており、採用と定着の両面から「選ばれる市役所」を目指すと答弁。受援体制の手順・役割分担の事前整理、災害用トイレのさらなる確保、防災訓練の11月28日開催（4カ所）などを説明。（議会だより第157号掲載分）",
+   "notice_only": false,
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R0812ippannsitumonnitirannhyou.pdf",
+   "sort_order": 9
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "御国しおん",
+   "role": null,
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 2,
+   "name": "寺本弘子",
+   "role": null,
+   "faction": "希望の風",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 3,
+   "name": "奥村祐右",
+   "role": null,
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 4,
+   "name": "田中祐二",
+   "role": null,
+   "faction": "市民フォーラム",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 5,
+   "name": "伊地田妙子",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 6,
+   "name": "林久子",
+   "role": null,
+   "faction": "希望の風",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 7,
+   "name": "竹谷明永",
+   "role": null,
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 8,
+   "name": "原口百合子",
+   "role": null,
+   "faction": "希望の風",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 9,
+   "name": "鳥羽富士夫",
+   "role": null,
+   "faction": "共創みよし",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 10,
+   "name": "増岡義弘",
+   "role": "議長",
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 11,
+   "name": "塚本直樹",
+   "role": null,
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 12,
+   "name": "渡邊郁夫",
+   "role": null,
+   "faction": "市民フォーラム",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 13,
+   "name": "福安金之助",
+   "role": null,
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 14,
+   "name": "牧田充生",
+   "role": null,
+   "faction": "日本共産党",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 15,
+   "name": "阿部憲明",
+   "role": null,
+   "faction": "公明党",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 16,
+   "name": "水谷正邦",
+   "role": null,
+   "faction": "共創みよし",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 17,
+   "name": "塚本克彦",
+   "role": null,
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 18,
+   "name": "藤川仁司",
+   "role": null,
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 19,
+   "name": "水野隆市",
+   "role": null,
+   "faction": "共創みよし",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  },
+  {
+   "seat_number": 20,
+   "name": "小嶋立夫",
+   "role": "副議長",
+   "faction": "新世紀の会",
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/37/R8giinitiran.pdf"
+  }
+ ]
 }
